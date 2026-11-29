@@ -386,6 +386,189 @@
         }
       ],
       "research": []
+    },
+    {
+      "date": "2026-11-30",
+      "picks": [],
+      "watchlist": [
+        {
+          "horse": "Golden Thread",
+          "course": "Fontainebleau",
+          "country": "France",
+          "scheduled_off_dt": "2026-11-30T13:47:00+00:00",
+          "scheduled_off_local": "2026-11-30T14:47:00+01:00",
+          "observed_at": "2026-11-29T18:38:00Z",
+          "moved_to_watchlist_at": "2026-11-29T21:28:42Z",
+          "user_approved_at": "2026-11-29T21:25:01Z",
+          "user_approval_text": "Publish to app",
+          "racecard_url": "https://www.attheraces.com/racecard/Fontainebleau/30-November-2026/1347",
+          "race_name": "Prix Baron Geoffroy De Waldner",
+          "field_size": 11,
+          "identified_challengers": [
+            "Kando",
+            "Maybe Easy"
+          ],
+          "ranked_challengers": [
+            {
+              "rank": 1,
+              "horse": "Kando",
+              "evidence_and_limitations": "Finished well for third on hurdle debut here and gets 3 kg."
+            },
+            {
+              "rank": 2,
+              "horse": "Maybe Easy",
+              "evidence_and_limitations": "Second on hurdle debut here and gets 4 kg."
+            }
+          ],
+          "reason": "Kando: Finished well for third on hurdle debut here and gets 3 kg. Maybe Easy: Second on hurdle debut here and gets 4 kg. Twice second over hurdles and can win by repeating that established form.",
+          "researchOnly": true,
+          "result_status": "PENDING",
+          "lay_odds": null,
+          "selection_status": "FORM_REVIEW",
+          "official_accuracy_eligible": false,
+          "booked_profit_gbp": 0,
+          "watchlist_assessment": {
+            "strength": 1,
+            "reasons": [
+              "Kando: Finished well for third on hurdle debut here and gets 3 kg.",
+              "Maybe Easy: Second on hurdle debut here and gets 4 kg."
+            ],
+            "counterarguments": [
+              "Twice second over hurdles and can win by repeating that established form."
+            ]
+          },
+          "race_id": "rac_32306559974",
+          "horse_id": "hrs_17394852265",
+          "betfair_win_market_id": "1.266217017",
+          "exchange_observation": {
+            "market_id": "1.266217017",
+            "selection_id": 9966093,
+            "retrieved_at_utc": "2026-11-29T20:03:40.211515+00:00",
+            "snapshot_commit": "dd708050d48a412252655b24cce4e70e3a4713c0",
+            "snapshot_blob_sha": "7d7ec263d5fe03b133caefc60af870b140a4960b",
+            "snapshot_retrieved_at_utc": "2026-11-29T20:03:40.607770+00:00",
+            "is_market_data_delayed": true,
+            "price_side": "LAY",
+            "currency": "GBP",
+            "lay_offers": [],
+            "full_stake_match_verified": false
+          }
+        },
+        {
+          "horse": "Franciscano",
+          "course": "Marseille Pont-de-Vivaux",
+          "country": "France",
+          "scheduled_off_dt": "2026-11-30T17:15:00+00:00",
+          "scheduled_off_local": "2026-11-30T18:15:00+01:00",
+          "observed_at": "2026-11-29T18:38:00Z",
+          "moved_to_watchlist_at": "2026-11-29T21:28:42Z",
+          "user_approved_at": "2026-11-29T21:25:01Z",
+          "user_approval_text": "Publish to app",
+          "racecard_url": "https://www.attheraces.com/racecard/Marseille/30-November-2026/1715",
+          "race_name": "Prix De Carpiagne",
+          "field_size": 10,
+          "identified_challengers": [
+            "Tashanka",
+            "Reverso"
+          ],
+          "ranked_challengers": [
+            {
+              "rank": 1,
+              "horse": "Tashanka",
+              "evidence_and_limitations": "Drops out of a Class 2 here, has three course wins and carries 55 kg against Franciscano’s displayed 57.5 kg after allowance."
+            },
+            {
+              "rank": 2,
+              "horse": "Reverso",
+              "evidence_and_limitations": "Drawn 2 and can come on for his return in stronger company."
+            }
+          ],
+          "reason": "Tashanka: Drops out of a Class 2 here, has three course wins and carries 55 kg against Franciscano’s displayed 57.5 kg after allowance. Reverso: Drawn 2 and can come on for his return in stronger company. Already a winner at claiming level and returns to that grade.",
+          "researchOnly": true,
+          "result_status": "PENDING",
+          "lay_odds": null,
+          "selection_status": "FORM_REVIEW",
+          "official_accuracy_eligible": false,
+          "booked_profit_gbp": 0,
+          "watchlist_assessment": {
+            "strength": 2,
+            "reasons": [
+              "Tashanka: Drops out of a Class 2 here, has three course wins and carries 55 kg against Franciscano’s displayed 57.5 kg after allowance.",
+              "Reverso: Drawn 2 and can come on for his return in stronger company."
+            ],
+            "counterarguments": [
+              "Already a winner at claiming level and returns to that grade."
+            ]
+          },
+          "race_id": "rac_32306571596",
+          "horse_id": "hrs_47621441",
+          "betfair_win_market_id": "1.266217077",
+          "exchange_observation": {
+            "market_id": "1.266217077",
+            "selection_id": 77095927,
+            "retrieved_at_utc": "2026-11-29T20:03:40.377136+00:00",
+            "snapshot_commit": "dd708050d48a412252655b24cce4e70e3a4713c0",
+            "snapshot_blob_sha": "7d7ec263d5fe03b133caefc60af870b140a4960b",
+            "snapshot_retrieved_at_utc": "2026-11-29T20:03:40.607770+00:00",
+            "is_market_data_delayed": true,
+            "price_side": "LAY",
+            "currency": "GBP",
+            "lay_offers": [],
+            "full_stake_match_verified": false
+          }
+        },
+        {
+          "horse": "Blurt",
+          "course": "Mahoning Valley",
+          "country": "United States",
+          "scheduled_off_dt": "2026-11-30T18:11:00+00:00",
+          "scheduled_off_local": "2026-11-30T13:11:00-05:00",
+          "observed_at": "2026-11-29T18:38:00Z",
+          "moved_to_watchlist_at": "2026-11-29T21:28:42Z",
+          "user_approved_at": "2026-11-29T21:25:01Z",
+          "user_approval_text": "Publish to app",
+          "racecard_url": "https://www.attheraces.com/racecard/Mahoning-Valley/30-November-2026/1811",
+          "race_name": "Race 3 - Claiming",
+          "field_size": 8,
+          "identified_challengers": [
+            "Impressiveness",
+            "Roundball Rock"
+          ],
+          "ranked_challengers": [
+            {
+              "rank": 1,
+              "horse": "Impressiveness",
+              "evidence_and_limitations": "Carries 2 lb less and has the stronger recent set of published speed figures."
+            },
+            {
+              "rank": 2,
+              "horse": "Roundball Rock",
+              "evidence_and_limitations": "Secondary threat at level weights."
+            }
+          ],
+          "reason": "Impressiveness: Carries 2 lb less and has the stronger recent set of published speed figures. Roundball Rock: Secondary threat at level weights. Has the inside post and a recent peak speed figure close to Impressiveness’s best.",
+          "researchOnly": true,
+          "result_status": "PENDING",
+          "lay_odds": null,
+          "selection_status": "FORM_REVIEW",
+          "official_accuracy_eligible": false,
+          "booked_profit_gbp": 0,
+          "watchlist_assessment": {
+            "strength": 2,
+            "reasons": [
+              "Impressiveness: Carries 2 lb less and has the stronger recent set of published speed figures.",
+              "Roundball Rock: Secondary threat at level weights."
+            ],
+            "counterarguments": [
+              "Has the inside post and a recent peak speed figure close to Impressiveness’s best."
+            ]
+          },
+          "equibase_race_number": 3,
+          "equibase_entries_url": "https://tvg.equibase.com/static/entry/MVR113026USA-EQB.html",
+          "morning_line_decimal": 3
+        }
+      ],
+      "research": []
     }
   ]
 }

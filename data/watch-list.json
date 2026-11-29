@@ -8828,7 +8828,7 @@
       "race_name": "Watch Racing TV In HD Novices' Handicap Chase (GBB Race)",
       "result_status": "NR",
       "verification_status": "WEBSITE_CONFIRMED",
-      "booked_profit_gbp": 0.0,
+      "booked_profit_gbp": 0,
       "booked_profit_decimal": "0",
       "winner": "Gaelic Rover",
       "position": "NR",
@@ -8943,7 +8943,7 @@
         "potential_net_profit_decimal": "255.3763440860215053763440860",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0.0,
+        "booked_profit_gbp": 0,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL"
@@ -9156,7 +9156,7 @@
       "race_name": "All-Weather Championship Is Back EBF Fillies' Novice Stakes (GBB Race)",
       "result_status": "NR",
       "verification_status": "WEBSITE_CONFIRMED",
-      "booked_profit_gbp": 0.0,
+      "booked_profit_gbp": 0,
       "booked_profit_decimal": "0",
       "winner": "Sweet Pea",
       "position": "NR",
@@ -9271,7 +9271,7 @@
         "potential_net_profit_decimal": "242.3469387755102040816326531",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0.0,
+        "booked_profit_gbp": 0,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL"
@@ -9621,7 +9621,7 @@
       "simulation": {
         "liability_gbp": 500,
         "commission_rate": 0.05,
-        "required_stake_gbp": 250.0,
+        "required_stake_gbp": 250,
         "required_stake_decimal": "250",
         "potential_net_profit_gbp": 237.5,
         "potential_net_profit_decimal": "237.50",
@@ -9859,7 +9859,7 @@
       "horse_id": "hrs_45759602",
       "race_date": "2026-11-26",
       "scheduled_off_dt": "2026-11-26T14:22:00+00:00",
-      "lay_odds": 4.0,
+      "lay_odds": 4,
       "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-11-26/lingfield/racecard/950407/follow-attheraces-on-x-novices-limited-handicap-chase-gbb-race",
       "racecard_verified_at": "2026-11-26T10:15:54Z",
       "results_url": "https://www.sportinglife.com/racing/results/2026-11-26/lingfield/950407/follow-attheraces-on-x-novices-limited-handicap-chase-gbb-race",
@@ -10029,7 +10029,7 @@
           "capture_type": "RACE_DAY_APPROVED_BASELINE",
           "race_day_capture": true,
           "quote_quality_note": "Approved 26 November 06:17:53 GMT delayed Betfair Exchange Lay capture. £50.60 displayed. Full-stake matching unverified.",
-          "price": 4.0,
+          "price": 4,
           "stage": "THURSDAY_APPROVED_BASELINE",
           "approved": true,
           "approval_recorded_at": "2026-11-26T10:14:18Z"
@@ -10041,7 +10041,7 @@
           "type": "USER_APPROVAL",
           "authorization": "Approve and add to app",
           "group": "Watchlist",
-          "frozen_lay_odds": 4.0
+          "frozen_lay_odds": 4
         }
       ],
       "result_history": [
@@ -10160,7 +10160,7 @@
       "race_name": "Irish Stallion Farms EBF Mares Maiden Hurdle",
       "result_status": "LOSS",
       "verification_status": "WEBSITE_CONFIRMED",
-      "booked_profit_gbp": -500.0,
+      "booked_profit_gbp": -500,
       "booked_profit_decimal": "-500",
       "winner": "Mahollia",
       "position": "1",
@@ -10251,7 +10251,7 @@
         "potential_net_profit_decimal": "402.5423728813559322033898305",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": -500.0,
+        "booked_profit_gbp": -500,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL"
@@ -10753,7 +10753,7 @@
       "race_name": "All-Weather Championship Is Back Nursery Handicap",
       "result_status": "LOSS",
       "verification_status": "WEBSITE_CONFIRMED",
-      "booked_profit_gbp": -500.0,
+      "booked_profit_gbp": -500,
       "booked_profit_decimal": "-500",
       "winner": "Dowman",
       "position": "1",
@@ -10856,7 +10856,7 @@
         "potential_net_profit_decimal": "269.8863636363636363636363636",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": -500.0,
+        "booked_profit_gbp": -500,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL"
@@ -11358,7 +11358,7 @@
       "race_name": "Musselburgh Racecourse Premium Annual Membership Handicap Steeple Chase",
       "result_status": "LOSS",
       "verification_status": "WEBSITE_CONFIRMED",
-      "booked_profit_gbp": -500.0,
+      "booked_profit_gbp": -500,
       "booked_profit_decimal": "-500",
       "winner": "Nevershedatear",
       "position": "1",
@@ -11449,7 +11449,7 @@
         "potential_net_profit_decimal": "190.0000000000000000000000000000",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": -500.0,
+        "booked_profit_gbp": -500,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL"
@@ -11622,7 +11622,7 @@
       "race_name": "Coral Racing Club Novices' Limited Handicap Steeple Chase (For The Fulke Walwyn Trophy) (GBB Race)",
       "result_status": "LOSS",
       "verification_status": "WEBSITE_CONFIRMED",
-      "booked_profit_gbp": -500.0,
+      "booked_profit_gbp": -500,
       "booked_profit_decimal": "-500",
       "winner": "Klub De Reve",
       "position": "1",
@@ -11725,7 +11725,7 @@
         "potential_net_profit_decimal": "252.6595744680851063829787234043",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": -500.0,
+        "booked_profit_gbp": -500,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL"
@@ -12161,7 +12161,7 @@
       "race_name": "BAR 1 Casino Claiming Race",
       "result_status": "LOSS",
       "verification_status": "WEBSITE_CONFIRMED",
-      "booked_profit_gbp": -500.0,
+      "booked_profit_gbp": -500,
       "booked_profit_decimal": "-500",
       "winner": "Chicago Caray",
       "position": "1",
@@ -12252,7 +12252,7 @@
         "potential_net_profit_decimal": "131.9444444444444444444444444444",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": -500.0,
+        "booked_profit_gbp": -500,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL"
@@ -13713,7 +13713,7 @@
         }
       ],
       "result_status": "WIN",
-      "booked_profit_gbp": 475.0,
+      "booked_profit_gbp": 475,
       "booked_profit_decimal": "475.00",
       "group_membership_frozen": true,
       "historical": false,
@@ -13826,13 +13826,13 @@
       "simulation": {
         "liability_gbp": 500,
         "commission_rate": 0.05,
-        "required_stake_gbp": 500.0,
+        "required_stake_gbp": 500,
         "required_stake_decimal": "500",
-        "potential_net_profit_gbp": 475.0,
+        "potential_net_profit_gbp": 475,
         "potential_net_profit_decimal": "475.00",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 475.0,
+        "booked_profit_gbp": 475,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL"
@@ -14111,7 +14111,7 @@
       "simulation": {
         "liability_gbp": 500,
         "commission_rate": 0.05,
-        "required_stake_gbp": 125.0,
+        "required_stake_gbp": 125,
         "required_stake_decimal": "125",
         "potential_net_profit_gbp": 118.75,
         "potential_net_profit_decimal": "118.75",
@@ -14752,6 +14752,929 @@
       "margin_verification_status": "WEBSITE_CONFIRMED",
       "placing": "3rd",
       "winner": "Wodhooh"
+    },
+    {
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "original_assessment": "Advance form research",
+      "selection_status": "WATCHLIST",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "official_accuracy_eligible": false,
+      "horse": "Stay Hopeful",
+      "course": "Ayr",
+      "country": "United Kingdom",
+      "off_time_uk": "12:00",
+      "race_id": "rac_32306035047",
+      "horse_id": "hrs_46483024",
+      "race_date": "2026-11-30",
+      "scheduled_off_dt": "2026-11-30T12:00:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-11-30/ayr/racecard/951728/2027-ayr-racecourse-memberships-now-available-novices-handicap-chase",
+      "sporting_life_race_id": "951728",
+      "racecard_verified_at": "2026-11-29T21:28:42Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-11-30",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-11-29T20:05:21Z",
+      "added_at": "2026-11-29T21:28:42Z",
+      "user_approved_at": "2026-11-29T21:25:01Z",
+      "user_approval_text": "Publish to app",
+      "user_approval_time_note": "First clock check after the publication instruction.",
+      "price_approved_at": "2026-11-29T21:25:01Z",
+      "price_approval_text": "Publish to app",
+      "original_pre_race_review_at": "2026-11-29T20:05:21Z",
+      "original_pre_race_assessment": "Burning It Up: Won at Kelso 23 days ago with improved jumping and goes up 3 lb. The Grey Venture: Third over this course and distance on chase debut and can improve. Receives 6 lb from Burning It Up and 16 lb from The Grey Venture, has finished first, second and second for this yard, and keeps Sean Bowen.",
+      "reason": "Burning It Up: Won at Kelso 23 days ago with improved jumping and goes up 3 lb. The Grey Venture: Third over this course and distance on chase debut and can improve. Receives 6 lb from Burning It Up and 16 lb from The Grey Venture, has finished first, second and second for this yard, and keeps Sean Bowen.",
+      "counterargument": "Receives 6 lb from Burning It Up and 16 lb from The Grey Venture, has finished first, second and second for this yard, and keeps Sean Bowen.",
+      "field_size": 10,
+      "going": "Soft",
+      "surface": "Turf",
+      "race_name": "2027 Ayr Racecourse Memberships Now Available Novices' Handicap Steeple Chase (Go North Forgive 'N Forget Series Qualifier)",
+      "result_status": "PENDING",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "selection_reason": {
+        "summary": "Burning It Up: Won at Kelso 23 days ago with improved jumping and goes up 3 lb. The Grey Venture: Third over this course and distance on chase debut and can improve.",
+        "counterargument": "Receives 6 lb from Burning It Up and 16 lb from The Grey Venture, has finished first, second and second for this yard, and keeps Sean Bowen.",
+        "why_still_oppose": "Burning It Up: Won at Kelso 23 days ago with improved jumping and goes up 3 lb. The Grey Venture: Third over this course and distance on chase debut and can improve.",
+        "challengers": [
+          "Burning It Up",
+          "The Grey Venture"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Burning It Up",
+            "evidence_and_limitations": "Won at Kelso 23 days ago with improved jumping and goes up 3 lb."
+          },
+          {
+            "rank": 2,
+            "horse": "The Grey Venture",
+            "evidence_and_limitations": "Third over this course and distance on chase debut and can improve."
+          }
+        ],
+        "source": "The Racing API Pro and Sporting Life",
+        "evidence_urls": [
+          "https://www.sportinglife.com/racing/racecards/2026-11-30/ayr/racecard/951728/2027-ayr-racecourse-memberships-now-available-novices-handicap-chase"
+        ],
+        "checked_at": "2026-11-29T20:05:21Z",
+        "sporting_life_checked_at": "2026-11-29T21:28:42Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "identified_challengers": [
+        "Burning It Up",
+        "The Grey Venture"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Burning It Up",
+          "evidence_and_limitations": "Won at Kelso 23 days ago with improved jumping and goes up 3 lb."
+        },
+        {
+          "rank": 2,
+          "horse": "The Grey Venture",
+          "evidence_and_limitations": "Third over this course and distance on chase debut and can improve."
+        }
+      ],
+      "watchlist_assessment": {
+        "strength": 3,
+        "reasons": [
+          "Burning It Up: Won at Kelso 23 days ago with improved jumping and goes up 3 lb.",
+          "The Grey Venture: Third over this course and distance on chase debut and can improve."
+        ],
+        "counterarguments": [
+          "Receives 6 lb from Burning It Up and 16 lb from The Grey Venture, has finished first, second and second for this yard, and keeps Sean Bowen."
+        ]
+      },
+      "lay_odds": 4.5,
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "dd708050d48a412252655b24cce4e70e3a4713c0",
+        "snapshot_blob_sha": "7d7ec263d5fe03b133caefc60af870b140a4960b",
+        "started_at_utc": "2026-11-29T20:03:39.682498+00:00",
+        "snapshot_retrieved_at_utc": "2026-11-29T20:03:40.607770+00:00",
+        "retrieved_at_utc": "2026-11-29T20:03:40.211515+00:00",
+        "retrieved_at": "2026-11-29T20:03:40.211515+00:00",
+        "market_id": "1.266178717",
+        "selection_id": 91893345,
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "original_price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 13.51,
+        "displayed_liquidity_gbp": 13.51,
+        "liquidity_gbp": 13.51,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_ADVANCE_BASELINE",
+        "race_day_capture": false,
+        "quote_quality_note": "Approved Sunday advance Betfair Exchange delayed Lay at 2026-11-29T20:03:40.211515+00:00. £13.51 displayed. Full matching unverified."
+      },
+      "source": "Approved Sunday advance Betfair Exchange delayed Lay at 2026-11-29T20:03:40.211515+00:00. £13.51 displayed. Full matching unverified.",
+      "price_record": "Approved Sunday advance Betfair Exchange delayed Lay at 2026-11-29T20:03:40.211515+00:00. £13.51 displayed. Full matching unverified.",
+      "available_stake_gbp": 13.51,
+      "price_observed_at": "2026-11-29T20:03:40.211515+00:00",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 142.85714285714286,
+        "required_stake_decimal": "142.8571428571428571428571428571",
+        "potential_net_profit_gbp": 135.71428571428572,
+        "potential_net_profit_decimal": "135.7142857142857142857142857143",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 47.28
+      },
+      "group_membership_frozen": true,
+      "historical": false,
+      "price_review_stage": "APPROVED_ADVANCE_BASELINE",
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "dd708050d48a412252655b24cce4e70e3a4713c0",
+          "snapshot_blob_sha": "7d7ec263d5fe03b133caefc60af870b140a4960b",
+          "started_at_utc": "2026-11-29T20:03:39.682498+00:00",
+          "snapshot_retrieved_at_utc": "2026-11-29T20:03:40.607770+00:00",
+          "retrieved_at_utc": "2026-11-29T20:03:40.211515+00:00",
+          "retrieved_at": "2026-11-29T20:03:40.211515+00:00",
+          "market_id": "1.266178717",
+          "selection_id": 91893345,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 13.51,
+          "displayed_liquidity_gbp": 13.51,
+          "liquidity_gbp": 13.51,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_ADVANCE_BASELINE",
+          "race_day_capture": false,
+          "quote_quality_note": "Approved Sunday advance Betfair Exchange delayed Lay at 2026-11-29T20:03:40.211515+00:00. £13.51 displayed. Full matching unverified.",
+          "price": 4.5,
+          "stage": "APPROVED_ADVANCE_BASELINE",
+          "approved": true,
+          "reviewed_at": "2026-11-29T20:05:21Z"
+        }
+      ],
+      "result_history": []
+    },
+    {
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "original_assessment": "Advance form research",
+      "selection_status": "WATCHLIST",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "official_accuracy_eligible": false,
+      "horse": "Brecharnon",
+      "course": "Ayr",
+      "country": "United Kingdom",
+      "off_time_uk": "12:30",
+      "race_id": "rac_32306494116",
+      "horse_id": "hrs_50842057",
+      "race_date": "2026-11-30",
+      "scheduled_off_dt": "2026-11-30T12:30:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-11-30/ayr/racecard/950931/racing-to-school-celebrates-25-years-novices-hurdle-gbb-race-div-1",
+      "sporting_life_race_id": "950931",
+      "racecard_verified_at": "2026-11-29T21:28:42Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-11-30",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-11-29T20:05:21Z",
+      "added_at": "2026-11-29T21:28:42Z",
+      "user_approved_at": "2026-11-29T21:25:01Z",
+      "user_approval_text": "Publish to app",
+      "user_approval_time_note": "First clock check after the publication instruction.",
+      "price_approved_at": "2026-11-29T21:25:01Z",
+      "price_approval_text": "Publish to app",
+      "original_pre_race_review_at": "2026-11-29T20:05:21Z",
+      "original_pre_race_assessment": "Majordomo: Already a hurdle winner, fourth here on his return and receives 5 lb after Jack Power’s claim. Tyson Fury: Won a Carlisle novice and carries level effective weights after Erin Dunseath’s 7 lb claim offsets the penalty. Won a bumper and was second on hurdle debut at Stratford on soft ground. He can win by improving from that first run over hurdles.",
+      "reason": "Majordomo: Already a hurdle winner, fourth here on his return and receives 5 lb after Jack Power’s claim. Tyson Fury: Won a Carlisle novice and carries level effective weights after Erin Dunseath’s 7 lb claim offsets the penalty. Won a bumper and was second on hurdle debut at Stratford on soft ground. He can win by improving from that first run over hurdles.",
+      "counterargument": "Won a bumper and was second on hurdle debut at Stratford on soft ground. He can win by improving from that first run over hurdles.",
+      "field_size": 10,
+      "going": "Soft",
+      "surface": "Turf",
+      "race_name": "Racing To School Celebrates 25 Years Novices' Hurdle Race (Go North Night Nurse Series Qualifier) (Div I) (GBB Race)",
+      "result_status": "PENDING",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "selection_reason": {
+        "summary": "Majordomo: Already a hurdle winner, fourth here on his return and receives 5 lb after Jack Power’s claim. Tyson Fury: Won a Carlisle novice and carries level effective weights after Erin Dunseath’s 7 lb claim offsets the penalty.",
+        "counterargument": "Won a bumper and was second on hurdle debut at Stratford on soft ground. He can win by improving from that first run over hurdles.",
+        "why_still_oppose": "Majordomo: Already a hurdle winner, fourth here on his return and receives 5 lb after Jack Power’s claim. Tyson Fury: Won a Carlisle novice and carries level effective weights after Erin Dunseath’s 7 lb claim offsets the penalty.",
+        "challengers": [
+          "Majordomo",
+          "Tyson Fury"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Majordomo",
+            "evidence_and_limitations": "Already a hurdle winner, fourth here on his return and receives 5 lb after Jack Power’s claim."
+          },
+          {
+            "rank": 2,
+            "horse": "Tyson Fury",
+            "evidence_and_limitations": "Won a Carlisle novice and carries level effective weights after Erin Dunseath’s 7 lb claim offsets the penalty."
+          }
+        ],
+        "source": "The Racing API Pro and Sporting Life",
+        "evidence_urls": [
+          "https://www.sportinglife.com/racing/racecards/2026-11-30/ayr/racecard/950931/racing-to-school-celebrates-25-years-novices-hurdle-gbb-race-div-1"
+        ],
+        "checked_at": "2026-11-29T20:05:21Z",
+        "sporting_life_checked_at": "2026-11-29T21:28:42Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "identified_challengers": [
+        "Majordomo",
+        "Tyson Fury"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Majordomo",
+          "evidence_and_limitations": "Already a hurdle winner, fourth here on his return and receives 5 lb after Jack Power’s claim."
+        },
+        {
+          "rank": 2,
+          "horse": "Tyson Fury",
+          "evidence_and_limitations": "Won a Carlisle novice and carries level effective weights after Erin Dunseath’s 7 lb claim offsets the penalty."
+        }
+      ],
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "Majordomo: Already a hurdle winner, fourth here on his return and receives 5 lb after Jack Power’s claim.",
+          "Tyson Fury: Won a Carlisle novice and carries level effective weights after Erin Dunseath’s 7 lb claim offsets the penalty."
+        ],
+        "counterarguments": [
+          "Won a bumper and was second on hurdle debut at Stratford on soft ground. He can win by improving from that first run over hurdles."
+        ]
+      },
+      "lay_odds": 1.97,
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "dd708050d48a412252655b24cce4e70e3a4713c0",
+        "snapshot_blob_sha": "7d7ec263d5fe03b133caefc60af870b140a4960b",
+        "started_at_utc": "2026-11-29T20:03:39.682498+00:00",
+        "snapshot_retrieved_at_utc": "2026-11-29T20:03:40.607770+00:00",
+        "retrieved_at_utc": "2026-11-29T20:03:40.211515+00:00",
+        "retrieved_at": "2026-11-29T20:03:40.211515+00:00",
+        "market_id": "1.266178724",
+        "selection_id": 81322941,
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "original_price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 36.21,
+        "displayed_liquidity_gbp": 36.21,
+        "liquidity_gbp": 36.21,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_ADVANCE_BASELINE",
+        "race_day_capture": false,
+        "quote_quality_note": "Approved Sunday advance Betfair Exchange delayed Lay at 2026-11-29T20:03:40.211515+00:00. £36.21 displayed. Full matching unverified."
+      },
+      "source": "Approved Sunday advance Betfair Exchange delayed Lay at 2026-11-29T20:03:40.211515+00:00. £36.21 displayed. Full matching unverified.",
+      "price_record": "Approved Sunday advance Betfair Exchange delayed Lay at 2026-11-29T20:03:40.211515+00:00. £36.21 displayed. Full matching unverified.",
+      "available_stake_gbp": 36.21,
+      "price_observed_at": "2026-11-29T20:03:40.211515+00:00",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 515.4639175257732,
+        "required_stake_decimal": "515.4639175257731958762886597938",
+        "potential_net_profit_gbp": 489.69072164948454,
+        "potential_net_profit_decimal": "489.6907216494845360824742268041",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 35.12
+      },
+      "group_membership_frozen": true,
+      "historical": false,
+      "price_review_stage": "APPROVED_ADVANCE_BASELINE",
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "dd708050d48a412252655b24cce4e70e3a4713c0",
+          "snapshot_blob_sha": "7d7ec263d5fe03b133caefc60af870b140a4960b",
+          "started_at_utc": "2026-11-29T20:03:39.682498+00:00",
+          "snapshot_retrieved_at_utc": "2026-11-29T20:03:40.607770+00:00",
+          "retrieved_at_utc": "2026-11-29T20:03:40.211515+00:00",
+          "retrieved_at": "2026-11-29T20:03:40.211515+00:00",
+          "market_id": "1.266178724",
+          "selection_id": 81322941,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 36.21,
+          "displayed_liquidity_gbp": 36.21,
+          "liquidity_gbp": 36.21,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_ADVANCE_BASELINE",
+          "race_day_capture": false,
+          "quote_quality_note": "Approved Sunday advance Betfair Exchange delayed Lay at 2026-11-29T20:03:40.211515+00:00. £36.21 displayed. Full matching unverified.",
+          "price": 1.97,
+          "stage": "APPROVED_ADVANCE_BASELINE",
+          "approved": true,
+          "reviewed_at": "2026-11-29T20:05:21Z"
+        }
+      ],
+      "result_history": []
+    },
+    {
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "original_assessment": "Advance form research",
+      "selection_status": "WATCHLIST",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "official_accuracy_eligible": false,
+      "horse": "Minella Marathon",
+      "course": "Ayr",
+      "country": "United Kingdom",
+      "off_time_uk": "14:00",
+      "race_id": "rac_32306040858",
+      "horse_id": "hrs_51341388",
+      "race_date": "2026-11-30",
+      "scheduled_off_dt": "2026-11-30T14:00:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-11-30/ayr/racecard/950934/nairns-oatcakes-handicap-chase-gbb-race",
+      "sporting_life_race_id": "950934",
+      "racecard_verified_at": "2026-11-29T21:28:42Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-11-30",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-11-29T20:05:21Z",
+      "added_at": "2026-11-29T21:28:42Z",
+      "user_approved_at": "2026-11-29T21:25:01Z",
+      "user_approval_text": "Publish to app",
+      "user_approval_time_note": "First clock check after the publication instruction.",
+      "price_approved_at": "2026-11-29T21:25:01Z",
+      "price_approval_text": "Publish to app",
+      "original_pre_race_review_at": "2026-11-29T20:05:21Z",
+      "original_pre_race_assessment": "Platin Moon: Receives 15 lb and has winning course-and-distance form. From The Clouds: Receives 7 lb after Jack Power’s verified 5 lb claim and has had a recent comeback run. Netywell: Proven over course and distance if ready after 268 days. Second on his return and could improve enough to carry 12 st.",
+      "reason": "Platin Moon: Receives 15 lb and has winning course-and-distance form. From The Clouds: Receives 7 lb after Jack Power’s verified 5 lb claim and has had a recent comeback run. Netywell: Proven over course and distance if ready after 268 days. Second on his return and could improve enough to carry 12 st.",
+      "counterargument": "Second on his return and could improve enough to carry 12 st.",
+      "field_size": 6,
+      "going": "Soft",
+      "surface": "Turf",
+      "race_name": "Nairns's Oatcakes Handicap Steeple Chase (Go North One Man Series Qualifier) (GBB Race)",
+      "result_status": "PENDING",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "selection_reason": {
+        "summary": "Platin Moon: Receives 15 lb and has winning course-and-distance form. From The Clouds: Receives 7 lb after Jack Power’s verified 5 lb claim and has had a recent comeback run. Netywell: Proven over course and distance if ready after 268 days.",
+        "counterargument": "Second on his return and could improve enough to carry 12 st.",
+        "why_still_oppose": "Platin Moon: Receives 15 lb and has winning course-and-distance form. From The Clouds: Receives 7 lb after Jack Power’s verified 5 lb claim and has had a recent comeback run. Netywell: Proven over course and distance if ready after 268 days.",
+        "challengers": [
+          "Platin Moon",
+          "From The Clouds",
+          "Netywell"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Platin Moon",
+            "evidence_and_limitations": "Receives 15 lb and has winning course-and-distance form."
+          },
+          {
+            "rank": 2,
+            "horse": "From The Clouds",
+            "evidence_and_limitations": "Receives 7 lb after Jack Power’s verified 5 lb claim and has had a recent comeback run."
+          },
+          {
+            "rank": 3,
+            "horse": "Netywell",
+            "evidence_and_limitations": "Proven over course and distance if ready after 268 days."
+          }
+        ],
+        "source": "The Racing API Pro and Sporting Life",
+        "evidence_urls": [
+          "https://www.sportinglife.com/racing/racecards/2026-11-30/ayr/racecard/950934/nairns-oatcakes-handicap-chase-gbb-race"
+        ],
+        "checked_at": "2026-11-29T20:05:21Z",
+        "sporting_life_checked_at": "2026-11-29T21:28:42Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "identified_challengers": [
+        "Platin Moon",
+        "From The Clouds",
+        "Netywell"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Platin Moon",
+          "evidence_and_limitations": "Receives 15 lb and has winning course-and-distance form."
+        },
+        {
+          "rank": 2,
+          "horse": "From The Clouds",
+          "evidence_and_limitations": "Receives 7 lb after Jack Power’s verified 5 lb claim and has had a recent comeback run."
+        },
+        {
+          "rank": 3,
+          "horse": "Netywell",
+          "evidence_and_limitations": "Proven over course and distance if ready after 268 days."
+        }
+      ],
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "Platin Moon: Receives 15 lb and has winning course-and-distance form.",
+          "From The Clouds: Receives 7 lb after Jack Power’s verified 5 lb claim and has had a recent comeback run.",
+          "Netywell: Proven over course and distance if ready after 268 days."
+        ],
+        "counterarguments": [
+          "Second on his return and could improve enough to carry 12 st."
+        ]
+      },
+      "lay_odds": 2.16,
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "dd708050d48a412252655b24cce4e70e3a4713c0",
+        "snapshot_blob_sha": "7d7ec263d5fe03b133caefc60af870b140a4960b",
+        "started_at_utc": "2026-11-29T20:03:39.682498+00:00",
+        "snapshot_retrieved_at_utc": "2026-11-29T20:03:40.607770+00:00",
+        "retrieved_at_utc": "2026-11-29T20:03:40.211515+00:00",
+        "retrieved_at": "2026-11-29T20:03:40.211515+00:00",
+        "market_id": "1.266178744",
+        "selection_id": 91000337,
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "original_price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 11.77,
+        "displayed_liquidity_gbp": 11.77,
+        "liquidity_gbp": 11.77,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_ADVANCE_BASELINE",
+        "race_day_capture": false,
+        "quote_quality_note": "Approved Sunday advance Betfair Exchange delayed Lay at 2026-11-29T20:03:40.211515+00:00. £11.77 displayed. Full matching unverified."
+      },
+      "source": "Approved Sunday advance Betfair Exchange delayed Lay at 2026-11-29T20:03:40.211515+00:00. £11.77 displayed. Full matching unverified.",
+      "price_record": "Approved Sunday advance Betfair Exchange delayed Lay at 2026-11-29T20:03:40.211515+00:00. £11.77 displayed. Full matching unverified.",
+      "available_stake_gbp": 11.77,
+      "price_observed_at": "2026-11-29T20:03:40.211515+00:00",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 431.0344827586207,
+        "required_stake_decimal": "431.0344827586206896551724137931",
+        "potential_net_profit_gbp": 409.48275862068965,
+        "potential_net_profit_decimal": "409.4827586206896551724137931034",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 13.65
+      },
+      "group_membership_frozen": true,
+      "historical": false,
+      "price_review_stage": "APPROVED_ADVANCE_BASELINE",
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "dd708050d48a412252655b24cce4e70e3a4713c0",
+          "snapshot_blob_sha": "7d7ec263d5fe03b133caefc60af870b140a4960b",
+          "started_at_utc": "2026-11-29T20:03:39.682498+00:00",
+          "snapshot_retrieved_at_utc": "2026-11-29T20:03:40.607770+00:00",
+          "retrieved_at_utc": "2026-11-29T20:03:40.211515+00:00",
+          "retrieved_at": "2026-11-29T20:03:40.211515+00:00",
+          "market_id": "1.266178744",
+          "selection_id": 91000337,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 11.77,
+          "displayed_liquidity_gbp": 11.77,
+          "liquidity_gbp": 11.77,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_ADVANCE_BASELINE",
+          "race_day_capture": false,
+          "quote_quality_note": "Approved Sunday advance Betfair Exchange delayed Lay at 2026-11-29T20:03:40.211515+00:00. £11.77 displayed. Full matching unverified.",
+          "price": 2.16,
+          "stage": "APPROVED_ADVANCE_BASELINE",
+          "approved": true,
+          "reviewed_at": "2026-11-29T20:05:21Z"
+        }
+      ],
+      "result_history": []
+    },
+    {
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "original_assessment": "Advance form research",
+      "selection_status": "WATCHLIST",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "official_accuracy_eligible": false,
+      "horse": "Moon Over America",
+      "course": "Plumpton",
+      "country": "United Kingdom",
+      "off_time_uk": "14:20",
+      "race_id": "rac_32306013740",
+      "horse_id": "hrs_41052102",
+      "race_date": "2026-11-30",
+      "scheduled_off_dt": "2026-11-30T14:20:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-11-30/plumpton/racecard/950920/tysers-handicap-hurdle",
+      "sporting_life_race_id": "950920",
+      "racecard_verified_at": "2026-11-29T21:28:42Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-11-30",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-11-29T20:05:21Z",
+      "added_at": "2026-11-29T21:28:42Z",
+      "user_approved_at": "2026-11-29T21:25:01Z",
+      "user_approval_text": "Publish to app",
+      "user_approval_time_note": "First clock check after the publication instruction.",
+      "price_approved_at": "2026-11-29T21:25:01Z",
+      "price_approval_text": "Publish to app",
+      "original_pre_race_review_at": "2026-11-29T20:05:21Z",
+      "original_pre_race_assessment": "Mr Jukebox: Recent hurdle winner, raced 18 days ago and carries 3 lb more. Zarakerjack: Receives 18 lb after Freddie Mitchell’s 3 lb claim. Has already won at the trip and can improve again from his comeback second.",
+      "reason": "Mr Jukebox: Recent hurdle winner, raced 18 days ago and carries 3 lb more. Zarakerjack: Receives 18 lb after Freddie Mitchell’s 3 lb claim. Has already won at the trip and can improve again from his comeback second.",
+      "counterargument": "Has already won at the trip and can improve again from his comeback second.",
+      "field_size": 9,
+      "going": "Good To Soft",
+      "surface": "Turf",
+      "race_name": "Tysers Handicap Hurdle Race",
+      "result_status": "PENDING",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "selection_reason": {
+        "summary": "Mr Jukebox: Recent hurdle winner, raced 18 days ago and carries 3 lb more. Zarakerjack: Receives 18 lb after Freddie Mitchell’s 3 lb claim.",
+        "counterargument": "Has already won at the trip and can improve again from his comeback second.",
+        "why_still_oppose": "Mr Jukebox: Recent hurdle winner, raced 18 days ago and carries 3 lb more. Zarakerjack: Receives 18 lb after Freddie Mitchell’s 3 lb claim.",
+        "challengers": [
+          "Mr Jukebox",
+          "Zarakerjack"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Mr Jukebox",
+            "evidence_and_limitations": "Recent hurdle winner, raced 18 days ago and carries 3 lb more."
+          },
+          {
+            "rank": 2,
+            "horse": "Zarakerjack",
+            "evidence_and_limitations": "Receives 18 lb after Freddie Mitchell’s 3 lb claim."
+          }
+        ],
+        "source": "The Racing API Pro and Sporting Life",
+        "evidence_urls": [
+          "https://www.sportinglife.com/racing/racecards/2026-11-30/plumpton/racecard/950920/tysers-handicap-hurdle"
+        ],
+        "checked_at": "2026-11-29T20:05:21Z",
+        "sporting_life_checked_at": "2026-11-29T21:28:42Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "identified_challengers": [
+        "Mr Jukebox",
+        "Zarakerjack"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Mr Jukebox",
+          "evidence_and_limitations": "Recent hurdle winner, raced 18 days ago and carries 3 lb more."
+        },
+        {
+          "rank": 2,
+          "horse": "Zarakerjack",
+          "evidence_and_limitations": "Receives 18 lb after Freddie Mitchell’s 3 lb claim."
+        }
+      ],
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "Mr Jukebox: Recent hurdle winner, raced 18 days ago and carries 3 lb more.",
+          "Zarakerjack: Receives 18 lb after Freddie Mitchell’s 3 lb claim."
+        ],
+        "counterarguments": [
+          "Has already won at the trip and can improve again from his comeback second."
+        ]
+      },
+      "lay_odds": 4.7,
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "dd708050d48a412252655b24cce4e70e3a4713c0",
+        "snapshot_blob_sha": "7d7ec263d5fe03b133caefc60af870b140a4960b",
+        "started_at_utc": "2026-11-29T20:03:39.682498+00:00",
+        "snapshot_retrieved_at_utc": "2026-11-29T20:03:40.607770+00:00",
+        "retrieved_at_utc": "2026-11-29T20:03:40.211515+00:00",
+        "retrieved_at": "2026-11-29T20:03:40.211515+00:00",
+        "market_id": "1.266178642",
+        "selection_id": 82579065,
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "original_price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 22,
+        "displayed_liquidity_gbp": 22,
+        "liquidity_gbp": 22,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_ADVANCE_BASELINE",
+        "race_day_capture": false,
+        "quote_quality_note": "Approved Sunday advance Betfair Exchange delayed Lay at 2026-11-29T20:03:40.211515+00:00. £22.00 displayed. Full matching unverified."
+      },
+      "source": "Approved Sunday advance Betfair Exchange delayed Lay at 2026-11-29T20:03:40.211515+00:00. £22.00 displayed. Full matching unverified.",
+      "price_record": "Approved Sunday advance Betfair Exchange delayed Lay at 2026-11-29T20:03:40.211515+00:00. £22.00 displayed. Full matching unverified.",
+      "available_stake_gbp": 22,
+      "price_observed_at": "2026-11-29T20:03:40.211515+00:00",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 135.13513513513513,
+        "required_stake_decimal": "135.1351351351351351351351351351",
+        "potential_net_profit_gbp": 128.3783783783784,
+        "potential_net_profit_decimal": "128.3783783783783783783783783784",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 81.4
+      },
+      "group_membership_frozen": true,
+      "historical": false,
+      "price_review_stage": "APPROVED_ADVANCE_BASELINE",
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "dd708050d48a412252655b24cce4e70e3a4713c0",
+          "snapshot_blob_sha": "7d7ec263d5fe03b133caefc60af870b140a4960b",
+          "started_at_utc": "2026-11-29T20:03:39.682498+00:00",
+          "snapshot_retrieved_at_utc": "2026-11-29T20:03:40.607770+00:00",
+          "retrieved_at_utc": "2026-11-29T20:03:40.211515+00:00",
+          "retrieved_at": "2026-11-29T20:03:40.211515+00:00",
+          "market_id": "1.266178642",
+          "selection_id": 82579065,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 22,
+          "displayed_liquidity_gbp": 22,
+          "liquidity_gbp": 22,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_ADVANCE_BASELINE",
+          "race_day_capture": false,
+          "quote_quality_note": "Approved Sunday advance Betfair Exchange delayed Lay at 2026-11-29T20:03:40.211515+00:00. £22.00 displayed. Full matching unverified.",
+          "price": 4.7,
+          "stage": "APPROVED_ADVANCE_BASELINE",
+          "approved": true,
+          "reviewed_at": "2026-11-29T20:05:21Z"
+        }
+      ],
+      "result_history": []
+    },
+    {
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "original_assessment": "Advance form research",
+      "selection_status": "WATCHLIST",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "official_accuracy_eligible": false,
+      "horse": "Crossbar",
+      "course": "Kempton (AW)",
+      "country": "United Kingdom",
+      "off_time_uk": "16:45",
+      "race_id": "rac_32306000181",
+      "horse_id": "hrs_52055038",
+      "race_date": "2026-11-30",
+      "scheduled_off_dt": "2026-11-30T16:45:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-11-30/kempton/racecard/950928/unibet-s-new-var-goal-guarantee-handicap",
+      "sporting_life_race_id": "950928",
+      "racecard_verified_at": "2026-11-29T21:28:42Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-11-30",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-11-29T20:05:21Z",
+      "added_at": "2026-11-29T21:28:42Z",
+      "user_approved_at": "2026-11-29T21:25:01Z",
+      "user_approval_text": "Publish to app",
+      "user_approval_time_note": "First clock check after the publication instruction.",
+      "price_approved_at": "2026-11-29T21:25:01Z",
+      "price_approval_text": "Publish to app",
+      "original_pre_race_review_at": "2026-11-29T20:05:21Z",
+      "original_pre_race_assessment": "Havana Touch: Three course-and-distance wins this season. Receives 2 lb on the card and is up 2 lb after following up at Chelmsford. Adamlyi: Won a Nottingham maiden on his return and can progress on handicap debut. Improved to finish second over course and distance from a wide draw and has a better draw now.",
+      "reason": "Havana Touch: Three course-and-distance wins this season. Receives 2 lb on the card and is up 2 lb after following up at Chelmsford. Adamlyi: Won a Nottingham maiden on his return and can progress on handicap debut. Improved to finish second over course and distance from a wide draw and has a better draw now.",
+      "counterargument": "Improved to finish second over course and distance from a wide draw and has a better draw now.",
+      "field_size": 11,
+      "going": "Standard To Slow",
+      "surface": "AW",
+      "race_name": "Unibet's New VAR Goal Guarantee Handicap Stakes (London Mile Series Qualifier)",
+      "result_status": "PENDING",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "selection_reason": {
+        "summary": "Havana Touch: Three course-and-distance wins this season. Receives 2 lb on the card and is up 2 lb after following up at Chelmsford. Adamlyi: Won a Nottingham maiden on his return and can progress on handicap debut.",
+        "counterargument": "Improved to finish second over course and distance from a wide draw and has a better draw now.",
+        "why_still_oppose": "Havana Touch: Three course-and-distance wins this season. Receives 2 lb on the card and is up 2 lb after following up at Chelmsford. Adamlyi: Won a Nottingham maiden on his return and can progress on handicap debut.",
+        "challengers": [
+          "Havana Touch",
+          "Adamlyi"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Havana Touch",
+            "evidence_and_limitations": "Three course-and-distance wins this season. Receives 2 lb on the card and is up 2 lb after following up at Chelmsford."
+          },
+          {
+            "rank": 2,
+            "horse": "Adamlyi",
+            "evidence_and_limitations": "Won a Nottingham maiden on his return and can progress on handicap debut."
+          }
+        ],
+        "source": "The Racing API Pro and Sporting Life",
+        "evidence_urls": [
+          "https://www.sportinglife.com/racing/racecards/2026-11-30/kempton/racecard/950928/unibet-s-new-var-goal-guarantee-handicap"
+        ],
+        "checked_at": "2026-11-29T20:05:21Z",
+        "sporting_life_checked_at": "2026-11-29T21:28:42Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "identified_challengers": [
+        "Havana Touch",
+        "Adamlyi"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Havana Touch",
+          "evidence_and_limitations": "Three course-and-distance wins this season. Receives 2 lb on the card and is up 2 lb after following up at Chelmsford."
+        },
+        {
+          "rank": 2,
+          "horse": "Adamlyi",
+          "evidence_and_limitations": "Won a Nottingham maiden on his return and can progress on handicap debut."
+        }
+      ],
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "Havana Touch: Three course-and-distance wins this season. Receives 2 lb on the card and is up 2 lb after following up at Chelmsford.",
+          "Adamlyi: Won a Nottingham maiden on his return and can progress on handicap debut."
+        ],
+        "counterarguments": [
+          "Improved to finish second over course and distance from a wide draw and has a better draw now."
+        ]
+      },
+      "lay_odds": 3.5,
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "dd708050d48a412252655b24cce4e70e3a4713c0",
+        "snapshot_blob_sha": "7d7ec263d5fe03b133caefc60af870b140a4960b",
+        "started_at_utc": "2026-11-29T20:03:39.682498+00:00",
+        "snapshot_retrieved_at_utc": "2026-11-29T20:03:40.607770+00:00",
+        "retrieved_at_utc": "2026-11-29T20:03:40.377136+00:00",
+        "retrieved_at": "2026-11-29T20:03:40.377136+00:00",
+        "market_id": "1.266178703",
+        "selection_id": 4954916,
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "original_price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 19.63,
+        "displayed_liquidity_gbp": 19.63,
+        "liquidity_gbp": 19.63,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_ADVANCE_BASELINE",
+        "race_day_capture": false,
+        "quote_quality_note": "Approved Sunday advance Betfair Exchange delayed Lay at 2026-11-29T20:03:40.377136+00:00. £19.63 displayed. Full matching unverified."
+      },
+      "source": "Approved Sunday advance Betfair Exchange delayed Lay at 2026-11-29T20:03:40.377136+00:00. £19.63 displayed. Full matching unverified.",
+      "price_record": "Approved Sunday advance Betfair Exchange delayed Lay at 2026-11-29T20:03:40.377136+00:00. £19.63 displayed. Full matching unverified.",
+      "available_stake_gbp": 19.63,
+      "price_observed_at": "2026-11-29T20:03:40.377136+00:00",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 200,
+        "required_stake_decimal": "200",
+        "potential_net_profit_gbp": 190,
+        "potential_net_profit_decimal": "190",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 49.07
+      },
+      "group_membership_frozen": true,
+      "historical": false,
+      "price_review_stage": "APPROVED_ADVANCE_BASELINE",
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "dd708050d48a412252655b24cce4e70e3a4713c0",
+          "snapshot_blob_sha": "7d7ec263d5fe03b133caefc60af870b140a4960b",
+          "started_at_utc": "2026-11-29T20:03:39.682498+00:00",
+          "snapshot_retrieved_at_utc": "2026-11-29T20:03:40.607770+00:00",
+          "retrieved_at_utc": "2026-11-29T20:03:40.377136+00:00",
+          "retrieved_at": "2026-11-29T20:03:40.377136+00:00",
+          "market_id": "1.266178703",
+          "selection_id": 4954916,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 19.63,
+          "displayed_liquidity_gbp": 19.63,
+          "liquidity_gbp": 19.63,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_ADVANCE_BASELINE",
+          "race_day_capture": false,
+          "quote_quality_note": "Approved Sunday advance Betfair Exchange delayed Lay at 2026-11-29T20:03:40.377136+00:00. £19.63 displayed. Full matching unverified.",
+          "price": 3.5,
+          "stage": "APPROVED_ADVANCE_BASELINE",
+          "approved": true,
+          "reviewed_at": "2026-11-29T20:05:21Z"
+        }
+      ],
+      "result_history": []
     }
   ]
 }
