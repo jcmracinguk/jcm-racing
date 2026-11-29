@@ -14278,9 +14278,9 @@
           "evidence_and_limitations": "Listed chase wins at Fairyhouse and Punchestown, with a 213-day absence."
         }
       ],
-      "result_status": "PENDING",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
+      "result_status": "WIN",
+      "booked_profit_gbp": 334.50704225352115,
+      "booked_profit_decimal": "334.5070422535211267605633803",
       "group_membership_frozen": true,
       "historical": false,
       "source": "Betfair Exchange delayed Lay, retrieved 2026-11-29T08:30:23.335523+00:00; £15.71 displayed. Full matching unverified.",
@@ -14398,7 +14398,7 @@
         "potential_net_profit_decimal": "334.5070422535211267605633803",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": 334.50704225352115,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL"
@@ -14413,7 +14413,76 @@
           "Love Me Tender won his last two chases, including the Grade 3 at Cork. He has already improved over fences and can take another step forward.",
           "Ballyfad and Matin Midi Et Soir have one chase start each, while Come Walk With Me returns after 213 days. The rivals have credible routes, but each still has something to prove."
         ]
-      }
+      },
+      "position": "2",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-11-29",
+      "result_off_time_uk": "14:00",
+      "result_course": "Fairyhouse",
+      "result_horse": "Love Me Tender",
+      "result_off_dt": "2026-11-29T14:00:00+00:00",
+      "result_retrieved_at": "2026-11-29T14:15:18.773284Z",
+      "result_race_id": "rac_32304266566",
+      "result_horse_id": "hrs_53148578",
+      "result_website_race_id": "948179",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-11-29/fairyhouse/948179/bar-1-betting-drinmore-novice-chase-grade-1",
+      "result_non_runners": [],
+      "result_website_horse_id": "1186157",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "¾",
+      "selected_beaten_lengths": "0.75",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Come Walk With Me",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Love Me Tender",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "0.75"
+        },
+        {
+          "position": "3",
+          "horse": "Ballyfad",
+          "margin_from_previous": "5 ½",
+          "cumulative_beaten_lengths": "6.25"
+        },
+        {
+          "position": "4",
+          "horse": "Matin Midi Et Soir",
+          "margin_from_previous": "7 ½",
+          "cumulative_beaten_lengths": "13.75"
+        },
+        {
+          "position": "5",
+          "horse": "Shadow Paddy",
+          "margin_from_previous": "4 ¼",
+          "cumulative_beaten_lengths": "18"
+        },
+        {
+          "position": "6",
+          "horse": "Pat's Legacy",
+          "margin_from_previous": "3",
+          "cumulative_beaten_lengths": "21"
+        },
+        {
+          "position": "7",
+          "horse": "Bowensonfire",
+          "margin_from_previous": "6 ½",
+          "cumulative_beaten_lengths": "27.5"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-11-29/fairyhouse/948179/bar-1-betting-drinmore-novice-chase-grade-1",
+      "margin_retrieved_at": "2026-11-29T14:15:18.773284Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "2nd",
+      "winner": "Come Walk With Me"
     },
     {
       "tier": "watchlist",
