@@ -14557,9 +14557,9 @@
           "evidence_and_limitations": "Cheltenham Grade 1 winner who receives 7 lb."
         }
       ],
-      "result_status": "PENDING",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
+      "result_status": "WIN",
+      "booked_profit_gbp": 252.6595744680851,
+      "booked_profit_decimal": "252.6595744680851063829787234",
       "group_membership_frozen": true,
       "historical": false,
       "source": "Betfair Exchange delayed Lay, retrieved 2026-11-29T08:30:23.457508+00:00; £15.07 displayed. Full matching unverified.",
@@ -14677,7 +14677,7 @@
         "potential_net_profit_decimal": "252.6595744680851063829787234",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": 252.6595744680851,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL"
@@ -14692,7 +14692,66 @@
           "Teahupoo has won the Hatton’s Grace three times and has a strong record fresh. His course and race record are directly relevant to Sunday’s test.",
           "Punchestown was over a longer trip. Jimmy Du Seuil has to reproduce that advantage over this 2m4f, and Wodhooh faces a proven open Grade 1 performer."
         ]
-      }
+      },
+      "position": "3",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-11-29",
+      "result_off_time_uk": "14:30",
+      "result_course": "Fairyhouse",
+      "result_horse": "Teahupoo",
+      "result_off_dt": "2026-11-29T14:30:00+00:00",
+      "result_retrieved_at": "2026-11-29T14:47:18.690415Z",
+      "result_race_id": "rac_32304268503",
+      "result_horse_id": "hrs_22829380",
+      "result_website_race_id": "948180",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-11-29/fairyhouse/948180/bar-1-betting-hattons-grace-hurdle-grade-1",
+      "result_non_runners": [
+        "Blake"
+      ],
+      "result_website_horse_id": "993743",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "1 ½",
+      "selected_beaten_lengths": "9.5",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Wodhooh",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Jimmy Du Seuil",
+          "margin_from_previous": "1 ½",
+          "cumulative_beaten_lengths": "1.5"
+        },
+        {
+          "position": "3",
+          "horse": "Teahupoo",
+          "margin_from_previous": "8",
+          "cumulative_beaten_lengths": "9.5"
+        },
+        {
+          "position": "4",
+          "horse": "Casheldale Lad",
+          "margin_from_previous": "6 ½",
+          "cumulative_beaten_lengths": "16"
+        },
+        {
+          "position": "5",
+          "horse": "Maxxum",
+          "margin_from_previous": "21",
+          "cumulative_beaten_lengths": "37"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-11-29/fairyhouse/948180/bar-1-betting-hattons-grace-hurdle-grade-1",
+      "margin_retrieved_at": "2026-11-29T14:47:18.690415Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "3rd",
+      "winner": "Wodhooh"
     }
   ]
 }
