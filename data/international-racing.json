@@ -249,61 +249,6 @@
       "picks": [],
       "watchlist": [
         {
-          "horse": "Packing Fighter",
-          "course": "Sha Tin",
-          "country": "Hong Kong",
-          "scheduled_off_dt": "2026-11-29T08:05:00+00:00",
-          "scheduled_off_local": "2026-11-29T16:05:00+08:00",
-          "observed_at": "2026-11-28T22:14:00Z",
-          "moved_to_watchlist_at": "2026-11-29T08:38:50Z",
-          "user_approved_at": "2026-11-29T08:38:50Z",
-          "user_approval_text": "Publish all please",
-          "racecard_url": "https://www.racingtv.com/racecards/2026-11-29/sha-tin/0805",
-          "race_name": "The Chevalier Cup (Handicap)",
-          "identified_challengers": [
-            "Baby Sakura",
-            "Chill Easy"
-          ],
-          "ranked_challengers": [
-            {
-              "rank": 1,
-              "horse": "Baby Sakura",
-              "evidence_and_limitations": "Three straight wins and level weights at 127 lb, but drawn 10."
-            },
-            {
-              "rank": 2,
-              "horse": "Chill Easy",
-              "evidence_and_limitations": "Recent Class 2 winner, drawn 12."
-            }
-          ],
-          "reason": "Baby Sakura has won three in a row and meets him at 127 lb. Chill Easy brings a recent Class 2 win. Packing Fighter has won three straight himself and had stall 2.",
-          "researchOnly": true,
-          "result_status": "LOSS",
-          "lay_odds": null,
-          "selection_status": "FORM_REVIEW",
-          "official_accuracy_eligible": false,
-          "booked_profit_gbp": 0,
-          "race_id": "rac_32306480557",
-          "horse_id": "hrs_53116273",
-          "position": "1",
-          "placing": "1st",
-          "winner": "Packing Fighter",
-          "result_date": "2026-11-29",
-          "result_race_id": "rac_32306480557",
-          "result_horse_id": "hrs_53116273",
-          "result_horse": "Packing Fighter",
-          "result_off_time_uk": "08:05",
-          "result_off_dt": "2026-11-29T08:05:00+00:00",
-          "result_course": "Sha Tin",
-          "result_retrieved_at": "2026-11-29T08:38:50Z",
-          "result_source": "THE_RACING_API",
-          "verification_status": "PROVIDER_ACCEPTED",
-          "result_source_url": "https://api.theracingapi.com/v1/results?start_date=2026-11-29&end_date=2026-11-29&region=hk",
-          "official_result_url": "https://racing.hkjc.com/en-us/local/information/localresults?RaceNo=7&Racecourse=ST&racedate=2026/11/29",
-          "official_result_source": "HKJC",
-          "archived_pre_race_research": true
-        },
-        {
           "horse": "Double Grand Slam",
           "course": "Kenilworth",
           "country": "South Africa",
