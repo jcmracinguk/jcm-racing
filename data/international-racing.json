@@ -272,7 +272,7 @@
           ],
           "reason": "Quickstepgal has a Grade 1 mile win and meets her at 62 kg from stall 2. Double Grand Slam is rated five points higher, is a course-and-distance winner and is drawn in stall 4.",
           "researchOnly": true,
-          "result_status": "PENDING",
+          "result_status": "LOSS",
           "lay_odds": null,
           "selection_status": "FORM_REVIEW",
           "official_accuracy_eligible": false,
@@ -287,7 +287,23 @@
               "Double Grand Slam is rated 5 points higher, has won over this course and distance, and is well drawn herself in stall 4.",
               "Quickstepgal is the credible rival in the comparison. The available prices are bookmaker quotes, with no verified Exchange Lay for the trial."
             ]
-          }
+          },
+          "position": "1",
+          "placing": "1st",
+          "winner": "Double Grand Slam",
+          "result_source": "SPORTING_LIFE",
+          "verification_status": "WEBSITE_CONFIRMED",
+          "result_date": "2026-11-29",
+          "result_off_time_uk": "13:30",
+          "result_course": "Kenilworth",
+          "result_horse": "Double Grand Slam",
+          "result_off_dt": "2026-11-29T13:30:00+00:00",
+          "result_retrieved_at": "2026-11-29T17:34:33.483511Z",
+          "result_source_url": "https://www.sportinglife.com/racing/results/2026-11-29/kenilworth/951402/ridgemont-summer-bowl-3yo-and-older-fillies-and-mares",
+          "result_stage": "WEIGHEDIN",
+          "result_website_race_id": "951402",
+          "field_size": 7,
+          "result_corroboration_url": "https://www.racingtv.com/results/2026-11-29/kenilworth/1330"
         },
         {
           "horse": "Victrix Du Mesnil",
@@ -319,7 +335,7 @@
           ],
           "reason": "Two recent chase non-completions give Olympic Story and Legende D’Ainay a route. Victrix Du Mesnil has the strongest Pro figure and gets 2 kg. A clear round gives her a serious winning chance.",
           "researchOnly": true,
-          "result_status": "PENDING",
+          "result_status": "WIN",
           "lay_odds": null,
           "selection_status": "FORM_REVIEW",
           "official_accuracy_eligible": false,
@@ -348,7 +364,25 @@
               "Victrix Du Mesnil has the highest Racing API rating in the field and receives 2 kg from both named rivals. A clear round makes her a serious winning candidate.",
               "Betfair listed this Win market, but no Lay offer was displayed in the private capture."
             ]
-          }
+          },
+          "position": "4",
+          "placing": "4th",
+          "winner": "Legende D'Ainay",
+          "result_source": "THE_RACING_API",
+          "verification_status": "PROVIDER_ACCEPTED",
+          "result_date": "2026-11-29",
+          "result_off_time_uk": "14:50",
+          "result_course": "Auteuil",
+          "result_horse": "Victrix Du Mesnil",
+          "result_off_dt": "2026-11-29T14:50:00+00:00",
+          "result_retrieved_at": "2026-11-29T17:34:33.483511Z",
+          "result_source_url": "https://api.theracingapi.com/v1/results?start_date=2026-11-29&end_date=2026-11-29&region=fr",
+          "result_race_id": "rac_32306449565",
+          "result_horse_id": "hrs_51766414",
+          "field_size": 11,
+          "sporting_life_race_id": "951578",
+          "sporting_life_racecard_url": "https://www.sportinglife.com/racing/racecards/2026-11-29/auteuil/racecard/951578/prix-sytaj-chase-grade-3",
+          "result_corroboration_url": "https://www.racingpost.com/results/205/auteuil/2026-11-29/934480/"
         }
       ],
       "research": []
