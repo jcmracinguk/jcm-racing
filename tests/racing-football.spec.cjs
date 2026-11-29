@@ -421,3 +421,36 @@ test('liability calculator updates both ways in one mobile row',async({page})=>{
  await expect(page).toHaveURL(/region=international#liability-calculator$/);
  await expect(price).toBeVisible();
 });
+
+test('Watchlist stars match the heading and detailed cases are readable on mobile',async({page})=>{
+ await page.setViewportSize({width:320,height:780});
+ await page.clock.install({time:new Date('2026-11-29T09:00:00Z')});
+ await page.goto(url+'#todays-bets');
+ const panel=page.locator('#jcm-official-panel');
+ const title=panel.getByRole('heading',{name:'Today’s Bets',exact:true});
+ const row=panel.getByRole('button',{name:/Love Me Tender.*Watchlist/});
+ const group=row.locator('.jcm-entry-group');
+ const stars=row.getByRole('img',{name:'Almost at Picks level (3 of 3 stars)'});
+ await expect(stars).toHaveText('★★★');
+ await expect(stars).toHaveCSS('color',await title.evaluate(el=>getComputedStyle(el).color));
+ await expect(group).toHaveCSS('color','rgb(98, 231, 219)');
+ const [starBox,statusBox]=await Promise.all([stars.boundingBox(),row.getByText('Pending').boundingBox()]);
+ expect(starBox.x+starBox.width).toBeLessThan(statusBox.x);
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBeTruthy();
+ await expect(panel.getByRole('button',{name:/Act Of Innocence.*Watchlist/}).locator('.jcm-watchlist-stars')).toHaveText('★★');
+ await expect(panel.getByRole('button',{name:/Like Minded.*Watchlist/}).locator('.jcm-watchlist-stars')).toHaveText('★');
+ await row.click();
+ const detail=page.getByRole('dialog',{name:'Horse details'});
+ const reason=detail.locator('.jcm-result-tile').filter({has:page.getByRole('heading',{name:'Reason for watching',exact:true})});
+ const counter=detail.locator('.jcm-result-tile').filter({has:page.getByRole('heading',{name:'Counterargument',exact:true})});
+ await expect(reason.getByRole('listitem')).toHaveCount(2);
+ await expect(reason).toContainText('Ballyfad');
+ await expect(counter.getByRole('listitem')).toHaveCount(2);
+ await expect(counter).toContainText('Grade 3 at Cork');
+ await page.getByRole('button',{name:'Close details'}).click();
+ await page.locator('#date').selectOption('2026-11-28');
+ await expect(panel.getByRole('button',{name:/Palamon.*Pick/}).locator('.jcm-watchlist-stars')).toHaveCount(0);
+ await expect(panel.getByRole('button',{name:/Saratoga.*Watchlist/}).locator('.jcm-watchlist-stars')).toHaveCount(0);
+ await page.goto(url+'?region=international#todays-bets');
+ await expect(panel.getByRole('button',{name:/Double Grand Slam.*Watchlist/}).locator('.jcm-watchlist-stars')).toHaveText('★★');
+});

@@ -13581,6 +13581,17 @@
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL"
+      },
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "Sinnatra won first time over fences at Ffos Las and has already raced this autumn. His jumping and fitness give him a clear route in a three-runner race.",
+          "Act Of Innocence makes his chase debut after 263 days. In a small field, a single jumping error could give Sinnatra a decisive advantage."
+        ],
+        "counterarguments": [
+          "Act Of Innocence beat Sinnatra twice over hurdles, finished second in the Grade 1 Turners and receives 6 lb. A clean round could be enough to carry that form across.",
+          "Upon Tweed makes his chase debut after 363 days, so the case depends mainly on Sinnatra making his experience count while giving weight."
+        ]
       }
     },
     {
@@ -13780,6 +13791,17 @@
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL"
+      },
+      "watchlist_assessment": {
+        "strength": 1,
+        "reasons": [
+          "Rare Et Precieux won his only hurdle start at Compiègne and receives 4 lb. Sea Of Dubka has two more recent hurdle wins and receives 7 lb.",
+          "Interstellar faces a Grade 3 on his first Irish start and returns after 234 days, so his rivals can test his readiness."
+        ],
+        "counterarguments": [
+          "Interstellar won both French hurdle starts. Rare Et Precieux has been off even longer, and Sea Of Dubka is stepping up in company.",
+          "The weight receipts give both rivals a route, but each still has to show he can handle this stronger race."
+        ]
       }
     },
     {
@@ -13979,6 +14001,17 @@
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL"
+      },
+      "watchlist_assessment": {
+        "strength": 1,
+        "reasons": [
+          "Summergrounds was beaten a short head at Kelso last time. Aire Spray has a recent Bangor win and winning Carlisle form. Both bring current handicap evidence.",
+          "Like Minded has yet to win over hurdles and returns after 281 days for his handicap debut."
+        ],
+        "counterarguments": [
+          "His Newcastle second came behind a subsequent winner. The longer trip and wind operation give him a plausible route to improve off an opening mark of 110.",
+          "The Lay drifted from 4.00 to 5.00. At £500 liability that cuts the net return if beaten from £158.33 to £118.75."
+        ]
       }
     },
     {
@@ -14190,6 +14223,17 @@
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL"
+      },
+      "watchlist_assessment": {
+        "strength": 3,
+        "reasons": [
+          "Ballyfad finished second on his chase debut at Fairyhouse and brings Grade 1 hurdle form. He meets Love Me Tender at level weights and has room to improve on that first run.",
+          "Matin Midi Et Soir won on chase debut at Down Royal and receives 9 lb. Come Walk With Me adds proven Listed chase form at Fairyhouse and Punchestown."
+        ],
+        "counterarguments": [
+          "Love Me Tender won his last two chases, including the Grade 3 at Cork. He has already improved over fences and can take another step forward.",
+          "Ballyfad and Matin Midi Et Soir have one chase start each, while Come Walk With Me returns after 213 days. The rivals have credible routes, but each still has something to prove."
+        ]
       }
     },
     {
@@ -14389,6 +14433,17 @@
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL"
+      },
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "Jimmy Du Seuil finished ahead of Teahupoo at level weights in the Grade 1 at Punchestown. Both are returning from the same break.",
+          "Wodhooh won a Grade 1 at Cheltenham and receives 7 lb. That allowance offsets Teahupoo’s 7 lb official ratings advantage. Both main rivals remain in after Blake’s withdrawal."
+        ],
+        "counterarguments": [
+          "Teahupoo has won the Hatton’s Grace three times and has a strong record fresh. His course and race record are directly relevant to Sunday’s test.",
+          "Punchestown was over a longer trip. Jimmy Du Seuil has to reproduce that advantage over this 2m4f, and Wodhooh faces a proven open Grade 1 performer."
+        ]
       }
     }
   ]

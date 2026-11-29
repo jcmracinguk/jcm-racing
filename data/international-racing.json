@@ -276,7 +276,18 @@
           "lay_odds": null,
           "selection_status": "FORM_REVIEW",
           "official_accuracy_eligible": false,
-          "booked_profit_gbp": 0
+          "booked_profit_gbp": 0,
+          "watchlist_assessment": {
+            "strength": 2,
+            "reasons": [
+              "Quickstepgal has won a Grade 1 over a mile and meets Double Grand Slam at levels, with both carrying 62 kg.",
+              "Quickstepgal has stall 2 in this seven-runner mile, giving her a straightforward route to a good position."
+            ],
+            "counterarguments": [
+              "Double Grand Slam is rated 5 points higher, has won over this course and distance, and is well drawn herself in stall 4.",
+              "Quickstepgal is the credible rival in the comparison. The available prices are bookmaker quotes, with no verified Exchange Lay for the trial."
+            ]
+          }
         },
         {
           "horse": "Victrix Du Mesnil",
@@ -326,6 +337,17 @@
             "is_market_data_delayed": true,
             "price_side": "LAY",
             "lay_offers": []
+          },
+          "watchlist_assessment": {
+            "strength": 1,
+            "reasons": [
+              "Victrix Du Mesnil failed to complete on her last two chase starts. In this heavy-ground Grade 3, another jumping error could open the race up.",
+              "Olympic Story brings credible course chase form and Legende D’Ainay comes here off a second."
+            ],
+            "counterarguments": [
+              "Victrix Du Mesnil has the highest Racing API rating in the field and receives 2 kg from both named rivals. A clear round makes her a serious winning candidate.",
+              "Betfair listed this Win market, but no Lay offer was displayed in the private capture."
+            ]
           }
         }
       ],
