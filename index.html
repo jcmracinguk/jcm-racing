@@ -6,7 +6,7 @@ if (new URLSearchParams(location.search).get('region') === 'international') {
  document.documentElement.dataset.region = 'international';
  document.querySelector('meta[name="theme-color"]').content = '#0d3032';
 }
-</script><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="JCM Racing"><link rel="stylesheet" href="scripts/jcm-shell.css?v=20261128-home-flags"><link rel="stylesheet" href="scripts/sport-switch.css?v=20261116-weekly-profit-switch-fix">
+</script><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="JCM Racing"><link rel="stylesheet" href="scripts/jcm-shell.css?v=20261129-calculator"><link rel="stylesheet" href="scripts/sport-switch.css?v=20261116-weekly-profit-switch-fix">
 <style>#jcm-official-panel .jcm-research-row.jcm-competition-watchlist{border-color:#edbd57}.jcm-competition-watchlist .jcm-confidence.low{background:#70521b;border-color:#edbd57}</style>
 <style>
 #jcm-field-test{max-width:900px;margin:18px auto;padding:0 16px}#jcm-field-test[hidden]{display:none!important}.jcm-ft-wrap{border:1px solid #77623a;background:#202b3e;border-radius:14px;padding:16px}.jcm-ft-wrap h2{margin:0 0 7px;color:#ffd700;font-size:18px}.jcm-ft-note{font-size:12px;line-height:1.6;color:#d4dce9}.jcm-ft-card{background:#182336;border:1px solid #42516b;border-radius:10px;margin:9px 0;padding:12px;display:flex;align-items:center;justify-content:space-between;gap:10px}.jcm-ft-name{font-weight:800}.jcm-ft-where{color:#d0d9e6;font-size:12px;margin-top:4px}.jcm-ft-rating{white-space:nowrap;color:#fff;background:#42506a;padding:7px;border-radius:7px;font-size:12px;font-weight:800}.jcm-ft-hub{border:1px solid #77623a!important}
@@ -118,6 +118,10 @@ if (new URLSearchParams(location.search).get('region') === 'international') {
    <span class="jcm-tile-copy"><strong id="jcm-bets-heading">Today’s Bets</strong><span id="jcm-bets-subtitle" class="jcm-tile-subtitle"><span aria-hidden="true">🔒</span> Subscribe to unlock</span></span>
    <span class="jcm-tile-arrow" aria-hidden="true">›</span>
   </button>
+  <button type="button" class="jcm-hub-tile jcm-calculator-link" data-page="liability-calculator">
+   <strong><span aria-hidden="true">🧮</span> Liability Calculator</strong>
+   <span class="jcm-tile-arrow" aria-hidden="true">›</span>
+  </button>
   <section class="jcm-hub-results" aria-labelledby="jcm-hub-results-heading">
    <h2 id="jcm-hub-results-heading"><span aria-hidden="true">📊</span> Results</h2>
    <p class="jcm-results-subtitle">Historical results tracking with profit / loss indicators</p>
@@ -128,6 +132,52 @@ if (new URLSearchParams(location.search).get('region') === 'international') {
   </section>
  </div>`;
  document.body.append(hub);
+ const calculator=document.createElement('section');
+ calculator.id='jcm-liability-calculator';
+ calculator.setAttribute('aria-labelledby','jcm-calculator-heading');
+ calculator.hidden=true;
+ calculator.innerHTML=`<h2 id="jcm-calculator-heading" tabindex="-1">Liability Calculator</h2>
+  <div class="jcm-calculator-grid">
+   <label for="jcm-lay-price">Lay Price
+    <span class="jcm-calculator-input"><input id="jcm-lay-price" type="text" inputmode="decimal" placeholder="3.2" autocomplete="off"></span>
+   </label>
+   <label for="jcm-liability">Liability
+    <span class="jcm-calculator-input"><span aria-hidden="true">£</span><input id="jcm-liability" type="text" inputmode="decimal" placeholder="0.00" autocomplete="off"></span>
+   </label>
+   <label for="jcm-payout">Payout
+    <span class="jcm-calculator-input"><span aria-hidden="true">£</span><input id="jcm-payout" type="text" inputmode="decimal" placeholder="0.00" autocomplete="off" aria-describedby="jcm-calculator-commission"></span>
+   </label>
+  </div>
+  <p id="jcm-calculator-commission">Payout is net profit after 5% commission.</p>`;
+ document.querySelector('main').append(calculator);
+ const price=calculator.querySelector('#jcm-lay-price');
+ const liability=calculator.querySelector('#jcm-liability');
+ const payout=calculator.querySelector('#jcm-payout');
+ const netRate=0.95;
+ let enteredAmount=liability;
+
+ function decimalValue(input){
+  const value=input.value.trim();
+  return /^(?:[0-9]+(?:[.,][0-9]*)?|[.,][0-9]+)$/.test(value)
+   ?Number(value.replace(',','.')):NaN;
+ }
+ function updateCalculator(){
+  const odds=decimalValue(price);
+  const amount=decimalValue(enteredAmount);
+  const otherAmount=enteredAmount===liability?payout:liability;
+  const validPrice=Number.isFinite(odds)&&odds>1;
+  const validAmount=Number.isFinite(amount);
+  const result=enteredAmount===liability?amount/(odds-1)*netRate:amount/netRate*(odds-1);
+  price.setAttribute('aria-invalid',String(price.value.trim()!==''&&!validPrice));
+  enteredAmount.setAttribute('aria-invalid',String(enteredAmount.value.trim()!==''&&!validAmount));
+  otherAmount.removeAttribute('aria-invalid');
+  otherAmount.value=validPrice&&validAmount&&Number.isFinite(result)?result.toFixed(2):'';
+ }
+ price.addEventListener('input',updateCalculator);
+ for(const field of [liability,payout])field.addEventListener('input',()=>{
+  enteredAmount=field;
+  updateCalculator();
+ });
  const profitCards=new Map([
   ['picks-results','jcm-profit-summary'],
   ['watchlist-results','jcm-watch-profit-summary'],
@@ -142,13 +192,14 @@ if (new URLSearchParams(location.search).get('region') === 'international') {
  const head=document.querySelector('header .head');
  const home=document.createElement('button');home.type='button';home.className='jcm-home-link';home.innerHTML='<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7"/><path d="M5 9v12h14V9"/><path d="M9 21v-8h6v8"/></svg>';home.setAttribute('aria-label','Return to JCM Hub');
  if(head)head.querySelector('.brand').append(home);
- const pages=new Set(['todays-bets','picks-results','watchlist-results']);
+ const pages=new Set(['todays-bets','picks-results','watchlist-results','liability-calculator']);
  function navigate(page,writeHistory){
   document.getElementById('jcm-detail-overlay').classList.remove('open');
   document.body.dataset.racingView=page;
   const showHub=!pages.has(page);
   hub.classList.toggle('active',showHub);
   home.hidden=showHub;
+  calculator.hidden=page!=='liability-calculator';
   for(const [view,card] of profitCards)card.hidden=view!==page;
   document.body.style.overflow=showHub?'hidden':'';
   if(writeHistory){
@@ -159,7 +210,9 @@ if (new URLSearchParams(location.search).get('region') === 'international') {
  }
  hub.addEventListener('click',e=>{
   const page=e.target.closest('[data-page]')?.dataset.page;
-  if(pages.has(page))navigate(page,true);
+  if(!pages.has(page))return;
+  navigate(page,true);
+  if(page==='liability-calculator')calculator.querySelector('h2').focus();
  });
  home.addEventListener('click',()=>navigate('hub',true));
  const currentPage=()=>{
@@ -397,7 +450,7 @@ function displayWatchMetrics(ledger){
 async function loadDay(){
  const version=++loadVersion;
  const view=document.body.dataset.racingView;
- if(view==='hub')return;
+ if(!Object.hasOwn(viewTitles,view))return;
  const requested=selectedDate||today();
  const showPicks=view!=='watchlist-results';
  const showWatchlist=view!=='picks-results';
@@ -447,5 +500,5 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadDay();
 setInterval(()=>{if(!document.hidden)loadDay();},30000);
 loadDay();
 })();
-</script><script src="scripts/fresh-tracker.js?v=20261128-full-width"></script><link rel="stylesheet" href="scripts/bet-builder.css?v=results-refresh-20261024"><script src="scripts/bet-builder.js?v=20261128-auto-results"></script><link rel="stylesheet" href="scripts/roundup.css?v=1"><script src="scripts/roundup.js?v=1"></script><script src="scripts/sport-switch.js?v=20261127-separate-results"></script></body></html>
+</script><script src="scripts/fresh-tracker.js?v=20261128-full-width"></script><link rel="stylesheet" href="scripts/bet-builder.css?v=results-refresh-20261024"><script src="scripts/bet-builder.js?v=20261128-auto-results"></script><link rel="stylesheet" href="scripts/roundup.css?v=1"><script src="scripts/roundup.js?v=1"></script><script src="scripts/sport-switch.js?v=20261129-calculator"></script></body></html>
 
