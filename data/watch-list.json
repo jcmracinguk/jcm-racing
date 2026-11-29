@@ -13457,9 +13457,9 @@
           "evidence_and_limitations": "Twice successful over hurdles at Ayr. Returning from 363 days and making his chase debut."
         }
       ],
-      "result_status": "PENDING",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
+      "result_status": "WIN",
+      "booked_profit_gbp": 533.7078651685393,
+      "booked_profit_decimal": "533.7078651685393258426966292",
       "group_membership_frozen": true,
       "historical": false,
       "source": "Betfair Exchange delayed Lay, retrieved 2026-11-29T08:30:23.335523+00:00; £18.41 displayed. Full matching unverified.",
@@ -13577,7 +13577,7 @@
         "potential_net_profit_decimal": "533.7078651685393258426966292",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": 533.7078651685393,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL"
@@ -13592,7 +13592,52 @@
           "Act Of Innocence beat Sinnatra twice over hurdles, finished second in the Grade 1 Turners and receives 6 lb. A clean round could be enough to carry that form across.",
           "Upon Tweed makes his chase debut after 363 days, so the case depends mainly on Sinnatra making his experience count while giving weight."
         ]
-      }
+      },
+      "position": "2",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-11-29",
+      "result_off_time_uk": "12:10",
+      "result_course": "Carlisle",
+      "result_horse": "Act Of Innocence",
+      "result_off_dt": "2026-11-29T12:10:00+00:00",
+      "result_retrieved_at": "2026-11-29T12:55:19.245904Z",
+      "result_race_id": "rac_32305920764",
+      "result_horse_id": "hrs_40225010",
+      "result_website_race_id": "950795",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-11-29/carlisle/950795/army-benevolent-fund-supporting-elderly-care-chasing-excellence-novices-chase-gbb-race",
+      "result_non_runners": [],
+      "result_website_horse_id": "1140083",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "1 ½",
+      "selected_beaten_lengths": "1.5",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Sinnatra",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Act Of Innocence",
+          "margin_from_previous": "1 ½",
+          "cumulative_beaten_lengths": "1.5"
+        },
+        {
+          "position": "3",
+          "horse": "Upon Tweed",
+          "margin_from_previous": "17",
+          "cumulative_beaten_lengths": "18.5"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-11-29/carlisle/950795/army-benevolent-fund-supporting-elderly-care-chasing-excellence-novices-chase-gbb-race",
+      "margin_retrieved_at": "2026-11-29T12:55:19.245904Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "2nd",
+      "winner": "Sinnatra"
     },
     {
       "tier": "watchlist",
@@ -13667,9 +13712,9 @@
           "evidence_and_limitations": "Two recent hurdle wins and a 7 lb receipt, with a class question."
         }
       ],
-      "result_status": "PENDING",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
+      "result_status": "WIN",
+      "booked_profit_gbp": 475.0,
+      "booked_profit_decimal": "475.00",
       "group_membership_frozen": true,
       "historical": false,
       "source": "Betfair Exchange delayed Lay, retrieved 2026-11-29T08:30:23.335523+00:00; £26.38 displayed. Full matching unverified.",
@@ -13787,7 +13832,7 @@
         "potential_net_profit_decimal": "475.00",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": 475.0,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL"
@@ -13802,7 +13847,82 @@
           "Interstellar won both French hurdle starts. Rare Et Precieux has been off even longer, and Sea Of Dubka is stepping up in company.",
           "The weight receipts give both rivals a route, but each still has to show he can handle this stronger race."
         ]
-      }
+      },
+      "position": "2",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-11-29",
+      "result_off_time_uk": "12:30",
+      "result_course": "Fairyhouse",
+      "result_horse": "Interstellar",
+      "result_off_dt": "2026-11-29T12:30:00+00:00",
+      "result_retrieved_at": "2026-11-29T12:55:19.245904Z",
+      "result_race_id": "rac_32306050543",
+      "result_horse_id": "hrs_63586096",
+      "result_website_race_id": "950947",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-11-29/fairyhouse/950947/bar-1-betting-juvenile-hurdle-grade-3",
+      "result_non_runners": [],
+      "result_website_horse_id": "1217672",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "6 ½",
+      "selected_beaten_lengths": "6.5",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Rare Et Precieux",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Interstellar",
+          "margin_from_previous": "6 ½",
+          "cumulative_beaten_lengths": "6.5"
+        },
+        {
+          "position": "3",
+          "horse": "Le Citadin",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "6.8"
+        },
+        {
+          "position": "4",
+          "horse": "Rebel Ascendant",
+          "margin_from_previous": "1 ¾",
+          "cumulative_beaten_lengths": "8.55"
+        },
+        {
+          "position": "5",
+          "horse": "Aimez Vous Brahms",
+          "margin_from_previous": "1 ½",
+          "cumulative_beaten_lengths": "10.05"
+        },
+        {
+          "position": "6",
+          "horse": "Sea Of Dubka",
+          "margin_from_previous": "3 ½",
+          "cumulative_beaten_lengths": "13.55"
+        },
+        {
+          "position": "7",
+          "horse": "Bell Ex Too",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "13.85"
+        },
+        {
+          "position": "8",
+          "horse": "Dreoilin",
+          "margin_from_previous": "18",
+          "cumulative_beaten_lengths": "31.85"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-11-29/fairyhouse/950947/bar-1-betting-juvenile-hurdle-grade-3",
+      "margin_retrieved_at": "2026-11-29T12:55:19.245904Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "2nd",
+      "winner": "Rare Et Precieux"
     },
     {
       "tier": "watchlist",
