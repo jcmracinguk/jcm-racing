@@ -7,12 +7,15 @@ on:
       - tests/sporting_life_results_test.py
       - .github/workflows/sporting-life-results.yml
   schedule:
-    # Independent, overlapping watchers cover the day's cards even if GitHub
-    # starts one slot late. A short sweep provides another route to publication.
-    - cron: '7 7 * * *'
-    - cron: '11 12 * * *'
-    - cron: '17 17 * * *'
-    - cron: '23,53 8-23 * * *'
+    # Separate slots leave a 90-minute overlap between daily pollers.
+    # Short catch-up runs stay independent if a poller is late or interrupted.
+    - cron: '37 2 * * *'
+    - cron: '37 6 * * *'
+    - cron: '37 10 * * *'
+    - cron: '37 14 * * *'
+    - cron: '37 18 * * *'
+    - cron: '37 22 * * *'
+    - cron: '8,23,38,53 * * * *'
     - cron: '15 6 * * *'
 permissions:
   contents: write
@@ -42,8 +45,16 @@ jobs:
           reconcile=()
           case "$WORKFLOW_SCHEDULE" in
             '15 6 * * *') deadline=0; reconcile=(--reconcile) ;;
-            '23,53 8-23 * * *') deadline=0 ;;
+            '8,23,38,53 * * * *') deadline=0 ;;
           esac
+          request_pages_build() {
+            for attempt in 1 2 3; do
+              if gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"; then return 0; fi
+              if [ "$attempt" -lt 3 ]; then sleep "$((attempt * 5))"; fi
+            done
+            return 1
+          }
+          pages_pending=false
           while true; do
             next_poll=$((SECONDS + 120))
             if git fetch origin main && git reset --hard origin/main &&
@@ -55,7 +66,7 @@ jobs:
                 git add data/competition-research-*.json data/result-card-details-*.json data/bet-builder-*.json data/watch-list.json data/international-racing.json
                 git commit -m 'Update verified Sporting Life race results'
                 if git push origin HEAD:main; then
-                  gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"
+                  pages_pending=true
                   published=true
                 else
                   echo 'Concurrent update detected. A later poll will re-read main.'
@@ -65,6 +76,14 @@ jobs:
             else
               echo 'Result pass failed. See the errors above.'
               published=false
+            fi
+            if [ "$pages_pending" = true ]; then
+              if request_pages_build; then
+                pages_pending=false
+              else
+                echo 'Result saved to main. GitHub Pages publication will be retried.'
+                published=false
+              fi
             fi
             if [ "$SECONDS" -ge "$deadline" ]; then
               if [ "$published" = true ]; then break; fi

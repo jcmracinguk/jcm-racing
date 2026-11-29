@@ -13,6 +13,7 @@ from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 HOST = 'https://www.sportinglife.com'
+RESULT_CHECK_DELAY = timedelta(minutes=10)
 SHORT_DISTANCES = {
     'nse': Decimal('0.05'), 'nose': Decimal('0.05'),
     'sh': Decimal('0.1'), 'short head': Decimal('0.1'),
@@ -33,18 +34,15 @@ def course_key(value):
 
 
 def publication_time(summary, scheduled):
-    # Sporting Life records UTC actual off and elapsed winning time.
+    # Prefer the actual UTC off. The weighed-in test separately requires the race to finish.
     actual = re.fullmatch(r'(\d{2}:\d{2}:\d{2})', summary.get('off_time') or '')
-    duration = re.fullmatch(r'(?:(\d+)m\s*)?(\d+(?:\.\d+)?)s', summary.get('winning_time') or '')
-    if actual and duration:
-        start = datetime.fromisoformat(summary['date'] + 'T' + actual[1]).replace(tzinfo=timezone.utc)
-        # An actual off shortly after midnight belongs to the next UTC date.
-        if start < scheduled - timedelta(hours=12):
-            start += timedelta(days=1)
-        elapsed = timedelta(minutes=int(duration[1] or 0), seconds=float(duration[2]))
-        return start + elapsed + timedelta(minutes=10)
-    return scheduled + timedelta(minutes=10)
-
+    if not actual:
+        return scheduled + RESULT_CHECK_DELAY
+    start = datetime.fromisoformat(summary['date'] + 'T' + actual[1]).replace(tzinfo=timezone.utc)
+    # An actual off shortly after midnight belongs to the next UTC date.
+    if start < scheduled - timedelta(hours=12):
+        start += timedelta(days=1)
+    return start + RESULT_CHECK_DELAY
 
 def fetch(url):
     parsed = urlsplit(url)
@@ -221,7 +219,7 @@ def result(row, page, url, now):
     if row.get('sporting_life_race_id') and ref != str(row['sporting_life_race_id']):
         raise ValueError('Sporting Life race ID mismatch')
     if now < publication_time(summary, scheduled):
-        raise ValueError('Awaiting ten minutes after the finish')
+        raise ValueError('Awaiting ten minutes after the start')
     rides = race['rides']
     matches = [r for r in rides if normal(r['horse']['name']) == normal(row['horse'])]
     if len(matches) != 1:
@@ -327,7 +325,7 @@ def settle_watch_list(now, write, links_by_day):
                     changes += 1
             continue
         off = datetime.fromisoformat(row['scheduled_off_dt'])
-        if now < off + timedelta(minutes=10):
+        if now < off + RESULT_CHECK_DELAY:
             continue
         try:
             url = find_full_result(row['race_date'], row.get('racecard_url'), links_by_day)
@@ -358,7 +356,7 @@ def settle_international(now, today, write, links_by_day):
             if row.get('result_status', 'PENDING') != 'PENDING':
                 continue
             off = datetime.fromisoformat(row['scheduled_off_dt'])
-            if now < off + timedelta(minutes=10):
+            if now < off + RESULT_CHECK_DELAY:
                 continue
             local = off.astimezone(ZoneInfo('Europe/London'))
             if local.date().isoformat() != day['date']:
@@ -419,7 +417,7 @@ def main():
         dirty = False
         for row in research['high_competition'] + research['competition_watchlist']:
             off = datetime.fromisoformat(row['scheduled_off_dt'])
-            if now < off + timedelta(minutes=10) or (not args.reconcile and row.get('result_status') != 'PENDING'):
+            if now < off + RESULT_CHECK_DELAY or (not args.reconcile and row.get('result_status') != 'PENDING'):
                 continue
             # The daily sweep may enrich a settled fallback result, but never rewrites its outcome.
             fallback_settled = row.get('result_status') in ('WIN', 'LOSS', 'NR') and row.get('result_source') != 'SPORTING_LIFE'
@@ -474,7 +472,7 @@ def main():
                 expected_waits = (
                     'Full result link not available or ambiguous',
                     'Awaiting weighed-in full result',
-                    'Awaiting ten minutes after the finish',
+                    'Awaiting ten minutes after the start',
                     'Non-numeric finish needs manual review; left pending',
                     'Winner not explicit',
                 )
