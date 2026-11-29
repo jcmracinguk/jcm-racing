@@ -283,3 +283,15 @@ body[data-sport="international"]{--jcm-watch-accent:#edbd57}
 }
 .jcm-calculator-input input::placeholder{color:#a9b7cc;opacity:1}
 #jcm-calculator-commission{margin:15px 0 0;color:#d4ddeb;font-size:clamp(13px,3vw,15px)}
+
+
+.jcm-calculator-stake{grid-column:1/-1;display:grid;gap:8px;min-width:0}
+#jcm-lay-stake{
+ border-color:var(--gold);color:var(--gold);font-weight:750;
+ font-size:clamp(16px,4vw,24px);font-variant-numeric:tabular-nums;
+ overflow-wrap:anywhere
+}
+@media(min-width:680px){
+ .jcm-calculator-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .jcm-calculator-stake{grid-column:auto}
+}
