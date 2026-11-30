@@ -15348,9 +15348,9 @@
       "going": "Good To Soft",
       "surface": "Turf",
       "race_name": "Tysers Handicap Hurdle Race",
-      "result_status": "PENDING",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
+      "result_status": "WIN",
+      "booked_profit_gbp": 128.3783783783784,
+      "booked_profit_decimal": "128.3783783783783783783783783",
       "selection_reason": {
         "summary": "Mr Jukebox: Recent hurdle winner, raced 18 days ago and carries 3 lb more. Zarakerjack: Receives 18 lb after Freddie Mitchell’s 3 lb claim.",
         "counterargument": "Has already won at the trip and can improve again from his comeback second.",
@@ -15448,7 +15448,7 @@
         "potential_net_profit_decimal": "128.3783783783783783783783783784",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": 128.3783783783784,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -15492,7 +15492,76 @@
           "reviewed_at": "2026-11-29T20:05:21Z"
         }
       ],
-      "result_history": []
+      "result_history": [],
+      "position": "4",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-11-30",
+      "result_off_time_uk": "14:20",
+      "result_course": "Plumpton",
+      "result_horse": "Moon Over America",
+      "result_off_dt": "2026-11-30T14:20:00+00:00",
+      "result_retrieved_at": "2026-11-30T14:38:29.503921Z",
+      "result_race_id": "rac_32306013740",
+      "result_horse_id": "hrs_41052102",
+      "result_website_race_id": "950920",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-11-30/plumpton/950920/tysers-handicap-hurdle",
+      "result_non_runners": [],
+      "result_website_horse_id": "1181563",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "5",
+      "selected_beaten_lengths": "12.25",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Zarakerjack",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Moab",
+          "margin_from_previous": "5",
+          "cumulative_beaten_lengths": "5"
+        },
+        {
+          "position": "3",
+          "horse": "Mr Jukebox",
+          "margin_from_previous": "5",
+          "cumulative_beaten_lengths": "10"
+        },
+        {
+          "position": "4",
+          "horse": "Moon Over America",
+          "margin_from_previous": "2 ¼",
+          "cumulative_beaten_lengths": "12.25"
+        },
+        {
+          "position": "5",
+          "horse": "Aj's Diamond",
+          "margin_from_previous": "sh",
+          "cumulative_beaten_lengths": "12.35"
+        },
+        {
+          "position": "6",
+          "horse": "Tankardstown Diva",
+          "margin_from_previous": "33",
+          "cumulative_beaten_lengths": "45.35"
+        },
+        {
+          "position": "7",
+          "horse": "Goodwin",
+          "margin_from_previous": "11",
+          "cumulative_beaten_lengths": "56.35"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-11-30/plumpton/950920/tysers-handicap-hurdle",
+      "margin_retrieved_at": "2026-11-30T14:38:29.503921Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "4th",
+      "winner": "Zarakerjack"
     },
     {
       "tier": "watchlist",
