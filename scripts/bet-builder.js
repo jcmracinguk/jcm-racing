@@ -244,6 +244,7 @@ async function history(days){
 function weekCommencing(d){
  const date=new Date(d+'T12:00:00Z');date.setUTCDate(date.getUTCDate()-((date.getUTCDay()+6)%7));return date.toISOString().slice(0,10);
 }
+const historyOrder=(a,b)=>b.date.localeCompare(a.date)||a.off_time_uk.localeCompare(b.off_time_uk);
 async function raceProfitSummary(days){
  let total=0,wins=0,losses=0,pending=0,estimated=0,activeDays=0;const weeks=new Map();
  for(const d of [...days.days].sort()){
@@ -265,7 +266,7 @@ async function raceProfitSummary(days){
    current.profit+=movement;if(estimate)current.estimated++;current.entries.push({date:d,off_time_uk:row.off_time_uk,course:row.course,horse:row.horse,status:st,odds:entry?.odds??null,profit:movement,estimated:estimate});weeks.set(week,current);
   }
  }
- return {total,wins,losses,pending,estimated,activeDays,weeks:[...weeks].sort(([a],[b])=>b.localeCompare(a)).map(([week,value])=>({week,profit:value.profit,activeDays:value.activeDays||0,estimated:value.estimated,entries:value.entries.sort((a,b)=>a.date.localeCompare(b.date)||a.off_time_uk.localeCompare(b.off_time_uk))}))};
+ return {total,wins,losses,pending,estimated,activeDays,weeks:[...weeks].sort(([a],[b])=>b.localeCompare(a)).map(([week,value])=>({week,profit:value.profit,activeDays:value.activeDays||0,estimated:value.estimated,entries:value.entries.sort(historyOrder)}))};
 }
 const shortDate=d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-GB',{day:'2-digit',month:'2-digit',year:'2-digit'});
 const signedMoney=v=>v<0?'-'+money(-v):v>0?'+'+money(v):money(0);
@@ -292,7 +293,7 @@ async function watchProfitSummary(){
   if(estimated)group.estimated++;
   group.entries.push({date,off_time_uk:row.off_time_uk,course:row.course,horse:row.horse,status:row.result_status,odds,profit,estimated});
  }
- return {total,wins,losses,weeks:[...weeks.values()].sort((a,b)=>b.week.localeCompare(a.week)).map(group=>({...group,activeDays:group.days.size}))};
+ return {total,wins,losses,weeks:[...weeks.values()].sort((a,b)=>b.week.localeCompare(a.week)).map(group=>({...group,activeDays:group.days.size,entries:group.entries.sort(historyOrder)}))};
 }
 async function updateHubProfit(){
  const tiles=[

@@ -45,7 +45,12 @@ test('results show independent streaks with milestone flames and refresh after a
  await page.clock.fastForward(31000);
  await check(1,0);
  await page.getByRole('button',{name:'Return to JCM Hub'}).click();
- await expect(streak).toHaveCount(0);
+ await expect(streak).toHaveCount(2);
+ await expect(page.getByRole('button',{name:'Picks',exact:true}).locator('.jcm-streak strong')).toHaveText('1 In A Row');
+ const homeWatch=page.getByRole('button',{name:'Watchlist',exact:true}).locator('.jcm-streak');
+ await expect(homeWatch.locator('strong')).toHaveText('5 In A Row');
+ await expect(homeWatch.locator('.jcm-streak-fires span')).toHaveCount(2);
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBeTruthy();
  await page.locator('[data-page="watchlist-results"]').click();
  await check(5,2);
  await page.locator('#date').selectOption(previous);
@@ -59,8 +64,31 @@ test('results show independent streaks with milestone flames and refresh after a
  await page.goto(url+'?region=international#watchlist-results');
  await check(13,5);
  await page.getByRole('button',{name:'Return to JCM Hub'}).click();
+ await expect(page.getByRole('button',{name:'Picks',exact:true}).locator('.jcm-streak strong')).toHaveText('0 In A Row');
+ await expect(homeWatch.locator('strong')).toHaveText('13 In A Row');
+ await expect(homeWatch.locator('.jcm-streak-fires span')).toHaveCount(5);
  await page.locator('[data-page="picks-results"]').click();
  await check(0,0);
+});
+
+test('expanded racing weeks show newest dates first, with races in time order',async({page})=>{
+ await page.clock.install({time:new Date('2026-11-30T21:00:00Z')});
+ for(const [view,id] of [['picks-results','jcm-profit-summary'],['watchlist-results','jcm-watch-profit-summary']]){
+  await page.goto(url+'#'+view);
+  const profit=page.locator('#'+id);
+  await profit.locator('summary').click();
+  const week=profit.locator('[data-profit-week="2026-11-23"]');
+  await week.click();
+  const detail=profit.locator('#'+await week.getAttribute('aria-controls'));
+  const labels=await detail.locator('.jcm-profit-entry small').allTextContents();
+  const races=labels.map(label=>{
+   const [dated,time]=label.split(' · ');
+   const [day,month,year]=dated.split('/');
+   return {date:year+month+day,time};
+  });
+  expect(new Set(races.map(race=>race.date)).size).toBeGreaterThan(1);
+  expect(races).toEqual([...races].sort((a,b)=>b.date.localeCompare(a.date)||a.time.localeCompare(b.time)));
+ }
 });
 
 async function expectRaceInformation(page,expected){

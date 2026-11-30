@@ -245,6 +245,10 @@ body[data-racing-view] main > :not(#jcm-official-panel,.jcm-results-profit,#jcm-
 }
 body[data-racing-view="picks-results"] #jcm-pick-streak,
 body[data-racing-view="watchlist-results"] #jcm-watch-streak{display:flex}
+#jcm-hub .jcm-results-link .jcm-tile-copy{flex:1;min-width:0}
+#jcm-hub .jcm-results-link .jcm-streak{display:flex;font-size:clamp(17px,5vw,25px);line-height:1.25}
+#jcm-hub .jcm-results-link .jcm-tile-copy .jcm-streak strong,
+#jcm-hub .jcm-results-link .jcm-tile-copy .jcm-streak span{color:inherit;font-size:inherit;line-height:inherit}
 .jcm-streak[data-hot="true"]{
  border-color:#f3a34d;
  background:radial-gradient(ellipse at 50% 110%,#96381e 0%,transparent 72%),linear-gradient(110deg,#392123,#612a21 50%,#392123);

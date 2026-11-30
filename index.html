@@ -6,7 +6,7 @@ if (new URLSearchParams(location.search).get('region') === 'international') {
  document.documentElement.dataset.region = 'international';
  document.querySelector('meta[name="theme-color"]').content = '#0d3032';
 }
-</script><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="JCM Racing"><link rel="stylesheet" href="scripts/jcm-shell.css?v=20261130-result-streak"><link rel="stylesheet" href="scripts/sport-switch.css?v=20261116-weekly-profit-switch-fix">
+</script><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="JCM Racing"><link rel="stylesheet" href="scripts/jcm-shell.css?v=20261130-home-streak"><link rel="stylesheet" href="scripts/sport-switch.css?v=20261116-weekly-profit-switch-fix">
 <style>#jcm-official-panel .jcm-research-row.jcm-competition-watchlist{border-color:#edbd57}.jcm-competition-watchlist .jcm-confidence.low{background:#70521b;border-color:#edbd57}</style>
 <style>
 #jcm-field-test{max-width:900px;margin:18px auto;padding:0 16px}#jcm-field-test[hidden]{display:none!important}.jcm-ft-wrap{border:1px solid #77623a;background:#202b3e;border-radius:14px;padding:16px}.jcm-ft-wrap h2{margin:0 0 7px;color:#ffd700;font-size:18px}.jcm-ft-note{font-size:12px;line-height:1.6;color:#d4dce9}.jcm-ft-card{background:#182336;border:1px solid #42516b;border-radius:10px;margin:9px 0;padding:12px;display:flex;align-items:center;justify-content:space-between;gap:10px}.jcm-ft-name{font-weight:800}.jcm-ft-where{color:#d0d9e6;font-size:12px;margin-top:4px}.jcm-ft-rating{white-space:nowrap;color:#fff;background:#42506a;padding:7px;border-radius:7px;font-size:12px;font-weight:800}.jcm-ft-hub{border:1px solid #77623a!important}
@@ -60,6 +60,9 @@ if (new URLSearchParams(location.search).get('region') === 'international') {
 @media(min-width:601px){body[data-racing-view] header .brand > #date{min-width:145px}}
 </style><link rel="stylesheet" href="scripts/international.css?v=20261127-parity"></head><body data-sport="racing"><header><div class="head"><div class="brand"><div class="identity"><img alt="JCM logo" src="./jcm-logo.svg"><div class="jcm-tagline">Better, informed</div></div><select id="date" aria-label="Racing date"><option value="2026-11-27">27th Nov-26</option><option value="2026-11-26">26th Nov-26</option><option value="2026-11-25">25th Nov-26</option><option value="2026-11-24">24th Nov-26</option><option value="2026-11-23">23rd Nov-26</option><option value="2026-11-22">22nd Nov-26</option><option value="2026-11-21">21st Nov-26</option><option value="2026-11-20">20th Nov-26</option><option value="2026-11-19">19th Nov-26</option><option value="2026-11-18">18th Nov-26</option><option value="2026-11-17">17th Nov-26</option><option value="2026-11-16">16th Nov-26</option><option value="2026-11-14">14th Nov-26</option><option value="2026-11-13">13th Nov-26</option><option value="2026-11-12">12th Nov-26</option><option value="2026-11-11">11th Nov-26</option><option value="2026-11-10">10th Nov-26</option><option value="2026-11-09">9th Nov-26</option><option value="2026-11-07">7th Nov-26</option><option value="2026-11-06">6th Nov-26</option></select></div><div class="metrics"><div class="metric"><strong>—</strong><small>OVERALL RESEARCH RESULTS</small></div><div class="metric"><strong>—</strong><small>WINS</small></div><div class="metric"><strong>—</strong><small>LOSSES</small></div><div class="metric"><strong>—</strong><small>NR</small></div></div></div></header><main></main><script src="scripts/racing-data.js?v=20261127-parity"></script><script>
 /* Presentation-only redesign; original results and audit data are preserved. */
+const streakTile=(id,announce=false)=>
+ '<span id="'+id+'" class="jcm-streak"'+(announce?' role="status"':'')+
+ '><strong>— In A Row</strong><span class="jcm-streak-fires" aria-hidden="true"></span></span>';
 (function(){
  const main=document.querySelector('main'),date=document.getElementById('date');
  const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;','\'':'&#39;'}[c]));
@@ -81,10 +84,7 @@ if (new URLSearchParams(location.search).get('region') === 'international') {
  watchMetrics.firstElementChild.querySelector('small').textContent='Overall Watch List';
  pickMetrics.after(watchMetrics);
  for(const [metrics,id] of [[pickMetrics,'jcm-pick-streak'],[watchMetrics,'jcm-watch-streak']]){
-  const tile=document.createElement('div');
-  tile.id=id;tile.className='jcm-streak';tile.setAttribute('role','status');
-  tile.innerHTML='<strong>— In A Row</strong><span class="jcm-streak-fires" aria-hidden="true"></span>';
-  metrics.after(tile);
+  metrics.insertAdjacentHTML('afterend',streakTile(id,true));
  }
  for(const metrics of [pickMetrics,watchMetrics]){
  const metricCards=metrics.querySelectorAll('.metric');
@@ -132,8 +132,8 @@ if (new URLSearchParams(location.search).get('region') === 'international') {
    <h2 id="jcm-hub-results-heading"><span aria-hidden="true">📊</span> Results</h2>
    <p class="jcm-results-subtitle">Historical results tracking with profit / loss indicators</p>
    <div class="jcm-hub-grid">
-    <button type="button" class="jcm-hub-tile jcm-results-link" data-page="picks-results"><strong><span aria-hidden="true">🏆</span> Picks</strong><span class="jcm-tile-arrow" aria-hidden="true">›</span></button>
-    <button type="button" class="jcm-hub-tile jcm-results-link jcm-watch-link" data-page="watchlist-results"><strong><span aria-hidden="true">📋</span> Watchlist</strong><span class="jcm-tile-arrow" aria-hidden="true">›</span></button>
+    <button type="button" class="jcm-hub-tile jcm-results-link" data-page="picks-results" aria-labelledby="jcm-home-picks" aria-describedby="jcm-pick-streak-home"><span class="jcm-tile-copy"><strong id="jcm-home-picks"><span aria-hidden="true">🏆</span> Picks</strong>${streakTile('jcm-pick-streak-home')}</span><span class="jcm-tile-arrow" aria-hidden="true">›</span></button>
+    <button type="button" class="jcm-hub-tile jcm-results-link jcm-watch-link" data-page="watchlist-results" aria-labelledby="jcm-home-watch" aria-describedby="jcm-watch-streak-home"><span class="jcm-tile-copy"><strong id="jcm-home-watch"><span aria-hidden="true">📋</span> Watchlist</strong>${streakTile('jcm-watch-streak-home')}</span><span class="jcm-tile-arrow" aria-hidden="true">›</span></button>
    </div>
   </section>
  </div>`;
@@ -273,7 +273,6 @@ window.jcmIsSettledPick = row =>
  Date.parse(row.scheduled_off_dt || row.result_off_dt) <= Date.now() &&
  window.jcmAcceptedResult(row);
 function displayStreak(id,rows){
- const tile=document.getElementById(id);
  let wins=0;
  if(rows){
   const outcomes=rows.filter(row=>row.status==='WIN'||row.status==='LOSS');
@@ -287,12 +286,12 @@ function displayStreak(id,rows){
  }
  const label=(rows?wins:'—')+' In A Row';
  const count=[3,5,8,10,12].filter(milestone=>wins>=milestone).length;
- const text=tile.querySelector('strong'),flames=tile.querySelector('.jcm-streak-fires');
- if(text.textContent!==label)text.textContent=label;
- if(flames.childElementCount!==count){
-  flames.innerHTML='<span>🔥</span>'.repeat(count);
+ for(const tile of [document.getElementById(id),document.getElementById(id+'-home')]){
+  const text=tile.querySelector('strong'),flames=tile.querySelector('.jcm-streak-fires');
+  if(text.textContent!==label)text.textContent=label;
+  if(flames.childElementCount!==count)flames.innerHTML='<span>🔥</span>'.repeat(count);
+  tile.dataset.hot=String(count>0);
  }
- tile.dataset.hot=String(count>0);
 }
 /* Descriptive cumulative outcomes, not independently official accuracy. */
 const refreshPickMetrics=(function(){
@@ -501,18 +500,27 @@ async function readPicks(date){
  return rows;
 }
 function displayWatchMetrics(ledger){
- const counts=window.jcmWatchList.counts(ledger);
+ const entries=ledger.entries.filter(window.jcmWatchList.isSettled);
+ const counts=window.jcmWatchList.counts({...ledger,entries});
  const total=counts.WIN+counts.LOSS;
  const metrics=watchMetrics.querySelectorAll('.metric strong');
  [total?(Math.round(1000*counts.WIN/total)/10)+'%':'—',counts.WIN,counts.LOSS,counts.NR]
   .forEach((value,index)=>{metrics[index].textContent=value;});
  watchMetrics.querySelector('.metric small').textContent='Overall Watchlist · '+counts.WIN+'/'+total;
- window.jcmWatchRows=ledger.entries.map(r=>({...r,status:r.result_status,date:r.race_date,time:r.off_time_uk}));
+ window.jcmWatchRows=entries.map(r=>({...r,status:r.result_status,date:r.race_date,time:r.off_time_uk}));
  displayStreak('jcm-watch-streak',window.jcmWatchRows);
 }
 async function loadDay(){
  const version=++loadVersion;
  const view=document.body.dataset.racingView;
+ if(view==='hub'){
+  refreshPickMetrics();
+  try{
+   const ledger=await window.jcmWatchList.read();
+   if(version===loadVersion)displayWatchMetrics(ledger);
+  }catch(_){if(version===loadVersion)displayStreak('jcm-watch-streak',null);}
+  return;
+ }
  if(!Object.hasOwn(viewTitles,view))return;
  if(view==='picks-results')refreshPickMetrics();
  const requested=selectedDate||today();
@@ -546,8 +554,7 @@ async function loadDay(){
    ...row,watchList:true,
   }));
   if(view==='watchlist-results'){
-   const settledLedger={...ledger,entries:ledger.entries.filter(window.jcmWatchList.isSettled)};
-   displayWatchMetrics(settledLedger);
+   displayWatchMetrics(ledger);
   }
   researchRows=[...(internationalDay?.research??[])].sort(raceOrder);
   detailRows=[...picks,...watchRows].sort(raceOrder);
@@ -567,5 +574,5 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadDay();
 setInterval(()=>{if(!document.hidden)loadDay();},30000);
 loadDay();
 })();
-</script><script src="scripts/fresh-tracker.js?v=20261128-full-width"></script><link rel="stylesheet" href="scripts/bet-builder.css?v=results-refresh-20261024"><script src="scripts/bet-builder.js?v=20261128-auto-results"></script><link rel="stylesheet" href="scripts/roundup.css?v=1"><script src="scripts/roundup.js?v=1"></script><script src="scripts/sport-switch.js?v=20261129-calculator"></script></body></html>
+</script><script src="scripts/fresh-tracker.js?v=20261128-full-width"></script><link rel="stylesheet" href="scripts/bet-builder.css?v=results-refresh-20261024"><script src="scripts/bet-builder.js?v=20261130-recent-results"></script><link rel="stylesheet" href="scripts/roundup.css?v=1"><script src="scripts/roundup.js?v=1"></script><script src="scripts/sport-switch.js?v=20261129-calculator"></script></body></html>
 
