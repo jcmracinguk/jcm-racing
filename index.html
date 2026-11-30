@@ -6,7 +6,7 @@ if (new URLSearchParams(location.search).get('region') === 'international') {
  document.documentElement.dataset.region = 'international';
  document.querySelector('meta[name="theme-color"]').content = '#0d3032';
 }
-</script><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="JCM Racing"><link rel="stylesheet" href="scripts/jcm-shell.css?v=20261130-streak-record"><link rel="stylesheet" href="scripts/sport-switch.css?v=20261116-weekly-profit-switch-fix">
+</script><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="JCM Racing"><link rel="stylesheet" href="scripts/jcm-shell.css?v=20261130-card-heat"><link rel="stylesheet" href="scripts/sport-switch.css?v=20261116-weekly-profit-switch-fix">
 <style>#jcm-official-panel .jcm-research-row.jcm-competition-watchlist{border-color:#edbd57}.jcm-competition-watchlist .jcm-confidence.low{background:#70521b;border-color:#edbd57}</style>
 <style>
 #jcm-field-test{max-width:900px;margin:18px auto;padding:0 16px}#jcm-field-test[hidden]{display:none!important}.jcm-ft-wrap{border:1px solid #77623a;background:#202b3e;border-radius:14px;padding:16px}.jcm-ft-wrap h2{margin:0 0 7px;color:#ffd700;font-size:18px}.jcm-ft-note{font-size:12px;line-height:1.6;color:#d4dce9}.jcm-ft-card{background:#182336;border:1px solid #42516b;border-radius:10px;margin:9px 0;padding:12px;display:flex;align-items:center;justify-content:space-between;gap:10px}.jcm-ft-name{font-weight:800}.jcm-ft-where{color:#d0d9e6;font-size:12px;margin-top:4px}.jcm-ft-rating{white-space:nowrap;color:#fff;background:#42506a;padding:7px;border-radius:7px;font-size:12px;font-weight:800}.jcm-ft-hub{border:1px solid #77623a!important}
@@ -60,7 +60,7 @@ if (new URLSearchParams(location.search).get('region') === 'international') {
 @media(min-width:601px){body[data-racing-view] header .brand > #date{min-width:145px}}
 </style><link rel="stylesheet" href="scripts/international.css?v=20261127-parity"></head><body data-sport="racing"><header><div class="head"><div class="brand"><div class="identity"><img alt="JCM logo" src="./jcm-logo.svg"><div class="jcm-tagline">Better, informed</div></div><select id="date" aria-label="Racing date"><option value="2026-11-27">27th Nov-26</option><option value="2026-11-26">26th Nov-26</option><option value="2026-11-25">25th Nov-26</option><option value="2026-11-24">24th Nov-26</option><option value="2026-11-23">23rd Nov-26</option><option value="2026-11-22">22nd Nov-26</option><option value="2026-11-21">21st Nov-26</option><option value="2026-11-20">20th Nov-26</option><option value="2026-11-19">19th Nov-26</option><option value="2026-11-18">18th Nov-26</option><option value="2026-11-17">17th Nov-26</option><option value="2026-11-16">16th Nov-26</option><option value="2026-11-14">14th Nov-26</option><option value="2026-11-13">13th Nov-26</option><option value="2026-11-12">12th Nov-26</option><option value="2026-11-11">11th Nov-26</option><option value="2026-11-10">10th Nov-26</option><option value="2026-11-09">9th Nov-26</option><option value="2026-11-07">7th Nov-26</option><option value="2026-11-06">6th Nov-26</option></select></div><div class="metrics"><div class="metric"><strong>—</strong><small>OVERALL RESEARCH RESULTS</small></div><div class="metric"><strong>—</strong><small>WINS</small></div><div class="metric"><strong>—</strong><small>LOSSES</small></div><div class="metric"><strong>—</strong><small>NR</small></div></div></div></header><main></main><script src="scripts/racing-data.js?v=20261127-parity"></script><script>
 /* Presentation-only redesign; original results and audit data are preserved. */
-const streakTile=id=>'<span id="'+id+'" class="jcm-streak" data-heat="0">'+
+const streakTile=id=>'<span id="'+id+'" class="jcm-streak">'+
  '<span class="jcm-streak-line"><strong>— In A Row</strong><span class="jcm-streak-fires" aria-hidden="true"></span>'+
  '<span class="jcm-streak-new" hidden><span aria-hidden="true">👑</span> New Record</span></span>'+
  '<span class="jcm-streak-record" hidden><span aria-hidden="true">👑</span> <span></span></span></span>';
@@ -278,17 +278,19 @@ function streakHistory(rows){
  const completed=[];
  let best=0;
  let wins=0;
+ let lastWin;
  for(const row of outcomes){
   if(row.status==='WIN'){
    wins++;
+   lastWin=row;
   }else if(wins){
-   completed.push({...row,wins});
+   completed.push({...lastWin,wins});
    best=Math.max(best,wins);
    wins=0;
   }
  }
  return {wins,best:Math.max(wins,best),newRecord:best>0&&wins>best,
-  completed:completed.reverse().sort((a,b)=>b.wins-a.wins).slice(0,5)};
+  completed:completed.reverse().sort((a,b)=>b.wins-a.wins).slice(0,3)};
 }
 function displayStreak(id,history){
  const tile=document.getElementById(id+'-home');
@@ -297,7 +299,7 @@ function displayStreak(id,history){
  const text=tile.querySelector('strong'),flames=tile.querySelector('.jcm-streak-fires');
  if(text.textContent!==label)text.textContent=label;
  if(flames.childElementCount!==count)flames.innerHTML='<span>🔥</span>'.repeat(count);
- tile.dataset.heat=String(count);
+ tile.closest('.jcm-results-link').dataset.heat=String(count);
  const record=tile.querySelector('.jcm-streak-record');
  record.hidden=!history;
  record.lastElementChild.textContent=history?history.best+' All Time Record':'';
@@ -589,5 +591,5 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadDay();
 setInterval(()=>{if(!document.hidden)loadDay();},30000);
 loadDay();
 })();
-</script><script src="scripts/fresh-tracker.js?v=20261128-full-width"></script><link rel="stylesheet" href="scripts/bet-builder.css?v=results-refresh-20261024"><script src="scripts/bet-builder.js?v=20261130-streak-record"></script><link rel="stylesheet" href="scripts/roundup.css?v=1"><script src="scripts/roundup.js?v=1"></script><script src="scripts/sport-switch.js?v=20261129-calculator"></script></body></html>
+</script><script src="scripts/fresh-tracker.js?v=20261128-full-width"></script><link rel="stylesheet" href="scripts/bet-builder.css?v=results-refresh-20261024"><script src="scripts/bet-builder.js?v=20261130-streak-wins"></script><link rel="stylesheet" href="scripts/roundup.css?v=1"><script src="scripts/roundup.js?v=1"></script><script src="scripts/sport-switch.js?v=20261129-calculator"></script></body></html>
 

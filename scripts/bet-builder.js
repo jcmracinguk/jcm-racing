@@ -282,17 +282,17 @@ function addStreakEnds(weeks,ends){
    weeks.push(group);
   }
   const entry=group.entries.find(row=>row.date===end.date&&row.off_time_uk===end.time&&
-   row.course===end.course&&row.horse===end.horse&&row.status==='LOSS');
+   row.course===end.course&&row.horse===end.horse&&row.status==='WIN');
   if(entry)entry.streakEnd=end.wins;
   else group.entries.push({date:end.date,off_time_uk:end.time,course:end.course,horse:end.horse,
-   status:'LOSS',odds:null,profit:null,streakEnd:end.wins});
+   status:'WIN',odds:null,profit:null,streakEnd:end.wins});
   group.entries.sort(historyOrder);
  }
  weeks.sort((a,b)=>b.week.localeCompare(a.week));
 }
 function profitEntry(e){
  const badge=e.streakEnd
-  ?'<span class="jcm-streak-end" role="img" aria-label="'+e.streakEnd+'-race streak ended here" title="'+e.streakEnd+'-race streak ended here">'+e.streakEnd+'</span>'
+  ?'<span class="jcm-streak-end" role="img" aria-label="'+e.streakEnd+'-race streak ended here" title="'+e.streakEnd+'-race streak ended here"><span>'+e.streakEnd+'</span></span>'
   :'';
  const outcome={WIN:'Horse lost · Lay win',LOSS:'Horse won · Lay loss',PENDING:'Pending',NR:'Void'}[e.status];
  const priceText=e.odds!==null?' · Lay '+e.odds:' · No recorded lay odds';

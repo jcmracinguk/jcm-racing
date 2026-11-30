@@ -2,7 +2,7 @@ const {test,expect}=require('@playwright/test');
 const url='http://127.0.0.1:8765/';
 test.use({viewport:{width:390,height:844}});
 
-test('home streaks track heat, records and the five greatest completed runs',async({page})=>{
+test('home cards track heat, records and the three greatest completed runs',async({page})=>{
  await page.setViewportSize({width:320,height:780});
  await page.emulateMedia({reducedMotion:'reduce'});
  await page.clock.install({time:new Date('2026-11-30T20:00:00Z')});
@@ -37,18 +37,26 @@ test('home streaks track heat, records and the five greatest completed runs',asy
  await page.route('**/data/international-racing.json',route=>route.fulfill({json:international}));
  const homePick=page.locator('#jcm-pick-streak-home');
  const homeWatch=page.locator('#jcm-watch-streak-home');
+ const pickCard=page.getByRole('button',{name:'Picks',exact:true});
  async function check(count,fires){
   await expect(homePick.locator('strong')).toHaveText(count+' In A Row');
   await expect(homePick.locator('.jcm-streak-fires span')).toHaveCount(fires);
-  await expect(homePick).toHaveAttribute('data-heat',String(fires));
+  await expect(pickCard).toHaveAttribute('data-heat',String(fires));
  }
  await page.goto(url+'#hub');
  await check(2,0);
+ const brandBackground=await pickCard.evaluate(card=>getComputedStyle(card).background);
+ await expect(homePick).toHaveCSS('background-image','none');
  for(const [count,fires] of [[3,1],[4,1],[5,2],[8,3],[10,4],[12,5],[14,5]]){
   ukPicks=wins(count);
   await page.clock.fastForward(31000);
   await check(count,fires);
  }
+ expect(await pickCard.evaluate(card=>getComputedStyle(card).background)).not.toBe(brandBackground);
+ ukPicks=[...ukPicks,row('LOSS',20)];
+ await page.clock.fastForward(31000);
+ await check(0,0);
+ await expect(pickCard).toHaveCSS('background',brandBackground);
  ukPicks=[...wins(5),row('LOSS',6),...wins(5,date,7)];
  await page.clock.fastForward(31000);
  await check(5,2);
@@ -74,8 +82,10 @@ test('home streaks track heat, records and the five greatest completed runs',asy
  const profit=page.locator('#jcm-watch-profit-summary');
  await profit.locator('summary').click();
  await profit.locator('[data-profit-week="2026-11-23"]').click();
- await expect(profit.locator('.jcm-streak-end')).toHaveText(['2','3','4','5','6']);
+ await expect(profit.locator('.jcm-streak-end')).toHaveText(['4','5','6']);
  await expect(profit.locator('.jcm-streak-end').last()).toHaveAttribute('aria-label','6-race streak ended here');
+ await expect(profit.locator('.jcm-streak-end').last().locator('xpath=../..')).toContainText('Horse lost · Lay win');
+ await expect(profit.locator('.jcm-streak-end span').last()).toHaveCSS('font-size','14px');
  await expect(profit.locator('summary')).toContainText('£0');
  await expect(page.locator('.jcm-streak:visible')).toHaveCount(0);
  await page.getByRole('button',{name:'Return to JCM Hub'}).click();
@@ -84,7 +94,7 @@ test('home streaks track heat, records and the five greatest completed runs',asy
  await pickProfit.locator('summary').click();
  await pickProfit.locator('[data-profit-week="2026-11-23"]').click();
  await expect(pickProfit.locator('.jcm-streak-end')).toHaveText(['8']);
- await expect(pickProfit.locator('.jcm-streak-end').locator('..')).toContainText('Fixture 19');
+ await expect(pickProfit.locator('.jcm-streak-end').locator('..')).toContainText('Fixture 8');
  await expect(page.locator('.jcm-streak:visible')).toHaveCount(0);
 });
 
