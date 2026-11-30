@@ -422,7 +422,7 @@
           ],
           "reason": "Kando: Finished well for third on hurdle debut here and gets 3 kg. Maybe Easy: Second on hurdle debut here and gets 4 kg. Twice second over hurdles and can win by repeating that established form.",
           "researchOnly": true,
-          "result_status": "PENDING",
+          "result_status": "LOSS",
           "lay_odds": null,
           "selection_status": "FORM_REVIEW",
           "official_accuracy_eligible": false,
@@ -452,7 +452,91 @@
             "currency": "GBP",
             "lay_offers": [],
             "full_stake_match_verified": false
-          }
+          },
+          "position": "1",
+          "result_source": "SPORTING_LIFE",
+          "verification_status": "WEBSITE_CONFIRMED",
+          "result_date": "2026-11-30",
+          "result_off_time_uk": "13:47",
+          "result_course": "Fontainebleau",
+          "result_horse": "Golden Thread",
+          "result_off_dt": "2026-11-30T13:47:00+00:00",
+          "result_retrieved_at": "2026-11-30T21:22:15.577671Z",
+          "result_race_id": "rac_32306559974",
+          "result_horse_id": "hrs_17394852265",
+          "result_website_race_id": "951763",
+          "result_source_url": "https://www.sportinglife.com/racing/results/2026-11-30/fontainebleau/951763/prix-baron-geoffroy-de-waldner-hurdle",
+          "result_non_runners": [],
+          "result_website_horse_id": "1181829",
+          "result_stage": "WEIGHEDIN",
+          "winning_margin_lengths": "2 ½",
+          "selected_beaten_lengths": null,
+          "finish_margins": [
+            {
+              "position": "1",
+              "horse": "Golden Thread",
+              "margin_from_previous": null,
+              "cumulative_beaten_lengths": "0"
+            },
+            {
+              "position": "2",
+              "horse": "Kando",
+              "margin_from_previous": "2 ½",
+              "cumulative_beaten_lengths": "2.5"
+            },
+            {
+              "position": "3",
+              "horse": "Maybe Easy",
+              "margin_from_previous": "1 ¼",
+              "cumulative_beaten_lengths": "3.75"
+            },
+            {
+              "position": "4",
+              "horse": "Alambrisco",
+              "margin_from_previous": "4",
+              "cumulative_beaten_lengths": "7.75"
+            },
+            {
+              "position": "5",
+              "horse": "Charmator",
+              "margin_from_previous": "3 ½",
+              "cumulative_beaten_lengths": "11.25"
+            },
+            {
+              "position": "6",
+              "horse": "Tsar De Maine",
+              "margin_from_previous": "hd",
+              "cumulative_beaten_lengths": "11.45"
+            },
+            {
+              "position": "7",
+              "horse": "Soiree Bresilienne",
+              "margin_from_previous": "7",
+              "cumulative_beaten_lengths": "18.45"
+            },
+            {
+              "position": "8",
+              "horse": "Lester Nolimit",
+              "margin_from_previous": "7",
+              "cumulative_beaten_lengths": "25.45"
+            },
+            {
+              "position": "9",
+              "horse": "Nano Du Mesnil",
+              "margin_from_previous": "8",
+              "cumulative_beaten_lengths": "33.45"
+            }
+          ],
+          "margin_source": "SPORTING_LIFE",
+          "margin_source_url": "https://www.sportinglife.com/racing/results/2026-11-30/fontainebleau/951763/prix-baron-geoffroy-de-waldner-hurdle",
+          "margin_retrieved_at": "2026-11-30T21:22:15.577671Z",
+          "margin_stage": "WEIGHEDIN",
+          "margin_verification_status": "WEBSITE_CONFIRMED",
+          "placing": "1st",
+          "winner": "Golden Thread",
+          "sporting_life_race_id": "951763",
+          "sporting_life_racecard_url": "https://www.sportinglife.com/racing/racecards/2026-11-30/fontainebleau/racecard/951763/prix-baron-geoffroy-de-waldner-hurdle",
+          "result_actual_off_dt": "2026-11-30T13:51:43+00:00"
         },
         {
           "horse": "Franciscano",
@@ -485,7 +569,7 @@
           ],
           "reason": "Tashanka: Drops out of a Class 2 here, has three course wins and carries 55 kg against Franciscano’s displayed 57.5 kg after allowance. Reverso: Drawn 2 and can come on for his return in stronger company. Already a winner at claiming level and returns to that grade.",
           "researchOnly": true,
-          "result_status": "PENDING",
+          "result_status": "WIN",
           "lay_odds": null,
           "selection_status": "FORM_REVIEW",
           "official_accuracy_eligible": false,
@@ -515,7 +599,97 @@
             "currency": "GBP",
             "lay_offers": [],
             "full_stake_match_verified": false
-          }
+          },
+          "position": "3",
+          "result_source": "SPORTING_LIFE",
+          "verification_status": "WEBSITE_CONFIRMED",
+          "result_date": "2026-11-30",
+          "result_off_time_uk": "17:15",
+          "result_course": "Marseille Pont-de-Vivaux",
+          "result_horse": "Franciscano",
+          "result_off_dt": "2026-11-30T17:15:00+00:00",
+          "result_retrieved_at": "2026-11-30T21:22:15.748042Z",
+          "result_race_id": "rac_32306571596",
+          "result_horse_id": "hrs_47621441",
+          "result_website_race_id": "951769",
+          "result_source_url": "https://www.sportinglife.com/racing/results/2026-11-30/marseille/951769/prix-de-carpiagne-claiming-stakes",
+          "result_non_runners": [],
+          "result_website_horse_id": "1167538",
+          "result_stage": "WEIGHEDIN",
+          "winning_margin_lengths": "1 ½",
+          "selected_beaten_lengths": "1.55",
+          "finish_margins": [
+            {
+              "position": "1",
+              "horse": "Tashanka",
+              "margin_from_previous": null,
+              "cumulative_beaten_lengths": "0"
+            },
+            {
+              "position": "2",
+              "horse": "Indy B",
+              "margin_from_previous": "1 ½",
+              "cumulative_beaten_lengths": "1.5"
+            },
+            {
+              "position": "3",
+              "horse": "Franciscano",
+              "margin_from_previous": "nse",
+              "cumulative_beaten_lengths": "1.55"
+            },
+            {
+              "position": "4",
+              "horse": "Reverso",
+              "margin_from_previous": "nk",
+              "cumulative_beaten_lengths": "1.85"
+            },
+            {
+              "position": "5",
+              "horse": "Vive La Reine",
+              "margin_from_previous": "nse",
+              "cumulative_beaten_lengths": "1.9"
+            },
+            {
+              "position": "6",
+              "horse": "Sport Coupe",
+              "margin_from_previous": "¾",
+              "cumulative_beaten_lengths": "2.65"
+            },
+            {
+              "position": "7",
+              "horse": "Rumpleteazer",
+              "margin_from_previous": "hd",
+              "cumulative_beaten_lengths": "2.85"
+            },
+            {
+              "position": "8",
+              "horse": "Saskatoon",
+              "margin_from_previous": "hd",
+              "cumulative_beaten_lengths": "3.05"
+            },
+            {
+              "position": "9",
+              "horse": "Asherah",
+              "margin_from_previous": "2",
+              "cumulative_beaten_lengths": "5.05"
+            },
+            {
+              "position": "10",
+              "horse": "Soan",
+              "margin_from_previous": "hd",
+              "cumulative_beaten_lengths": "5.25"
+            }
+          ],
+          "margin_source": "SPORTING_LIFE",
+          "margin_source_url": "https://www.sportinglife.com/racing/results/2026-11-30/marseille/951769/prix-de-carpiagne-claiming-stakes",
+          "margin_retrieved_at": "2026-11-30T21:22:15.748042Z",
+          "margin_stage": "WEIGHEDIN",
+          "margin_verification_status": "WEBSITE_CONFIRMED",
+          "placing": "3rd",
+          "winner": "Tashanka",
+          "sporting_life_race_id": "951769",
+          "sporting_life_racecard_url": "https://www.sportinglife.com/racing/racecards/2026-11-30/marseille/racecard/951769/prix-de-carpiagne-claiming-stakes",
+          "result_actual_off_dt": "2026-11-30T17:15:24+00:00"
         },
         {
           "horse": "Blurt",
@@ -529,7 +703,7 @@
           "user_approval_text": "Publish to app",
           "racecard_url": "https://www.attheraces.com/racecard/Mahoning-Valley/30-November-2026/1811",
           "race_name": "Race 3 - Claiming",
-          "field_size": 8,
+          "field_size": 6,
           "identified_challengers": [
             "Impressiveness",
             "Roundball Rock"
@@ -548,7 +722,7 @@
           ],
           "reason": "Impressiveness: Carries 2 lb less and has the stronger recent set of published speed figures. Roundball Rock: Secondary threat at level weights. Has the inside post and a recent peak speed figure close to Impressiveness’s best.",
           "researchOnly": true,
-          "result_status": "PENDING",
+          "result_status": "WIN",
           "lay_odds": null,
           "selection_status": "FORM_REVIEW",
           "official_accuracy_eligible": false,
@@ -565,7 +739,76 @@
           },
           "equibase_race_number": 3,
           "equibase_entries_url": "https://tvg.equibase.com/static/entry/MVR113026USA-EQB.html",
-          "morning_line_decimal": 3
+          "morning_line_decimal": 3,
+          "position": "6",
+          "result_source": "SPORTING_LIFE",
+          "verification_status": "WEBSITE_CONFIRMED",
+          "result_date": "2026-11-30",
+          "result_off_time_uk": "18:11",
+          "result_course": "Mahoning Valley",
+          "result_horse": "Blurt",
+          "result_off_dt": "2026-11-30T18:11:00+00:00",
+          "result_retrieved_at": "2026-11-30T21:22:15.496998Z",
+          "result_race_id": null,
+          "result_horse_id": null,
+          "result_website_race_id": "951801",
+          "result_source_url": "https://www.sportinglife.com/racing/results/2026-11-30/mahoning-valley/951801/race-3-claiming",
+          "result_non_runners": [
+            "Flyin Ryan",
+            "Sudden Shift"
+          ],
+          "result_website_horse_id": "991935",
+          "result_stage": "WEIGHEDIN",
+          "winning_margin_lengths": null,
+          "selected_beaten_lengths": null,
+          "finish_margins": [
+            {
+              "position": "1",
+              "horse": "Florida Gator",
+              "margin_from_previous": null,
+              "cumulative_beaten_lengths": "0"
+            },
+            {
+              "position": "2",
+              "horse": "Impressiveness",
+              "margin_from_previous": null,
+              "cumulative_beaten_lengths": null
+            },
+            {
+              "position": "3",
+              "horse": "Gut Instinct",
+              "margin_from_previous": null,
+              "cumulative_beaten_lengths": null
+            },
+            {
+              "position": "4",
+              "horse": "Self Taught",
+              "margin_from_previous": null,
+              "cumulative_beaten_lengths": null
+            },
+            {
+              "position": "5",
+              "horse": "Roundball Rock",
+              "margin_from_previous": null,
+              "cumulative_beaten_lengths": null
+            },
+            {
+              "position": "6",
+              "horse": "Blurt",
+              "margin_from_previous": null,
+              "cumulative_beaten_lengths": null
+            }
+          ],
+          "margin_source": "SPORTING_LIFE",
+          "margin_source_url": "https://www.sportinglife.com/racing/results/2026-11-30/mahoning-valley/951801/race-3-claiming",
+          "margin_retrieved_at": "2026-11-30T21:22:15.496998Z",
+          "margin_stage": "WEIGHEDIN",
+          "margin_verification_status": "WEBSITE_CONFIRMED",
+          "placing": "6th",
+          "winner": "Florida Gator",
+          "sporting_life_race_id": "951801",
+          "sporting_life_racecard_url": "https://www.sportinglife.com/racing/racecards/2026-11-30/mahoning-valley/racecard/951801/race-3-claiming",
+          "result_actual_off_dt": "2026-11-30T18:14:01+00:00"
         }
       ],
       "research": []
