@@ -15837,6 +15837,1826 @@
       "margin_verification_status": "WEBSITE_CONFIRMED",
       "placing": "3rd",
       "winner": "Advancing"
+    },
+    {
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "original_assessment": "Advance form research",
+      "selection_status": "WATCHLIST",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "official_accuracy_eligible": false,
+      "horse": "The Stags",
+      "course": "Clonmel",
+      "country": "Ireland",
+      "off_time_uk": "11:50",
+      "race_id": "rac_32306188070",
+      "horse_id": "hrs_17394710417",
+      "race_date": "2026-12-01",
+      "scheduled_off_dt": "2026-12-01T11:50:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-01/clonmel/racecard/951817/adare-manor-opportunity-maiden-hurdle",
+      "sporting_life_race_id": "951817",
+      "racecard_verified_at": "2026-11-30T22:24:01Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-01",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-11-30T21:51:12Z",
+      "added_at": "2026-11-30T22:24:01Z",
+      "user_approved_at": "2026-11-30T22:20:45Z",
+      "user_approval_text": "Approve all to be published. I will update prices tomorrow morning",
+      "user_approval_time_note": "First GMT clock check after the publication instruction.",
+      "price_approved_at": "2026-11-30T22:20:45Z",
+      "price_approval_text": "Approve all to be published. I will update prices tomorrow morning",
+      "original_pre_race_review_at": "2026-11-30T21:51:12Z",
+      "original_pre_race_assessment": "Elite Ocean: Recent soft-ground run over 2m and receives 7 lb on published weights. Nells Princess: Receives 7 lb on published weights and drops in trip from her last two hurdle runs. The Stags has been well beaten over longer trips and may improve for the drop to two miles.",
+      "reason": "Elite Ocean: Recent soft-ground run over 2m and receives 7 lb on published weights. Nells Princess: Receives 7 lb on published weights and drops in trip from her last two hurdle runs. The Stags has been well beaten over longer trips and may improve for the drop to two miles.",
+      "counterargument": "The Stags has been well beaten over longer trips and may improve for the drop to two miles.",
+      "field_size": 14,
+      "going": "Yielding To Soft",
+      "surface": "Turf",
+      "race_name": "Adare Manor Opportunity Maiden Hurdle",
+      "result_status": "PENDING",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "selection_reason": {
+        "summary": "Elite Ocean: Recent soft-ground run over 2m and receives 7 lb on published weights. Nells Princess: Receives 7 lb on published weights and drops in trip from her last two hurdle runs.",
+        "counterargument": "The Stags has been well beaten over longer trips and may improve for the drop to two miles.",
+        "why_still_oppose": "Elite Ocean: Recent soft-ground run over 2m and receives 7 lb on published weights. Nells Princess: Receives 7 lb on published weights and drops in trip from her last two hurdle runs.",
+        "challengers": [
+          "Elite Ocean",
+          "Nells Princess"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Elite Ocean",
+            "evidence_and_limitations": "Recent soft-ground run over 2m and receives 7 lb on published weights."
+          },
+          {
+            "rank": 2,
+            "horse": "Nells Princess",
+            "evidence_and_limitations": "Receives 7 lb on published weights and drops in trip from her last two hurdle runs."
+          }
+        ],
+        "source": "The Racing API Pro and Sporting Life",
+        "evidence_urls": [
+          "https://www.sportinglife.com/racing/racecards/2026-12-01/clonmel/racecard/951817/adare-manor-opportunity-maiden-hurdle"
+        ],
+        "checked_at": "2026-11-30T21:51:12Z",
+        "sporting_life_checked_at": "2026-11-30T22:24:01Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "identified_challengers": [
+        "Elite Ocean",
+        "Nells Princess"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Elite Ocean",
+          "evidence_and_limitations": "Recent soft-ground run over 2m and receives 7 lb on published weights."
+        },
+        {
+          "rank": 2,
+          "horse": "Nells Princess",
+          "evidence_and_limitations": "Receives 7 lb on published weights and drops in trip from her last two hurdle runs."
+        }
+      ],
+      "watchlist_assessment": {
+        "strength": 1,
+        "reasons": [
+          "Elite Ocean: Recent soft-ground run over 2m and receives 7 lb on published weights.",
+          "Nells Princess: Receives 7 lb on published weights and drops in trip from her last two hurdle runs."
+        ],
+        "counterarguments": [
+          "The Stags has been well beaten over longer trips and may improve for the drop to two miles."
+        ]
+      },
+      "lay_odds": 3.65,
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "23516c1bb0a14921b25a2ae7436f67be126c794b",
+        "snapshot_blob_sha": "d38ffd835ef2fc37debfef25b7c457f6932bf66b",
+        "started_at_utc": "2026-11-30T21:32:05.773702+00:00",
+        "snapshot_retrieved_at_utc": "2026-11-30T21:32:06.329360+00:00",
+        "retrieved_at_utc": "2026-11-30T21:32:06.086536+00:00",
+        "retrieved_at": "2026-11-30T21:32:06.086536+00:00",
+        "market_id": "1.266265109",
+        "selection_id": 104400551,
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "original_price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 10.1,
+        "displayed_liquidity_gbp": 10.1,
+        "liquidity_gbp": 10.1,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_ADVANCE_BASELINE",
+        "race_day_capture": false,
+        "quote_quality_note": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.086536+00:00. £10.10 displayed. Full matching unverified."
+      },
+      "source": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.086536+00:00. £10.10 displayed. Full matching unverified.",
+      "price_record": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.086536+00:00. £10.10 displayed. Full matching unverified.",
+      "available_stake_gbp": 10.1,
+      "price_observed_at": "2026-11-30T21:32:06.086536+00:00",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 188.67924528301887,
+        "required_stake_decimal": "188.679245283018867924528302",
+        "potential_net_profit_gbp": 179.24528301886792,
+        "potential_net_profit_decimal": "179.245283018867924528301887",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 26.76
+      },
+      "group_membership_frozen": true,
+      "historical": false,
+      "price_review_stage": "APPROVED_ADVANCE_BASELINE",
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "23516c1bb0a14921b25a2ae7436f67be126c794b",
+          "snapshot_blob_sha": "d38ffd835ef2fc37debfef25b7c457f6932bf66b",
+          "started_at_utc": "2026-11-30T21:32:05.773702+00:00",
+          "snapshot_retrieved_at_utc": "2026-11-30T21:32:06.329360+00:00",
+          "retrieved_at_utc": "2026-11-30T21:32:06.086536+00:00",
+          "retrieved_at": "2026-11-30T21:32:06.086536+00:00",
+          "market_id": "1.266265109",
+          "selection_id": 104400551,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 10.1,
+          "displayed_liquidity_gbp": 10.1,
+          "liquidity_gbp": 10.1,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_ADVANCE_BASELINE",
+          "race_day_capture": false,
+          "quote_quality_note": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.086536+00:00. £10.10 displayed. Full matching unverified.",
+          "price": 3.65,
+          "stage": "APPROVED_ADVANCE_BASELINE",
+          "approved": true,
+          "reviewed_at": "2026-11-30T21:51:12Z"
+        }
+      ],
+      "result_history": []
+    },
+    {
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "original_assessment": "Advance form research",
+      "selection_status": "WATCHLIST",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "official_accuracy_eligible": false,
+      "horse": "Ballymackie",
+      "course": "Southwell",
+      "country": "United Kingdom",
+      "off_time_uk": "12:10",
+      "race_id": "rac_32306124149",
+      "horse_id": "hrs_29522535",
+      "race_date": "2026-12-01",
+      "scheduled_off_dt": "2026-12-01T12:10:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-01/southwell/racecard/951111/southwell-racecourse-new-years-day-racing-handicap-chase-gbb-race",
+      "sporting_life_race_id": "951111",
+      "racecard_verified_at": "2026-11-30T22:24:01Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-01",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-11-30T21:51:12Z",
+      "added_at": "2026-11-30T22:24:01Z",
+      "user_approved_at": "2026-11-30T22:20:45Z",
+      "user_approval_text": "Approve all to be published. I will update prices tomorrow morning",
+      "user_approval_time_note": "First GMT clock check after the publication instruction.",
+      "price_approved_at": "2026-11-30T22:20:45Z",
+      "price_approval_text": "Approve all to be published. I will update prices tomorrow morning",
+      "original_pre_race_review_at": "2026-11-30T21:51:12Z",
+      "original_pre_race_assessment": "Jus De Citron: Beaten only a length over this trip at Newcastle and meets Ballymackie at level weights. He also returns after a long break. Guchen: Two wins over hurdles near this trip and a 7 lb claim, with his jumping form over fences still to prove. Ballymackie has won both chase starts. There is scope to improve from his 7 lb higher mark on his return after 294 days.",
+      "reason": "Jus De Citron: Beaten only a length over this trip at Newcastle and meets Ballymackie at level weights. He also returns after a long break. Guchen: Two wins over hurdles near this trip and a 7 lb claim, with his jumping form over fences still to prove. Ballymackie has won both chase starts. There is scope to improve from his 7 lb higher mark on his return after 294 days.",
+      "counterargument": "Ballymackie has won both chase starts. There is scope to improve from his 7 lb higher mark on his return after 294 days.",
+      "field_size": 8,
+      "going": "Good",
+      "surface": "Turf",
+      "race_name": "Southwell Racecourse New Years Day Racing Handicap Steeple Chase (GBB Race)",
+      "result_status": "PENDING",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "selection_reason": {
+        "summary": "Jus De Citron: Beaten only a length over this trip at Newcastle and meets Ballymackie at level weights. He also returns after a long break. Guchen: Two wins over hurdles near this trip and a 7 lb claim, with his jumping form over fences still to prove.",
+        "counterargument": "Ballymackie has won both chase starts. There is scope to improve from his 7 lb higher mark on his return after 294 days.",
+        "why_still_oppose": "Jus De Citron: Beaten only a length over this trip at Newcastle and meets Ballymackie at level weights. He also returns after a long break. Guchen: Two wins over hurdles near this trip and a 7 lb claim, with his jumping form over fences still to prove.",
+        "challengers": [
+          "Jus De Citron",
+          "Guchen"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Jus De Citron",
+            "evidence_and_limitations": "Beaten only a length over this trip at Newcastle and meets Ballymackie at level weights. He also returns after a long break."
+          },
+          {
+            "rank": 2,
+            "horse": "Guchen",
+            "evidence_and_limitations": "Two wins over hurdles near this trip and a 7 lb claim, with his jumping form over fences still to prove."
+          }
+        ],
+        "source": "The Racing API Pro and Sporting Life",
+        "evidence_urls": [
+          "https://www.sportinglife.com/racing/racecards/2026-12-01/southwell/racecard/951111/southwell-racecourse-new-years-day-racing-handicap-chase-gbb-race"
+        ],
+        "checked_at": "2026-11-30T21:51:12Z",
+        "sporting_life_checked_at": "2026-11-30T22:24:01Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "identified_challengers": [
+        "Jus De Citron",
+        "Guchen"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Jus De Citron",
+          "evidence_and_limitations": "Beaten only a length over this trip at Newcastle and meets Ballymackie at level weights. He also returns after a long break."
+        },
+        {
+          "rank": 2,
+          "horse": "Guchen",
+          "evidence_and_limitations": "Two wins over hurdles near this trip and a 7 lb claim, with his jumping form over fences still to prove."
+        }
+      ],
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "Jus De Citron: Beaten only a length over this trip at Newcastle and meets Ballymackie at level weights. He also returns after a long break.",
+          "Guchen: Two wins over hurdles near this trip and a 7 lb claim, with his jumping form over fences still to prove."
+        ],
+        "counterarguments": [
+          "Ballymackie has won both chase starts. There is scope to improve from his 7 lb higher mark on his return after 294 days."
+        ]
+      },
+      "lay_odds": 2.92,
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "23516c1bb0a14921b25a2ae7436f67be126c794b",
+        "snapshot_blob_sha": "d38ffd835ef2fc37debfef25b7c457f6932bf66b",
+        "started_at_utc": "2026-11-30T21:32:05.773702+00:00",
+        "snapshot_retrieved_at_utc": "2026-11-30T21:32:06.329360+00:00",
+        "retrieved_at_utc": "2026-11-30T21:32:06.086536+00:00",
+        "retrieved_at": "2026-11-30T21:32:06.086536+00:00",
+        "market_id": "1.266217611",
+        "selection_id": 62532421,
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "original_price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 20.8,
+        "displayed_liquidity_gbp": 20.8,
+        "liquidity_gbp": 20.8,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_ADVANCE_BASELINE",
+        "race_day_capture": false,
+        "quote_quality_note": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.086536+00:00. £20.80 displayed. Full matching unverified."
+      },
+      "source": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.086536+00:00. £20.80 displayed. Full matching unverified.",
+      "price_record": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.086536+00:00. £20.80 displayed. Full matching unverified.",
+      "available_stake_gbp": 20.8,
+      "price_observed_at": "2026-11-30T21:32:06.086536+00:00",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 260.4166666666667,
+        "required_stake_decimal": "260.416666666666666666666667",
+        "potential_net_profit_gbp": 247.39583333333334,
+        "potential_net_profit_decimal": "247.395833333333333333333333",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 39.94
+      },
+      "group_membership_frozen": true,
+      "historical": false,
+      "price_review_stage": "APPROVED_ADVANCE_BASELINE",
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "23516c1bb0a14921b25a2ae7436f67be126c794b",
+          "snapshot_blob_sha": "d38ffd835ef2fc37debfef25b7c457f6932bf66b",
+          "started_at_utc": "2026-11-30T21:32:05.773702+00:00",
+          "snapshot_retrieved_at_utc": "2026-11-30T21:32:06.329360+00:00",
+          "retrieved_at_utc": "2026-11-30T21:32:06.086536+00:00",
+          "retrieved_at": "2026-11-30T21:32:06.086536+00:00",
+          "market_id": "1.266217611",
+          "selection_id": 62532421,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 20.8,
+          "displayed_liquidity_gbp": 20.8,
+          "liquidity_gbp": 20.8,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_ADVANCE_BASELINE",
+          "race_day_capture": false,
+          "quote_quality_note": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.086536+00:00. £20.80 displayed. Full matching unverified.",
+          "price": 2.92,
+          "stage": "APPROVED_ADVANCE_BASELINE",
+          "approved": true,
+          "reviewed_at": "2026-11-30T21:51:12Z"
+        }
+      ],
+      "result_history": []
+    },
+    {
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "original_assessment": "Advance form research",
+      "selection_status": "WATCHLIST",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "official_accuracy_eligible": false,
+      "horse": "Midday Rendezvous",
+      "course": "Sedgefield",
+      "country": "United Kingdom",
+      "off_time_uk": "13:00",
+      "race_id": "rac_32306114464",
+      "horse_id": "hrs_62549242",
+      "race_date": "2026-12-01",
+      "scheduled_off_dt": "2026-12-01T13:00:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-01/sedgefield/racecard/951090/mowden-park-rfc-maiden-hurdle-gbb-race",
+      "sporting_life_race_id": "951090",
+      "racecard_verified_at": "2026-11-30T22:24:01Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-01",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-11-30T21:51:12Z",
+      "added_at": "2026-11-30T22:24:01Z",
+      "user_approved_at": "2026-11-30T22:20:45Z",
+      "user_approval_text": "Approve all to be published. I will update prices tomorrow morning",
+      "user_approval_time_note": "First GMT clock check after the publication instruction.",
+      "price_approved_at": "2026-11-30T22:20:45Z",
+      "price_approval_text": "Approve all to be published. I will update prices tomorrow morning",
+      "original_pre_race_review_at": "2026-11-30T21:51:12Z",
+      "original_pre_race_assessment": "Brosna Town: Rated 104 over hurdles and beaten 1¼ lengths in the Kelso maiden. He meets the favourite at level weights. Two bumper wins give Midday Rendezvous an obvious chance to make a winning hurdle debut. Brosna Town is the one proven hurdle rival in this comparison.",
+      "reason": "Brosna Town: Rated 104 over hurdles and beaten 1¼ lengths in the Kelso maiden. He meets the favourite at level weights. Two bumper wins give Midday Rendezvous an obvious chance to make a winning hurdle debut. Brosna Town is the one proven hurdle rival in this comparison.",
+      "counterargument": "Two bumper wins give Midday Rendezvous an obvious chance to make a winning hurdle debut. Brosna Town is the one proven hurdle rival in this comparison.",
+      "field_size": 5,
+      "going": "Good",
+      "surface": "Turf",
+      "race_name": "Mowden Park RFC Maiden Hurdle Race (GBB Race)",
+      "result_status": "PENDING",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "selection_reason": {
+        "summary": "Brosna Town: Rated 104 over hurdles and beaten 1¼ lengths in the Kelso maiden. He meets the favourite at level weights.",
+        "counterargument": "Two bumper wins give Midday Rendezvous an obvious chance to make a winning hurdle debut. Brosna Town is the one proven hurdle rival in this comparison.",
+        "why_still_oppose": "Brosna Town: Rated 104 over hurdles and beaten 1¼ lengths in the Kelso maiden. He meets the favourite at level weights.",
+        "challengers": [
+          "Brosna Town"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Brosna Town",
+            "evidence_and_limitations": "Rated 104 over hurdles and beaten 1¼ lengths in the Kelso maiden. He meets the favourite at level weights."
+          }
+        ],
+        "source": "The Racing API Pro and Sporting Life",
+        "evidence_urls": [
+          "https://www.sportinglife.com/racing/racecards/2026-12-01/sedgefield/racecard/951090/mowden-park-rfc-maiden-hurdle-gbb-race"
+        ],
+        "checked_at": "2026-11-30T21:51:12Z",
+        "sporting_life_checked_at": "2026-11-30T22:24:01Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "identified_challengers": [
+        "Brosna Town"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Brosna Town",
+          "evidence_and_limitations": "Rated 104 over hurdles and beaten 1¼ lengths in the Kelso maiden. He meets the favourite at level weights."
+        }
+      ],
+      "watchlist_assessment": {
+        "strength": 3,
+        "reasons": [
+          "Brosna Town: Rated 104 over hurdles and beaten 1¼ lengths in the Kelso maiden. He meets the favourite at level weights."
+        ],
+        "counterarguments": [
+          "Two bumper wins give Midday Rendezvous an obvious chance to make a winning hurdle debut. Brosna Town is the one proven hurdle rival in this comparison."
+        ]
+      },
+      "lay_odds": 2.2,
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "23516c1bb0a14921b25a2ae7436f67be126c794b",
+        "snapshot_blob_sha": "d38ffd835ef2fc37debfef25b7c457f6932bf66b",
+        "started_at_utc": "2026-11-30T21:32:05.773702+00:00",
+        "snapshot_retrieved_at_utc": "2026-11-30T21:32:06.329360+00:00",
+        "retrieved_at_utc": "2026-11-30T21:32:06.086536+00:00",
+        "retrieved_at": "2026-11-30T21:32:06.086536+00:00",
+        "market_id": "1.266217519",
+        "selection_id": 96232207,
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "original_price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 10,
+        "displayed_liquidity_gbp": 10,
+        "liquidity_gbp": 10,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_ADVANCE_BASELINE",
+        "race_day_capture": false,
+        "quote_quality_note": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.086536+00:00. £10.00 displayed. Full matching unverified."
+      },
+      "source": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.086536+00:00. £10.00 displayed. Full matching unverified.",
+      "price_record": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.086536+00:00. £10.00 displayed. Full matching unverified.",
+      "available_stake_gbp": 10,
+      "price_observed_at": "2026-11-30T21:32:06.086536+00:00",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 416.6666666666667,
+        "required_stake_decimal": "416.666666666666666666666667",
+        "potential_net_profit_gbp": 395.8333333333333,
+        "potential_net_profit_decimal": "395.833333333333333333333333",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 12
+      },
+      "group_membership_frozen": true,
+      "historical": false,
+      "price_review_stage": "APPROVED_ADVANCE_BASELINE",
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "23516c1bb0a14921b25a2ae7436f67be126c794b",
+          "snapshot_blob_sha": "d38ffd835ef2fc37debfef25b7c457f6932bf66b",
+          "started_at_utc": "2026-11-30T21:32:05.773702+00:00",
+          "snapshot_retrieved_at_utc": "2026-11-30T21:32:06.329360+00:00",
+          "retrieved_at_utc": "2026-11-30T21:32:06.086536+00:00",
+          "retrieved_at": "2026-11-30T21:32:06.086536+00:00",
+          "market_id": "1.266217519",
+          "selection_id": 96232207,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 10,
+          "displayed_liquidity_gbp": 10,
+          "liquidity_gbp": 10,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_ADVANCE_BASELINE",
+          "race_day_capture": false,
+          "quote_quality_note": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.086536+00:00. £10.00 displayed. Full matching unverified.",
+          "price": 2.2,
+          "stage": "APPROVED_ADVANCE_BASELINE",
+          "approved": true,
+          "reviewed_at": "2026-11-30T21:51:12Z"
+        }
+      ],
+      "result_history": []
+    },
+    {
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "original_assessment": "Advance form research",
+      "selection_status": "WATCHLIST",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "official_accuracy_eligible": false,
+      "horse": "Moyganny Phil",
+      "course": "Southwell",
+      "country": "United Kingdom",
+      "off_time_uk": "13:10",
+      "race_id": "rac_32306128023",
+      "horse_id": "hrs_41378400",
+      "race_date": "2026-12-01",
+      "scheduled_off_dt": "2026-12-01T13:10:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-01/southwell/racecard/951113/mha-baker-tilly-handicap-chase-gbb-race",
+      "sporting_life_race_id": "951113",
+      "racecard_verified_at": "2026-11-30T22:24:01Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-01",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-11-30T21:51:12Z",
+      "added_at": "2026-11-30T22:24:01Z",
+      "user_approved_at": "2026-11-30T22:20:45Z",
+      "user_approval_text": "Approve all to be published. I will update prices tomorrow morning",
+      "user_approval_time_note": "First GMT clock check after the publication instruction.",
+      "price_approved_at": "2026-11-30T22:20:45Z",
+      "price_approval_text": "Approve all to be published. I will update prices tomorrow morning",
+      "original_pre_race_review_at": "2026-11-30T21:51:12Z",
+      "original_pre_race_assessment": "Hell Hound: A course-and-distance winner and second over nearly three miles at Ffos Las. Returns after 195 days. Rosie Baloo: Previous course winner. Her 7 lb claim leaves her 1 lb below Moyganny Phil. Latenightrumble: Proven as a staying chaser and won at Ffos Las last time. Returns after 224 days. Moyganny Phil has race fitness and may improve for the step up from 2m4f. Sporting Life's forecast preferred Latenightrumble, while Moyganny Phil headed the captured Lay offers.",
+      "reason": "Hell Hound: A course-and-distance winner and second over nearly three miles at Ffos Las. Returns after 195 days. Rosie Baloo: Previous course winner. Her 7 lb claim leaves her 1 lb below Moyganny Phil. Latenightrumble: Proven as a staying chaser and won at Ffos Las last time. Returns after 224 days. Moyganny Phil has race fitness and may improve for the step up from 2m4f. Sporting Life's forecast preferred Latenightrumble, while Moyganny Phil headed the captured Lay offers.",
+      "counterargument": "Moyganny Phil has race fitness and may improve for the step up from 2m4f. Sporting Life's forecast preferred Latenightrumble, while Moyganny Phil headed the captured Lay offers.",
+      "field_size": 5,
+      "going": "Good",
+      "surface": "Turf",
+      "race_name": "MHA Baker Tilly Handicap Steeple Chase (GBB Race)",
+      "result_status": "PENDING",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "selection_reason": {
+        "summary": "Hell Hound: A course-and-distance winner and second over nearly three miles at Ffos Las. Returns after 195 days. Rosie Baloo: Previous course winner. Her 7 lb claim leaves her 1 lb below Moyganny Phil. Latenightrumble: Proven as a staying chaser and won at Ffos Las last time. Returns after 224 days.",
+        "counterargument": "Moyganny Phil has race fitness and may improve for the step up from 2m4f. Sporting Life's forecast preferred Latenightrumble, while Moyganny Phil headed the captured Lay offers.",
+        "why_still_oppose": "Hell Hound: A course-and-distance winner and second over nearly three miles at Ffos Las. Returns after 195 days. Rosie Baloo: Previous course winner. Her 7 lb claim leaves her 1 lb below Moyganny Phil. Latenightrumble: Proven as a staying chaser and won at Ffos Las last time. Returns after 224 days.",
+        "challengers": [
+          "Hell Hound",
+          "Rosie Baloo",
+          "Latenightrumble"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Hell Hound",
+            "evidence_and_limitations": "A course-and-distance winner and second over nearly three miles at Ffos Las. Returns after 195 days."
+          },
+          {
+            "rank": 2,
+            "horse": "Rosie Baloo",
+            "evidence_and_limitations": "Previous course winner. Her 7 lb claim leaves her 1 lb below Moyganny Phil."
+          },
+          {
+            "rank": 3,
+            "horse": "Latenightrumble",
+            "evidence_and_limitations": "Proven as a staying chaser and won at Ffos Las last time. Returns after 224 days."
+          }
+        ],
+        "source": "The Racing API Pro and Sporting Life",
+        "evidence_urls": [
+          "https://www.sportinglife.com/racing/racecards/2026-12-01/southwell/racecard/951113/mha-baker-tilly-handicap-chase-gbb-race"
+        ],
+        "checked_at": "2026-11-30T21:51:12Z",
+        "sporting_life_checked_at": "2026-11-30T22:24:01Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "identified_challengers": [
+        "Hell Hound",
+        "Rosie Baloo",
+        "Latenightrumble"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Hell Hound",
+          "evidence_and_limitations": "A course-and-distance winner and second over nearly three miles at Ffos Las. Returns after 195 days."
+        },
+        {
+          "rank": 2,
+          "horse": "Rosie Baloo",
+          "evidence_and_limitations": "Previous course winner. Her 7 lb claim leaves her 1 lb below Moyganny Phil."
+        },
+        {
+          "rank": 3,
+          "horse": "Latenightrumble",
+          "evidence_and_limitations": "Proven as a staying chaser and won at Ffos Las last time. Returns after 224 days."
+        }
+      ],
+      "watchlist_assessment": {
+        "strength": 3,
+        "reasons": [
+          "Hell Hound: A course-and-distance winner and second over nearly three miles at Ffos Las. Returns after 195 days.",
+          "Rosie Baloo: Previous course winner. Her 7 lb claim leaves her 1 lb below Moyganny Phil.",
+          "Latenightrumble: Proven as a staying chaser and won at Ffos Las last time. Returns after 224 days."
+        ],
+        "counterarguments": [
+          "Moyganny Phil has race fitness and may improve for the step up from 2m4f. Sporting Life's forecast preferred Latenightrumble, while Moyganny Phil headed the captured Lay offers."
+        ]
+      },
+      "lay_odds": 2.82,
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "23516c1bb0a14921b25a2ae7436f67be126c794b",
+        "snapshot_blob_sha": "d38ffd835ef2fc37debfef25b7c457f6932bf66b",
+        "started_at_utc": "2026-11-30T21:32:05.773702+00:00",
+        "snapshot_retrieved_at_utc": "2026-11-30T21:32:06.329360+00:00",
+        "retrieved_at_utc": "2026-11-30T21:32:06.086536+00:00",
+        "retrieved_at": "2026-11-30T21:32:06.086536+00:00",
+        "market_id": "1.266217624",
+        "selection_id": 92058209,
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "original_price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 13.63,
+        "displayed_liquidity_gbp": 13.63,
+        "liquidity_gbp": 13.63,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_ADVANCE_BASELINE",
+        "race_day_capture": false,
+        "quote_quality_note": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.086536+00:00. £13.63 displayed. Full matching unverified."
+      },
+      "source": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.086536+00:00. £13.63 displayed. Full matching unverified.",
+      "price_record": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.086536+00:00. £13.63 displayed. Full matching unverified.",
+      "available_stake_gbp": 13.63,
+      "price_observed_at": "2026-11-30T21:32:06.086536+00:00",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 274.72527472527474,
+        "required_stake_decimal": "274.725274725274725274725275",
+        "potential_net_profit_gbp": 260.989010989011,
+        "potential_net_profit_decimal": "260.989010989010989010989011",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 24.81
+      },
+      "group_membership_frozen": true,
+      "historical": false,
+      "price_review_stage": "APPROVED_ADVANCE_BASELINE",
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "23516c1bb0a14921b25a2ae7436f67be126c794b",
+          "snapshot_blob_sha": "d38ffd835ef2fc37debfef25b7c457f6932bf66b",
+          "started_at_utc": "2026-11-30T21:32:05.773702+00:00",
+          "snapshot_retrieved_at_utc": "2026-11-30T21:32:06.329360+00:00",
+          "retrieved_at_utc": "2026-11-30T21:32:06.086536+00:00",
+          "retrieved_at": "2026-11-30T21:32:06.086536+00:00",
+          "market_id": "1.266217624",
+          "selection_id": 92058209,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 13.63,
+          "displayed_liquidity_gbp": 13.63,
+          "liquidity_gbp": 13.63,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_ADVANCE_BASELINE",
+          "race_day_capture": false,
+          "quote_quality_note": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.086536+00:00. £13.63 displayed. Full matching unverified.",
+          "price": 2.82,
+          "stage": "APPROVED_ADVANCE_BASELINE",
+          "approved": true,
+          "reviewed_at": "2026-11-30T21:51:12Z"
+        }
+      ],
+      "result_history": []
+    },
+    {
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "original_assessment": "Advance form research",
+      "selection_status": "WATCHLIST",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "official_accuracy_eligible": false,
+      "horse": "Saint Tropez",
+      "course": "Clonmel",
+      "country": "Ireland",
+      "off_time_uk": "13:20",
+      "race_id": "rac_32306193881",
+      "horse_id": "hrs_62813086",
+      "race_date": "2026-12-01",
+      "scheduled_off_dt": "2026-12-01T13:20:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-01/clonmel/racecard/951320/thanks-to-all-for-your-support-in-2026-qr-maiden-hurdle",
+      "sporting_life_race_id": "951320",
+      "racecard_verified_at": "2026-11-30T22:24:01Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-01",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-11-30T21:51:12Z",
+      "added_at": "2026-11-30T22:24:01Z",
+      "user_approved_at": "2026-11-30T22:20:45Z",
+      "user_approval_text": "Approve all to be published. I will update prices tomorrow morning",
+      "user_approval_time_note": "First GMT clock check after the publication instruction.",
+      "price_approved_at": "2026-11-30T22:20:45Z",
+      "price_approval_text": "Approve all to be published. I will update prices tomorrow morning",
+      "original_pre_race_review_at": "2026-11-30T21:51:12Z",
+      "original_pre_race_assessment": "Reckless: Rated 116 with two maiden-hurdle seconds, including one around today's trip. Leonard Vallis: Won a soft-ground bumper and was still in contention when falling at the last on his hurdle debut. Blue Johnl: Second over the course and trip. The softer going leaves him with something to prove. Saint Tropez has scope to be better than the exposed runners first time out for Willie Mullins.",
+      "reason": "Reckless: Rated 116 with two maiden-hurdle seconds, including one around today's trip. Leonard Vallis: Won a soft-ground bumper and was still in contention when falling at the last on his hurdle debut. Blue Johnl: Second over the course and trip. The softer going leaves him with something to prove. Saint Tropez has scope to be better than the exposed runners first time out for Willie Mullins.",
+      "counterargument": "Saint Tropez has scope to be better than the exposed runners first time out for Willie Mullins.",
+      "field_size": 18,
+      "going": "Yielding To Soft",
+      "surface": "Turf",
+      "race_name": "Thanks To All For Your Support In 2026 (Q.R.) Maiden Hurdle",
+      "result_status": "PENDING",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "selection_reason": {
+        "summary": "Reckless: Rated 116 with two maiden-hurdle seconds, including one around today's trip. Leonard Vallis: Won a soft-ground bumper and was still in contention when falling at the last on his hurdle debut. Blue Johnl: Second over the course and trip. The softer going leaves him with something to prove.",
+        "counterargument": "Saint Tropez has scope to be better than the exposed runners first time out for Willie Mullins.",
+        "why_still_oppose": "Reckless: Rated 116 with two maiden-hurdle seconds, including one around today's trip. Leonard Vallis: Won a soft-ground bumper and was still in contention when falling at the last on his hurdle debut. Blue Johnl: Second over the course and trip. The softer going leaves him with something to prove.",
+        "challengers": [
+          "Reckless",
+          "Leonard Vallis",
+          "Blue Johnl"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Reckless",
+            "evidence_and_limitations": "Rated 116 with two maiden-hurdle seconds, including one around today's trip."
+          },
+          {
+            "rank": 2,
+            "horse": "Leonard Vallis",
+            "evidence_and_limitations": "Won a soft-ground bumper and was still in contention when falling at the last on his hurdle debut."
+          },
+          {
+            "rank": 3,
+            "horse": "Blue Johnl",
+            "evidence_and_limitations": "Second over the course and trip. The softer going leaves him with something to prove."
+          }
+        ],
+        "source": "The Racing API Pro and Sporting Life",
+        "evidence_urls": [
+          "https://www.sportinglife.com/racing/racecards/2026-12-01/clonmel/racecard/951320/thanks-to-all-for-your-support-in-2026-qr-maiden-hurdle"
+        ],
+        "checked_at": "2026-11-30T21:51:12Z",
+        "sporting_life_checked_at": "2026-11-30T22:24:01Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "identified_challengers": [
+        "Reckless",
+        "Leonard Vallis",
+        "Blue Johnl"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Reckless",
+          "evidence_and_limitations": "Rated 116 with two maiden-hurdle seconds, including one around today's trip."
+        },
+        {
+          "rank": 2,
+          "horse": "Leonard Vallis",
+          "evidence_and_limitations": "Won a soft-ground bumper and was still in contention when falling at the last on his hurdle debut."
+        },
+        {
+          "rank": 3,
+          "horse": "Blue Johnl",
+          "evidence_and_limitations": "Second over the course and trip. The softer going leaves him with something to prove."
+        }
+      ],
+      "watchlist_assessment": {
+        "strength": 3,
+        "reasons": [
+          "Reckless: Rated 116 with two maiden-hurdle seconds, including one around today's trip.",
+          "Leonard Vallis: Won a soft-ground bumper and was still in contention when falling at the last on his hurdle debut.",
+          "Blue Johnl: Second over the course and trip. The softer going leaves him with something to prove."
+        ],
+        "counterarguments": [
+          "Saint Tropez has scope to be better than the exposed runners first time out for Willie Mullins."
+        ]
+      },
+      "lay_odds": 3.05,
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "23516c1bb0a14921b25a2ae7436f67be126c794b",
+        "snapshot_blob_sha": "d38ffd835ef2fc37debfef25b7c457f6932bf66b",
+        "started_at_utc": "2026-11-30T21:32:05.773702+00:00",
+        "snapshot_retrieved_at_utc": "2026-11-30T21:32:06.329360+00:00",
+        "retrieved_at_utc": "2026-11-30T21:32:06.086536+00:00",
+        "retrieved_at": "2026-11-30T21:32:06.086536+00:00",
+        "market_id": "1.266264607",
+        "selection_id": 14441604,
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "original_price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 10.52,
+        "displayed_liquidity_gbp": 10.52,
+        "liquidity_gbp": 10.52,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_ADVANCE_BASELINE",
+        "race_day_capture": false,
+        "quote_quality_note": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.086536+00:00. £10.52 displayed. Full matching unverified."
+      },
+      "source": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.086536+00:00. £10.52 displayed. Full matching unverified.",
+      "price_record": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.086536+00:00. £10.52 displayed. Full matching unverified.",
+      "available_stake_gbp": 10.52,
+      "price_observed_at": "2026-11-30T21:32:06.086536+00:00",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 243.90243902439025,
+        "required_stake_decimal": "243.902439024390243902439024",
+        "potential_net_profit_gbp": 231.70731707317074,
+        "potential_net_profit_decimal": "231.707317073170731707317073",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 21.57
+      },
+      "group_membership_frozen": true,
+      "historical": false,
+      "price_review_stage": "APPROVED_ADVANCE_BASELINE",
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "23516c1bb0a14921b25a2ae7436f67be126c794b",
+          "snapshot_blob_sha": "d38ffd835ef2fc37debfef25b7c457f6932bf66b",
+          "started_at_utc": "2026-11-30T21:32:05.773702+00:00",
+          "snapshot_retrieved_at_utc": "2026-11-30T21:32:06.329360+00:00",
+          "retrieved_at_utc": "2026-11-30T21:32:06.086536+00:00",
+          "retrieved_at": "2026-11-30T21:32:06.086536+00:00",
+          "market_id": "1.266264607",
+          "selection_id": 14441604,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 10.52,
+          "displayed_liquidity_gbp": 10.52,
+          "liquidity_gbp": 10.52,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_ADVANCE_BASELINE",
+          "race_day_capture": false,
+          "quote_quality_note": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.086536+00:00. £10.52 displayed. Full matching unverified.",
+          "price": 3.05,
+          "stage": "APPROVED_ADVANCE_BASELINE",
+          "approved": true,
+          "reviewed_at": "2026-11-30T21:51:12Z"
+        }
+      ],
+      "result_history": []
+    },
+    {
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "original_assessment": "Advance form research",
+      "selection_status": "WATCHLIST",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "official_accuracy_eligible": false,
+      "horse": "C’Mon So",
+      "course": "Sedgefield",
+      "country": "United Kingdom",
+      "off_time_uk": "14:00",
+      "race_id": "rac_32306118338",
+      "horse_id": "hrs_49577955",
+      "race_date": "2026-12-01",
+      "scheduled_off_dt": "2026-12-01T14:00:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-01/sedgefield/racecard/951092/sedgefield-racecourse-for-outdoor-events-handicap-chase",
+      "sporting_life_race_id": "951092",
+      "racecard_verified_at": "2026-11-30T22:24:01Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-01",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-11-30T21:51:12Z",
+      "added_at": "2026-11-30T22:24:01Z",
+      "user_approved_at": "2026-11-30T22:20:45Z",
+      "user_approval_text": "Approve all to be published. I will update prices tomorrow morning",
+      "user_approval_time_note": "First GMT clock check after the publication instruction.",
+      "price_approved_at": "2026-11-30T22:20:45Z",
+      "price_approval_text": "Approve all to be published. I will update prices tomorrow morning",
+      "original_pre_race_review_at": "2026-11-30T21:51:12Z",
+      "original_pre_race_assessment": "Flashy Boy: Won over course and distance on good ground, giving him a proven route after Stay Hopeful's withdrawal. Always Busy: Higher-rated chaser with a route back to form, but comes off a break. C’Mon So was beaten 0.3 lengths over 3m at Hexham and receives 5 lb from Flashy Boy.",
+      "reason": "Flashy Boy: Won over course and distance on good ground, giving him a proven route after Stay Hopeful's withdrawal. Always Busy: Higher-rated chaser with a route back to form, but comes off a break. C’Mon So was beaten 0.3 lengths over 3m at Hexham and receives 5 lb from Flashy Boy.",
+      "counterargument": "C’Mon So was beaten 0.3 lengths over 3m at Hexham and receives 5 lb from Flashy Boy.",
+      "field_size": 6,
+      "going": "Good",
+      "surface": "Turf",
+      "race_name": "Sedgefield Racecourse For Outdoor Events Handicap Steeple Chase",
+      "result_status": "PENDING",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "selection_reason": {
+        "summary": "Flashy Boy: Won over course and distance on good ground, giving him a proven route after Stay Hopeful's withdrawal. Always Busy: Higher-rated chaser with a route back to form, but comes off a break.",
+        "counterargument": "C’Mon So was beaten 0.3 lengths over 3m at Hexham and receives 5 lb from Flashy Boy.",
+        "why_still_oppose": "Flashy Boy: Won over course and distance on good ground, giving him a proven route after Stay Hopeful's withdrawal. Always Busy: Higher-rated chaser with a route back to form, but comes off a break.",
+        "challengers": [
+          "Flashy Boy",
+          "Always Busy"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Flashy Boy",
+            "evidence_and_limitations": "Won over course and distance on good ground, giving him a proven route after Stay Hopeful's withdrawal."
+          },
+          {
+            "rank": 2,
+            "horse": "Always Busy",
+            "evidence_and_limitations": "Higher-rated chaser with a route back to form, but comes off a break."
+          }
+        ],
+        "source": "The Racing API Pro and Sporting Life",
+        "evidence_urls": [
+          "https://www.sportinglife.com/racing/racecards/2026-12-01/sedgefield/racecard/951092/sedgefield-racecourse-for-outdoor-events-handicap-chase"
+        ],
+        "checked_at": "2026-11-30T21:51:12Z",
+        "sporting_life_checked_at": "2026-11-30T22:24:01Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "identified_challengers": [
+        "Flashy Boy",
+        "Always Busy"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Flashy Boy",
+          "evidence_and_limitations": "Won over course and distance on good ground, giving him a proven route after Stay Hopeful's withdrawal."
+        },
+        {
+          "rank": 2,
+          "horse": "Always Busy",
+          "evidence_and_limitations": "Higher-rated chaser with a route back to form, but comes off a break."
+        }
+      ],
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "Flashy Boy: Won over course and distance on good ground, giving him a proven route after Stay Hopeful's withdrawal.",
+          "Always Busy: Higher-rated chaser with a route back to form, but comes off a break."
+        ],
+        "counterarguments": [
+          "C’Mon So was beaten 0.3 lengths over 3m at Hexham and receives 5 lb from Flashy Boy."
+        ]
+      },
+      "lay_odds": 4,
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "23516c1bb0a14921b25a2ae7436f67be126c794b",
+        "snapshot_blob_sha": "d38ffd835ef2fc37debfef25b7c457f6932bf66b",
+        "started_at_utc": "2026-11-30T21:32:05.773702+00:00",
+        "snapshot_retrieved_at_utc": "2026-11-30T21:32:06.329360+00:00",
+        "retrieved_at_utc": "2026-11-30T21:32:06.086536+00:00",
+        "retrieved_at": "2026-11-30T21:32:06.086536+00:00",
+        "market_id": "1.266217531",
+        "selection_id": 92058204,
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "original_price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 10.41,
+        "displayed_liquidity_gbp": 10.41,
+        "liquidity_gbp": 10.41,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_ADVANCE_BASELINE",
+        "race_day_capture": false,
+        "quote_quality_note": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.086536+00:00. £10.41 displayed. Full matching unverified."
+      },
+      "source": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.086536+00:00. £10.41 displayed. Full matching unverified.",
+      "price_record": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.086536+00:00. £10.41 displayed. Full matching unverified.",
+      "available_stake_gbp": 10.41,
+      "price_observed_at": "2026-11-30T21:32:06.086536+00:00",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 166.66666666666666,
+        "required_stake_decimal": "166.666666666666666666666667",
+        "potential_net_profit_gbp": 158.33333333333334,
+        "potential_net_profit_decimal": "158.333333333333333333333333",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 31.23
+      },
+      "group_membership_frozen": true,
+      "historical": false,
+      "price_review_stage": "APPROVED_ADVANCE_BASELINE",
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "23516c1bb0a14921b25a2ae7436f67be126c794b",
+          "snapshot_blob_sha": "d38ffd835ef2fc37debfef25b7c457f6932bf66b",
+          "started_at_utc": "2026-11-30T21:32:05.773702+00:00",
+          "snapshot_retrieved_at_utc": "2026-11-30T21:32:06.329360+00:00",
+          "retrieved_at_utc": "2026-11-30T21:32:06.086536+00:00",
+          "retrieved_at": "2026-11-30T21:32:06.086536+00:00",
+          "market_id": "1.266217531",
+          "selection_id": 92058204,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 10.41,
+          "displayed_liquidity_gbp": 10.41,
+          "liquidity_gbp": 10.41,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_ADVANCE_BASELINE",
+          "race_day_capture": false,
+          "quote_quality_note": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.086536+00:00. £10.41 displayed. Full matching unverified.",
+          "price": 4,
+          "stage": "APPROVED_ADVANCE_BASELINE",
+          "approved": true,
+          "reviewed_at": "2026-11-30T21:51:12Z"
+        }
+      ],
+      "result_history": []
+    },
+    {
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "original_assessment": "Advance form research",
+      "selection_status": "WATCHLIST",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "official_accuracy_eligible": false,
+      "horse": "Quaviste",
+      "course": "Southwell",
+      "country": "United Kingdom",
+      "off_time_uk": "14:15",
+      "race_id": "rac_32306131897",
+      "horse_id": "hrs_46108153",
+      "race_date": "2026-12-01",
+      "scheduled_off_dt": "2026-12-01T14:15:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-01/southwell/racecard/951115/dance-through-the-decades-christmas-parties-maiden-hurdle-gbb-race",
+      "sporting_life_race_id": "951115",
+      "racecard_verified_at": "2026-11-30T22:24:01Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-01",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-11-30T21:51:12Z",
+      "added_at": "2026-11-30T22:24:01Z",
+      "user_approved_at": "2026-11-30T22:20:45Z",
+      "user_approval_text": "Approve all to be published. I will update prices tomorrow morning",
+      "user_approval_time_note": "First GMT clock check after the publication instruction.",
+      "price_approved_at": "2026-11-30T22:20:45Z",
+      "price_approval_text": "Approve all to be published. I will update prices tomorrow morning",
+      "original_pre_race_review_at": "2026-11-30T21:51:12Z",
+      "original_pre_race_assessment": "Maskarvel: Repeatable placed form over hurdles if fit after his break. Loveable Reprobate: Carlisle bumper winner with scope for the switch to hurdles. Garrincha: Cheltenham bumper second with a plausible route if he translates that form to hurdles. Quaviste’s handicap fourth at Kelso is the strongest established hurdle line here. He returns to a maiden after a recent run.",
+      "reason": "Maskarvel: Repeatable placed form over hurdles if fit after his break. Loveable Reprobate: Carlisle bumper winner with scope for the switch to hurdles. Garrincha: Cheltenham bumper second with a plausible route if he translates that form to hurdles. Quaviste’s handicap fourth at Kelso is the strongest established hurdle line here. He returns to a maiden after a recent run.",
+      "counterargument": "Quaviste’s handicap fourth at Kelso is the strongest established hurdle line here. He returns to a maiden after a recent run.",
+      "field_size": 13,
+      "going": "Good",
+      "surface": "Turf",
+      "race_name": "Dance Through The Decades Christmas Parties Maiden Hurdle Race (GBB Race)",
+      "result_status": "PENDING",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "selection_reason": {
+        "summary": "Maskarvel: Repeatable placed form over hurdles if fit after his break. Loveable Reprobate: Carlisle bumper winner with scope for the switch to hurdles. Garrincha: Cheltenham bumper second with a plausible route if he translates that form to hurdles.",
+        "counterargument": "Quaviste’s handicap fourth at Kelso is the strongest established hurdle line here. He returns to a maiden after a recent run.",
+        "why_still_oppose": "Maskarvel: Repeatable placed form over hurdles if fit after his break. Loveable Reprobate: Carlisle bumper winner with scope for the switch to hurdles. Garrincha: Cheltenham bumper second with a plausible route if he translates that form to hurdles.",
+        "challengers": [
+          "Maskarvel",
+          "Loveable Reprobate",
+          "Garrincha"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Maskarvel",
+            "evidence_and_limitations": "Repeatable placed form over hurdles if fit after his break."
+          },
+          {
+            "rank": 2,
+            "horse": "Loveable Reprobate",
+            "evidence_and_limitations": "Carlisle bumper winner with scope for the switch to hurdles."
+          },
+          {
+            "rank": 3,
+            "horse": "Garrincha",
+            "evidence_and_limitations": "Cheltenham bumper second with a plausible route if he translates that form to hurdles."
+          }
+        ],
+        "source": "The Racing API Pro and Sporting Life",
+        "evidence_urls": [
+          "https://www.sportinglife.com/racing/racecards/2026-12-01/southwell/racecard/951115/dance-through-the-decades-christmas-parties-maiden-hurdle-gbb-race"
+        ],
+        "checked_at": "2026-11-30T21:51:12Z",
+        "sporting_life_checked_at": "2026-11-30T22:24:01Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "identified_challengers": [
+        "Maskarvel",
+        "Loveable Reprobate",
+        "Garrincha"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Maskarvel",
+          "evidence_and_limitations": "Repeatable placed form over hurdles if fit after his break."
+        },
+        {
+          "rank": 2,
+          "horse": "Loveable Reprobate",
+          "evidence_and_limitations": "Carlisle bumper winner with scope for the switch to hurdles."
+        },
+        {
+          "rank": 3,
+          "horse": "Garrincha",
+          "evidence_and_limitations": "Cheltenham bumper second with a plausible route if he translates that form to hurdles."
+        }
+      ],
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "Maskarvel: Repeatable placed form over hurdles if fit after his break.",
+          "Loveable Reprobate: Carlisle bumper winner with scope for the switch to hurdles.",
+          "Garrincha: Cheltenham bumper second with a plausible route if he translates that form to hurdles."
+        ],
+        "counterarguments": [
+          "Quaviste’s handicap fourth at Kelso is the strongest established hurdle line here. He returns to a maiden after a recent run."
+        ]
+      },
+      "lay_odds": 2.74,
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "23516c1bb0a14921b25a2ae7436f67be126c794b",
+        "snapshot_blob_sha": "d38ffd835ef2fc37debfef25b7c457f6932bf66b",
+        "started_at_utc": "2026-11-30T21:32:05.773702+00:00",
+        "snapshot_retrieved_at_utc": "2026-11-30T21:32:06.329360+00:00",
+        "retrieved_at_utc": "2026-11-30T21:32:06.217924+00:00",
+        "retrieved_at": "2026-11-30T21:32:06.217924+00:00",
+        "market_id": "1.266217637",
+        "selection_id": 76067997,
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "original_price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 49.76,
+        "displayed_liquidity_gbp": 49.76,
+        "liquidity_gbp": 49.76,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_ADVANCE_BASELINE",
+        "race_day_capture": false,
+        "quote_quality_note": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.217924+00:00. £49.76 displayed. Full matching unverified."
+      },
+      "source": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.217924+00:00. £49.76 displayed. Full matching unverified.",
+      "price_record": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.217924+00:00. £49.76 displayed. Full matching unverified.",
+      "available_stake_gbp": 49.76,
+      "price_observed_at": "2026-11-30T21:32:06.217924+00:00",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 287.35632183908046,
+        "required_stake_decimal": "287.356321839080459770114943",
+        "potential_net_profit_gbp": 272.98850574712645,
+        "potential_net_profit_decimal": "272.988505747126436781609195",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 86.58
+      },
+      "group_membership_frozen": true,
+      "historical": false,
+      "price_review_stage": "APPROVED_ADVANCE_BASELINE",
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "23516c1bb0a14921b25a2ae7436f67be126c794b",
+          "snapshot_blob_sha": "d38ffd835ef2fc37debfef25b7c457f6932bf66b",
+          "started_at_utc": "2026-11-30T21:32:05.773702+00:00",
+          "snapshot_retrieved_at_utc": "2026-11-30T21:32:06.329360+00:00",
+          "retrieved_at_utc": "2026-11-30T21:32:06.217924+00:00",
+          "retrieved_at": "2026-11-30T21:32:06.217924+00:00",
+          "market_id": "1.266217637",
+          "selection_id": 76067997,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 49.76,
+          "displayed_liquidity_gbp": 49.76,
+          "liquidity_gbp": 49.76,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_ADVANCE_BASELINE",
+          "race_day_capture": false,
+          "quote_quality_note": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.217924+00:00. £49.76 displayed. Full matching unverified.",
+          "price": 2.74,
+          "stage": "APPROVED_ADVANCE_BASELINE",
+          "approved": true,
+          "reviewed_at": "2026-11-30T21:51:12Z"
+        }
+      ],
+      "result_history": []
+    },
+    {
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "original_assessment": "Advance form research",
+      "selection_status": "WATCHLIST",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "official_accuracy_eligible": false,
+      "horse": "Crown Of Ivy",
+      "course": "Kempton",
+      "country": "United Kingdom",
+      "off_time_uk": "15:19",
+      "race_id": "rac_32306100905",
+      "horse_id": "hrs_64073079",
+      "race_date": "2026-12-01",
+      "scheduled_off_dt": "2026-12-01T15:19:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-01/kempton/racecard/951097/unibet-3-uniboosts-a-dayebf-restricted-novice-stakes-gbb-race-div-1",
+      "sporting_life_race_id": "951097",
+      "racecard_verified_at": "2026-11-30T22:24:01Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-01",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-11-30T21:51:12Z",
+      "added_at": "2026-11-30T22:24:01Z",
+      "user_approved_at": "2026-11-30T22:20:45Z",
+      "user_approval_text": "Approve all to be published. I will update prices tomorrow morning",
+      "user_approval_time_note": "First GMT clock check after the publication instruction.",
+      "price_approved_at": "2026-11-30T22:20:45Z",
+      "price_approval_text": "Approve all to be published. I will update prices tomorrow morning",
+      "original_pre_race_review_at": "2026-11-30T21:51:12Z",
+      "original_pre_race_assessment": "Old Compton: Two recent 7f runs, including an all-weather run, and receives 10 lb. Crown Of Ivy won on debut and can improve from that single start. The Monday Lay quote was shorter than Old Compton’s, while Sporting Life’s forecast preferred Old Compton. Recheck the market leader before any Tuesday price decision.",
+      "reason": "Old Compton: Two recent 7f runs, including an all-weather run, and receives 10 lb. Crown Of Ivy won on debut and can improve from that single start. The Monday Lay quote was shorter than Old Compton’s, while Sporting Life’s forecast preferred Old Compton. Recheck the market leader before any Tuesday price decision.",
+      "counterargument": "Crown Of Ivy won on debut and can improve from that single start. The Monday Lay quote was shorter than Old Compton’s, while Sporting Life’s forecast preferred Old Compton. Recheck the market leader before any Tuesday price decision.",
+      "field_size": 8,
+      "going": "Standard To Slow",
+      "surface": "AW",
+      "race_name": "Unibet 3 Uniboosts A Day/EBF Restricted Novice Stakes (For Horses In Bands B, C And D) (Div I) (GBB Race)",
+      "result_status": "PENDING",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "selection_reason": {
+        "summary": "Old Compton: Two recent 7f runs, including an all-weather run, and receives 10 lb.",
+        "counterargument": "Crown Of Ivy won on debut and can improve from that single start. The Monday Lay quote was shorter than Old Compton’s, while Sporting Life’s forecast preferred Old Compton. Recheck the market leader before any Tuesday price decision.",
+        "why_still_oppose": "Old Compton: Two recent 7f runs, including an all-weather run, and receives 10 lb.",
+        "challengers": [
+          "Old Compton"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Old Compton",
+            "evidence_and_limitations": "Two recent 7f runs, including an all-weather run, and receives 10 lb."
+          }
+        ],
+        "source": "The Racing API Pro and Sporting Life",
+        "evidence_urls": [
+          "https://www.sportinglife.com/racing/racecards/2026-12-01/kempton/racecard/951097/unibet-3-uniboosts-a-dayebf-restricted-novice-stakes-gbb-race-div-1"
+        ],
+        "checked_at": "2026-11-30T21:51:12Z",
+        "sporting_life_checked_at": "2026-11-30T22:24:01Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "identified_challengers": [
+        "Old Compton"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Old Compton",
+          "evidence_and_limitations": "Two recent 7f runs, including an all-weather run, and receives 10 lb."
+        }
+      ],
+      "watchlist_assessment": {
+        "strength": 3,
+        "reasons": [
+          "Old Compton: Two recent 7f runs, including an all-weather run, and receives 10 lb."
+        ],
+        "counterarguments": [
+          "Crown Of Ivy won on debut and can improve from that single start. The Monday Lay quote was shorter than Old Compton’s, while Sporting Life’s forecast preferred Old Compton. Recheck the market leader before any Tuesday price decision."
+        ]
+      },
+      "lay_odds": 2.4,
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "23516c1bb0a14921b25a2ae7436f67be126c794b",
+        "snapshot_blob_sha": "d38ffd835ef2fc37debfef25b7c457f6932bf66b",
+        "started_at_utc": "2026-11-30T21:32:05.773702+00:00",
+        "snapshot_retrieved_at_utc": "2026-11-30T21:32:06.329360+00:00",
+        "retrieved_at_utc": "2026-11-30T21:32:06.217924+00:00",
+        "retrieved_at": "2026-11-30T21:32:06.217924+00:00",
+        "market_id": "1.266217564",
+        "selection_id": 97816538,
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "original_price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 22.5,
+        "displayed_liquidity_gbp": 22.5,
+        "liquidity_gbp": 22.5,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_ADVANCE_BASELINE",
+        "race_day_capture": false,
+        "quote_quality_note": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.217924+00:00. £22.50 displayed. Full matching unverified."
+      },
+      "source": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.217924+00:00. £22.50 displayed. Full matching unverified.",
+      "price_record": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.217924+00:00. £22.50 displayed. Full matching unverified.",
+      "available_stake_gbp": 22.5,
+      "price_observed_at": "2026-11-30T21:32:06.217924+00:00",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 357.14285714285717,
+        "required_stake_decimal": "357.142857142857142857142857",
+        "potential_net_profit_gbp": 339.2857142857143,
+        "potential_net_profit_decimal": "339.285714285714285714285714",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 31.5
+      },
+      "group_membership_frozen": true,
+      "historical": false,
+      "price_review_stage": "APPROVED_ADVANCE_BASELINE",
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "23516c1bb0a14921b25a2ae7436f67be126c794b",
+          "snapshot_blob_sha": "d38ffd835ef2fc37debfef25b7c457f6932bf66b",
+          "started_at_utc": "2026-11-30T21:32:05.773702+00:00",
+          "snapshot_retrieved_at_utc": "2026-11-30T21:32:06.329360+00:00",
+          "retrieved_at_utc": "2026-11-30T21:32:06.217924+00:00",
+          "retrieved_at": "2026-11-30T21:32:06.217924+00:00",
+          "market_id": "1.266217564",
+          "selection_id": 97816538,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 22.5,
+          "displayed_liquidity_gbp": 22.5,
+          "liquidity_gbp": 22.5,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_ADVANCE_BASELINE",
+          "race_day_capture": false,
+          "quote_quality_note": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.217924+00:00. £22.50 displayed. Full matching unverified.",
+          "price": 2.4,
+          "stage": "APPROVED_ADVANCE_BASELINE",
+          "approved": true,
+          "reviewed_at": "2026-11-30T21:51:12Z"
+        }
+      ],
+      "result_history": []
+    },
+    {
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "original_assessment": "Advance form research",
+      "selection_status": "WATCHLIST",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "official_accuracy_eligible": false,
+      "horse": "Um Wadi",
+      "course": "Kempton",
+      "country": "United Kingdom",
+      "off_time_uk": "17:30",
+      "race_id": "rac_32306106716",
+      "horse_id": "hrs_41503805",
+      "race_date": "2026-12-01",
+      "scheduled_off_dt": "2026-12-01T17:30:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-01/kempton/racecard/951101/unibets-new-var-goal-guarantee-fillies-handicap",
+      "sporting_life_race_id": "951101",
+      "racecard_verified_at": "2026-11-30T22:24:01Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-01",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-11-30T21:51:12Z",
+      "added_at": "2026-11-30T22:24:01Z",
+      "user_approved_at": "2026-11-30T22:20:45Z",
+      "user_approval_text": "Approve all to be published. I will update prices tomorrow morning",
+      "user_approval_time_note": "First GMT clock check after the publication instruction.",
+      "price_approved_at": "2026-11-30T22:20:45Z",
+      "price_approval_text": "Approve all to be published. I will update prices tomorrow morning",
+      "original_pre_race_review_at": "2026-11-30T21:51:12Z",
+      "original_pre_race_assessment": "Maria Da Silva: Won over course and distance and was beaten just 0.3 lengths at Lingfield last time. Receives 3 lb. Um Wadi ran a close second last week and has won near a mile on Tapeta. The Kempton specialist is a strong challenger in a close comparison.",
+      "reason": "Maria Da Silva: Won over course and distance and was beaten just 0.3 lengths at Lingfield last time. Receives 3 lb. Um Wadi ran a close second last week and has won near a mile on Tapeta. The Kempton specialist is a strong challenger in a close comparison.",
+      "counterargument": "Um Wadi ran a close second last week and has won near a mile on Tapeta. The Kempton specialist is a strong challenger in a close comparison.",
+      "field_size": 6,
+      "going": "Standard To Slow",
+      "surface": "AW",
+      "race_name": "Unibet's New VAR Goal Guarantee Fillies' Handicap Stakes (London Mile Series Qualifier)",
+      "result_status": "PENDING",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "selection_reason": {
+        "summary": "Maria Da Silva: Won over course and distance and was beaten just 0.3 lengths at Lingfield last time. Receives 3 lb.",
+        "counterargument": "Um Wadi ran a close second last week and has won near a mile on Tapeta. The Kempton specialist is a strong challenger in a close comparison.",
+        "why_still_oppose": "Maria Da Silva: Won over course and distance and was beaten just 0.3 lengths at Lingfield last time. Receives 3 lb.",
+        "challengers": [
+          "Maria Da Silva"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Maria Da Silva",
+            "evidence_and_limitations": "Won over course and distance and was beaten just 0.3 lengths at Lingfield last time. Receives 3 lb."
+          }
+        ],
+        "source": "The Racing API Pro and Sporting Life",
+        "evidence_urls": [
+          "https://www.sportinglife.com/racing/racecards/2026-12-01/kempton/racecard/951101/unibets-new-var-goal-guarantee-fillies-handicap"
+        ],
+        "checked_at": "2026-11-30T21:51:12Z",
+        "sporting_life_checked_at": "2026-11-30T22:24:01Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "identified_challengers": [
+        "Maria Da Silva"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Maria Da Silva",
+          "evidence_and_limitations": "Won over course and distance and was beaten just 0.3 lengths at Lingfield last time. Receives 3 lb."
+        }
+      ],
+      "watchlist_assessment": {
+        "strength": 3,
+        "reasons": [
+          "Maria Da Silva: Won over course and distance and was beaten just 0.3 lengths at Lingfield last time. Receives 3 lb."
+        ],
+        "counterarguments": [
+          "Um Wadi ran a close second last week and has won near a mile on Tapeta. The Kempton specialist is a strong challenger in a close comparison."
+        ]
+      },
+      "lay_odds": 2.3,
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "23516c1bb0a14921b25a2ae7436f67be126c794b",
+        "snapshot_blob_sha": "d38ffd835ef2fc37debfef25b7c457f6932bf66b",
+        "started_at_utc": "2026-11-30T21:32:05.773702+00:00",
+        "snapshot_retrieved_at_utc": "2026-11-30T21:32:06.329360+00:00",
+        "retrieved_at_utc": "2026-11-30T21:32:06.326482+00:00",
+        "retrieved_at": "2026-11-30T21:32:06.326482+00:00",
+        "market_id": "1.266217590",
+        "selection_id": 64293091,
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "original_price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 388.75,
+        "displayed_liquidity_gbp": 388.75,
+        "liquidity_gbp": 388.75,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_ADVANCE_BASELINE",
+        "race_day_capture": false,
+        "quote_quality_note": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.326482+00:00. £388.75 displayed. Full matching unverified."
+      },
+      "source": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.326482+00:00. £388.75 displayed. Full matching unverified.",
+      "price_record": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.326482+00:00. £388.75 displayed. Full matching unverified.",
+      "available_stake_gbp": 388.75,
+      "price_observed_at": "2026-11-30T21:32:06.326482+00:00",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 384.61538461538464,
+        "required_stake_decimal": "384.615384615384615384615385",
+        "potential_net_profit_gbp": 365.38461538461536,
+        "potential_net_profit_decimal": "365.384615384615384615384615",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 505.37
+      },
+      "group_membership_frozen": true,
+      "historical": false,
+      "price_review_stage": "APPROVED_ADVANCE_BASELINE",
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "23516c1bb0a14921b25a2ae7436f67be126c794b",
+          "snapshot_blob_sha": "d38ffd835ef2fc37debfef25b7c457f6932bf66b",
+          "started_at_utc": "2026-11-30T21:32:05.773702+00:00",
+          "snapshot_retrieved_at_utc": "2026-11-30T21:32:06.329360+00:00",
+          "retrieved_at_utc": "2026-11-30T21:32:06.326482+00:00",
+          "retrieved_at": "2026-11-30T21:32:06.326482+00:00",
+          "market_id": "1.266217590",
+          "selection_id": 64293091,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 388.75,
+          "displayed_liquidity_gbp": 388.75,
+          "liquidity_gbp": 388.75,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_ADVANCE_BASELINE",
+          "race_day_capture": false,
+          "quote_quality_note": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.326482+00:00. £388.75 displayed. Full matching unverified.",
+          "price": 2.3,
+          "stage": "APPROVED_ADVANCE_BASELINE",
+          "approved": true,
+          "reviewed_at": "2026-11-30T21:51:12Z"
+        }
+      ],
+      "result_history": []
+    },
+    {
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "original_assessment": "Advance form research",
+      "selection_status": "WATCHLIST",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "official_accuracy_eligible": false,
+      "horse": "Dragon Leader",
+      "course": "Wolverhampton",
+      "country": "United Kingdom",
+      "off_time_uk": "19:15",
+      "race_id": "rac_32306147393",
+      "horse_id": "hrs_34472886",
+      "race_date": "2026-12-01",
+      "scheduled_off_dt": "2026-12-01T19:15:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-01/wolverhampton/racecard/951108/arc-1m-bonus-handicap",
+      "sporting_life_race_id": "951108",
+      "racecard_verified_at": "2026-11-30T22:24:01Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-01",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-11-30T21:51:12Z",
+      "added_at": "2026-11-30T22:24:01Z",
+      "user_approved_at": "2026-11-30T22:20:45Z",
+      "user_approval_text": "Approve all to be published. I will update prices tomorrow morning",
+      "user_approval_time_note": "First GMT clock check after the publication instruction.",
+      "price_approved_at": "2026-11-30T22:20:45Z",
+      "price_approval_text": "Approve all to be published. I will update prices tomorrow morning",
+      "original_pre_race_review_at": "2026-11-30T21:51:12Z",
+      "original_pre_race_assessment": "Tonal: Recently a close second over course and distance. Chalk Mountain: Close second at Kempton and a previous course-and-distance winner with a 7 lb claimant. Dragon Leader returns from 206 days off but has placed over course and distance and is drawn low. Recheck whether he is the market leader on Tuesday.",
+      "reason": "Tonal: Recently a close second over course and distance. Chalk Mountain: Close second at Kempton and a previous course-and-distance winner with a 7 lb claimant. Dragon Leader returns from 206 days off but has placed over course and distance and is drawn low. Recheck whether he is the market leader on Tuesday.",
+      "counterargument": "Dragon Leader returns from 206 days off but has placed over course and distance and is drawn low. Recheck whether he is the market leader on Tuesday.",
+      "field_size": 11,
+      "going": "Standard",
+      "surface": "AW",
+      "race_name": "ARC £1M Bonus Handicap Stakes",
+      "result_status": "PENDING",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "selection_reason": {
+        "summary": "Tonal: Recently a close second over course and distance. Chalk Mountain: Close second at Kempton and a previous course-and-distance winner with a 7 lb claimant.",
+        "counterargument": "Dragon Leader returns from 206 days off but has placed over course and distance and is drawn low. Recheck whether he is the market leader on Tuesday.",
+        "why_still_oppose": "Tonal: Recently a close second over course and distance. Chalk Mountain: Close second at Kempton and a previous course-and-distance winner with a 7 lb claimant.",
+        "challengers": [
+          "Tonal",
+          "Chalk Mountain"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Tonal",
+            "evidence_and_limitations": "Recently a close second over course and distance."
+          },
+          {
+            "rank": 2,
+            "horse": "Chalk Mountain",
+            "evidence_and_limitations": "Close second at Kempton and a previous course-and-distance winner with a 7 lb claimant."
+          }
+        ],
+        "source": "The Racing API Pro and Sporting Life",
+        "evidence_urls": [
+          "https://www.sportinglife.com/racing/racecards/2026-12-01/wolverhampton/racecard/951108/arc-1m-bonus-handicap"
+        ],
+        "checked_at": "2026-11-30T21:51:12Z",
+        "sporting_life_checked_at": "2026-11-30T22:24:01Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "identified_challengers": [
+        "Tonal",
+        "Chalk Mountain"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Tonal",
+          "evidence_and_limitations": "Recently a close second over course and distance."
+        },
+        {
+          "rank": 2,
+          "horse": "Chalk Mountain",
+          "evidence_and_limitations": "Close second at Kempton and a previous course-and-distance winner with a 7 lb claimant."
+        }
+      ],
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "Tonal: Recently a close second over course and distance.",
+          "Chalk Mountain: Close second at Kempton and a previous course-and-distance winner with a 7 lb claimant."
+        ],
+        "counterarguments": [
+          "Dragon Leader returns from 206 days off but has placed over course and distance and is drawn low. Recheck whether he is the market leader on Tuesday."
+        ]
+      },
+      "lay_odds": 7.2,
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "23516c1bb0a14921b25a2ae7436f67be126c794b",
+        "snapshot_blob_sha": "d38ffd835ef2fc37debfef25b7c457f6932bf66b",
+        "started_at_utc": "2026-11-30T21:32:05.773702+00:00",
+        "snapshot_retrieved_at_utc": "2026-11-30T21:32:06.329360+00:00",
+        "retrieved_at_utc": "2026-11-30T21:32:06.326482+00:00",
+        "retrieved_at": "2026-11-30T21:32:06.326482+00:00",
+        "market_id": "1.266217699",
+        "selection_id": 57026647,
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "original_price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 17.61,
+        "displayed_liquidity_gbp": 17.61,
+        "liquidity_gbp": 17.61,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_ADVANCE_BASELINE",
+        "race_day_capture": false,
+        "quote_quality_note": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.326482+00:00. £17.61 displayed. Full matching unverified."
+      },
+      "source": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.326482+00:00. £17.61 displayed. Full matching unverified.",
+      "price_record": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.326482+00:00. £17.61 displayed. Full matching unverified.",
+      "available_stake_gbp": 17.61,
+      "price_observed_at": "2026-11-30T21:32:06.326482+00:00",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 80.64516129032258,
+        "required_stake_decimal": "80.64516129032258064516129",
+        "potential_net_profit_gbp": 76.61290322580645,
+        "potential_net_profit_decimal": "76.612903225806451612903226",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 109.18
+      },
+      "group_membership_frozen": true,
+      "historical": false,
+      "price_review_stage": "APPROVED_ADVANCE_BASELINE",
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "23516c1bb0a14921b25a2ae7436f67be126c794b",
+          "snapshot_blob_sha": "d38ffd835ef2fc37debfef25b7c457f6932bf66b",
+          "started_at_utc": "2026-11-30T21:32:05.773702+00:00",
+          "snapshot_retrieved_at_utc": "2026-11-30T21:32:06.329360+00:00",
+          "retrieved_at_utc": "2026-11-30T21:32:06.326482+00:00",
+          "retrieved_at": "2026-11-30T21:32:06.326482+00:00",
+          "market_id": "1.266217699",
+          "selection_id": 57026647,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 17.61,
+          "displayed_liquidity_gbp": 17.61,
+          "liquidity_gbp": 17.61,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_ADVANCE_BASELINE",
+          "race_day_capture": false,
+          "quote_quality_note": "Approved Monday advance Betfair Exchange delayed Lay at 2026-11-30T21:32:06.326482+00:00. £17.61 displayed. Full matching unverified.",
+          "price": 7.2,
+          "stage": "APPROVED_ADVANCE_BASELINE",
+          "approved": true,
+          "reviewed_at": "2026-11-30T21:51:12Z"
+        }
+      ],
+      "result_history": []
     }
   ]
 }

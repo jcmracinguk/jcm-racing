@@ -816,6 +816,195 @@
         }
       ],
       "research": []
+    },
+    {
+      "date": "2026-12-01",
+      "picks": [],
+      "watchlist": [
+        {
+          "horse": "Citoyen",
+          "course": "Lyon-La Soie",
+          "country": "France",
+          "scheduled_off_dt": "2026-12-01T13:12:00+00:00",
+          "scheduled_off_local": "2026-12-01T14:12:00+01:00",
+          "observed_at": "2026-11-30T21:51:12Z",
+          "moved_to_watchlist_at": "2026-11-30T22:24:01Z",
+          "user_approved_at": "2026-11-30T22:20:45Z",
+          "user_approval_text": "Approve all to be published. I will update prices tomorrow morning",
+          "racecard_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266250644",
+          "declarations_url": "https://www.zeturf.fr/fr/course-du-jour/2026-12-01/R3C5-lyon-la-soie-prix-siljan-s-saga",
+          "race_name": "Prix Siljan's Saga",
+          "field_size": 13,
+          "identified_challengers": [
+            "Mountain Blues",
+            "Artoa"
+          ],
+          "ranked_challengers": [
+            {
+              "rank": 1,
+              "horse": "Mountain Blues",
+              "evidence_and_limitations": "Third on the Deauville all-weather and drawn 4 against Citoyen in 11."
+            },
+            {
+              "rank": 2,
+              "horse": "Artoa",
+              "evidence_and_limitations": "Has experience and rider relief."
+            }
+          ],
+          "reason": "Mountain Blues: Third on the Deauville all-weather and drawn 4 against Citoyen in 11. Artoa: Has experience and rider relief. Citoyen's repeated placings give him the strongest established turf form.",
+          "researchOnly": true,
+          "result_status": "PENDING",
+          "lay_odds": null,
+          "selection_status": "FORM_REVIEW",
+          "official_accuracy_eligible": false,
+          "booked_profit_gbp": 0,
+          "watchlist_assessment": {
+            "strength": 2,
+            "reasons": [
+              "Mountain Blues: Third on the Deauville all-weather and drawn 4 against Citoyen in 11.",
+              "Artoa: Has experience and rider relief."
+            ],
+            "counterarguments": [
+              "Citoyen's repeated placings give him the strongest established turf form."
+            ]
+          },
+          "race_id": "rac_32306610336",
+          "horse_id": "hrs_17391360301",
+          "betfair_win_market_id": "1.266250644",
+          "exchange_observation": {
+            "market_id": "1.266250644",
+            "selection_id": 1430652,
+            "retrieved_at_utc": "2026-11-30T21:32:06.086536+00:00",
+            "snapshot_commit": "23516c1bb0a14921b25a2ae7436f67be126c794b",
+            "snapshot_blob_sha": "d38ffd835ef2fc37debfef25b7c457f6932bf66b",
+            "snapshot_retrieved_at_utc": "2026-11-30T21:32:06.329360+00:00",
+            "is_market_data_delayed": true,
+            "price_side": "LAY",
+            "currency": "GBP",
+            "lay_offers": [],
+            "full_stake_match_verified": false
+          }
+        },
+        {
+          "horse": "Diamond Sun",
+          "course": "Deauville",
+          "country": "France",
+          "scheduled_off_dt": "2026-12-01T16:07:00+00:00",
+          "scheduled_off_local": "2026-12-01T17:07:00+01:00",
+          "observed_at": "2026-11-30T21:51:12Z",
+          "moved_to_watchlist_at": "2026-11-30T22:24:01Z",
+          "user_approved_at": "2026-11-30T22:20:45Z",
+          "user_approval_text": "Approve all to be published. I will update prices tomorrow morning",
+          "racecard_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266250613",
+          "declarations_url": "https://www.racingtv.com/racecards/2026-12-01/deauville/1607",
+          "race_name": "Prix De L'hotellerie",
+          "field_size": 10,
+          "identified_challengers": [
+            "Royal Spirit"
+          ],
+          "ranked_challengers": [
+            {
+              "rank": 1,
+              "horse": "Royal Spirit",
+              "evidence_and_limitations": "Half-length second to Allela and stall 4 against Diamond Sun in stall 10 at level weights."
+            }
+          ],
+          "reason": "Royal Spirit: Half-length second to Allela and stall 4 against Diamond Sun in stall 10 at level weights. Diamond Sun was beaten just 0.2 lengths on his all-weather debut and may improve.",
+          "researchOnly": true,
+          "result_status": "PENDING",
+          "lay_odds": null,
+          "selection_status": "FORM_REVIEW",
+          "official_accuracy_eligible": false,
+          "booked_profit_gbp": 0,
+          "watchlist_assessment": {
+            "strength": 2,
+            "reasons": [
+              "Royal Spirit: Half-length second to Allela and stall 4 against Diamond Sun in stall 10 at level weights."
+            ],
+            "counterarguments": [
+              "Diamond Sun was beaten just 0.2 lengths on his all-weather debut and may improve."
+            ]
+          },
+          "race_id": "rac_32306590966",
+          "horse_id": "hrs_17395748202",
+          "betfair_win_market_id": "1.266250613",
+          "exchange_observation": {
+            "market_id": "1.266250613",
+            "selection_id": 63823912,
+            "retrieved_at_utc": "2026-11-30T21:32:06.217924+00:00",
+            "snapshot_commit": "23516c1bb0a14921b25a2ae7436f67be126c794b",
+            "snapshot_blob_sha": "d38ffd835ef2fc37debfef25b7c457f6932bf66b",
+            "snapshot_retrieved_at_utc": "2026-11-30T21:32:06.329360+00:00",
+            "is_market_data_delayed": true,
+            "price_side": "LAY",
+            "currency": "GBP",
+            "lay_offers": [],
+            "full_stake_match_verified": false
+          }
+        },
+        {
+          "horse": "Des Doigts",
+          "course": "Zia Park",
+          "country": "United States",
+          "scheduled_off_dt": "2026-12-01T20:53:00+00:00",
+          "scheduled_off_local": "2026-12-01T13:53:00-07:00",
+          "observed_at": "2026-11-30T21:51:12Z",
+          "moved_to_watchlist_at": "2026-11-30T22:24:01Z",
+          "user_approved_at": "2026-11-30T22:20:45Z",
+          "user_approval_text": "Approve all to be published. I will update prices tomorrow morning",
+          "racecard_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266237335",
+          "declarations_url": "https://tvg.equibase.com/static/entry/ZIA120126USA5-EQB.html",
+          "race_name": "Race 5 – $7,500 Claiming",
+          "field_size": 7,
+          "identified_challengers": [
+            "Take Action",
+            "Always On Cay"
+          ],
+          "ranked_challengers": [
+            {
+              "rank": 1,
+              "horse": "Take Action",
+              "evidence_and_limitations": "Latest Beyer 71 against 43 for Des Doigts at equal weights."
+            },
+            {
+              "rank": 2,
+              "horse": "Always On Cay",
+              "evidence_and_limitations": "Latest Beyer 70 at equal weights."
+            }
+          ],
+          "reason": "Take Action: Latest Beyer 71 against 43 for Des Doigts at equal weights. Always On Cay: Latest Beyer 70 at equal weights. Des Doigts posted 84 and 79 before his latest 43. A rebound is a credible winning route. The 2/1 morning line is not an Exchange Lay.",
+          "researchOnly": true,
+          "result_status": "PENDING",
+          "lay_odds": null,
+          "selection_status": "FORM_REVIEW",
+          "official_accuracy_eligible": false,
+          "booked_profit_gbp": 0,
+          "watchlist_assessment": {
+            "strength": 2,
+            "reasons": [
+              "Take Action: Latest Beyer 71 against 43 for Des Doigts at equal weights.",
+              "Always On Cay: Latest Beyer 70 at equal weights."
+            ],
+            "counterarguments": [
+              "Des Doigts posted 84 and 79 before his latest 43. A rebound is a credible winning route. The 2/1 morning line is not an Exchange Lay."
+            ]
+          },
+          "race_id": null,
+          "horse_id": null,
+          "betfair_win_market_id": "1.266237335",
+          "exchange_observation": {
+            "market_id": "1.266237335",
+            "price_side": "LAY",
+            "lay_offers": null,
+            "verification_status": "WIN_MARKET_IDENTITY_VERIFIED_LAY_SIZE_UNVERIFIED",
+            "full_stake_match_verified": false
+          },
+          "local_result_provider": "EQUIBASE",
+          "local_race_number": 5,
+          "local_program_number": 2
+        }
+      ],
+      "research": []
     }
   ]
 }
