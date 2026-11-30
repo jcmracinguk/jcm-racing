@@ -2,7 +2,7 @@ const {test,expect}=require('@playwright/test');
 const url='http://127.0.0.1:8765/';
 test.use({viewport:{width:390,height:844}});
 
-test('results show independent streaks with milestone flames and refresh after a loss',async({page})=>{
+test('home streaks track heat, records and the five greatest completed runs',async({page})=>{
  await page.setViewportSize({width:320,height:780});
  await page.emulateMedia({reducedMotion:'reduce'});
  await page.clock.install({time:new Date('2026-11-30T20:00:00Z')});
@@ -13,12 +13,18 @@ test('results show independent streaks with milestone flames and refresh after a
    scheduled_off_dt:day+'T'+time+':00Z',result_status:status,researchOnly:true,
    result_source_url:verified?'https://www.betfair.com/horse-racing/results/fixture':null};
  };
- const wins=(count,day=date)=>Array.from({length:count},(_,i)=>row('WIN',i+1,day));
+ const wins=(count,day=date,start=1)=>Array.from({length:count},(_,i)=>row('WIN',i+start,day));
  let ukPicks=wins(2);
  const ukWatch=[row('PENDING',32),row('LOSS',31,date,false),row('NR',30),
   ...wins(2), ...wins(3,previous).reverse()];
- const international={schema_version:1,days:[{date,picks:[row('LOSS',19),...wins(8)],
-  watchlist:[row('LOSS',0),...wins(13).reverse()],research:[]}]};
+ const completed=[];
+ let minute=1;
+ for(const count of [1,2,3,4,5,6]){
+  completed.push(...wins(count,date,minute),row('LOSS',minute+count));
+  minute+=count+1;
+ }
+ const international={schema_version:1,days:[{date,picks:[row('LOSS',19),...wins(8)].map((entry,index)=>({...entry,race_id:'rac_'+index,horse_id:'hrs_'+index,lay_odds:3,price_approved_at:date+'T08:00:00Z'})),
+  watchlist:[...completed,...wins(13,date,minute)].reverse(),research:[]}]};
  await page.route('**/data/rated-performance-sources.json',route=>route.fulfill({
   json:{schema_version:1,sources:['data/competition-research-'+date+'.json']}
  }));
@@ -29,46 +35,57 @@ test('results show independent streaks with milestone flames and refresh after a
   json:{schema_version:1,liability_gbp:500,commission_rate:.05,entries:ukWatch}
  }));
  await page.route('**/data/international-racing.json',route=>route.fulfill({json:international}));
- const streak=page.locator('.jcm-streak:visible');
+ const homePick=page.locator('#jcm-pick-streak-home');
+ const homeWatch=page.locator('#jcm-watch-streak-home');
  async function check(count,fires){
-  await expect(streak.locator('strong')).toHaveText(count+' In A Row');
-  await expect(streak.locator('.jcm-streak-fires span')).toHaveCount(fires);
+  await expect(homePick.locator('strong')).toHaveText(count+' In A Row');
+  await expect(homePick.locator('.jcm-streak-fires span')).toHaveCount(fires);
+  await expect(homePick).toHaveAttribute('data-heat',String(fires));
  }
- await page.goto(url+'#picks-results');
+ await page.goto(url+'#hub');
  await check(2,0);
  for(const [count,fires] of [[3,1],[4,1],[5,2],[8,3],[10,4],[12,5],[14,5]]){
   ukPicks=wins(count);
   await page.clock.fastForward(31000);
   await check(count,fires);
  }
- ukPicks=[row('LOSS',20),...wins(14),row('WIN',21)];
+ ukPicks=[...wins(5),row('LOSS',6),...wins(5,date,7)];
  await page.clock.fastForward(31000);
- await check(1,0);
- await page.getByRole('button',{name:'Return to JCM Hub'}).click();
- await expect(streak).toHaveCount(2);
- await expect(page.getByRole('button',{name:'Picks',exact:true}).locator('.jcm-streak strong')).toHaveText('1 In A Row');
- const homeWatch=page.getByRole('button',{name:'Watchlist',exact:true}).locator('.jcm-streak');
+ await check(5,2);
+ await expect(homePick.locator('.jcm-streak-record')).toContainText('5 All Time Record');
+ await expect(homePick.locator('.jcm-streak-new')).toBeHidden();
+ ukPicks=[...ukPicks,row('WIN',12)];
+ await page.clock.fastForward(31000);
+ await check(6,2);
+ await expect(homePick.locator('.jcm-streak-record')).toContainText('6 All Time Record');
+ await expect(homePick.locator('.jcm-streak-new')).toBeVisible();
  await expect(homeWatch.locator('strong')).toHaveText('5 In A Row');
- await expect(homeWatch.locator('.jcm-streak-fires span')).toHaveCount(2);
+ await expect(homeWatch.locator('.jcm-streak-fires span').first()).toHaveCSS('animation-name','none');
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBeTruthy();
- await page.locator('[data-page="watchlist-results"]').click();
- await check(5,2);
- await page.locator('#date').selectOption(previous);
- await check(5,2);
- const tile=await streak.boundingBox(),metrics=await page.locator('#jcm-watch-metrics').boundingBox();
- const panel=await page.locator('#jcm-official-panel').boundingBox();
- expect(tile.width).toBe(metrics.width);
- expect(tile.y).toBeGreaterThanOrEqual(metrics.y+metrics.height);
- expect(panel.y).toBeGreaterThanOrEqual(tile.y+tile.height);
- await expect(streak.locator('.jcm-streak-fires span').first()).toHaveCSS('animation-name','none');
- await page.goto(url+'?region=international#watchlist-results');
- await check(13,5);
- await page.getByRole('button',{name:'Return to JCM Hub'}).click();
- await expect(page.getByRole('button',{name:'Picks',exact:true}).locator('.jcm-streak strong')).toHaveText('0 In A Row');
+ await page.getByRole('button',{name:'Watchlist',exact:true}).click();
+ await expect(page.locator('.jcm-streak:visible')).toHaveCount(0);
+ await page.goto(url+'?region=international#hub');
+ await expect(homePick.locator('strong')).toHaveText('0 In A Row');
+ await expect(homePick.locator('.jcm-streak-record')).toContainText('8 All Time Record');
  await expect(homeWatch.locator('strong')).toHaveText('13 In A Row');
  await expect(homeWatch.locator('.jcm-streak-fires span')).toHaveCount(5);
- await page.locator('[data-page="picks-results"]').click();
- await check(0,0);
+ await expect(homeWatch.locator('.jcm-streak-new')).toBeVisible();
+ await page.getByRole('button',{name:'Watchlist',exact:true}).click();
+ const profit=page.locator('#jcm-watch-profit-summary');
+ await profit.locator('summary').click();
+ await profit.locator('[data-profit-week="2026-11-23"]').click();
+ await expect(profit.locator('.jcm-streak-end')).toHaveText(['2','3','4','5','6']);
+ await expect(profit.locator('.jcm-streak-end').last()).toHaveAttribute('aria-label','6-race streak ended here');
+ await expect(profit.locator('summary')).toContainText('£0');
+ await expect(page.locator('.jcm-streak:visible')).toHaveCount(0);
+ await page.getByRole('button',{name:'Return to JCM Hub'}).click();
+ await page.getByRole('button',{name:'Picks',exact:true}).click();
+ const pickProfit=page.locator('#jcm-profit-summary');
+ await pickProfit.locator('summary').click();
+ await pickProfit.locator('[data-profit-week="2026-11-23"]').click();
+ await expect(pickProfit.locator('.jcm-streak-end')).toHaveText(['8']);
+ await expect(pickProfit.locator('.jcm-streak-end').locator('..')).toContainText('Fixture 19');
+ await expect(page.locator('.jcm-streak:visible')).toHaveCount(0);
 });
 
 test('expanded racing weeks show newest dates first, with races in time order',async({page})=>{
