@@ -6,7 +6,7 @@ if (new URLSearchParams(location.search).get('region') === 'international') {
  document.documentElement.dataset.region = 'international';
  document.querySelector('meta[name="theme-color"]').content = '#0d3032';
 }
-</script><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="JCM Racing"><link rel="stylesheet" href="scripts/jcm-shell.css?v=20261129-lay-stake"><link rel="stylesheet" href="scripts/sport-switch.css?v=20261116-weekly-profit-switch-fix">
+</script><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="JCM Racing"><link rel="stylesheet" href="scripts/jcm-shell.css?v=20261130-result-streak"><link rel="stylesheet" href="scripts/sport-switch.css?v=20261116-weekly-profit-switch-fix">
 <style>#jcm-official-panel .jcm-research-row.jcm-competition-watchlist{border-color:#edbd57}.jcm-competition-watchlist .jcm-confidence.low{background:#70521b;border-color:#edbd57}</style>
 <style>
 #jcm-field-test{max-width:900px;margin:18px auto;padding:0 16px}#jcm-field-test[hidden]{display:none!important}.jcm-ft-wrap{border:1px solid #77623a;background:#202b3e;border-radius:14px;padding:16px}.jcm-ft-wrap h2{margin:0 0 7px;color:#ffd700;font-size:18px}.jcm-ft-note{font-size:12px;line-height:1.6;color:#d4dce9}.jcm-ft-card{background:#182336;border:1px solid #42516b;border-radius:10px;margin:9px 0;padding:12px;display:flex;align-items:center;justify-content:space-between;gap:10px}.jcm-ft-name{font-weight:800}.jcm-ft-where{color:#d0d9e6;font-size:12px;margin-top:4px}.jcm-ft-rating{white-space:nowrap;color:#fff;background:#42506a;padding:7px;border-radius:7px;font-size:12px;font-weight:800}.jcm-ft-hub{border:1px solid #77623a!important}
@@ -80,6 +80,12 @@ if (new URLSearchParams(location.search).get('region') === 'international') {
  const watchMetrics=pickMetrics.cloneNode(true);watchMetrics.id='jcm-watch-metrics';
  watchMetrics.firstElementChild.querySelector('small').textContent='Overall Watch List';
  pickMetrics.after(watchMetrics);
+ for(const [metrics,id] of [[pickMetrics,'jcm-pick-streak'],[watchMetrics,'jcm-watch-streak']]){
+  const tile=document.createElement('div');
+  tile.id=id;tile.className='jcm-streak';tile.setAttribute('role','status');
+  tile.innerHTML='<strong>— In A Row</strong><span class="jcm-streak-fires" aria-hidden="true"></span>';
+  metrics.after(tile);
+ }
  for(const metrics of [pickMetrics,watchMetrics]){
  const metricCards=metrics.querySelectorAll('.metric');
  [null,'WIN','LOSS','NR'].forEach((category,i)=>{
@@ -266,10 +272,33 @@ window.jcmIsSettledPick = row =>
  ['WIN','LOSS','NR'].includes(row.result_status) &&
  Date.parse(row.scheduled_off_dt || row.result_off_dt) <= Date.now() &&
  window.jcmAcceptedResult(row);
+function displayStreak(id,rows){
+ const tile=document.getElementById(id);
+ let wins=0;
+ if(rows){
+  const outcomes=rows.filter(row=>row.status==='WIN'||row.status==='LOSS');
+  // A shared scheduled off has no established order, so a loss takes precedence.
+  outcomes.sort((a,b)=>b.date.localeCompare(a.date)||b.time.localeCompare(a.time)||
+   Number(a.status==='WIN')-Number(b.status==='WIN'));
+  for(const row of outcomes){
+   if(row.status==='LOSS')break;
+   wins++;
+  }
+ }
+ const label=(rows?wins:'—')+' In A Row';
+ const count=[3,5,8,10,12].filter(milestone=>wins>=milestone).length;
+ const text=tile.querySelector('strong'),flames=tile.querySelector('.jcm-streak-fires');
+ if(text.textContent!==label)text.textContent=label;
+ if(flames.childElementCount!==count){
+  flames.innerHTML='<span>🔥</span>'.repeat(count);
+ }
+ tile.dataset.hot=String(count>0);
+}
 /* Descriptive cumulative outcomes, not independently official accuracy. */
-(function(){
- const root=document.querySelector('.metrics');if(!root)return;
+const refreshPickMetrics=(function(){
+ const root=document.querySelector('.metrics');
  const cards=root.querySelectorAll('.metric');root.dataset.overallState='loading';window.jcmOverallRows=[];
+ let request;
  async function load(){try{
   const manifest=await window.jcmReadRacingData('data/rated-performance-sources.json');
   if(manifest.schema_version!==1||!Array.isArray(manifest.sources)||(!window.jcmInternational&&!manifest.sources.length)||new Set(manifest.sources).size!==manifest.sources.length||manifest.sources.some(p=>!/^data\/competition-research-\d{4}-\d{2}-\d{2}\.json$/.test(p)))throw Error('Invalid manifest');
@@ -280,10 +309,16 @@ window.jcmIsSettledPick = row =>
   for(const path of manifest.manual_sources||[]){if(!/^data\/manual-research-\d{4}-\d{2}-\d{2}\.json$/.test(path))throw Error('Invalid manual manifest');const response=await fetch(path,{cache:'no-store'});if(!response.ok)throw Error('Missing manual results');const d=await response.json();if(d.mode!=='manual_pre_race_research'||!Array.isArray(d.selections)||path!=='data/manual-research-'+d.date+'.json')throw Error('Invalid manual results');for(const r of d.selections){const k=[r.race_date,r.off_time_uk,r.course,r.horse].join('|');if(seen.has(k))throw Error('Duplicate manual result');seen.add(k);if(window.jcmIsSettledPick(r))rows.push({date:r.race_date,time:r.off_time_uk,course:r.course,horse:r.horse,status:r.result_status});}}
   const wins=rows.filter(r=>r.status==='WIN').length,losses=rows.filter(r=>r.status==='LOSS').length,nr=rows.filter(r=>r.status==='NR').length,total=wins+losses;
   window.jcmOverallRows=rows;window.jcmOverallCounts={wins,losses,nr,total};
+  displayStreak('jcm-pick-streak',rows);
   [total?Math.round(wins/total*1000)/10+'%':'—',wins,losses,nr].forEach((v,i)=>cards[i].querySelector('strong').textContent=v);
   cards[0].querySelector('small').textContent='Overall Picks · '+wins+'/'+total;root.dataset.overallState='ready';
- }catch(_){window.jcmOverallRows=[];cards.forEach(c=>c.querySelector('strong').textContent='—');cards[0].querySelector('small').textContent='RESULTS UNAVAILABLE';root.dataset.overallState='error';}}
- load();
+ }catch(_){window.jcmOverallRows=[];displayStreak('jcm-pick-streak',null);cards.forEach(c=>c.querySelector('strong').textContent='—');cards[0].querySelector('small').textContent='RESULTS UNAVAILABLE';root.dataset.overallState='error';}}
+ function refresh(){
+  if(!request)request=load().finally(()=>{request=null;});
+  return request;
+ }
+ refresh();
+ return refresh;
 })();
 </script><script src="scripts/watch-list.js?v=20261128-auto-results"></script><script>
 (function(){
@@ -473,11 +508,13 @@ function displayWatchMetrics(ledger){
   .forEach((value,index)=>{metrics[index].textContent=value;});
  watchMetrics.querySelector('.metric small').textContent='Overall Watchlist · '+counts.WIN+'/'+total;
  window.jcmWatchRows=ledger.entries.map(r=>({...r,status:r.result_status,date:r.race_date,time:r.off_time_uk}));
+ displayStreak('jcm-watch-streak',window.jcmWatchRows);
 }
 async function loadDay(){
  const version=++loadVersion;
  const view=document.body.dataset.racingView;
  if(!Object.hasOwn(viewTitles,view))return;
+ if(view==='picks-results')refreshPickMetrics();
  const requested=selectedDate||today();
  const showPicks=view!=='watchlist-results';
  const showWatchlist=view!=='picks-results';
@@ -518,7 +555,10 @@ async function loadDay(){
   const pickDetails=metadata?.schema_version===1&&metadata.date===day&&Array.isArray(metadata.details)?metadata.details:[];
   cardDetails=[...pickDetails,...watchRows.map(row=>({...row,date:row.race_date,results_url:row.result_source_url}))];
   state='ready';paint();
- }catch(_){if(version===loadVersion){state='error';paint();}}
+ }catch(_){if(version===loadVersion){
+  if(view==='watchlist-results')displayStreak('jcm-watch-streak',null);
+  state='error';paint();
+ }}
 }
 date.addEventListener('change',()=>{selectedDate=date.value;loadDay();});
 window.addEventListener('jcm-racing-view',loadDay);
