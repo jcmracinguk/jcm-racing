@@ -601,8 +601,8 @@
             "full_stake_match_verified": false
           },
           "position": "3",
-          "result_source": "SPORTING_LIFE",
-          "verification_status": "WEBSITE_CONFIRMED",
+          "result_source": "THE_RACING_API",
+          "verification_status": "PROVIDER_ACCEPTED",
           "result_date": "2026-11-30",
           "result_off_time_uk": "17:15",
           "result_course": "Marseille Pont-de-Vivaux",
@@ -612,7 +612,7 @@
           "result_race_id": "rac_32306571596",
           "result_horse_id": "hrs_47621441",
           "result_website_race_id": "951769",
-          "result_source_url": "https://www.sportinglife.com/racing/results/2026-11-30/marseille/951769/prix-de-carpiagne-claiming-stakes",
+          "result_source_url": "https://api.theracingapi.com/v1/results/rac_32306571596",
           "result_non_runners": [],
           "result_website_horse_id": "1167538",
           "result_stage": "WEIGHEDIN",
@@ -689,7 +689,11 @@
           "winner": "Tashanka",
           "sporting_life_race_id": "951769",
           "sporting_life_racecard_url": "https://www.sportinglife.com/racing/racecards/2026-11-30/marseille/racecard/951769/prix-de-carpiagne-claiming-stakes",
-          "result_actual_off_dt": "2026-11-30T17:15:24+00:00"
+          "result_actual_off_dt": "2026-11-30T17:15:24+00:00",
+          "official_result_url": "https://www.sportinglife.com/racing/results/2026-11-30/marseille/951769/prix-de-carpiagne-claiming-stakes",
+          "official_result_source": "SPORTING_LIFE",
+          "result_corroboration_url": "https://www.sportinglife.com/racing/results/2026-11-30/marseille/951769/prix-de-carpiagne-claiming-stakes",
+          "official_result_stage": "WEIGHEDIN"
         },
         {
           "horse": "Blurt",
