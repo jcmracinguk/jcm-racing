@@ -16616,9 +16616,9 @@
       "going": "Good",
       "surface": "Turf",
       "race_name": "MHA Baker Tilly Handicap Steeple Chase (GBB Race)",
-      "result_status": "PENDING",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
+      "result_status": "WIN",
+      "booked_profit_gbp": 260.989010989011,
+      "booked_profit_decimal": "260.9890109890109890109890110",
       "selection_reason": {
         "summary": "Hell Hound: A course-and-distance winner and second over nearly three miles at Ffos Las. Returns after 195 days. Rosie Baloo: Previous course winner. Her 7 lb claim leaves her 1 lb below Moyganny Phil. Latenightrumble: Proven as a staying chaser and won at Ffos Las last time. Returns after 224 days.",
         "counterargument": "Moyganny Phil has race fitness and may improve for the step up from 2m4f. Sporting Life's forecast preferred Latenightrumble, while Moyganny Phil headed the captured Lay offers.",
@@ -16729,7 +16729,7 @@
         "potential_net_profit_decimal": "260.989010989010989010989011",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": 260.989010989011,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -16773,7 +16773,58 @@
           "reviewed_at": "2026-11-30T21:51:12Z"
         }
       ],
-      "result_history": []
+      "result_history": [],
+      "position": "2",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-01",
+      "result_off_time_uk": "13:10",
+      "result_course": "Southwell",
+      "result_horse": "Moyganny Phil",
+      "result_off_dt": "2026-12-01T13:10:00+00:00",
+      "result_retrieved_at": "2026-12-01T13:22:31.318840Z",
+      "result_race_id": "rac_32306128023",
+      "result_horse_id": "hrs_41378400",
+      "result_website_race_id": "951113",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-01/southwell/951113/mha-baker-tilly-handicap-chase-gbb-race",
+      "result_non_runners": [],
+      "result_website_horse_id": "1207308",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "17",
+      "selected_beaten_lengths": "17",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Rosie Baloo",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Moyganny Phil",
+          "margin_from_previous": "17",
+          "cumulative_beaten_lengths": "17"
+        },
+        {
+          "position": "3",
+          "horse": "Latenightrumble",
+          "margin_from_previous": "8 ½",
+          "cumulative_beaten_lengths": "25.5"
+        },
+        {
+          "position": "4",
+          "horse": "Swift Jet",
+          "margin_from_previous": "35",
+          "cumulative_beaten_lengths": "60.5"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-01/southwell/951113/mha-baker-tilly-handicap-chase-gbb-race",
+      "margin_retrieved_at": "2026-12-01T13:22:31.318840Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "2nd",
+      "winner": "Rosie Baloo"
     },
     {
       "tier": "watchlist",
