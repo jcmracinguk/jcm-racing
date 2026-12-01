@@ -369,13 +369,27 @@ function detailFor(r){const matches=cardDetails.filter(m=>Boolean(m.watchList)==
 function ordinal(v){const n=Number(v);if(!Number.isInteger(n)||n<1)return String(v||'Not supplied');const a=n%100;return n+(a>=11&&a<=13?'th':({1:'st',2:'nd',3:'rd'}[n%10]||'th'));}
 function margin(v){if(typeof v!=='string'||!v.trim())return 'Not supplied';return /^[0-9]*[.]?[0-9]+$/.test(v)&&Number.isFinite(Number(v))?Number(v)+' lengths':v;}
 function raceInformationLink(metadata,row){
+ const course=row.course.toLowerCase().replace(/\s*\(aw\)/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+ const courseSlugs=course==='chelmsford'||course==='chelmsford-city'?['chelmsford','chelmsford-city']:[course];
+ const sportingLife='https://www.sportinglife.com';
+ const settled=row.watchList?window.jcmWatchList.isSettled(row):window.jcmIsSettledPick(row);
+ if(settled){
+  for(const value of [row.official_result_url,row.result_source_url,metadata?.results_url,row.results_url]){
+   let url;
+   try{url=new URL(value);}catch(_){continue;}
+   const result=/^\/racing\/results\/(\d{4}-\d{2}-\d{2})\/([a-z0-9-]+)\/(\d+)\/[a-z0-9-]+\/?$/.exec(url.pathname);
+   const exactId=result?.[3]===String(row.result_website_race_id);
+   const verifiedAlias=exactId&&value===row.official_result_url&&row.official_result_source==='SPORTING_LIFE';
+   if(url.origin===sportingLife&&!url.username&&!url.password&&!url.search&&!url.hash&&
+      result?.[1]===row.race_date&&(courseSlugs.includes(result[2])||verifiedAlias)&&
+      (!row.result_website_race_id||exactId))return {url:url.href};
+  }
+  return {url:sportingLife+'/racing/results/'+row.race_date,label:'Sporting Life date results'};
+ }
  const quote=row.lay_price_provenance;
  const marketId=row.betfair_win_market_id??(quote?.source_type==='BETFAIR_EXCHANGE_API_DELAYED'&&
   quote.verification_status==='VERIFIED_API_LAY'?quote.market_id:null);
- const exchange=/^1\.\d+$/.test(marketId??'')?'https://www.betfair.com/exchange/plus/horse-racing/market/'+marketId:null;
- if(exchange&&row.race_date>=today())return exchange;
- const course=row.course.toLowerCase().replace(/\s*\(aw\)/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
- const courseSlugs=course==='chelmsford'||course==='chelmsford-city'?['chelmsford','chelmsford-city']:[course];
+ if(/^1\.\d+$/.test(marketId??''))return {url:'https://www.betfair.com/exchange/plus/horse-racing/market/'+marketId};
  const cardDate=new Date(row.race_date+'T12:00:00Z').toLocaleDateString('en-GB',{
   day:'2-digit',month:'long',year:'numeric',timeZone:'Europe/London',
  }).replaceAll(' ','-').toLowerCase();
@@ -383,14 +397,14 @@ function raceInformationLink(metadata,row){
   let url;
   try{url=new URL(value);}catch(_){continue;}
   if(url.protocol!=='https:'||url.port||url.username||url.password||url.hash)continue;
-  const sportingLife=/^\/racing\/racecards\/(\d{4}-\d{2}-\d{2})\/([a-z0-9-]+)\/racecard\/\d+\/[a-z0-9-]+\/?$/.exec(url.pathname);
-  if(url.hostname==='www.sportinglife.com'&&sportingLife?.[1]===row.race_date&&courseSlugs.includes(sportingLife[2])&&
-     (!url.search||url.search==='?dcmp=SL_PLUS_CARDS'))return url.href;
+  const racecard=/^\/racing\/racecards\/(\d{4}-\d{2}-\d{2})\/([a-z0-9-]+)\/racecard\/\d+\/[a-z0-9-]+\/?$/.exec(url.pathname);
+  if(url.origin===sportingLife&&racecard?.[1]===row.race_date&&courseSlugs.includes(racecard[2])&&
+     (!url.search||url.search==='?dcmp=SL_PLUS_CARDS'))return {url:url.href};
   const atr=/^\/racecard\/([a-z0-9-]+)\/([a-z0-9-]+)\/(\d{4})\/?$/i.exec(url.pathname);
   if(url.hostname==='www.attheraces.com'&&atr&&courseSlugs.includes(atr[1].toLowerCase())&&
-     atr[2].toLowerCase()===cardDate&&atr[3]===row.off_time_uk.replace(':','')&&!url.search)return url.href;
+     atr[2].toLowerCase()===cardDate&&atr[3]===row.off_time_uk.replace(':','')&&!url.search)return {url:url.href};
  }
- return exchange;
+ return null;
 }
 function safe(v){return String(v==null?'':v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function confidenceTier(r){
@@ -488,9 +502,14 @@ window.jcmShowResearchCard=(r,m=null)=>{
  const odds=displayedLayOdds(r);
  const priceTile=tile('Lay',stat('Lay odds',odds===null?'Unavailable':odds.toFixed(2))+
   stat('Net if beaten (£500 liability)',odds===null?'—':new Intl.NumberFormat('en-GB',{style:'currency',currency:'GBP'}).format(475/(odds-1))));
- const raceAction=card?'<button type="button" class="jcm-race-action">Race information</button>':'';
+ const raceAction=card?'<button type="button" class="jcm-race-action">'+safe(card.label??'Race information')+'</button>':'';
  overlay.querySelector('#jcm-detail-content').innerHTML='<article class="jcm-result-card"><div class="jcm-result-top"><span class="jcm-result-time">'+safe(r.off_time_uk)+'</span><div class="jcm-result-course"><strong class="jcm-race-off">'+raceFlag(r)+safe(r.course)+'</strong><small>'+safe(new Date(day+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'Europe/London'}))+' · UK time</small></div>'+confidenceBox(r,true)+'</div><div class="jcm-result-summary"><span class="jcm-result-outcome '+view.css+'">'+safe(view.label)+'</span><strong class="jcm-result-finish">'+safe(finish)+'</strong></div><div class="jcm-result-body">'+tile('Selected horse','<h2>'+safe(r.horse)+'</h2><p>'+safe(m?.race_name||'Race details not supplied')+'</p>')+tile('Race winner',winner)+assessmentTiles+priceTile+raceAction+'</div></article>';
- if(card)overlay.querySelector('.jcm-race-action').addEventListener('click',()=>window.open(card,'_blank','noopener'));
+ if(card)overlay.querySelector('.jcm-race-action').addEventListener('click',()=>{
+  const latest=[...detailRows,...researchRows].find(row=>row.race_date===r.race_date&&row.off_time_uk===r.off_time_uk&&
+   row.course===r.course&&row.horse===r.horse&&Boolean(row.watchList)===Boolean(r.watchList));
+  const destination=latest?raceInformationLink(detailFor(latest)??m,latest):card;
+  if(destination)window.open(destination.url,'_blank','noopener');
+ });
  overlay.classList.add('open');overlay.querySelector('.jcm-close').focus();
 };
 panel.addEventListener('click',e=>{

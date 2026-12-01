@@ -131,9 +131,9 @@ test('expanded racing weeks show newest dates and races first',async({page})=>{
  }
 });
 
-async function expectRaceInformation(page,expected){
+async function expectRaceInformation(page,expected,label='Race information'){
  const details=page.locator('#jcm-detail-content');
- const button=details.getByRole('button',{name:'Race information',exact:true});
+ const button=details.getByRole('button',{name:label,exact:true});
  await expect(button).toHaveCount(1);
  await expect(details.getByRole('link')).toHaveCount(0);
  await expect(details.getByRole('heading',{name:/^(Racecard|Race results)$/i})).toHaveCount(0);
@@ -258,7 +258,7 @@ test('lay details show two figures at the approved price for settled horses',asy
  const paper=detail.locator('.jcm-result-tile').filter({has:page.getByRole('heading',{name:'Lay',exact:true})});
  await expect(paper.locator('.jcm-result-stat strong')).toHaveText(['3.55','£186.27']);
  await expect(paper).not.toContainText('£10 lay stake');
- await expectRaceInformation(page,/^https:\/\/www\.sportinglife\.com\/racing\/racecards\/2026-11-27\/newbury\/racecard\/\d+\//);
+ await expectRaceInformation(page,/^https:\/\/www\.sportinglife\.com\/racing\/results\/2026-11-27\/newbury\/950488\//);
  await expect(detail.getByRole('link',{name:/watch race|race video/i})).toHaveCount(0);
  await page.getByRole('button',{name:'Close details'}).click();
  await expect(page.getByRole('button',{name:/Klub de Reve/i})).toHaveCount(0);
@@ -505,11 +505,35 @@ test('UK Watchlist entries can be browsed by date in bets and stay out of result
  await expect(panel.getByRole('button',{name:/Kap Ouest/})).toHaveCSS('border-left-color','rgb(255, 215, 0)');
 });
 
-test('archived Watchlist runner opens its exact Sporting Life racecard',async({page})=>{
+test('archived Watchlist runner without a Sporting Life result opens the date results',async({page})=>{
  await page.goto(url+'#watchlist-results');
  await page.locator('#date').selectOption('2026-10-21');
  await page.getByRole('button',{name:/Diamond White/}).click();
- await expectRaceInformation(page,'https://www.sportinglife.com/racing/racecards/2026-10-21/fontwell/racecard/944571/bettingbet-play-champion-tipster-mares-handicap-hurdle');
+ await expectRaceInformation(page,'https://www.sportinglife.com/racing/results/2026-10-21','Sporting Life date results');
+});
+
+test('International Watchlist opens a verified Sporting Life result with a course alias',async({page})=>{
+ await page.goto(url+'?region=international#watchlist-results');
+ await page.locator('#date').selectOption('2026-11-30');
+ await page.getByRole('button',{name:/Franciscano/}).click();
+ await expectRaceInformation(page,'https://www.sportinglife.com/racing/results/2026-11-30/marseille/951769/prix-de-carpiagne-claiming-stakes');
+});
+
+test('Race information changes from Betfair to the verified result after settlement',async({page})=>{
+ const date='2026-12-01', start=date+'T14:45:00Z', resultTime=date+'T15:05:00Z';
+ const market='https://www.betfair.com/exchange/plus/horse-racing/market/1.266217644';
+ const result='https://www.sportinglife.com/racing/results/2026-12-01/southwell/951116/festive-fixtures-at-southwell-racecourse-handicap-hurdle';
+ await page.clock.install({time:new Date(start)});
+ await page.goto(url+'#todays-bets');
+ const runner=page.locator('#jcm-official-panel').getByRole('button',{name:/Delta Blues Belle/});
+ await runner.click();
+ await expectRaceInformation(page,market);
+ await page.clock.setSystemTime(new Date(date+'T14:51:00Z'));
+ await expectRaceInformation(page,market);
+ await page.clock.setSystemTime(new Date(resultTime));
+ await page.clock.fastForward(31000);
+ await expect(runner).toContainText('Horse won');
+ await expectRaceInformation(page,result);
 });
 
 test('liability calculator updates both ways in one mobile row',async({page})=>{
