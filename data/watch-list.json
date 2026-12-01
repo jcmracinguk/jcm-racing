@@ -17665,9 +17665,9 @@
       "going": "Standard To Slow",
       "surface": "AW",
       "race_name": "Unibet 3 Uniboosts A Day/EBF Restricted Novice Stakes (For Horses In Bands B, C And D) (Div I) (GBB Race)",
-      "result_status": "PENDING",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
+      "result_status": "WIN",
+      "booked_profit_gbp": 339.2857142857143,
+      "booked_profit_decimal": "339.2857142857142857142857142",
       "selection_reason": {
         "summary": "Old Compton: Two recent 7f runs, including an all-weather run, and receives 10 lb.",
         "counterargument": "Crown Of Ivy won on debut and can improve from that single start. The Monday Lay quote was shorter than Old Compton’s, while Sporting Life’s forecast preferred Old Compton. Recheck the market leader before any Tuesday price decision.",
@@ -17752,7 +17752,7 @@
         "potential_net_profit_decimal": "339.285714285714285714285714",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": 339.2857142857143,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -17796,7 +17796,82 @@
           "reviewed_at": "2026-11-30T21:51:12Z"
         }
       ],
-      "result_history": []
+      "result_history": [],
+      "position": "2",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-01",
+      "result_off_time_uk": "15:19",
+      "result_course": "Kempton",
+      "result_horse": "Crown Of Ivy",
+      "result_off_dt": "2026-12-01T15:19:00+00:00",
+      "result_retrieved_at": "2026-12-01T15:30:32.153414Z",
+      "result_race_id": "rac_32306100905",
+      "result_horse_id": "hrs_64073079",
+      "result_website_race_id": "951097",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-01/kempton/951097/unibet-3-uniboosts-a-dayebf-restricted-novice-stakes-gbb-race-div-1",
+      "result_non_runners": [],
+      "result_website_horse_id": "1222200",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "2 ¼",
+      "selected_beaten_lengths": "2.25",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Old Compton",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Crown Of Ivy",
+          "margin_from_previous": "2 ¼",
+          "cumulative_beaten_lengths": "2.25"
+        },
+        {
+          "position": "3",
+          "horse": "Planet Bluebird",
+          "margin_from_previous": "3 ½",
+          "cumulative_beaten_lengths": "5.75"
+        },
+        {
+          "position": "4",
+          "horse": "Manssoor",
+          "margin_from_previous": "3",
+          "cumulative_beaten_lengths": "8.75"
+        },
+        {
+          "position": "5",
+          "horse": "Ice River",
+          "margin_from_previous": "1 ¾",
+          "cumulative_beaten_lengths": "10.5"
+        },
+        {
+          "position": "6",
+          "horse": "At My Expense",
+          "margin_from_previous": "3 ¾",
+          "cumulative_beaten_lengths": "14.25"
+        },
+        {
+          "position": "7",
+          "horse": "Prince Billy",
+          "margin_from_previous": "2 ¼",
+          "cumulative_beaten_lengths": "16.5"
+        },
+        {
+          "position": "8",
+          "horse": "Sax Symbol",
+          "margin_from_previous": "12",
+          "cumulative_beaten_lengths": "28.5"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-01/kempton/951097/unibet-3-uniboosts-a-dayebf-restricted-novice-stakes-gbb-race-div-1",
+      "margin_retrieved_at": "2026-12-01T15:30:32.153414Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "2nd",
+      "winner": "Old Compton"
     },
     {
       "tier": "watchlist",
