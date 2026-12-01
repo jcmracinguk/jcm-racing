@@ -53,6 +53,14 @@ test('home cards track heat, records and the three greatest completed runs',asyn
   await check(count,fires);
  }
  expect(await pickCard.evaluate(card=>getComputedStyle(card).background)).not.toBe(brandBackground);
+ await page.emulateMedia({reducedMotion:'no-preference'});
+ const glow=await pickCard.evaluate(card=>{
+  const layer=getComputedStyle(card,'::before');
+  return {animation:layer.animationName,width:parseFloat(layer.width),cardWidth:card.clientWidth};
+ });
+ expect(glow.animation).toBe('jcm-tile-embers');
+ expect(glow.width*.9).toBeGreaterThan(glow.cardWidth);
+ await page.emulateMedia({reducedMotion:'reduce'});
  ukPicks=[...ukPicks,row('LOSS',20)];
  await page.clock.fastForward(31000);
  await check(0,0);
@@ -82,10 +90,15 @@ test('home cards track heat, records and the three greatest completed runs',asyn
  const profit=page.locator('#jcm-watch-profit-summary');
  await profit.locator('summary').click();
  await profit.locator('[data-profit-week="2026-11-23"]').click();
- await expect(profit.locator('.jcm-streak-end')).toHaveText(['4','5','6']);
- await expect(profit.locator('.jcm-streak-end').last()).toHaveAttribute('aria-label','6-race streak ended here');
- await expect(profit.locator('.jcm-streak-end').last().locator('xpath=../..')).toContainText('Horse lost · Lay win');
+ await expect(profit.locator('.jcm-streak-end')).toHaveText(['6','5','4']);
+ await expect(profit.locator('.jcm-streak-end').first()).toHaveAttribute('aria-label','6-race streak ended here');
+ await expect(profit.locator('.jcm-streak-end').first().locator('xpath=../..')).toContainText('Horse lost · Lay win');
  await expect(profit.locator('.jcm-streak-end span').last()).toHaveCSS('font-size','14px');
+ const flame=profit.locator('.jcm-streak-end').first();
+ const animation=()=>flame.evaluate(el=>getComputedStyle(el,'::before').animationName);
+ await expect.poll(animation).toBe('none');
+ await page.emulateMedia({reducedMotion:'no-preference'});
+ await expect.poll(animation).toBe('jcm-badge-flame');
  await expect(profit.locator('summary')).toContainText('£0');
  await expect(page.locator('.jcm-streak:visible')).toHaveCount(0);
  await page.getByRole('button',{name:'Return to JCM Hub'}).click();
@@ -98,7 +111,7 @@ test('home cards track heat, records and the three greatest completed runs',asyn
  await expect(page.locator('.jcm-streak:visible')).toHaveCount(0);
 });
 
-test('expanded racing weeks show newest dates first, with races in time order',async({page})=>{
+test('expanded racing weeks show newest dates and races first',async({page})=>{
  await page.clock.install({time:new Date('2026-11-30T21:00:00Z')});
  for(const [view,id] of [['picks-results','jcm-profit-summary'],['watchlist-results','jcm-watch-profit-summary']]){
   await page.goto(url+'#'+view);
@@ -114,7 +127,7 @@ test('expanded racing weeks show newest dates first, with races in time order',a
    return {date:year+month+day,time};
   });
   expect(new Set(races.map(race=>race.date)).size).toBeGreaterThan(1);
-  expect(races).toEqual([...races].sort((a,b)=>b.date.localeCompare(a.date)||a.time.localeCompare(b.time)));
+  expect(races).toEqual([...races].sort((a,b)=>b.date.localeCompare(a.date)||b.time.localeCompare(a.time)));
  }
 });
 

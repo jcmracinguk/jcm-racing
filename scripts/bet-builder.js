@@ -244,7 +244,7 @@ async function history(days){
 function weekCommencing(d){
  const date=new Date(d+'T12:00:00Z');date.setUTCDate(date.getUTCDate()-((date.getUTCDay()+6)%7));return date.toISOString().slice(0,10);
 }
-const historyOrder=(a,b)=>b.date.localeCompare(a.date)||a.off_time_uk.localeCompare(b.off_time_uk);
+const historyOrder=(a,b)=>b.date.localeCompare(a.date)||b.off_time_uk.localeCompare(a.off_time_uk);
 async function raceProfitSummary(days){
  let total=0,wins=0,losses=0,pending=0,estimated=0,activeDays=0;const weeks=new Map();
  for(const d of [...days.days].sort()){
