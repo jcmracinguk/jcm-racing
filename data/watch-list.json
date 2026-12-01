@@ -16862,9 +16862,9 @@
       "going": "Yielding To Soft",
       "surface": "Turf",
       "race_name": "Thanks To All For Your Support In 2026 (Q.R.) Maiden Hurdle",
-      "result_status": "PENDING",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
+      "result_status": "LOSS",
+      "booked_profit_gbp": -500.0,
+      "booked_profit_decimal": "-500",
       "selection_reason": {
         "summary": "Reckless: Rated 116 with two maiden-hurdle seconds, including one around today's trip. Leonard Vallis: Won a soft-ground bumper and was still in contention when falling at the last on his hurdle debut. Blue Johnl: Second over the course and trip. The softer going leaves him with something to prove.",
         "counterargument": "Saint Tropez has scope to be better than the exposed runners first time out for Willie Mullins.",
@@ -16975,7 +16975,7 @@
         "potential_net_profit_decimal": "231.707317073170731707317073",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": -500.0,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -17019,7 +17019,98 @@
           "reviewed_at": "2026-11-30T21:51:12Z"
         }
       ],
-      "result_history": []
+      "result_history": [],
+      "position": "1",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-01",
+      "result_off_time_uk": "13:20",
+      "result_course": "Clonmel",
+      "result_horse": "Saint Tropez",
+      "result_off_dt": "2026-12-01T13:20:00+00:00",
+      "result_retrieved_at": "2026-12-01T13:41:08.156953Z",
+      "result_race_id": "rac_32306193881",
+      "result_horse_id": "hrs_62813086",
+      "result_website_race_id": "951320",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-01/clonmel/951320/thanks-to-all-for-your-support-in-2026-qr-maiden-hurdle",
+      "result_non_runners": [
+        "West To Capri",
+        "Ruled By The Sun",
+        "The Iron Chef"
+      ],
+      "result_website_horse_id": "1218509",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "9 ½",
+      "selected_beaten_lengths": null,
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Saint Tropez",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Hee Hiles",
+          "margin_from_previous": "9 ½",
+          "cumulative_beaten_lengths": "9.5"
+        },
+        {
+          "position": "3",
+          "horse": "Le Vent D'ex",
+          "margin_from_previous": "8",
+          "cumulative_beaten_lengths": "17.5"
+        },
+        {
+          "position": "4",
+          "horse": "It's Good To Talk",
+          "margin_from_previous": "45",
+          "cumulative_beaten_lengths": "62.5"
+        },
+        {
+          "position": "5",
+          "horse": "Rio Doce",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "63.75"
+        },
+        {
+          "position": "6",
+          "horse": "Sharp As Glass",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "64.5"
+        },
+        {
+          "position": "7",
+          "horse": "Reckless",
+          "margin_from_previous": "3",
+          "cumulative_beaten_lengths": "67.5"
+        },
+        {
+          "position": "8",
+          "horse": "King Idaho",
+          "margin_from_previous": "36",
+          "cumulative_beaten_lengths": "103.5"
+        },
+        {
+          "position": "9",
+          "horse": "Two Seconds",
+          "margin_from_previous": "1",
+          "cumulative_beaten_lengths": "104.5"
+        },
+        {
+          "position": "10",
+          "horse": "The Poitin Maker",
+          "margin_from_previous": "18",
+          "cumulative_beaten_lengths": "122.5"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-01/clonmel/951320/thanks-to-all-for-your-support-in-2026-qr-maiden-hurdle",
+      "margin_retrieved_at": "2026-12-01T13:41:08.156953Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "1st",
+      "winner": "Saint Tropez"
     },
     {
       "tier": "watchlist",
