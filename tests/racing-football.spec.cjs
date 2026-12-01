@@ -135,7 +135,7 @@ async function expectRaceInformation(page,expected,label='Race information'){
  const details=page.locator('#jcm-detail-content');
  const button=details.getByRole('button',{name:label,exact:true});
  await expect(button).toHaveCount(1);
- await expect(details.getByRole('link')).toHaveCount(0);
+ await expect(details.locator('a:not(.jcm-exchange-link)')).toHaveCount(0);
  await expect(details.getByRole('heading',{name:/^(Racecard|Race results)$/i})).toHaveCount(0);
  await page.evaluate(()=>{window.open=url=>{window.raceInformationDestination=url;};});
  await button.click();
@@ -527,6 +527,12 @@ test('Race information changes from Betfair to the verified result after settlem
  await page.goto(url+'#todays-bets');
  const runner=page.locator('#jcm-official-panel').getByRole('button',{name:/Delta Blues Belle/});
  await runner.click();
+ const detail=page.getByRole('dialog',{name:'Horse details'});
+ await expect(detail.getByText('Lay stake for £500 liability')).toBeVisible();
+ await expect(detail.getByText('£204.08',{exact:true})).toBeVisible();
+ const exchange=detail.getByRole('link',{name:'Open Betfair Exchange'});
+ await expect(exchange).toHaveAttribute('href',market);
+ await expect(detail).toContainText('Find Delta Blues Belle and choose the pink Lay price.');
  await expectRaceInformation(page,market);
  await page.clock.setSystemTime(new Date(date+'T14:51:00Z'));
  await expectRaceInformation(page,market);
@@ -534,6 +540,9 @@ test('Race information changes from Betfair to the verified result after settlem
  await page.clock.fastForward(31000);
  await expect(runner).toContainText('Horse won');
  await expectRaceInformation(page,result);
+ await page.getByRole('button',{name:'Close details'}).click();
+ await runner.click();
+ await expect(exchange).toHaveCount(0);
 });
 
 test('liability calculator updates both ways in one mobile row',async({page})=>{
@@ -605,7 +614,7 @@ test('Watchlist stars match the heading and detailed cases are readable on mobil
  await row.click();
  const detail=page.getByRole('dialog',{name:'Horse details'});
  const reason=detail.locator('.jcm-result-tile').filter({has:page.getByRole('heading',{name:'Reason for watching',exact:true})});
- const counter=detail.locator('.jcm-result-tile').filter({has:page.getByRole('heading',{name:'Counterargument',exact:true})});
+ const counter=detail.locator('.jcm-result-tile').filter({has:page.getByRole('heading',{name:'Why it missed the Picks list',exact:true})});
  await expect(reason.getByRole('listitem')).toHaveCount(2);
  await expect(reason).toContainText('Ballyfad');
  await expect(counter.getByRole('listitem')).toHaveCount(2);

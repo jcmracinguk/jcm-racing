@@ -13591,6 +13591,14 @@
         "counterarguments": [
           "Act Of Innocence beat Sinnatra twice over hurdles, finished second in the Grade 1 Turners and receives 6 lb. A clean round could be enough to carry that form across.",
           "Upon Tweed makes his chase debut after 363 days, so the case depends mainly on Sinnatra making his experience count while giving weight."
+        ],
+        "plain_reasons": [
+          "Sinnatra won on his first run over fences and had already raced that autumn.",
+          "Act Of Innocence was returning after a long break and had never raced over fences."
+        ],
+        "why_not_pick": [
+          "Act Of Innocence beat Sinnatra twice over hurdles and carried 6 lb less.",
+          "If he jumped his fences cleanly, that earlier form gave him a strong chance to win."
         ]
       },
       "position": "2",
@@ -14131,6 +14139,14 @@
         "counterarguments": [
           "His Newcastle second came behind a subsequent winner. The longer trip and wind operation give him a plausible route to improve off an opening mark of 110.",
           "The Lay drifted from 4.00 to 5.00. At £500 liability that cuts the net return if beaten from £158.33 to £118.75."
+        ],
+        "plain_reasons": [
+          "Summergrounds had only just lost at Kelso. Aire Spray had won recently at Bangor and had won at Carlisle before.",
+          "Like Minded was still looking for his first hurdle win and was coming back from a long break."
+        ],
+        "why_not_pick": [
+          "Like Minded had finished second to a horse that won again. A longer race could help him improve.",
+          "The later odds meant less potential profit for the same £500 maximum loss."
         ]
       },
       "position": "3",
@@ -14412,6 +14428,14 @@
         "counterarguments": [
           "Love Me Tender won his last two chases, including the Grade 3 at Cork. He has already improved over fences and can take another step forward.",
           "Ballyfad and Matin Midi Et Soir have one chase start each, while Come Walk With Me returns after 213 days. The rivals have credible routes, but each still has something to prove."
+        ],
+        "plain_reasons": [
+          "Ballyfad was second on his first run over fences and had run well in top-level hurdle races.",
+          "Matin Midi Et Soir won on his first run over fences and carried 9 lb less."
+        ],
+        "why_not_pick": [
+          "Love Me Tender had already won twice over fences, including a Grade 3 at Cork.",
+          "His two main rivals had only jumped fences in a race once each."
         ]
       },
       "position": "2",
@@ -15600,7 +15624,7 @@
       "surface": "AW",
       "race_name": "Unibet's New VAR Goal Guarantee Handicap Stakes (London Mile Series Qualifier)",
       "result_status": "WIN",
-      "booked_profit_gbp": 190.0,
+      "booked_profit_gbp": 190,
       "booked_profit_decimal": "190.0",
       "selection_reason": {
         "summary": "Havana Touch: Three course-and-distance wins this season. Receives 2 lb on the card and is up 2 lb after following up at Chelmsford. Adamlyi: Won a Nottingham maiden on his return and can progress on handicap debut.",
@@ -15699,7 +15723,7 @@
         "potential_net_profit_decimal": "190",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 190.0,
+        "booked_profit_gbp": 190,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -15875,7 +15899,7 @@
       "surface": "Turf",
       "race_name": "Adare Manor Opportunity Maiden Hurdle",
       "result_status": "LOSS",
-      "booked_profit_gbp": -500.0,
+      "booked_profit_gbp": -500,
       "booked_profit_decimal": "-500",
       "selection_reason": {
         "summary": "Elite Ocean: Recent soft-ground run over 2m and receives 7 lb on published weights. Nells Princess: Receives 7 lb on published weights and drops in trip from her last two hurdle runs.",
@@ -15929,6 +15953,13 @@
         ],
         "counterarguments": [
           "The Stags has been well beaten over longer trips and may improve for the drop to two miles."
+        ],
+        "plain_reasons": [
+          "Elite Ocean had recently run over two miles on soft ground and carried 7 lb less.",
+          "Nells Princess also carried 7 lb less and was dropping to a shorter race."
+        ],
+        "why_not_pick": [
+          "The Stags might have found two miles easier after struggling in longer races."
         ]
       },
       "lay_odds": 3.65,
@@ -15974,7 +16005,7 @@
         "potential_net_profit_decimal": "179.245283018867924528301887",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": -500.0,
+        "booked_profit_gbp": -500,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -16162,7 +16193,7 @@
       "surface": "Turf",
       "race_name": "Southwell Racecourse New Years Day Racing Handicap Steeple Chase (GBB Race)",
       "result_status": "LOSS",
-      "booked_profit_gbp": -500.0,
+      "booked_profit_gbp": -500,
       "booked_profit_decimal": "-500",
       "selection_reason": {
         "summary": "Jus De Citron: Beaten only a length over this trip at Newcastle and meets Ballymackie at level weights. He also returns after a long break. Guchen: Two wins over hurdles near this trip and a 7 lb claim, with his jumping form over fences still to prove.",
@@ -16216,6 +16247,14 @@
         ],
         "counterarguments": [
           "Ballymackie has won both chase starts. There is scope to improve from his 7 lb higher mark on his return after 294 days."
+        ],
+        "plain_reasons": [
+          "Jus De Citron had gone close over this distance and carried the same weight.",
+          "Guchen had won twice over hurdles around this distance and his jockey could take 7 lb off."
+        ],
+        "why_not_pick": [
+          "Ballymackie had won both races over fences.",
+          "Jus De Citron was back from a long break, and Guchen still had to show he could jump fences as well as hurdles."
         ]
       },
       "lay_odds": 2.92,
@@ -16261,7 +16300,7 @@
         "potential_net_profit_decimal": "247.395833333333333333333333",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": -500.0,
+        "booked_profit_gbp": -500,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -16395,7 +16434,7 @@
       "surface": "Turf",
       "race_name": "Mowden Park RFC Maiden Hurdle Race (GBB Race)",
       "result_status": "LOSS",
-      "booked_profit_gbp": -500.0,
+      "booked_profit_gbp": -500,
       "booked_profit_decimal": "-500",
       "selection_reason": {
         "summary": "Brosna Town: Rated 104 over hurdles and beaten 1¼ lengths in the Kelso maiden. He meets the favourite at level weights.",
@@ -16436,6 +16475,13 @@
         ],
         "counterarguments": [
           "Two bumper wins give Midday Rendezvous an obvious chance to make a winning hurdle debut. Brosna Town is the one proven hurdle rival in this comparison."
+        ],
+        "plain_reasons": [
+          "Brosna Town had already gone close over hurdles and carried the same weight."
+        ],
+        "why_not_pick": [
+          "Midday Rendezvous had won two races on the flat for jumping horses. That gave him a real chance on his first run over hurdles.",
+          "Brosna Town was the only rival in our comparison with proven hurdle form."
         ]
       },
       "lay_odds": 2.2,
@@ -16481,7 +16527,7 @@
         "potential_net_profit_decimal": "395.833333333333333333333333",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": -500.0,
+        "booked_profit_gbp": -500,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -16684,6 +16730,15 @@
         ],
         "counterarguments": [
           "Moyganny Phil has race fitness and may improve for the step up from 2m4f. Sporting Life's forecast preferred Latenightrumble, while Moyganny Phil headed the captured Lay offers."
+        ],
+        "plain_reasons": [
+          "Hell Hound had won here over this distance.",
+          "Rosie Baloo had won here before and carried 1 lb less after her jockey's allowance.",
+          "Latenightrumble had already won over a long distance over fences."
+        ],
+        "why_not_pick": [
+          "Moyganny Phil had raced more recently and the longer distance could suit him.",
+          "Hell Hound and Latenightrumble were both returning from long breaks."
         ]
       },
       "lay_odds": 2.82,
@@ -16863,7 +16918,7 @@
       "surface": "Turf",
       "race_name": "Thanks To All For Your Support In 2026 (Q.R.) Maiden Hurdle",
       "result_status": "LOSS",
-      "booked_profit_gbp": -500.0,
+      "booked_profit_gbp": -500,
       "booked_profit_decimal": "-500",
       "selection_reason": {
         "summary": "Reckless: Rated 116 with two maiden-hurdle seconds, including one around today's trip. Leonard Vallis: Won a soft-ground bumper and was still in contention when falling at the last on his hurdle debut. Blue Johnl: Second over the course and trip. The softer going leaves him with something to prove.",
@@ -16930,6 +16985,13 @@
         ],
         "counterarguments": [
           "Saint Tropez has scope to be better than the exposed runners first time out for Willie Mullins."
+        ],
+        "plain_reasons": [
+          "Reckless had finished second twice over hurdles, once around this distance.",
+          "Leonard Vallis had won on soft ground. Blue Johnl had finished second here over this distance."
+        ],
+        "why_not_pick": [
+          "Saint Tropez had room to improve on his first run for Willie Mullins and could be better than the more experienced horses."
         ]
       },
       "lay_odds": 3.05,
@@ -16975,7 +17037,7 @@
         "potential_net_profit_decimal": "231.707317073170731707317073",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": -500.0,
+        "booked_profit_gbp": -500,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -17203,6 +17265,13 @@
         ],
         "counterarguments": [
           "C’Mon So was beaten 0.3 lengths over 3m at Hexham and receives 5 lb from Flashy Boy."
+        ],
+        "plain_reasons": [
+          "Flashy Boy had won here over this distance.",
+          "Always Busy had a higher rating, though he was coming back from a break."
+        ],
+        "why_not_pick": [
+          "C’Mon So had only just lost over three miles at Hexham and carried 5 lb less than Flashy Boy."
         ]
       },
       "lay_odds": 4,
@@ -17390,7 +17459,7 @@
       "surface": "Turf",
       "race_name": "Dance Through The Decades Christmas Parties Maiden Hurdle Race (GBB Race)",
       "result_status": "LOSS",
-      "booked_profit_gbp": -500.0,
+      "booked_profit_gbp": -500,
       "booked_profit_decimal": "-500",
       "selection_reason": {
         "summary": "Maskarvel: Repeatable placed form over hurdles if fit after his break. Loveable Reprobate: Carlisle bumper winner with scope for the switch to hurdles. Garrincha: Cheltenham bumper second with a plausible route if he translates that form to hurdles.",
@@ -17457,6 +17526,14 @@
         ],
         "counterarguments": [
           "Quaviste’s handicap fourth at Kelso is the strongest established hurdle line here. He returns to a maiden after a recent run."
+        ],
+        "plain_reasons": [
+          "Maskarvel had finished close up more than once over hurdles.",
+          "Loveable Reprobate and Garrincha had shown ability in races without jumps."
+        ],
+        "why_not_pick": [
+          "Quaviste already had the strongest hurdle run of these horses, finishing fourth in a harder race at Kelso.",
+          "Two of his main rivals still had to show they could run as well over hurdles."
         ]
       },
       "lay_odds": 2.74,
@@ -17502,7 +17579,7 @@
         "potential_net_profit_decimal": "272.988505747126436781609195",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": -500.0,
+        "booked_profit_gbp": -500,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -17707,6 +17784,12 @@
         ],
         "counterarguments": [
           "Crown Of Ivy won on debut and can improve from that single start. The Monday Lay quote was shorter than Old Compton’s, while Sporting Life’s forecast preferred Old Compton. Recheck the market leader before any Tuesday price decision."
+        ],
+        "plain_reasons": [
+          "Old Compton had recent experience at this distance and carried 10 lb less."
+        ],
+        "why_not_pick": [
+          "Crown Of Ivy won his first race. With only one run to judge him on, he could improve enough to win again."
         ]
       },
       "lay_odds": 2.4,
@@ -17910,7 +17993,7 @@
       "surface": "AW",
       "race_name": "Unibet's New VAR Goal Guarantee Fillies' Handicap Stakes (London Mile Series Qualifier)",
       "result_status": "LOSS",
-      "booked_profit_gbp": -500.0,
+      "booked_profit_gbp": -500,
       "booked_profit_decimal": "-500",
       "selection_reason": {
         "summary": "Maria Da Silva: Won over course and distance and was beaten just 0.3 lengths at Lingfield last time. Receives 3 lb.",
@@ -17951,6 +18034,12 @@
         ],
         "counterarguments": [
           "Um Wadi ran a close second last week and has won near a mile on Tapeta. The Kempton specialist is a strong challenger in a close comparison."
+        ],
+        "plain_reasons": [
+          "Maria Da Silva had already won here over this distance, went close last time and carried 3 lb less."
+        ],
+        "why_not_pick": [
+          "Um Wadi had gone close the week before and had already won over a similar distance on an all-weather surface."
         ]
       },
       "lay_odds": 2.3,
@@ -17996,7 +18085,7 @@
         "potential_net_profit_decimal": "365.384615384615384615384615",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": -500.0,
+        "booked_profit_gbp": -500,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -18142,7 +18231,7 @@
       "surface": "AW",
       "race_name": "ARC £1M Bonus Handicap Stakes",
       "result_status": "LOSS",
-      "booked_profit_gbp": -500.0,
+      "booked_profit_gbp": -500,
       "booked_profit_decimal": "-500",
       "selection_reason": {
         "summary": "Tonal: Recently a close second over course and distance. Chalk Mountain: Close second at Kempton and a previous course-and-distance winner with a 7 lb claimant.",
@@ -18196,6 +18285,13 @@
         ],
         "counterarguments": [
           "Dragon Leader returns from 206 days off but has placed over course and distance and is drawn low. Recheck whether he is the market leader on Tuesday."
+        ],
+        "plain_reasons": [
+          "Tonal had recently gone close here over this distance.",
+          "Chalk Mountain had won here over this distance and had a jockey who could take 7 lb off."
+        ],
+        "why_not_pick": [
+          "Dragon Leader had placed here over this distance before. His low starting stall gave him another way to get a good run despite the break."
         ]
       },
       "lay_odds": 7.2,
@@ -18241,7 +18337,7 @@
         "potential_net_profit_decimal": "76.612903225806451612903226",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": -500.0,
+        "booked_profit_gbp": -500,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",

@@ -54,6 +54,7 @@ if (new URLSearchParams(location.search).get('region') === 'international') {
 .jcm-result-outcome.win{background:#14543b;color:#85efb8}.jcm-result-outcome.loss{background:#70263a;color:#ffb3c1}.jcm-result-outcome.pending{background:#364156;color:#fff}
 .jcm-result-body{display:grid;gap:12px}.jcm-result-tile{border:1px solid #52647b;border-radius:12px;background:#142237;padding:16px}.jcm-result-tile h3{margin:0 0 12px;font-size:17px;color:#ffd700}.jcm-result-tile p{margin:8px 0;overflow-wrap:anywhere}.jcm-result-stat + .jcm-result-stat{margin-top:12px}.jcm-result-stat strong{display:block;font-size:19px;overflow-wrap:anywhere}.jcm-result-body h2{font-size:clamp(25px,7vw,34px);line-height:1.2;margin:12px 0}
 .jcm-result-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px;border-top:1px solid #52647b;padding:18px 0;margin:20px 0}.jcm-result-grid strong{display:block;font-size:19px;overflow-wrap:anywhere}
+.jcm-exchange-link{display:block;text-align:center;text-decoration:none;margin-top:12px;box-sizing:border-box}
 .jcm-race-action{width:100%;padding:14px;min-height:44px;border:1px solid currentColor;border-radius:10px;background:transparent;color:var(--gold);font:inherit;font-weight:800;cursor:pointer}
 #jcm-official-panel .jcm-status.win{color:#85efb8}#jcm-official-panel .jcm-status.loss{color:#ff849d}
 @media(max-width:380px){.jcm-result-card{padding:18px 12px}.jcm-result-grid strong{font-size:17px}}
@@ -368,6 +369,19 @@ function displayedLayOdds(r){
 function detailFor(r){const matches=cardDetails.filter(m=>Boolean(m.watchList)===Boolean(r.watchList)&&m.date===r.race_date&&m.horse===r.horse&&m.course===r.course&&m.off_time_uk===r.off_time_uk);return matches.length===1?matches[0]:null;}
 function ordinal(v){const n=Number(v);if(!Number.isInteger(n)||n<1)return String(v||'Not supplied');const a=n%100;return n+(a>=11&&a<=13?'th':({1:'st',2:'nd',3:'rd'}[n%10]||'th'));}
 function margin(v){if(typeof v!=='string'||!v.trim())return 'Not supplied';return /^[0-9]*[.]?[0-9]+$/.test(v)&&Number.isFinite(Number(v))?Number(v)+' lengths':v;}
+const layLiabilityGbp=500;
+const gbp=new Intl.NumberFormat('en-GB',{style:'currency',currency:'GBP'});
+function betfairWinMarketUrl(row){
+ const quote=row.lay_price_provenance;
+ const marketId=row.betfair_win_market_id??(quote?.source_type==='BETFAIR_EXCHANGE_API_DELAYED'&&
+  quote.verification_status==='VERIFIED_API_LAY'?quote.market_id:null);
+ return /^1\.\d+$/.test(marketId??'')?'https://www.betfair.com/exchange/plus/horse-racing/market/'+marketId:null;
+}
+function layStakeForPrice(price){
+ // Work in pence using the displayed decimal odds. Round down to stay within the cap.
+ const oddsHundredths=Math.round(price*100);
+ return oddsHundredths>100?Math.floor(layLiabilityGbp*10000/(oddsHundredths-100))/100:null;
+}
 function raceInformationLink(metadata,row){
  const course=row.course.toLowerCase().replace(/\s*\(aw\)/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
  const courseSlugs=course==='chelmsford'||course==='chelmsford-city'?['chelmsford','chelmsford-city']:[course];
@@ -386,10 +400,8 @@ function raceInformationLink(metadata,row){
   }
   return {url:sportingLife+'/racing/results/'+row.race_date,label:'Sporting Life date results'};
  }
- const quote=row.lay_price_provenance;
- const marketId=row.betfair_win_market_id??(quote?.source_type==='BETFAIR_EXCHANGE_API_DELAYED'&&
-  quote.verification_status==='VERIFIED_API_LAY'?quote.market_id:null);
- if(/^1\.\d+$/.test(marketId??''))return {url:'https://www.betfair.com/exchange/plus/horse-racing/market/'+marketId};
+ const exchange=betfairWinMarketUrl(row);
+ if(exchange)return {url:exchange};
  const cardDate=new Date(row.race_date+'T12:00:00Z').toLocaleDateString('en-GB',{
   day:'2-digit',month:'long',year:'numeric',timeZone:'Europe/London',
  }).replaceAll(' ','-').toLowerCase();
@@ -494,17 +506,30 @@ window.jcmShowResearchCard=(r,m=null)=>{
  const stat=(label,value)=>'<div class="jcm-result-stat"><small>'+safe(label)+'</small><strong>'+safe(value)+'</strong></div>';
  const tile=(title,content)=>'<section class="jcm-result-tile"><h3>'+safe(title)+'</h3>'+content+'</section>';
  const watchlistAssessment=r.watchList?r.watchlist_assessment:null;
- const reasons=watchlistBullets(watchlistAssessment?.reasons);
- const counterarguments=watchlistBullets(watchlistAssessment?.counterarguments);
- const assessmentTiles=reasons&&counterarguments?tile('Reason for watching',reasons)+tile('Counterargument',counterarguments):
-  tile(r.researchOnly?'Reason for review':r.watchList?'Reason for watching':'Reason for selection',reasonContent);
+ const reasons=watchlistBullets(watchlistAssessment?.plain_reasons)||watchlistBullets(watchlistAssessment?.reasons);
+ const whyNotPick=watchlistBullets(watchlistAssessment?.why_not_pick)||
+  watchlistBullets(watchlistAssessment?.counterarguments)||
+  watchlistBullets([reason?.counterargument,r.counterargument]);
+ const assessmentTiles=r.watchList?
+  tile('Reason for watching',reasons||'<p>'+safe(roundup||'Recorded reason unavailable.')+'</p>')+
+  tile('Why it missed the Picks list',whyNotPick||watchlistBullets(['Our original record has no separate explanation for why this horse stayed on the Watchlist.'])):
+  tile(r.researchOnly?'Reason for review':'Reason for selection',reasonContent);
  const winner=stat('Winner',accepted||r.watchList&&m?.winner?m.winner:'Not yet available')+stat('Winning margin',accepted?margin(m.winning_margin_lengths):'Not yet available')+(view.css==='loss'?'':stat('Selected horse beaten by',accepted?(m.position==='PU'?'Not applicable — pulled up':margin(m.selected_beaten_lengths)):'Not yet available'));
  const odds=displayedLayOdds(r);
+ const upcoming=activeView==='todays-bets'&&r.race_date===today()&&view.css==='pending'&&
+  !r.researchOnly&&r.result_status!=='NR'&&Date.parse(r.scheduled_off_dt)>Date.now();
+ const stake=activeView==='todays-bets'&&odds!==null?layStakeForPrice(odds):null;
+ const exchangeUrl=upcoming?betfairWinMarketUrl(r):null;
+ const exchangeLink=exchangeUrl?'<a class="jcm-race-action jcm-exchange-link" href="'+safe(exchangeUrl)+
+  '" target="_blank" rel="noopener noreferrer">Open Betfair Exchange</a><small>Find '+safe(r.horse)+
+  ' and choose the pink Lay price. Check the odds before using this stake.</small>':'';
  const priceTile=tile('Lay',stat('Lay odds',odds===null?'Unavailable':odds.toFixed(2))+
-  stat('Net if beaten (£500 liability)',odds===null?'—':new Intl.NumberFormat('en-GB',{style:'currency',currency:'GBP'}).format(475/(odds-1))));
+  (activeView==='todays-bets'?stat('Lay stake for £500 liability',stake===null?'Unavailable':gbp.format(stake)):'')+
+  stat('Net if beaten (£500 liability)',odds===null?'—':gbp.format(layLiabilityGbp*.95/(odds-1)))+
+  exchangeLink);
  const raceAction=card?'<button type="button" class="jcm-race-action">'+safe(card.label??'Race information')+'</button>':'';
  overlay.querySelector('#jcm-detail-content').innerHTML='<article class="jcm-result-card"><div class="jcm-result-top"><span class="jcm-result-time">'+safe(r.off_time_uk)+'</span><div class="jcm-result-course"><strong class="jcm-race-off">'+raceFlag(r)+safe(r.course)+'</strong><small>'+safe(new Date(day+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'Europe/London'}))+' · UK time</small></div>'+confidenceBox(r,true)+'</div><div class="jcm-result-summary"><span class="jcm-result-outcome '+view.css+'">'+safe(view.label)+'</span><strong class="jcm-result-finish">'+safe(finish)+'</strong></div><div class="jcm-result-body">'+tile('Selected horse','<h2>'+safe(r.horse)+'</h2><p>'+safe(m?.race_name||'Race details not supplied')+'</p>')+tile('Race winner',winner)+assessmentTiles+priceTile+raceAction+'</div></article>';
- if(card)overlay.querySelector('.jcm-race-action').addEventListener('click',()=>{
+ if(card)overlay.querySelector('button.jcm-race-action').addEventListener('click',()=>{
   const latest=[...detailRows,...researchRows].find(row=>row.race_date===r.race_date&&row.off_time_uk===r.off_time_uk&&
    row.course===r.course&&row.horse===r.horse&&Boolean(row.watchList)===Boolean(r.watchList));
   const destination=latest?raceInformationLink(detailFor(latest)??m,latest):card;
