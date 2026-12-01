@@ -306,9 +306,9 @@
       "going": "Standard",
       "surface": "AW",
       "race_name": "AWC Season 14 Has Begun Apprentice Handicap Stakes",
-      "result_status": "PENDING",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
+      "result_status": "WIN",
+      "booked_profit_gbp": 101.06382978723404,
+      "booked_profit_decimal": "101.0638297872340425531914894",
       "selection_reason": {
         "summary": "Bajan Bandit: Course-and-distance winner and beaten 0.3 lengths at Chelmsford next time. Hope Regan's 7 lb claim leaves him conceding only 2 lb. Ernie's Valentine: Beaten 3¼ lengths by Typeface over this course and distance and gets a 7 lb swing. Sant Alessio: Course-and-distance winner, with recent form and a chance if settling into a better position.",
         "counterargument": "Typeface won here convincingly and may improve again. He is 6 lb higher and two proven course rivals have stronger terms.",
@@ -410,7 +410,7 @@
         "potential_net_profit_decimal": "101.063829787234042553191489",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": 101.06382978723404,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -454,7 +454,105 @@
           "reviewed_at": "2026-11-30T21:51:12Z"
         }
       ],
-      "result_history": []
+      "result_history": [],
+      "position": "12",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-01",
+      "result_off_time_uk": "16:15",
+      "result_course": "Wolverhampton",
+      "result_horse": "Typeface",
+      "result_off_dt": "2026-12-01T16:15:00+00:00",
+      "result_retrieved_at": "2026-12-01T16:26:32.211311Z",
+      "result_race_id": "rac_32306137708",
+      "result_horse_id": "hrs_50590337",
+      "result_website_race_id": "951819",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-01/wolverhampton/951819/awc-season-14-has-begun-apprentice-handicap",
+      "result_non_runners": [],
+      "result_website_horse_id": "1176818",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "½",
+      "selected_beaten_lengths": "19.3",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Ernie's Valentine",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "San Juanito",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "0.5"
+        },
+        {
+          "position": "3",
+          "horse": "The Ormer Gatherer",
+          "margin_from_previous": "nse",
+          "cumulative_beaten_lengths": "0.55"
+        },
+        {
+          "position": "4",
+          "horse": "Bajan Bandit",
+          "margin_from_previous": "1 ¾",
+          "cumulative_beaten_lengths": "2.3"
+        },
+        {
+          "position": "5",
+          "horse": "Port Erin",
+          "margin_from_previous": "2 ½",
+          "cumulative_beaten_lengths": "4.8"
+        },
+        {
+          "position": "6",
+          "horse": "Captain Parma",
+          "margin_from_previous": "1",
+          "cumulative_beaten_lengths": "5.8"
+        },
+        {
+          "position": "7",
+          "horse": "Sant Alessio",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "6.3"
+        },
+        {
+          "position": "8",
+          "horse": "Blazing Gaden",
+          "margin_from_previous": "hd",
+          "cumulative_beaten_lengths": "6.5"
+        },
+        {
+          "position": "9",
+          "horse": "My Boy Jack",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "7"
+        },
+        {
+          "position": "10",
+          "horse": "Belltony",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "7.3"
+        },
+        {
+          "position": "11",
+          "horse": "Upepo",
+          "margin_from_previous": "5",
+          "cumulative_beaten_lengths": "12.3"
+        },
+        {
+          "position": "12",
+          "horse": "Typeface",
+          "margin_from_previous": "7",
+          "cumulative_beaten_lengths": "19.3"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-01/wolverhampton/951819/awc-season-14-has-begun-apprentice-handicap",
+      "margin_retrieved_at": "2026-12-01T16:26:32.211311Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "12th"
     }
   ],
   "simulation_note": "Monday advance Lay capture approved for the Tuesday paper trial. £500 liability per race, 5% commission. Full matching unverified.",
