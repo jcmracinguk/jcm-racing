@@ -490,7 +490,10 @@ function paint(){
    safe(r.horse)+'</span><span class="jcm-status pending">Form review</span></button>'
   ).join('');
  }
- panel.innerHTML='<div class="jcm-panel-heading"><h2>'+title+'</h2></div>'+content;
+ const showAdvance=!results&&!window.jcmInternational&&today()>='2026-12-01'&&
+  Date.now()<Date.parse('2026-12-02T16:40:00Z')&&(day==='2026-12-01'||(day==='2026-12-02'&&!detailRows.length));
+ const advanceLink=showAdvance?'<p><a class="jcm-race-action jcm-exchange-link" href="advance-2026-12-02.html">Wednesday 2 December · Advance review</a></p>':'';
+ panel.innerHTML='<div class="jcm-panel-heading"><h2>'+title+'</h2></div>'+advanceLink+content;
 }
 window.jcmResearchResultView=resultView;
 window.jcmShowResearchCard=(r,m=null)=>{
