@@ -17148,9 +17148,9 @@
       "going": "Good",
       "surface": "Turf",
       "race_name": "Sedgefield Racecourse For Outdoor Events Handicap Steeple Chase",
-      "result_status": "PENDING",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
+      "result_status": "WIN",
+      "booked_profit_gbp": 158.33333333333334,
+      "booked_profit_decimal": "158.3333333333333333333333334",
       "selection_reason": {
         "summary": "Flashy Boy: Won over course and distance on good ground, giving him a proven route after Stay Hopeful's withdrawal. Always Busy: Higher-rated chaser with a route back to form, but comes off a break.",
         "counterargument": "C’Mon So was beaten 0.3 lengths over 3m at Hexham and receives 5 lb from Flashy Boy.",
@@ -17248,7 +17248,7 @@
         "potential_net_profit_decimal": "158.333333333333333333333333",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": 158.33333333333334,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -17292,7 +17292,66 @@
           "reviewed_at": "2026-11-30T21:51:12Z"
         }
       ],
-      "result_history": []
+      "result_history": [],
+      "position": "4",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-01",
+      "result_off_time_uk": "14:00",
+      "result_course": "Sedgefield",
+      "result_horse": "C’Mon So",
+      "result_off_dt": "2026-12-01T14:00:00+00:00",
+      "result_retrieved_at": "2026-12-01T14:14:31.502250Z",
+      "result_race_id": "rac_32306118338",
+      "result_horse_id": "hrs_49577955",
+      "result_website_race_id": "951092",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-01/sedgefield/951092/sedgefield-racecourse-for-outdoor-events-handicap-chase",
+      "result_non_runners": [
+        "Stay Hopeful"
+      ],
+      "result_website_horse_id": "1207965",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "10",
+      "selected_beaten_lengths": "15.05",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Always Busy",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Caballo Diablo",
+          "margin_from_previous": "10",
+          "cumulative_beaten_lengths": "10"
+        },
+        {
+          "position": "3",
+          "horse": "Flashy Boy",
+          "margin_from_previous": "4 ¾",
+          "cumulative_beaten_lengths": "14.75"
+        },
+        {
+          "position": "4",
+          "horse": "C'mon So",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "15.05"
+        },
+        {
+          "position": "5",
+          "horse": "Wings Of Arion",
+          "margin_from_previous": "12",
+          "cumulative_beaten_lengths": "27.05"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-01/sedgefield/951092/sedgefield-racecourse-for-outdoor-events-handicap-chase",
+      "margin_retrieved_at": "2026-12-01T14:14:31.502250Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "4th",
+      "winner": "Always Busy"
     },
     {
       "tier": "watchlist",
