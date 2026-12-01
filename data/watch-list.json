@@ -15874,9 +15874,9 @@
       "going": "Yielding To Soft",
       "surface": "Turf",
       "race_name": "Adare Manor Opportunity Maiden Hurdle",
-      "result_status": "PENDING",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
+      "result_status": "LOSS",
+      "booked_profit_gbp": -500.0,
+      "booked_profit_decimal": "-500",
       "selection_reason": {
         "summary": "Elite Ocean: Recent soft-ground run over 2m and receives 7 lb on published weights. Nells Princess: Receives 7 lb on published weights and drops in trip from her last two hurdle runs.",
         "counterargument": "The Stags has been well beaten over longer trips and may improve for the drop to two miles.",
@@ -15974,7 +15974,7 @@
         "potential_net_profit_decimal": "179.245283018867924528301887",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": -500.0,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -16018,7 +16018,112 @@
           "reviewed_at": "2026-11-30T21:51:12Z"
         }
       ],
-      "result_history": []
+      "result_history": [],
+      "position": "1",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-01",
+      "result_off_time_uk": "11:50",
+      "result_course": "Clonmel",
+      "result_horse": "The Stags",
+      "result_off_dt": "2026-12-01T11:50:00+00:00",
+      "result_retrieved_at": "2026-12-01T12:04:31.768341Z",
+      "result_race_id": "rac_32306188070",
+      "result_horse_id": "hrs_17394710417",
+      "result_website_race_id": "951817",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-01/clonmel/951817/adare-manor-opportunity-maiden-hurdle",
+      "result_non_runners": [],
+      "result_website_horse_id": "1243912",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "½",
+      "selected_beaten_lengths": null,
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "The Stags",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Felix Unger",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "0.5"
+        },
+        {
+          "position": "3",
+          "horse": "Shakita",
+          "margin_from_previous": "10",
+          "cumulative_beaten_lengths": "10.5"
+        },
+        {
+          "position": "4",
+          "horse": "Marine Tycoon",
+          "margin_from_previous": "7",
+          "cumulative_beaten_lengths": "17.5"
+        },
+        {
+          "position": "5",
+          "horse": "Elite Ocean",
+          "margin_from_previous": "1 ¾",
+          "cumulative_beaten_lengths": "19.25"
+        },
+        {
+          "position": "6",
+          "horse": "Tribal Thunder",
+          "margin_from_previous": "7",
+          "cumulative_beaten_lengths": "26.25"
+        },
+        {
+          "position": "7",
+          "horse": "Attaho",
+          "margin_from_previous": "2",
+          "cumulative_beaten_lengths": "28.25"
+        },
+        {
+          "position": "8",
+          "horse": "Gerrymadiddler",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "28.75"
+        },
+        {
+          "position": "9",
+          "horse": "Bubbly Irene",
+          "margin_from_previous": "20",
+          "cumulative_beaten_lengths": "48.75"
+        },
+        {
+          "position": "10",
+          "horse": "Castle Garden",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "49.05"
+        },
+        {
+          "position": "11",
+          "horse": "No Loose Ends",
+          "margin_from_previous": "3 ½",
+          "cumulative_beaten_lengths": "52.55"
+        },
+        {
+          "position": "12",
+          "horse": "Nells Princess",
+          "margin_from_previous": "1 ¾",
+          "cumulative_beaten_lengths": "54.3"
+        },
+        {
+          "position": "13",
+          "horse": "Checkpoint Georgie",
+          "margin_from_previous": "28",
+          "cumulative_beaten_lengths": "82.3"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-01/clonmel/951817/adare-manor-opportunity-maiden-hurdle",
+      "margin_retrieved_at": "2026-12-01T12:04:31.768341Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "1st",
+      "winner": "The Stags"
     },
     {
       "tier": "watchlist",
