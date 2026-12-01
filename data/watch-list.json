@@ -17389,9 +17389,9 @@
       "going": "Good",
       "surface": "Turf",
       "race_name": "Dance Through The Decades Christmas Parties Maiden Hurdle Race (GBB Race)",
-      "result_status": "PENDING",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
+      "result_status": "LOSS",
+      "booked_profit_gbp": -500.0,
+      "booked_profit_decimal": "-500",
       "selection_reason": {
         "summary": "Maskarvel: Repeatable placed form over hurdles if fit after his break. Loveable Reprobate: Carlisle bumper winner with scope for the switch to hurdles. Garrincha: Cheltenham bumper second with a plausible route if he translates that form to hurdles.",
         "counterargument": "Quaviste’s handicap fourth at Kelso is the strongest established hurdle line here. He returns to a maiden after a recent run.",
@@ -17502,7 +17502,7 @@
         "potential_net_profit_decimal": "272.988505747126436781609195",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": -500.0,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -17546,7 +17546,88 @@
           "reviewed_at": "2026-11-30T21:51:12Z"
         }
       ],
-      "result_history": []
+      "result_history": [],
+      "position": "1",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-01",
+      "result_off_time_uk": "14:15",
+      "result_course": "Southwell",
+      "result_horse": "Quaviste",
+      "result_off_dt": "2026-12-01T14:15:00+00:00",
+      "result_retrieved_at": "2026-12-01T14:28:31.972962Z",
+      "result_race_id": "rac_32306131897",
+      "result_horse_id": "hrs_46108153",
+      "result_website_race_id": "951115",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-01/southwell/951115/dance-through-the-decades-christmas-parties-maiden-hurdle-gbb-race",
+      "result_non_runners": [],
+      "result_website_horse_id": "1162770",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "6",
+      "selected_beaten_lengths": null,
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Quaviste",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Garrincha",
+          "margin_from_previous": "6",
+          "cumulative_beaten_lengths": "6"
+        },
+        {
+          "position": "3",
+          "horse": "Toca Poca",
+          "margin_from_previous": "8",
+          "cumulative_beaten_lengths": "14"
+        },
+        {
+          "position": "4",
+          "horse": "Maskarvel",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "15.25"
+        },
+        {
+          "position": "5",
+          "horse": "Admiral Bonzo",
+          "margin_from_previous": "3 ¼",
+          "cumulative_beaten_lengths": "18.5"
+        },
+        {
+          "position": "6",
+          "horse": "In The Post",
+          "margin_from_previous": "3 ¾",
+          "cumulative_beaten_lengths": "22.25"
+        },
+        {
+          "position": "7",
+          "horse": "Common People",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "22.75"
+        },
+        {
+          "position": "8",
+          "horse": "All Good To Go",
+          "margin_from_previous": "18",
+          "cumulative_beaten_lengths": "40.75"
+        },
+        {
+          "position": "9",
+          "horse": "Loveable Reprobate",
+          "margin_from_previous": "3",
+          "cumulative_beaten_lengths": "43.75"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-01/southwell/951115/dance-through-the-decades-christmas-parties-maiden-hurdle-gbb-race",
+      "margin_retrieved_at": "2026-12-01T14:28:31.972962Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "1st",
+      "winner": "Quaviste"
     },
     {
       "tier": "watchlist",
