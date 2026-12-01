@@ -16161,9 +16161,9 @@
       "going": "Good",
       "surface": "Turf",
       "race_name": "Southwell Racecourse New Years Day Racing Handicap Steeple Chase (GBB Race)",
-      "result_status": "PENDING",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
+      "result_status": "LOSS",
+      "booked_profit_gbp": -500.0,
+      "booked_profit_decimal": "-500",
       "selection_reason": {
         "summary": "Jus De Citron: Beaten only a length over this trip at Newcastle and meets Ballymackie at level weights. He also returns after a long break. Guchen: Two wins over hurdles near this trip and a 7 lb claim, with his jumping form over fences still to prove.",
         "counterargument": "Ballymackie has won both chase starts. There is scope to improve from his 7 lb higher mark on his return after 294 days.",
@@ -16261,7 +16261,7 @@
         "potential_net_profit_decimal": "247.395833333333333333333333",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": -500.0,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -16305,7 +16305,58 @@
           "reviewed_at": "2026-11-30T21:51:12Z"
         }
       ],
-      "result_history": []
+      "result_history": [],
+      "position": "1",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-01",
+      "result_off_time_uk": "12:10",
+      "result_course": "Southwell",
+      "result_horse": "Ballymackie",
+      "result_off_dt": "2026-12-01T12:10:00+00:00",
+      "result_retrieved_at": "2026-12-01T12:22:31.782788Z",
+      "result_race_id": "rac_32306124149",
+      "result_horse_id": "hrs_29522535",
+      "result_website_race_id": "951111",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-01/southwell/951111/southwell-racecourse-new-years-day-racing-handicap-chase-gbb-race",
+      "result_non_runners": [],
+      "result_website_horse_id": "1124874",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": null,
+      "selected_beaten_lengths": null,
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Ballymackie",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Nice One Eric",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": null
+        },
+        {
+          "position": "3",
+          "horse": "Buckna",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": null
+        },
+        {
+          "position": "4",
+          "horse": "Jus De Citron",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": null
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-01/southwell/951111/southwell-racecourse-new-years-day-racing-handicap-chase-gbb-race",
+      "margin_retrieved_at": "2026-12-01T12:22:31.782788Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "1st",
+      "winner": "Ballymackie"
     },
     {
       "tier": "watchlist",
