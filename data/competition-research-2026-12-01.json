@@ -44,9 +44,9 @@
       "going": "Good",
       "surface": "Turf",
       "race_name": "Festive Fixtures At Southwell Racecourse Handicap Hurdle Race",
-      "result_status": "PENDING",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
+      "result_status": "LOSS",
+      "booked_profit_gbp": -500.0,
+      "booked_profit_decimal": "-500",
       "selection_reason": {
         "summary": "Mr Mackay: Beaten a length at Bangor over nearly 3m. His 3 lb claim leaves him conceding 8 lb to Delta Blues Belle. Crystal Glance: Beaten 1½ lengths in the same Bangor race and her 5 lb claim leaves her conceding 5 lb. Motazzen: Course winner with consistent recent hurdle form. The step back up in trip is a question.",
         "counterargument": "Delta Blues Belle won over 3m1f at Huntingdon and finished strongly on her Worcester return. The two proven stayers make the stronger combined case on the advertised ground.",
@@ -148,7 +148,7 @@
         "potential_net_profit_decimal": "193.877551020408163265306122",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": -500.0,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -192,7 +192,72 @@
           "reviewed_at": "2026-11-30T21:51:12Z"
         }
       ],
-      "result_history": []
+      "result_history": [],
+      "position": "1",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-01",
+      "result_off_time_uk": "14:50",
+      "result_course": "Southwell",
+      "result_horse": "Delta Blues Belle",
+      "result_off_dt": "2026-12-01T14:50:00+00:00",
+      "result_retrieved_at": "2026-12-01T15:04:32.047375Z",
+      "result_race_id": "rac_32306133834",
+      "result_horse_id": "hrs_412693456",
+      "result_website_race_id": "951116",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-01/southwell/951116/festive-fixtures-at-southwell-racecourse-handicap-hurdle",
+      "result_non_runners": [
+        "Motazzen",
+        "King Jon Oliver"
+      ],
+      "result_website_horse_id": "1178914",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "nk",
+      "selected_beaten_lengths": null,
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Delta Blues Belle",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Jaytee",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "0.3"
+        },
+        {
+          "position": "3",
+          "horse": "Looking As You Are",
+          "margin_from_previous": "4 ¼",
+          "cumulative_beaten_lengths": "4.55"
+        },
+        {
+          "position": "4",
+          "horse": "Dartan",
+          "margin_from_previous": "24",
+          "cumulative_beaten_lengths": "28.55"
+        },
+        {
+          "position": "5",
+          "horse": "Mr Mackay",
+          "margin_from_previous": "20",
+          "cumulative_beaten_lengths": "48.55"
+        },
+        {
+          "position": "6",
+          "horse": "Court Cian",
+          "margin_from_previous": "18",
+          "cumulative_beaten_lengths": "66.55"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-01/southwell/951116/festive-fixtures-at-southwell-racecourse-handicap-hurdle",
+      "margin_retrieved_at": "2026-12-01T15:04:32.047375Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "1st"
     },
     {
       "tier": "selection",
