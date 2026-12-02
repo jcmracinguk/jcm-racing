@@ -44,9 +44,9 @@
       "going": "Standard",
       "surface": "AW",
       "race_name": "Midnite A Next Generation Betting App Novice Stakes (GBB/GBBPlus Race)",
-      "result_status": "PENDING",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
+      "result_status": "WIN",
+      "booked_profit_gbp": 161.01694915254237,
+      "booked_profit_decimal": "161.0169491525423728813559322",
       "selection_reason": {
         "summary": "Danseuse was beaten a head at Southwell, is 10 lb better off after allowing for the previous jockey claim, and has placed over this exact Newcastle course and distance. She leads the captured market, with Don’t Hurry Love close behind.",
         "counterargument": "Don’t Hurry Love won despite trouble in running at Southwell and could improve again on her third start.",
@@ -149,7 +149,7 @@
         "potential_net_profit_decimal": "161.016949152542372881355932203",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": 161.01694915254237,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -194,7 +194,83 @@
       "pre_publication_check": {
         "decision": "KEEP",
         "checked_at": "2026-12-02T06:10:13.361098+00:00"
-      }
+      },
+      "position": "3",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-02",
+      "result_off_time_uk": "15:18",
+      "result_course": "Newcastle",
+      "result_horse": "Don't Hurry Love",
+      "result_off_dt": "2026-12-02T15:18:00+00:00",
+      "result_retrieved_at": "2026-12-02T15:34:14.353344Z",
+      "result_race_id": "rac_32306228747",
+      "result_horse_id": "hrs_55634285",
+      "result_website_race_id": "951890",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-02/newcastle/951890/midnite-a-next-generation-betting-app-novice-stakes-gbbgbbplus-race",
+      "result_non_runners": [
+        "Super Crown"
+      ],
+      "result_website_horse_id": "1195184",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "nse",
+      "selected_beaten_lengths": "0.35",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "The Resdev Tyke",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Danseuse",
+          "margin_from_previous": "nse",
+          "cumulative_beaten_lengths": "0.05"
+        },
+        {
+          "position": "3",
+          "horse": "Don't Hurry Love",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "0.35"
+        },
+        {
+          "position": "4",
+          "horse": "Last Man Standing",
+          "margin_from_previous": "8",
+          "cumulative_beaten_lengths": "8.35"
+        },
+        {
+          "position": "5",
+          "horse": "Fridaysman",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "8.65"
+        },
+        {
+          "position": "6",
+          "horse": "Rocky River",
+          "margin_from_previous": "3 ¾",
+          "cumulative_beaten_lengths": "12.4"
+        },
+        {
+          "position": "7",
+          "horse": "Lilac Dandy",
+          "margin_from_previous": "3",
+          "cumulative_beaten_lengths": "15.4"
+        },
+        {
+          "position": "8",
+          "horse": "Little Mayhem",
+          "margin_from_previous": "3 ½",
+          "cumulative_beaten_lengths": "18.9"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-02/newcastle/951890/midnite-a-next-generation-betting-app-novice-stakes-gbbgbbplus-race",
+      "margin_retrieved_at": "2026-12-02T15:34:14.353344Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "3rd"
     }
   ],
   "competition_watchlist": []
