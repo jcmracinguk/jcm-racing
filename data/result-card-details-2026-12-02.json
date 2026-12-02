@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "details": [
+    {
+      "tier": "selection",
+      "original_status": "Selection",
+      "display_status": "Selection",
+      "original_assessment": "Strong candidate",
+      "selection_status": "SELECTION",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "official_accuracy_eligible": false,
+      "horse": "Don't Hurry Love",
+      "course": "Newcastle",
+      "country": "United Kingdom",
+      "off_time_uk": "15:18",
+      "race_id": "rac_32306228747",
+      "horse_id": "hrs_55634285",
+      "race_date": "2026-12-02",
+      "scheduled_off_dt": "2026-12-02T15:18:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-02/newcastle/racecard/951890/midnite-a-next-generation-betting-app-novice-stakes-gbb-gbbplus-race",
+      "sporting_life_race_id": "951890",
+      "racecard_verified_at": "2026-12-02T06:10:13.361098+00:00",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-02",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-12-02T06:07:25.491Z",
+      "added_at": "2026-12-02T06:10:54.541Z",
+      "user_approved_at": "2026-12-02T06:09:17Z",
+      "user_approval_text": "Approve and Publish to app",
+      "user_approval_time_note": "First GMT clock check after the publication instruction.",
+      "price_approved_at": "2026-12-02T06:09:17Z",
+      "price_approval_text": "Approve and Publish to app",
+      "original_pre_race_review_at": "2026-12-01T20:36:20Z",
+      "original_pre_race_assessment": "Danseuse was beaten a head in their Class 3 Southwell standard-Tapeta 1m4f novice on 17 November. Effective weights then were 122 lb for Don't Hurry Love after Luke Catton's 3 lb claim and 128 lb for Danseuse. Now 132 lb versus 125 lb with no claims. Danseuse is 10 lb better off on the relative comparison, was third over this exact Newcastle trip in May, and can win by settling better than at Southwell. Super Crown has shown turf ability at around 1m2f and receives 2 lb but has to transfer it to Tapeta and prove stamina. The Resdev Tyke has twice placed on turf at this broad trip range and gives away 2 lb on his AW debut. Don't Hurry Love was hampered and still won at Southwell on her return after 16 months. She can improve again and the penalty need not overcome that improvement. The 10 lb effective swing, head margin and proven opposition at the exact venue are decisive for advance form.",
+      "reason": "Danseuse was beaten a head at Southwell, is 10 lb better off after allowing for the previous jockey claim, and has placed over this exact Newcastle course and distance. She leads the captured market, with Don’t Hurry Love close behind.",
+      "counterargument": "Don’t Hurry Love won despite trouble in running at Southwell and could improve again on her third start.",
+      "field_size": 9,
+      "going": "Standard",
+      "surface": "AW",
+      "race_name": "Midnite A Next Generation Betting App Novice Stakes (GBB/GBBPlus Race)",
+      "result_status": "PENDING",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "selection_reason": {
+        "summary": "Danseuse was beaten a head at Southwell, is 10 lb better off after allowing for the previous jockey claim, and has placed over this exact Newcastle course and distance. She leads the captured market, with Don’t Hurry Love close behind.",
+        "counterargument": "Don’t Hurry Love won despite trouble in running at Southwell and could improve again on her third start.",
+        "why_still_oppose": "Danseuse leads both sides of the captured market; the target remains a close second, with Super Crown almost level on the Lay side. Danseuse was beaten a head over 1m4f on standard Tapeta at Southwell, has previously placed over this exact Newcastle trip and is 10 lb better off on effective weights after reversing the previous 3 lb claim. The target won despite interference and can improve on her third start. Super Crown needs to transfer turf form and prove stamina.",
+        "challengers": [
+          "Danseuse",
+          "Super Crown",
+          "The Resdev Tyke"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Danseuse",
+            "horse_id": "hrs_64812951"
+          },
+          {
+            "rank": 2,
+            "horse": "Super Crown",
+            "horse_id": "hrs_58316293"
+          },
+          {
+            "rank": 3,
+            "horse": "The Resdev Tyke",
+            "horse_id": "hrs_48499318"
+          }
+        ],
+        "source": "The Racing API Pro and Sporting Life",
+        "evidence_urls": [
+          "https://www.sportinglife.com/racing/racecards/2026-12-02/newcastle/racecard/951890/midnite-a-next-generation-betting-app-novice-stakes-gbb-gbbplus-race",
+          "https://www.sportinglife.com/racing/results/2026-11-17/southwell/948856/awc-season-14-has-begun-fillies-novice-stakes-gbb-gbbplus-race"
+        ],
+        "checked_at": "2026-12-02T06:07:25.491Z",
+        "sporting_life_checked_at": "2026-12-02T06:10:13.361098+00:00",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "identified_challengers": [
+        "Danseuse",
+        "Super Crown",
+        "The Resdev Tyke"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Danseuse",
+          "horse_id": "hrs_64812951"
+        },
+        {
+          "rank": 2,
+          "horse": "Super Crown",
+          "horse_id": "hrs_58316293"
+        },
+        {
+          "rank": 3,
+          "horse": "The Resdev Tyke",
+          "horse_id": "hrs_48499318"
+        }
+      ],
+      "interest_rank": 1,
+      "competition_confidence_percent": null,
+      "lay_odds": 3.95,
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "30b51e481786e9386aa879eb08578e38bc6b6830",
+        "snapshot_blob_sha": "a1e6e964ffff0c1fe3466a5f4c53f4fcd19f85a0",
+        "started_at_utc": "2026-12-02T06:02:47.458076+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-02T06:02:48.578179+00:00",
+        "retrieved_at_utc": "2026-12-02T06:02:48.159194+00:00",
+        "retrieved_at": "2026-12-02T06:02:48.159194+00:00",
+        "market_id": "1.266262644",
+        "selection_id": 4848187,
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "original_price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 29,
+        "displayed_liquidity_gbp": 29,
+        "liquidity_gbp": 29,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true,
+        "quote_quality_note": "Approved Wednesday delayed Betfair Exchange Lay at 2026-12-02T06:02:48.159194+00:00. £29.00 displayed. Full matching unverified."
+      },
+      "source": "Approved Wednesday delayed Betfair Exchange Lay at 2026-12-02T06:02:48.159194+00:00. £29.00 displayed. Full matching unverified.",
+      "price_record": "Approved Wednesday delayed Betfair Exchange Lay at 2026-12-02T06:02:48.159194+00:00. £29.00 displayed. Full matching unverified.",
+      "available_stake_gbp": 29,
+      "price_observed_at": "2026-12-02T06:02:48.159194+00:00",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 169.4915254237288,
+        "required_stake_decimal": "169.491525423728813559322033898",
+        "potential_net_profit_gbp": 161.01694915254237,
+        "potential_net_profit_decimal": "161.016949152542372881355932203",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 85.55
+      },
+      "group_membership_frozen": true,
+      "historical": false,
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "30b51e481786e9386aa879eb08578e38bc6b6830",
+          "snapshot_blob_sha": "a1e6e964ffff0c1fe3466a5f4c53f4fcd19f85a0",
+          "started_at_utc": "2026-12-02T06:02:47.458076+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-02T06:02:48.578179+00:00",
+          "retrieved_at_utc": "2026-12-02T06:02:48.159194+00:00",
+          "retrieved_at": "2026-12-02T06:02:48.159194+00:00",
+          "market_id": "1.266262644",
+          "selection_id": 4848187,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 29,
+          "displayed_liquidity_gbp": 29,
+          "liquidity_gbp": 29,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true,
+          "quote_quality_note": "Approved Wednesday delayed Betfair Exchange Lay at 2026-12-02T06:02:48.159194+00:00. £29.00 displayed. Full matching unverified.",
+          "price": 3.95
+        }
+      ],
+      "result_history": [],
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "checked_at": "2026-12-02T06:10:13.361098+00:00"
+      },
+      "date": "2026-12-02"
+    }
+  ]
+}

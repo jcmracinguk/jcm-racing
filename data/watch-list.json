@@ -18477,6 +18477,399 @@
       "margin_verification_status": "WEBSITE_CONFIRMED",
       "placing": "1st",
       "winner": "Dragon Leader"
+    },
+    {
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "original_assessment": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "official_accuracy_eligible": false,
+      "horse": "Joyau Allen",
+      "course": "Haydock",
+      "country": "United Kingdom",
+      "off_time_uk": "15:13",
+      "race_id": "rac_32306226810",
+      "horse_id": "hrs_34253282",
+      "race_date": "2026-12-02",
+      "scheduled_off_dt": "2026-12-02T15:13:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-02/haydock/racecard/951889/copybet-bog-now-for-racing-handicap-chase-gbb-race",
+      "sporting_life_race_id": "951889",
+      "racecard_verified_at": "2026-12-02T06:10:13.361098+00:00",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-02",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-12-02T06:07:25.491Z",
+      "added_at": "2026-12-02T06:10:54.541Z",
+      "user_approved_at": "2026-12-02T06:09:17Z",
+      "user_approval_text": "Approve and Publish to app",
+      "user_approval_time_note": "First GMT clock check after the publication instruction.",
+      "price_approved_at": "2026-12-02T06:09:17Z",
+      "price_approval_text": "Approve and Publish to app",
+      "original_pre_race_review_at": "2026-12-01T20:36:20Z",
+      "original_pre_race_assessment": "Up 11 lb to 110 following the Worcester win. Count Adhemar won this exact 2m3f203y Class 4 chase on good, receives 7 lb without a rider claim, and has placed on softer going. Rock On Jet also gets 7 lb and was third in a 2½m chase on good to soft at Ayr. The winner of a 15-runner Worcester handicap on good to soft could improve on his second chase start. Count Adhemar was 12 lengths behind the winner latest and is 5 lb above his Haydock winning mark; Rock On Jet is still seeking his first chase win.",
+      "reason": "Up 11 lb to 110 following the Worcester win. Count Adhemar won this exact 2m3f203y Class 4 chase on good, receives 7 lb without a rider claim, and has placed on softer going. Rock On Jet also gets 7 lb and was third in a 2½m chase on good to soft at Ayr.",
+      "counterargument": "The winner of a 15-runner Worcester handicap on good to soft could improve on his second chase start. Count Adhemar was 12 lengths behind the winner latest and is 5 lb above his Haydock winning mark; Rock On Jet is still seeking his first chase win.",
+      "field_size": 10,
+      "going": "Good to Soft (Good in places)",
+      "surface": "Turf",
+      "race_name": "CopyBet BOG Now For Racing Handicap Chase (GBB Race)",
+      "result_status": "PENDING",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "selection_reason": {
+        "summary": "Up 11 lb to 110 following the Worcester win. Count Adhemar won this exact 2m3f203y Class 4 chase on good, receives 7 lb without a rider claim, and has placed on softer going. Rock On Jet also gets 7 lb and was third in a 2½m chase on good to soft at Ayr.",
+        "counterargument": "The winner of a 15-runner Worcester handicap on good to soft could improve on his second chase start. Count Adhemar was 12 lengths behind the winner latest and is 5 lb above his Haydock winning mark; Rock On Jet is still seeking his first chase win.",
+        "why_still_oppose": "Count Adhemar and Rock On Jet remain declared, each receiving 7 lb from Joyau Allen. Count Adhemar has a course-and-distance chase win and placed on softer going. Joyau Allen is 11 lb higher in the ratings but won a 15-runner race at this trip on chase debut and can improve. Count Adhemar’s 12-length loss last time and Rock On Jet’s lack of a chase win keep it on Watchlist.",
+        "challengers": [
+          "Count Adhemar",
+          "Rock On Jet"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Count Adhemar",
+            "horse_id": "hrs_47744242"
+          },
+          {
+            "rank": 2,
+            "horse": "Rock On Jet",
+            "horse_id": "hrs_38203060"
+          }
+        ],
+        "source": "The Racing API Pro and Sporting Life",
+        "evidence_urls": [
+          "https://www.sportinglife.com/racing/racecards/2026-12-02/haydock/racecard/951889/copybet-bog-now-for-racing-handicap-chase-gbb-race"
+        ],
+        "checked_at": "2026-12-02T06:07:25.491Z",
+        "sporting_life_checked_at": "2026-12-02T06:10:13.361098+00:00",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "identified_challengers": [
+        "Count Adhemar",
+        "Rock On Jet"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Count Adhemar",
+          "horse_id": "hrs_47744242"
+        },
+        {
+          "rank": 2,
+          "horse": "Rock On Jet",
+          "horse_id": "hrs_38203060"
+        }
+      ],
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "Up 11 lb to 110 following the Worcester win. Count Adhemar won this exact 2m3f203y Class 4 chase on good, receives 7 lb without a rider claim, and has placed on softer going. Rock On Jet also gets 7 lb and was third in a 2½m chase on good to soft at Ayr."
+        ],
+        "counterarguments": [
+          "The winner of a 15-runner Worcester handicap on good to soft could improve on his second chase start. Count Adhemar was 12 lengths behind the winner latest and is 5 lb above his Haydock winning mark; Rock On Jet is still seeking his first chase win."
+        ],
+        "plain_reasons": [
+          "Count Adhemar has already won over these fences at this distance and carries 7 lb less.",
+          "Joyau Allen has to carry the extra weight from an 11 lb rise after his last win."
+        ],
+        "why_not_pick": [
+          "Joyau Allen beat 14 rivals on his first run over fences and could improve again.",
+          "Count Adhemar was beaten 12 lengths last time and carries more than when he won here."
+        ]
+      },
+      "lay_odds": 2.32,
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "30b51e481786e9386aa879eb08578e38bc6b6830",
+        "snapshot_blob_sha": "a1e6e964ffff0c1fe3466a5f4c53f4fcd19f85a0",
+        "started_at_utc": "2026-12-02T06:02:47.458076+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-02T06:02:48.578179+00:00",
+        "retrieved_at_utc": "2026-12-02T06:02:48.159194+00:00",
+        "retrieved_at": "2026-12-02T06:02:48.159194+00:00",
+        "market_id": "1.266262636",
+        "selection_id": 53866133,
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "original_price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 11.15,
+        "displayed_liquidity_gbp": 11.15,
+        "liquidity_gbp": 11.15,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true,
+        "quote_quality_note": "Approved Wednesday delayed Betfair Exchange Lay at 2026-12-02T06:02:48.159194+00:00. £11.15 displayed. Full matching unverified."
+      },
+      "source": "Approved Wednesday delayed Betfair Exchange Lay at 2026-12-02T06:02:48.159194+00:00. £11.15 displayed. Full matching unverified.",
+      "price_record": "Approved Wednesday delayed Betfair Exchange Lay at 2026-12-02T06:02:48.159194+00:00. £11.15 displayed. Full matching unverified.",
+      "available_stake_gbp": 11.15,
+      "price_observed_at": "2026-12-02T06:02:48.159194+00:00",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 378.7878787878788,
+        "required_stake_decimal": "378.787878787878787878787878787",
+        "potential_net_profit_gbp": 359.8484848484849,
+        "potential_net_profit_decimal": "359.848484848484848484848484848",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 14.72
+      },
+      "group_membership_frozen": true,
+      "historical": false,
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "30b51e481786e9386aa879eb08578e38bc6b6830",
+          "snapshot_blob_sha": "a1e6e964ffff0c1fe3466a5f4c53f4fcd19f85a0",
+          "started_at_utc": "2026-12-02T06:02:47.458076+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-02T06:02:48.578179+00:00",
+          "retrieved_at_utc": "2026-12-02T06:02:48.159194+00:00",
+          "retrieved_at": "2026-12-02T06:02:48.159194+00:00",
+          "market_id": "1.266262636",
+          "selection_id": 53866133,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 11.15,
+          "displayed_liquidity_gbp": 11.15,
+          "liquidity_gbp": 11.15,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true,
+          "quote_quality_note": "Approved Wednesday delayed Betfair Exchange Lay at 2026-12-02T06:02:48.159194+00:00. £11.15 displayed. Full matching unverified.",
+          "price": 2.32
+        }
+      ],
+      "result_history": [],
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "checked_at": "2026-12-02T06:10:13.361098+00:00"
+      }
+    },
+    {
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "original_assessment": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "official_accuracy_eligible": false,
+      "horse": "Avalon Queen",
+      "course": "Dundalk",
+      "country": "Ireland",
+      "off_time_uk": "16:40",
+      "race_id": "rac_32306263613",
+      "horse_id": "hrs_65225258",
+      "race_date": "2026-12-02",
+      "scheduled_off_dt": "2026-12-02T16:40:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-02/dundalk/racecard/951313/irish-stallion-farms-ebf-median-auction-race",
+      "sporting_life_race_id": "951313",
+      "racecard_verified_at": "2026-12-02T06:10:13.361098+00:00",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-02",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-12-02T06:07:25.491Z",
+      "added_at": "2026-12-02T06:10:54.541Z",
+      "user_approved_at": "2026-12-02T06:09:17Z",
+      "user_approval_text": "Approve and Publish to app",
+      "user_approval_time_note": "First GMT clock check after the publication instruction.",
+      "price_approved_at": "2026-12-02T06:09:17Z",
+      "price_approval_text": "Approve and Publish to app",
+      "original_pre_race_review_at": "2026-12-01T20:36:20Z",
+      "original_pre_race_assessment": "The Pipeman won a C&D median-sires maiden by eight lengths on Polytrack and is rated 95 to her 86; giving 5 lb at 132 versus 127 leaves a 4 lb edge on official ratings before improvement. Barrow Boy and Edward Thatch are proven 6f and 5f turf winners respectively and have to prove the longer trip and surface. Avalon Queen won a Class 2 7f Goodwood maiden whose form worked out, gets the 5 lb, and is unexposed on her first start for a new Irish stable. Bet365 made her shorter at this observation, while the Sporting Life forecast preferred The Pipeman. Wednesday market leadership must be rechecked. Catuai was shown doubtful/Non Runner.",
+      "reason": "The Pipeman won a C&D median-sires maiden by eight lengths on Polytrack and is rated 95 to her 86; giving 5 lb at 132 versus 127 leaves a 4 lb edge on official ratings before improvement. Barrow Boy and Edward Thatch are proven 6f and 5f turf winners respectively and have to prove the longer trip and surface.",
+      "counterargument": "Avalon Queen won a Class 2 7f Goodwood maiden whose form worked out, gets the 5 lb, and is unexposed on her first start for a new Irish stable. Bet365 made her shorter at this observation, while the Sporting Life forecast preferred The Pipeman. Wednesday market leadership must be rechecked. Catuai was shown doubtful/Non Runner.",
+      "field_size": 5,
+      "going": "Standard",
+      "surface": "AW",
+      "race_name": "Irish Stallion Farms EBF Median Auction Race",
+      "result_status": "PENDING",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "selection_reason": {
+        "summary": "The Pipeman won a C&D median-sires maiden by eight lengths on Polytrack and is rated 95 to her 86; giving 5 lb at 132 versus 127 leaves a 4 lb edge on official ratings before improvement. Barrow Boy and Edward Thatch are proven 6f and 5f turf winners respectively and have to prove the longer trip and surface.",
+        "counterargument": "Avalon Queen won a Class 2 7f Goodwood maiden whose form worked out, gets the 5 lb, and is unexposed on her first start for a new Irish stable. Bet365 made her shorter at this observation, while the Sporting Life forecast preferred The Pipeman. Wednesday market leadership must be rechecked. Catuai was shown doubtful/Non Runner.",
+        "why_still_oppose": "Catuai flagged removed on the Exchange and shown non-runner/doubtful by Sporting Life. The Pipeman and all principal challengers remain active. The Pipeman won by 8 lengths on this 7f Polytrack course and has 4 lb on adjusted official ratings after conceding 5 lb. Avalon Queen is the narrow current market leader, gets weight, and won a Class 2 Goodwood maiden with scope to improve for a new stable.",
+        "challengers": [
+          "The Pipeman",
+          "Barrow Boy",
+          "Edward Thatch"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "The Pipeman",
+            "horse_id": "hrs_65869594"
+          },
+          {
+            "rank": 2,
+            "horse": "Barrow Boy",
+            "horse_id": "hrs_64073135"
+          },
+          {
+            "rank": 3,
+            "horse": "Edward Thatch",
+            "horse_id": "hrs_62168071"
+          }
+        ],
+        "source": "The Racing API Pro and Sporting Life",
+        "evidence_urls": [
+          "https://www.sportinglife.com/racing/racecards/2026-12-02/dundalk/racecard/951313/irish-stallion-farms-ebf-median-auction-race"
+        ],
+        "checked_at": "2026-12-02T06:07:25.491Z",
+        "sporting_life_checked_at": "2026-12-02T06:10:13.361098+00:00",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "identified_challengers": [
+        "The Pipeman",
+        "Barrow Boy",
+        "Edward Thatch"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "The Pipeman",
+          "horse_id": "hrs_65869594"
+        },
+        {
+          "rank": 2,
+          "horse": "Barrow Boy",
+          "horse_id": "hrs_64073135"
+        },
+        {
+          "rank": 3,
+          "horse": "Edward Thatch",
+          "horse_id": "hrs_62168071"
+        }
+      ],
+      "watchlist_assessment": {
+        "strength": 3,
+        "reasons": [
+          "The Pipeman won a C&D median-sires maiden by eight lengths on Polytrack and is rated 95 to her 86; giving 5 lb at 132 versus 127 leaves a 4 lb edge on official ratings before improvement. Barrow Boy and Edward Thatch are proven 6f and 5f turf winners respectively and have to prove the longer trip and surface."
+        ],
+        "counterarguments": [
+          "Avalon Queen won a Class 2 7f Goodwood maiden whose form worked out, gets the 5 lb, and is unexposed on her first start for a new Irish stable. Bet365 made her shorter at this observation, while the Sporting Life forecast preferred The Pipeman. Wednesday market leadership must be rechecked. Catuai was shown doubtful/Non Runner."
+        ],
+        "plain_reasons": [
+          "The Pipeman won by eight lengths here over the same distance on this surface.",
+          "Even after giving Avalon Queen 5 lb, The Pipeman is still rated 4 lb better."
+        ],
+        "why_not_pick": [
+          "Avalon Queen already won a good race over this distance on grass and carries less weight.",
+          "She has only raced three times and could improve on her first run for a new stable.",
+          "Check the latest odds to confirm Avalon Queen is still among the favourites."
+        ]
+      },
+      "lay_odds": 3.6,
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "30b51e481786e9386aa879eb08578e38bc6b6830",
+        "snapshot_blob_sha": "a1e6e964ffff0c1fe3466a5f4c53f4fcd19f85a0",
+        "started_at_utc": "2026-12-02T06:02:47.458076+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-02T06:02:48.578179+00:00",
+        "retrieved_at_utc": "2026-12-02T06:02:48.361801+00:00",
+        "retrieved_at": "2026-12-02T06:02:48.361801+00:00",
+        "market_id": "1.266265144",
+        "selection_id": 99072863,
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "original_price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 10,
+        "displayed_liquidity_gbp": 10,
+        "liquidity_gbp": 10,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true,
+        "quote_quality_note": "Approved Wednesday delayed Betfair Exchange Lay at 2026-12-02T06:02:48.361801+00:00. £10.00 displayed. Full matching unverified."
+      },
+      "source": "Approved Wednesday delayed Betfair Exchange Lay at 2026-12-02T06:02:48.361801+00:00. £10.00 displayed. Full matching unverified.",
+      "price_record": "Approved Wednesday delayed Betfair Exchange Lay at 2026-12-02T06:02:48.361801+00:00. £10.00 displayed. Full matching unverified.",
+      "available_stake_gbp": 10,
+      "price_observed_at": "2026-12-02T06:02:48.361801+00:00",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 192.30769230769232,
+        "required_stake_decimal": "192.307692307692307692307692307",
+        "potential_net_profit_gbp": 182.69230769230768,
+        "potential_net_profit_decimal": "182.692307692307692307692307692",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 26
+      },
+      "group_membership_frozen": true,
+      "historical": false,
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "30b51e481786e9386aa879eb08578e38bc6b6830",
+          "snapshot_blob_sha": "a1e6e964ffff0c1fe3466a5f4c53f4fcd19f85a0",
+          "started_at_utc": "2026-12-02T06:02:47.458076+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-02T06:02:48.578179+00:00",
+          "retrieved_at_utc": "2026-12-02T06:02:48.361801+00:00",
+          "retrieved_at": "2026-12-02T06:02:48.361801+00:00",
+          "market_id": "1.266265144",
+          "selection_id": 99072863,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 10,
+          "displayed_liquidity_gbp": 10,
+          "liquidity_gbp": 10,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true,
+          "quote_quality_note": "Approved Wednesday delayed Betfair Exchange Lay at 2026-12-02T06:02:48.361801+00:00. £10.00 displayed. Full matching unverified.",
+          "price": 3.6
+        }
+      ],
+      "result_history": [],
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "checked_at": "2026-12-02T06:10:13.361098+00:00"
+      }
     }
   ]
 }
