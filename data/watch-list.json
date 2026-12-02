@@ -18769,9 +18769,9 @@
       "going": "Standard",
       "surface": "AW",
       "race_name": "Irish Stallion Farms EBF Median Auction Race",
-      "result_status": "PENDING",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
+      "result_status": "WIN",
+      "booked_profit_gbp": 182.69230769230768,
+      "booked_profit_decimal": "182.6923076923076923076923077",
       "selection_reason": {
         "summary": "The Pipeman won a C&D median-sires maiden by eight lengths on Polytrack and is rated 95 to her 86; giving 5 lb at 132 versus 127 leaves a 4 lb edge on official ratings before improvement. Barrow Boy and Edward Thatch are proven 6f and 5f turf winners respectively and have to prove the longer trip and surface.",
         "counterargument": "Avalon Queen won a Class 2 7f Goodwood maiden whose form worked out, gets the 5 lb, and is unexposed on her first start for a new Irish stable. Bet365 made her shorter at this observation, while the Sporting Life forecast preferred The Pipeman. Wednesday market leadership must be rechecked. Catuai was shown doubtful/Non Runner.",
@@ -18889,7 +18889,7 @@
         "potential_net_profit_decimal": "182.692307692307692307692307692",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": 182.69230769230768,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -18934,7 +18934,61 @@
       "pre_publication_check": {
         "decision": "KEEP",
         "checked_at": "2026-12-02T06:10:13.361098+00:00"
-      }
+      },
+      "position": "4",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-02",
+      "result_off_time_uk": "16:40",
+      "result_course": "Dundalk",
+      "result_horse": "Avalon Queen",
+      "result_off_dt": "2026-12-02T16:40:00+00:00",
+      "result_retrieved_at": "2026-12-02T16:52:14.745301Z",
+      "result_race_id": "rac_32306263613",
+      "result_horse_id": "hrs_65225258",
+      "result_website_race_id": "951313",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-02/dundalk/951313/irish-stallion-farms-ebf-median-auction-race",
+      "result_non_runners": [
+        "Catuai",
+        "Edward Thatch"
+      ],
+      "result_website_horse_id": "1226072",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "½",
+      "selected_beaten_lengths": "7.25",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Barrow Boy",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "The Pipeman",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "0.5"
+        },
+        {
+          "position": "3",
+          "horse": "Supreme Lord",
+          "margin_from_previous": "2 ½",
+          "cumulative_beaten_lengths": "3"
+        },
+        {
+          "position": "4",
+          "horse": "Avalon Queen",
+          "margin_from_previous": "4 ¼",
+          "cumulative_beaten_lengths": "7.25"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-02/dundalk/951313/irish-stallion-farms-ebf-median-auction-race",
+      "margin_retrieved_at": "2026-12-02T16:52:14.745301Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "4th",
+      "winner": "Barrow Boy"
     }
   ]
 }
