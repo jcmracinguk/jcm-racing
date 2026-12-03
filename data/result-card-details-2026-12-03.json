@@ -1,0 +1,366 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-03",
+  "details": [
+    {
+      "tier": "selection",
+      "original_status": "Selection",
+      "display_status": "Selection",
+      "original_assessment": "Strong candidate",
+      "selection_status": "SELECTION",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "official_accuracy_eligible": false,
+      "horse": "Onefortheditch",
+      "course": "Thurles",
+      "country": "Ireland",
+      "off_time_uk": "12:05",
+      "race_id": "rac_32306275235",
+      "horse_id": "hrs_30122974",
+      "race_date": "2026-12-03",
+      "scheduled_off_dt": "2026-12-03T12:05:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-03/thurles/racecard/951341/racing-again-december-19th-handicap-chase-0-100",
+      "sporting_life_race_id": "951341",
+      "racecard_verified_at": "2026-12-03T06:13:04.852396780Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-03",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-12-03T06:03:12Z",
+      "added_at": "2026-12-03T06:13:04.852396780Z",
+      "user_approved_at": "2026-12-03T06:10:23Z\n/workspace/scratch/9dd95074ca5a\n.\n..\n.codex",
+      "user_approval_text": "OK, publish all.",
+      "user_approval_time_note": "First GMT clock check after publication instruction.",
+      "price_approved_at": "2026-12-03T06:10:23Z\n/workspace/scratch/9dd95074ca5a\n.\n..\n.codex",
+      "price_approval_text": "OK, publish all.",
+      "original_pre_race_review_at": "2026-12-02T21:50:04Z",
+      "original_pre_race_assessment": "Island McCoo was second of 15 in a 0–100 over virtually the same course and distance on good on 12 November and third over 2m5f on good at Sligo. Both are on chase mark 90. Claimed loads are 153 lb for Island McCoo and 151 lb for Onefortheditch. Onefortheditch unseated at the third in that same Thurles race and again at Clonmel a week earlier. At Tramore she led and won over 2m5f on soft to heavy off hurdle mark 108. She can win this if she gets into a rhythm and jumps cleanly off her chase mark, with a 2 lb effective advantage on Island McCoo.",
+      "reason": "Island McCoo was second in the same grade over virtually the same course and distance. Onefortheditch has unseated on both recent chase starts, including in that race.",
+      "counterargument": "Onefortheditch won at this trip over hurdles off a mark of 108 and races off 90 here. She gives herself a strong chance if she jumps cleanly.",
+      "field_size": 16,
+      "going": "Good",
+      "surface": "Turf",
+      "race_name": "Racing Again December 19th Handicap Steeplechase",
+      "result_status": "PENDING",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "selection_reason": {
+        "summary": "Island McCoo was second in the same grade over virtually the same course and distance. Onefortheditch has unseated on both recent chase starts, including in that race.",
+        "counterargument": "Onefortheditch won at this trip over hurdles off a mark of 108 and races off 90 here. She gives herself a strong chance if she jumps cleanly.",
+        "why_still_oppose": "Island McCoo was second of 15 here on 12 November over 2m5f132y on good in the 0–100 and third over 2m5f on good at Sligo. Both are rated 90. Island McCoo carries 153 lb after 5 lb; the selection carries 151 lb after 7 lb. Onefortheditch unseated in that same Thurles race and on the previous chase start. She won over 2m5f on soft to heavy at Tramore off hurdle mark 108. A clean round and the 2 lb effective advantage provide her strongest winning route.",
+        "challengers": [
+          "Island McCoo"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Island McCoo",
+            "horse_id": "hrs_31287816"
+          }
+        ],
+        "source": "The Racing API Pro and Sporting Life",
+        "evidence_urls": [
+          "https://www.sportinglife.com/racing/racecards/2026-12-03/thurles/racecard/951341/racing-again-december-19th-handicap-chase-0-100"
+        ],
+        "checked_at": "2026-12-03T06:13:04.852396780Z",
+        "sporting_life_checked_at": "2026-12-03T06:13:04.852396780Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "identified_challengers": [
+        "Island McCoo"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Island McCoo",
+          "horse_id": "hrs_31287816"
+        }
+      ],
+      "interest_rank": 1,
+      "competition_confidence_percent": null,
+      "lay_odds": 3.55,
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "f5a0e9a33175aa1ef658d7f57db7fc3bb8da2177",
+        "snapshot_blob_sha": "4ea1202b9d5c8ee0478541e912647432678a0a0f",
+        "started_at_utc": "2026-12-03T05:58:05.175924+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-03T05:58:06.405738+00:00",
+        "retrieved_at_utc": "2026-12-03T05:58:05.600316+00:00",
+        "retrieved_at": "2026-12-03T05:58:05.600316+00:00",
+        "market_id": "1.266325452",
+        "selection_id": 13775706,
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "original_price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 11.22,
+        "displayed_liquidity_gbp": 11.22,
+        "liquidity_gbp": 11.22,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true,
+        "quote_quality_note": "Approved Thursday delayed Betfair Exchange Lay at 2026-12-03T05:58:05.600316+00:00. £11.22 displayed. Full matching unverified."
+      },
+      "betfair_win_market_id": "1.266325452",
+      "source": "Approved Thursday delayed Betfair Exchange Lay at 2026-12-03T05:58:05.600316+00:00. £11.22 displayed. Full matching unverified.",
+      "price_record": "Approved Thursday delayed Betfair Exchange Lay at 2026-12-03T05:58:05.600316+00:00. £11.22 displayed. Full matching unverified.",
+      "available_stake_gbp": 11.22,
+      "price_observed_at": "2026-12-03T05:58:05.600316+00:00",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 196.07843137254903,
+        "required_stake_decimal": "196.078431372549019607843137254",
+        "displayed_stake_gbp": 196.07,
+        "potential_net_profit_gbp": 186.27450980392157,
+        "potential_net_profit_decimal": "186.274509803921568627450980392",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 28.61
+      },
+      "group_membership_frozen": true,
+      "historical": false,
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "f5a0e9a33175aa1ef658d7f57db7fc3bb8da2177",
+          "snapshot_blob_sha": "4ea1202b9d5c8ee0478541e912647432678a0a0f",
+          "started_at_utc": "2026-12-03T05:58:05.175924+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-03T05:58:06.405738+00:00",
+          "retrieved_at_utc": "2026-12-03T05:58:05.600316+00:00",
+          "retrieved_at": "2026-12-03T05:58:05.600316+00:00",
+          "market_id": "1.266325452",
+          "selection_id": 13775706,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 11.22,
+          "displayed_liquidity_gbp": 11.22,
+          "liquidity_gbp": 11.22,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true,
+          "quote_quality_note": "Approved Thursday delayed Betfair Exchange Lay at 2026-12-03T05:58:05.600316+00:00. £11.22 displayed. Full matching unverified.",
+          "price": 3.55
+        }
+      ],
+      "result_history": [],
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "checked_at": "2026-12-03T06:13:04.852396780Z",
+        "reserve_status": "Three unnamed-rider reserves in the Exchange/Pro lists, excluded from the main comparative assessment; IHRB 10:00 GMT reserve deadline."
+      },
+      "ranked_challengers_history": [
+        {
+          "recorded_at": "2026-12-02T21:50:04Z",
+          "horses": [
+            "Island McCoo"
+          ]
+        }
+      ]
+    },
+    {
+      "tier": "selection",
+      "original_status": "Selection",
+      "display_status": "Selection",
+      "original_assessment": "Strong candidate",
+      "selection_status": "SELECTION",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "official_accuracy_eligible": false,
+      "horse": "Roxy Russet",
+      "course": "Wincanton",
+      "country": "United Kingdom",
+      "off_time_uk": "12:32",
+      "race_id": "rac_32306418573",
+      "horse_id": "hrs_59710847",
+      "race_date": "2026-12-03",
+      "scheduled_off_dt": "2026-12-03T12:32:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-03/wincanton/racecard/951551/cds-ds-mares-novices-hurdle-gbb-race",
+      "sporting_life_race_id": "951551",
+      "racecard_verified_at": "2026-12-03T06:13:04.852396780Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-03",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-12-03T06:03:12Z",
+      "added_at": "2026-12-03T06:13:04.852396780Z",
+      "user_approved_at": "2026-12-03T06:10:23Z\n/workspace/scratch/9dd95074ca5a\n.\n..\n.codex",
+      "user_approval_text": "OK, publish all.",
+      "user_approval_time_note": "First GMT clock check after publication instruction.",
+      "price_approved_at": "2026-12-03T06:10:23Z\n/workspace/scratch/9dd95074ca5a\n.\n..\n.codex",
+      "price_approval_text": "OK, publish all.",
+      "original_pre_race_review_at": "2026-12-02T21:50:04Z",
+      "original_pre_race_assessment": "Another Classic was half a length behind in a good-ground Class 4 over 2m3f188y at Sedgefield on her Rules debut despite being slightly hampered. She gets 7 lb today after both 5 lb claims (149 versus 156), compared with 4 lb effective at Sedgefield (153 versus 157). Just A Heartbeat, 147 lb after a 7 lb claim, was second over a similar trip on good at Huntingdon. Roxy Russet fought back and kept finding at Sedgefield. She can improve too and retain the margin if settling near the lead. Today's 2m5f82y and good to firm require confirmation; the main pair's direct evidence is from good ground.",
+      "reason": "Another Classic was just half a length behind and is 3 lb better off relative to Roxy Russet after claims. Just A Heartbeat has placed at a similar trip and carries 9 lb less.",
+      "counterargument": "Roxy Russet fought off Another Classic at Sedgefield and could improve again. The longer trip and faster ground make the earlier comparison less certain.",
+      "field_size": 5,
+      "going": "Good To Firm",
+      "surface": "Turf",
+      "race_name": "CDS DS Mares' Novices' Hurdle Race (GBB Race)",
+      "result_status": "PENDING",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "selection_reason": {
+        "summary": "Another Classic was just half a length behind and is 3 lb better off relative to Roxy Russet after claims. Just A Heartbeat has placed at a similar trip and carries 9 lb less.",
+        "counterargument": "Roxy Russet fought off Another Classic at Sedgefield and could improve again. The longer trip and faster ground make the earlier comparison less certain.",
+        "why_still_oppose": "Another Classic was half a length second to Roxy Russet on good in a Class 4 at Sedgefield. The effective weights there were 153 vs 157 lb. Today both riders claim 5 lb, yielding 149 vs 156 lb. Just A Heartbeat carries 147 lb after 7 lb and was second over 2m4f145y on good at Huntingdon. Roxy Russet fought off the challenge at Sedgefield and could improve herself. Good to firm and 2m5f82y remain the transfer risks. Maxi Mirage has a staying-on Windsor fourth; Briery Bluebelle’s bumper placing is offset by a poor hurdle debut.",
+        "challengers": [
+          "Another Classic",
+          "Just A Heartbeat"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Another Classic",
+            "horse_id": "hrs_17394833491"
+          },
+          {
+            "rank": 2,
+            "horse": "Just A Heartbeat",
+            "horse_id": "hrs_46449844"
+          }
+        ],
+        "source": "The Racing API Pro and Sporting Life",
+        "evidence_urls": [
+          "https://www.sportinglife.com/racing/racecards/2026-12-03/wincanton/racecard/951551/cds-ds-mares-novices-hurdle-gbb-race"
+        ],
+        "checked_at": "2026-12-03T06:13:04.852396780Z",
+        "sporting_life_checked_at": "2026-12-03T06:13:04.852396780Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "identified_challengers": [
+        "Another Classic",
+        "Just A Heartbeat"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Another Classic",
+          "horse_id": "hrs_17394833491"
+        },
+        {
+          "rank": 2,
+          "horse": "Just A Heartbeat",
+          "horse_id": "hrs_46449844"
+        }
+      ],
+      "interest_rank": 2,
+      "competition_confidence_percent": null,
+      "lay_odds": 4.9,
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "f5a0e9a33175aa1ef658d7f57db7fc3bb8da2177",
+        "snapshot_blob_sha": "4ea1202b9d5c8ee0478541e912647432678a0a0f",
+        "started_at_utc": "2026-12-03T05:58:05.175924+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-03T05:58:06.405738+00:00",
+        "retrieved_at_utc": "2026-12-03T05:58:05.600316+00:00",
+        "retrieved_at": "2026-12-03T05:58:05.600316+00:00",
+        "market_id": "1.266326175",
+        "selection_id": 92688756,
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "original_price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 10.83,
+        "displayed_liquidity_gbp": 10.83,
+        "liquidity_gbp": 10.83,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true,
+        "quote_quality_note": "Approved Thursday delayed Betfair Exchange Lay at 2026-12-03T05:58:05.600316+00:00. £10.83 displayed. Full matching unverified."
+      },
+      "betfair_win_market_id": "1.266326175",
+      "source": "Approved Thursday delayed Betfair Exchange Lay at 2026-12-03T05:58:05.600316+00:00. £10.83 displayed. Full matching unverified.",
+      "price_record": "Approved Thursday delayed Betfair Exchange Lay at 2026-12-03T05:58:05.600316+00:00. £10.83 displayed. Full matching unverified.",
+      "available_stake_gbp": 10.83,
+      "price_observed_at": "2026-12-03T05:58:05.600316+00:00",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 128.2051282051282,
+        "required_stake_decimal": "128.205128205128205128205128205",
+        "displayed_stake_gbp": 128.2,
+        "potential_net_profit_gbp": 121.79487179487178,
+        "potential_net_profit_decimal": "121.794871794871794871794871794",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 42.24
+      },
+      "group_membership_frozen": true,
+      "historical": false,
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "f5a0e9a33175aa1ef658d7f57db7fc3bb8da2177",
+          "snapshot_blob_sha": "4ea1202b9d5c8ee0478541e912647432678a0a0f",
+          "started_at_utc": "2026-12-03T05:58:05.175924+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-03T05:58:06.405738+00:00",
+          "retrieved_at_utc": "2026-12-03T05:58:05.600316+00:00",
+          "retrieved_at": "2026-12-03T05:58:05.600316+00:00",
+          "market_id": "1.266326175",
+          "selection_id": 92688756,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 10.83,
+          "displayed_liquidity_gbp": 10.83,
+          "liquidity_gbp": 10.83,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true,
+          "quote_quality_note": "Approved Thursday delayed Betfair Exchange Lay at 2026-12-03T05:58:05.600316+00:00. £10.83 displayed. Full matching unverified.",
+          "price": 4.9
+        }
+      ],
+      "result_history": [],
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "checked_at": "2026-12-03T06:13:04.852396780Z"
+      },
+      "ranked_challengers_history": [
+        {
+          "recorded_at": "2026-12-02T21:50:04Z",
+          "horses": [
+            "Another Classic",
+            "Just A Heartbeat"
+          ]
+        }
+      ]
+    }
+  ]
+}

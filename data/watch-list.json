@@ -18989,6 +18989,1452 @@
       "margin_verification_status": "WEBSITE_CONFIRMED",
       "placing": "4th",
       "winner": "Barrow Boy"
+    },
+    {
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "original_assessment": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "official_accuracy_eligible": false,
+      "horse": "Poniros",
+      "course": "Thurles",
+      "country": "Ireland",
+      "off_time_uk": "11:30",
+      "race_id": "rac_32306273298",
+      "horse_id": "hrs_37407377",
+      "race_date": "2026-12-03",
+      "scheduled_off_dt": "2026-12-03T11:30:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-03/thurles/racecard/951340/thurles-racecourse-beginners-chase",
+      "sporting_life_race_id": "951340",
+      "racecard_verified_at": "2026-12-03T06:13:04.852396780Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-03",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-12-03T06:03:12Z",
+      "added_at": "2026-12-03T06:13:04.852396780Z",
+      "user_approved_at": "2026-12-03T06:10:23Z\n/workspace/scratch/9dd95074ca5a\n.\n..\n.codex",
+      "user_approval_text": "OK, publish all.",
+      "user_approval_time_note": "First GMT clock check after publication instruction.",
+      "price_approved_at": "2026-12-03T06:10:23Z\n/workspace/scratch/9dd95074ca5a\n.\n..\n.codex",
+      "price_approval_text": "OK, publish all.",
+      "original_pre_race_review_at": "2026-12-02T21:50:04Z",
+      "original_pre_race_assessment": "Mode Avion was a neck second over 2m1½f on good at Sligo and third at Wexford. He receives 6 lb, 160 versus 166 lb; his Sligo run is a close trip and going match. Le Labo supplies a second route through a Naas hurdle win and Punchestown Grade 1 third, with ground and chase transfer to prove. Poniros won the Triumph on his hurdle debut and ran Grade 1 form more than once. A fluent first round could let his class decide it.",
+      "reason": "Mode Avion has gone close twice over fences and carries 6 lb less.",
+      "counterargument": "Poniros won the Triumph on his hurdle debut and can win if his Grade 1 ability transfers to fences.",
+      "field_size": 11,
+      "going": "Good",
+      "surface": "Turf",
+      "race_name": "Thurles Racecourse Beginners Steeplechase",
+      "result_status": "PENDING",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "selection_reason": {
+        "summary": "Mode Avion has gone close twice over fences and carries 6 lb less.",
+        "counterargument": "Poniros won the Triumph on his hurdle debut and can win if his Grade 1 ability transfers to fences.",
+        "why_still_oppose": "Mode Avion was second on good at Sligo and third at Wexford, and receives 6 lb (160 vs 166). Le Labo supplies the second supported route through Grade 3 hurdle winning form and a Grade 1 third. Poniros won the Triumph on his hurdle debut.",
+        "challengers": [
+          "Mode Avion",
+          "Le Labo"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Mode Avion",
+            "horse_id": "hrs_58596629"
+          },
+          {
+            "rank": 2,
+            "horse": "Le Labo",
+            "horse_id": "hrs_50465800"
+          }
+        ],
+        "source": "The Racing API Pro and Sporting Life",
+        "evidence_urls": [
+          "https://www.sportinglife.com/racing/racecards/2026-12-03/thurles/racecard/951340/thurles-racecourse-beginners-chase"
+        ],
+        "checked_at": "2026-12-03T06:13:04.852396780Z",
+        "sporting_life_checked_at": "2026-12-03T06:13:04.852396780Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "identified_challengers": [
+        "Mode Avion",
+        "Le Labo"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Mode Avion",
+          "horse_id": "hrs_58596629"
+        },
+        {
+          "rank": 2,
+          "horse": "Le Labo",
+          "horse_id": "hrs_50465800"
+        }
+      ],
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "Mode Avion has gone close twice over fences and carries 6 lb less."
+        ],
+        "counterarguments": [
+          "Poniros won the Triumph on his hurdle debut and can win if his Grade 1 ability transfers to fences."
+        ],
+        "plain_reasons": [
+          "Mode Avion has gone close twice over fences and carries 6 lb less."
+        ],
+        "why_not_pick": [
+          "Poniros has already won a Grade 1 on debut in a new discipline.",
+          "Mode Avion’s best chase runs set a lower standard than Poniros’s best hurdle form."
+        ]
+      },
+      "watchlist_test": "Can Poniros’s Grade 1 hurdle ability carry him past a race-fit, proven chaser on his first start over fences?",
+      "lay_odds": 2.5,
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "f5a0e9a33175aa1ef658d7f57db7fc3bb8da2177",
+        "snapshot_blob_sha": "4ea1202b9d5c8ee0478541e912647432678a0a0f",
+        "started_at_utc": "2026-12-03T05:58:05.175924+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-03T05:58:06.405738+00:00",
+        "retrieved_at_utc": "2026-12-03T05:58:05.600316+00:00",
+        "retrieved_at": "2026-12-03T05:58:05.600316+00:00",
+        "market_id": "1.266325441",
+        "selection_id": 61291656,
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "original_price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 28.7,
+        "displayed_liquidity_gbp": 28.7,
+        "liquidity_gbp": 28.7,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true,
+        "quote_quality_note": "Approved Thursday delayed Betfair Exchange Lay at 2026-12-03T05:58:05.600316+00:00. £28.70 displayed. Full matching unverified."
+      },
+      "betfair_win_market_id": "1.266325441",
+      "source": "Approved Thursday delayed Betfair Exchange Lay at 2026-12-03T05:58:05.600316+00:00. £28.70 displayed. Full matching unverified.",
+      "price_record": "Approved Thursday delayed Betfair Exchange Lay at 2026-12-03T05:58:05.600316+00:00. £28.70 displayed. Full matching unverified.",
+      "available_stake_gbp": 28.7,
+      "price_observed_at": "2026-12-03T05:58:05.600316+00:00",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 333.3333333333333,
+        "required_stake_decimal": "333.333333333333333333333333333",
+        "displayed_stake_gbp": 333.33,
+        "potential_net_profit_gbp": 316.6666666666667,
+        "potential_net_profit_decimal": "316.666666666666666666666666666",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 43.05
+      },
+      "group_membership_frozen": true,
+      "historical": false,
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "f5a0e9a33175aa1ef658d7f57db7fc3bb8da2177",
+          "snapshot_blob_sha": "4ea1202b9d5c8ee0478541e912647432678a0a0f",
+          "started_at_utc": "2026-12-03T05:58:05.175924+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-03T05:58:06.405738+00:00",
+          "retrieved_at_utc": "2026-12-03T05:58:05.600316+00:00",
+          "retrieved_at": "2026-12-03T05:58:05.600316+00:00",
+          "market_id": "1.266325441",
+          "selection_id": 61291656,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 28.7,
+          "displayed_liquidity_gbp": 28.7,
+          "liquidity_gbp": 28.7,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true,
+          "quote_quality_note": "Approved Thursday delayed Betfair Exchange Lay at 2026-12-03T05:58:05.600316+00:00. £28.70 displayed. Full matching unverified.",
+          "price": 2.5
+        }
+      ],
+      "result_history": [],
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "checked_at": "2026-12-03T06:13:04.852396780Z"
+      },
+      "prospective_theory": {
+        "id": "JCM_CHASE_DEBUT_TRANSFER_COMPETITION",
+        "version": 1
+      },
+      "ranked_challengers_history": [
+        {
+          "recorded_at": "2026-12-02T21:50:04Z",
+          "horses": [
+            "Mode Avion",
+            "Le Labo"
+          ]
+        }
+      ]
+    },
+    {
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "original_assessment": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "official_accuracy_eligible": false,
+      "horse": "Final Surprise",
+      "course": "Market Rasen",
+      "country": "United Kingdom",
+      "off_time_uk": "11:48",
+      "race_id": "rac_32306385644",
+      "horse_id": "hrs_51557975",
+      "race_date": "2026-12-03",
+      "scheduled_off_dt": "2026-12-03T11:48:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-03/market-rasen/racecard/951536/think-thoroughbred-think-ireland-conditional-jockeys-handicap-hurdle",
+      "sporting_life_race_id": "951536",
+      "racecard_verified_at": "2026-12-03T06:13:04.852396780Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-03",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-12-03T06:03:12Z",
+      "added_at": "2026-12-03T06:13:04.852396780Z",
+      "user_approved_at": "2026-12-03T06:10:23Z\n/workspace/scratch/9dd95074ca5a\n.\n..\n.codex",
+      "user_approval_text": "OK, publish all.",
+      "user_approval_time_note": "First GMT clock check after publication instruction.",
+      "price_approved_at": "2026-12-03T06:10:23Z\n/workspace/scratch/9dd95074ca5a\n.\n..\n.codex",
+      "price_approval_text": "OK, publish all.",
+      "original_pre_race_review_at": "2026-12-02T21:50:04Z",
+      "original_pre_race_assessment": "Ballygeary won this Class 4 course and distance on good and was subsequently second twice, including on good to soft. Both are on 106 and carry 164 lb with no claim. Freddy Robinson won this race last year and returns to hurdling. Final Surprise won a Class 4 at Uttoxeter and was only 8½ lengths behind in a big-field Cheltenham Class 3. He has upside at five and drops in grade.",
+      "reason": "Ballygeary has won here and carries the same weight as Final Surprise.",
+      "counterargument": "Final Surprise can win by repeating his Uttoxeter form in this easier grade after a respectable Cheltenham run.",
+      "field_size": 6,
+      "going": "Good To Soft",
+      "surface": "Turf",
+      "race_name": "Think Thoroughbred, Think Ireland Conditional Jockeys' Handicap Hurdle Race",
+      "result_status": "PENDING",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "selection_reason": {
+        "summary": "Ballygeary has won here and carries the same weight as Final Surprise.",
+        "counterargument": "Final Surprise can win by repeating his Uttoxeter form in this easier grade after a respectable Cheltenham run.",
+        "why_still_oppose": "Ballygeary has won and been placed twice over the nominal 2m125y course and distance, including a Class 4 second on good to soft. Both run on mark 106 and carry 164 lb with no claim. Today’s reported rail addition is 198 yards. Lightning Flash is also a relevant course winner but his win came in Class 5 and he was sixth next time.",
+        "challengers": [
+          "Ballygeary",
+          "Freddy Robinson"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Ballygeary",
+            "horse_id": "hrs_29522605"
+          },
+          {
+            "rank": 2,
+            "horse": "Freddy Robinson",
+            "horse_id": "hrs_25082330"
+          }
+        ],
+        "source": "The Racing API Pro and Sporting Life",
+        "evidence_urls": [
+          "https://www.sportinglife.com/racing/racecards/2026-12-03/market-rasen/racecard/951536/think-thoroughbred-think-ireland-conditional-jockeys-handicap-hurdle"
+        ],
+        "checked_at": "2026-12-03T06:13:04.852396780Z",
+        "sporting_life_checked_at": "2026-12-03T06:13:04.852396780Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "identified_challengers": [
+        "Ballygeary",
+        "Freddy Robinson"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Ballygeary",
+          "horse_id": "hrs_29522605"
+        },
+        {
+          "rank": 2,
+          "horse": "Freddy Robinson",
+          "horse_id": "hrs_25082330"
+        }
+      ],
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "Ballygeary has won here and carries the same weight as Final Surprise."
+        ],
+        "counterarguments": [
+          "Final Surprise can win by repeating his Uttoxeter form in this easier grade after a respectable Cheltenham run."
+        ],
+        "plain_reasons": [
+          "Ballygeary has won here and carries the same weight as Final Surprise."
+        ],
+        "why_not_pick": [
+          "Final Surprise won at Uttoxeter and drops in grade after a respectable Cheltenham run.",
+          "The extra yardage reduces the precision of Ballygeary’s course-and-distance comparison."
+        ]
+      },
+      "watchlist_test": "Does repeated course-and-distance form beat the class drop at equal weights?",
+      "lay_odds": 2.76,
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "f5a0e9a33175aa1ef658d7f57db7fc3bb8da2177",
+        "snapshot_blob_sha": "4ea1202b9d5c8ee0478541e912647432678a0a0f",
+        "started_at_utc": "2026-12-03T05:58:05.175924+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-03T05:58:06.405738+00:00",
+        "retrieved_at_utc": "2026-12-03T05:58:05.600316+00:00",
+        "retrieved_at": "2026-12-03T05:58:05.600316+00:00",
+        "market_id": "1.266326292",
+        "selection_id": 91656939,
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "original_price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 16.35,
+        "displayed_liquidity_gbp": 16.35,
+        "liquidity_gbp": 16.35,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true,
+        "quote_quality_note": "Approved Thursday delayed Betfair Exchange Lay at 2026-12-03T05:58:05.600316+00:00. £16.35 displayed. Full matching unverified."
+      },
+      "betfair_win_market_id": "1.266326292",
+      "source": "Approved Thursday delayed Betfair Exchange Lay at 2026-12-03T05:58:05.600316+00:00. £16.35 displayed. Full matching unverified.",
+      "price_record": "Approved Thursday delayed Betfair Exchange Lay at 2026-12-03T05:58:05.600316+00:00. £16.35 displayed. Full matching unverified.",
+      "available_stake_gbp": 16.35,
+      "price_observed_at": "2026-12-03T05:58:05.600316+00:00",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 284.0909090909091,
+        "required_stake_decimal": "284.090909090909090909090909090",
+        "displayed_stake_gbp": 284.09,
+        "potential_net_profit_gbp": 269.8863636363637,
+        "potential_net_profit_decimal": "269.886363636363636363636363636",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 28.78
+      },
+      "group_membership_frozen": true,
+      "historical": false,
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "f5a0e9a33175aa1ef658d7f57db7fc3bb8da2177",
+          "snapshot_blob_sha": "4ea1202b9d5c8ee0478541e912647432678a0a0f",
+          "started_at_utc": "2026-12-03T05:58:05.175924+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-03T05:58:06.405738+00:00",
+          "retrieved_at_utc": "2026-12-03T05:58:05.600316+00:00",
+          "retrieved_at": "2026-12-03T05:58:05.600316+00:00",
+          "market_id": "1.266326292",
+          "selection_id": 91656939,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 16.35,
+          "displayed_liquidity_gbp": 16.35,
+          "liquidity_gbp": 16.35,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true,
+          "quote_quality_note": "Approved Thursday delayed Betfair Exchange Lay at 2026-12-03T05:58:05.600316+00:00. £16.35 displayed. Full matching unverified.",
+          "price": 2.76
+        }
+      ],
+      "result_history": [],
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "checked_at": "2026-12-03T06:13:04.852396780Z"
+      },
+      "ranked_challengers_history": [
+        {
+          "recorded_at": "2026-12-02T21:50:04Z",
+          "horses": [
+            "Ballygeary",
+            "Freddy Robinson"
+          ]
+        }
+      ]
+    },
+    {
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "original_assessment": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "official_accuracy_eligible": false,
+      "horse": "Enjoy Your Life",
+      "course": "Market Rasen",
+      "country": "United Kingdom",
+      "off_time_uk": "14:08",
+      "race_id": "rac_32306393392",
+      "horse_id": "hrs_21378427",
+      "race_date": "2026-12-03",
+      "scheduled_off_dt": "2026-12-03T14:08:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-03/market-rasen/racecard/951540/irish-thoroughbred-marketing-handicap-chase",
+      "sporting_life_race_id": "951540",
+      "racecard_verified_at": "2026-12-03T06:13:04.852396780Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-03",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-12-03T06:03:12Z",
+      "added_at": "2026-12-03T06:13:04.852396780Z",
+      "user_approved_at": "2026-12-03T06:10:23Z\n/workspace/scratch/9dd95074ca5a\n.\n..\n.codex",
+      "user_approval_text": "OK, publish all.",
+      "user_approval_time_note": "First GMT clock check after publication instruction.",
+      "price_approved_at": "2026-12-03T06:10:23Z\n/workspace/scratch/9dd95074ca5a\n.\n..\n.codex",
+      "price_approval_text": "OK, publish all.",
+      "original_pre_race_review_at": "2026-12-03T06:03:12Z",
+      "original_pre_race_assessment": "Moor End won a Class 5 over nearly 3m on good to soft at Chepstow off 95 and was third over 2m6f125y at Stratford on the softer side of good to soft on his comeback. He runs off 96 and carries 162 lb. Enjoy Your Life runs off 102 and carries 165 lb after Ned Fox’s 3 lb claim. The reported 264-yard rail addition strengthens the relevance of staying form. Mixedwave is a course-and-distance winner, but is also returning from a break. Enjoy Your Life ran off 112 on his last start and has gone well fresh before; his best form can win from this mark. His old Wincanton second was remote, so it was not counted as strong current evidence.",
+      "reason": "Moor End won over almost three miles on similar ground and carries 3 lb less.",
+      "counterargument": "Enjoy Your Life has gone well fresh before and his old form makes him well handicapped if he is ready to reproduce it.",
+      "field_size": 11,
+      "going": "Good To Soft",
+      "surface": "Turf",
+      "race_name": "Irish Thoroughbred Marketing Handicap Steeple Chase",
+      "result_status": "PENDING",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "selection_reason": {
+        "summary": "Moor End won over almost three miles on similar ground and carries 3 lb less.",
+        "counterargument": "Enjoy Your Life has gone well fresh before and his old form makes him well handicapped if he is ready to reproduce it.",
+        "why_still_oppose": "Moor End won a Class 5 over nearly 3m on good to soft at Chepstow off 95 and was third over 2m6f125y at Stratford on the softer side of good to soft on his comeback. He runs off 96 and carries 162 lb. Enjoy Your Life runs off 102 and carries 165 lb after Ned Fox’s 3 lb claim. The reported 264-yard rail addition strengthens the relevance of staying form. Mixedwave is a course-and-distance winner, but is also returning from a break. Enjoy Your Life ran off 112 on his last start and has gone well fresh before; his best form can win from this mark. His old Wincanton second was remote, so it was not counted as strong current evidence.",
+        "challengers": [
+          "Moor End",
+          "Mixedwave"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Moor End",
+            "horse_id": "hrs_39488309"
+          },
+          {
+            "rank": 2,
+            "horse": "Mixedwave",
+            "horse_id": "hrs_24228890"
+          }
+        ],
+        "source": "The Racing API Pro and Sporting Life",
+        "evidence_urls": [
+          "https://www.sportinglife.com/racing/racecards/2026-12-03/market-rasen/racecard/951540/irish-thoroughbred-marketing-handicap-chase"
+        ],
+        "checked_at": "2026-12-03T06:13:04.852396780Z",
+        "sporting_life_checked_at": "2026-12-03T06:13:04.852396780Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "identified_challengers": [
+        "Moor End",
+        "Mixedwave"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Moor End",
+          "horse_id": "hrs_39488309"
+        },
+        {
+          "rank": 2,
+          "horse": "Mixedwave",
+          "horse_id": "hrs_24228890"
+        }
+      ],
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "Moor End won over almost three miles on similar ground and carries 3 lb less."
+        ],
+        "counterarguments": [
+          "Enjoy Your Life has gone well fresh before and his old form makes him well handicapped if he is ready to reproduce it."
+        ],
+        "plain_reasons": [
+          "Moor End won over almost three miles on similar ground and carries 3 lb less."
+        ],
+        "why_not_pick": [
+          "Enjoy Your Life has a lower mark than when last seen and has run well fresh before.",
+          "Moor End has the recent staying form, but has still made jumping mistakes, including on his reappearance."
+        ]
+      },
+      "watchlist_test": "Can recent staying chase form beat a well-handicapped runner returning from 587 days off?",
+      "lay_odds": 5.8,
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "f5a0e9a33175aa1ef658d7f57db7fc3bb8da2177",
+        "snapshot_blob_sha": "4ea1202b9d5c8ee0478541e912647432678a0a0f",
+        "started_at_utc": "2026-12-03T05:58:05.175924+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-03T05:58:06.405738+00:00",
+        "retrieved_at_utc": "2026-12-03T05:58:05.801178+00:00",
+        "retrieved_at": "2026-12-03T05:58:05.801178+00:00",
+        "market_id": "1.266326342",
+        "selection_id": 4112340,
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "original_price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 14.97,
+        "displayed_liquidity_gbp": 14.97,
+        "liquidity_gbp": 14.97,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true,
+        "quote_quality_note": "Approved Thursday delayed Betfair Exchange Lay at 2026-12-03T05:58:05.801178+00:00. £14.97 displayed. Full matching unverified."
+      },
+      "betfair_win_market_id": "1.266326342",
+      "source": "Approved Thursday delayed Betfair Exchange Lay at 2026-12-03T05:58:05.801178+00:00. £14.97 displayed. Full matching unverified.",
+      "price_record": "Approved Thursday delayed Betfair Exchange Lay at 2026-12-03T05:58:05.801178+00:00. £14.97 displayed. Full matching unverified.",
+      "available_stake_gbp": 14.97,
+      "price_observed_at": "2026-12-03T05:58:05.801178+00:00",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 104.16666666666667,
+        "required_stake_decimal": "104.166666666666666666666666666",
+        "displayed_stake_gbp": 104.16,
+        "potential_net_profit_gbp": 98.95833333333334,
+        "potential_net_profit_decimal": "98.958333333333333333333333333",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 71.86
+      },
+      "group_membership_frozen": true,
+      "historical": false,
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "f5a0e9a33175aa1ef658d7f57db7fc3bb8da2177",
+          "snapshot_blob_sha": "4ea1202b9d5c8ee0478541e912647432678a0a0f",
+          "started_at_utc": "2026-12-03T05:58:05.175924+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-03T05:58:06.405738+00:00",
+          "retrieved_at_utc": "2026-12-03T05:58:05.801178+00:00",
+          "retrieved_at": "2026-12-03T05:58:05.801178+00:00",
+          "market_id": "1.266326342",
+          "selection_id": 4112340,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 14.97,
+          "displayed_liquidity_gbp": 14.97,
+          "liquidity_gbp": 14.97,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true,
+          "quote_quality_note": "Approved Thursday delayed Betfair Exchange Lay at 2026-12-03T05:58:05.801178+00:00. £14.97 displayed. Full matching unverified.",
+          "price": 5.8
+        }
+      ],
+      "result_history": [],
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "checked_at": "2026-12-03T06:13:04.852396780Z"
+      }
+    },
+    {
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "original_assessment": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "official_accuracy_eligible": false,
+      "horse": "Noble Recall",
+      "course": "Market Rasen",
+      "country": "United Kingdom",
+      "off_time_uk": "14:43",
+      "race_id": "rac_32306395329",
+      "horse_id": "hrs_39315136",
+      "race_date": "2026-12-03",
+      "scheduled_off_dt": "2026-12-03T14:43:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-03/market-rasen/racecard/951541/it-pays-to-buy-irish-handicap-chase",
+      "sporting_life_race_id": "951541",
+      "racecard_verified_at": "2026-12-03T06:13:04.852396780Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-03",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-12-03T06:03:12Z",
+      "added_at": "2026-12-03T06:13:04.852396780Z",
+      "user_approved_at": "2026-12-03T06:10:23Z\n/workspace/scratch/9dd95074ca5a\n.\n..\n.codex",
+      "user_approval_text": "OK, publish all.",
+      "user_approval_time_note": "First GMT clock check after publication instruction.",
+      "price_approved_at": "2026-12-03T06:10:23Z\n/workspace/scratch/9dd95074ca5a\n.\n..\n.codex",
+      "price_approval_text": "OK, publish all.",
+      "original_pre_race_review_at": "2026-12-02T21:50:04Z",
+      "original_pre_race_assessment": "A Great Excuse was third on reappearance at Lingfield over 2m4f in Class 5, has also placed over 2m3f on soft, and carries 163 lb after 5 lb. Mersey Street beat A Great Excuse in that Lingfield run and has won over 2m3f, but the latter improves the relative terms through the claim and the softer-going comparison. Mersey Street carries 162 lb; Woodview Lad carries 163 lb and has a recent Southwell chase second in this grade. Noble Recall won on similar ground here over 2m5f, has been second over today's exact trip and carries 156 lb even after the rise.",
+      "reason": "Noble Recall is 7 lb higher after his last win. A Great Excuse and Mersey Street have recent form over fences at this level.",
+      "counterargument": "Noble Recall has won at this track and finished second over the nominal trip. He remains lighter than the principal opponents after the rise.",
+      "field_size": 11,
+      "going": "Good To Soft",
+      "surface": "Turf",
+      "race_name": "It Pays To Buy Irish Handicap Steeple Chase",
+      "result_status": "PENDING",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "selection_reason": {
+        "summary": "Noble Recall is 7 lb higher after his last win. A Great Excuse and Mersey Street have recent form over fences at this level.",
+        "counterargument": "Noble Recall has won at this track and finished second over the nominal trip. He remains lighter than the principal opponents after the rise.",
+        "why_still_oppose": "A Great Excuse was third in a Class 5 over 2m4f at Lingfield and has placed over 2m3f on soft. His 5 lb claim leaves 163 lb. Mersey Street beat him at Lingfield and carries 162 lb. Noble Recall carries 156 lb, won here last time, and has already finished second over the nominal trip. Today’s reported rail addition is 192 yards. Ostrava Du Berlais leads the captured book but the established recent opposition case is independent of her revival.",
+        "challengers": [
+          "A Great Excuse",
+          "Mersey Street",
+          "Woodview Lad"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "A Great Excuse",
+            "horse_id": "hrs_40494013"
+          },
+          {
+            "rank": 2,
+            "horse": "Mersey Street",
+            "horse_id": "hrs_29226127"
+          },
+          {
+            "rank": 3,
+            "horse": "Woodview Lad",
+            "horse_id": "hrs_51800392"
+          }
+        ],
+        "source": "The Racing API Pro and Sporting Life",
+        "evidence_urls": [
+          "https://www.sportinglife.com/racing/racecards/2026-12-03/market-rasen/racecard/951541/it-pays-to-buy-irish-handicap-chase"
+        ],
+        "checked_at": "2026-12-03T06:13:04.852396780Z",
+        "sporting_life_checked_at": "2026-12-03T06:13:04.852396780Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "identified_challengers": [
+        "A Great Excuse",
+        "Mersey Street",
+        "Woodview Lad"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "A Great Excuse",
+          "horse_id": "hrs_40494013"
+        },
+        {
+          "rank": 2,
+          "horse": "Mersey Street",
+          "horse_id": "hrs_29226127"
+        },
+        {
+          "rank": 3,
+          "horse": "Woodview Lad",
+          "horse_id": "hrs_51800392"
+        }
+      ],
+      "watchlist_assessment": {
+        "strength": 3,
+        "reasons": [
+          "Noble Recall is 7 lb higher after his last win. A Great Excuse and Mersey Street have recent form over fences at this level."
+        ],
+        "counterarguments": [
+          "Noble Recall has won at this track and finished second over the nominal trip. He remains lighter than the principal opponents after the rise."
+        ],
+        "plain_reasons": [
+          "Noble Recall is 7 lb higher after his last win. A Great Excuse and Mersey Street have recent form over fences at this level."
+        ],
+        "why_not_pick": [
+          "Noble Recall has already won at this track and remains lighter than the main rivals after the rise.",
+          "His previous second here gives him a credible route if he repeats that effort."
+        ]
+      },
+      "watchlist_test": "Does a 7 lb rise expose Noble Recall against recent Class 5 chase form?",
+      "lay_odds": 5,
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "f5a0e9a33175aa1ef658d7f57db7fc3bb8da2177",
+        "snapshot_blob_sha": "4ea1202b9d5c8ee0478541e912647432678a0a0f",
+        "started_at_utc": "2026-12-03T05:58:05.175924+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-03T05:58:06.405738+00:00",
+        "retrieved_at_utc": "2026-12-03T05:58:05.801178+00:00",
+        "retrieved_at": "2026-12-03T05:58:05.801178+00:00",
+        "market_id": "1.266326348",
+        "selection_id": 65806211,
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "original_price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 52.15,
+        "displayed_liquidity_gbp": 52.15,
+        "liquidity_gbp": 52.15,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true,
+        "quote_quality_note": "Approved Thursday delayed Betfair Exchange Lay at 2026-12-03T05:58:05.801178+00:00. £52.15 displayed. Full matching unverified."
+      },
+      "betfair_win_market_id": "1.266326348",
+      "source": "Approved Thursday delayed Betfair Exchange Lay at 2026-12-03T05:58:05.801178+00:00. £52.15 displayed. Full matching unverified.",
+      "price_record": "Approved Thursday delayed Betfair Exchange Lay at 2026-12-03T05:58:05.801178+00:00. £52.15 displayed. Full matching unverified.",
+      "available_stake_gbp": 52.15,
+      "price_observed_at": "2026-12-03T05:58:05.801178+00:00",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 125,
+        "required_stake_decimal": "125",
+        "displayed_stake_gbp": 125,
+        "potential_net_profit_gbp": 118.75,
+        "potential_net_profit_decimal": "118.75",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 208.6
+      },
+      "group_membership_frozen": true,
+      "historical": false,
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "f5a0e9a33175aa1ef658d7f57db7fc3bb8da2177",
+          "snapshot_blob_sha": "4ea1202b9d5c8ee0478541e912647432678a0a0f",
+          "started_at_utc": "2026-12-03T05:58:05.175924+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-03T05:58:06.405738+00:00",
+          "retrieved_at_utc": "2026-12-03T05:58:05.801178+00:00",
+          "retrieved_at": "2026-12-03T05:58:05.801178+00:00",
+          "market_id": "1.266326348",
+          "selection_id": 65806211,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 52.15,
+          "displayed_liquidity_gbp": 52.15,
+          "liquidity_gbp": 52.15,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true,
+          "quote_quality_note": "Approved Thursday delayed Betfair Exchange Lay at 2026-12-03T05:58:05.801178+00:00. £52.15 displayed. Full matching unverified.",
+          "price": 5
+        }
+      ],
+      "result_history": [],
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "checked_at": "2026-12-03T06:13:04.852396780Z"
+      },
+      "prospective_theory": {
+        "id": "JCM_CHASE_RISE_OPPOSITION",
+        "version": 1
+      },
+      "ranked_challengers_history": [
+        {
+          "recorded_at": "2026-12-02T21:50:04Z",
+          "horses": [
+            "A Great Excuse",
+            "Mersey Street",
+            "Woodview Lad"
+          ]
+        }
+      ]
+    },
+    {
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "original_assessment": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "official_accuracy_eligible": false,
+      "horse": "South Shore",
+      "course": "Southwell (AW)",
+      "country": "United Kingdom",
+      "off_time_uk": "16:30",
+      "race_id": "rac_32306399203",
+      "horse_id": "hrs_35321048",
+      "race_date": "2026-12-03",
+      "scheduled_off_dt": "2026-12-03T16:30:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-03/southwell/racecard/951991/midnite-built-different-handicap",
+      "sporting_life_race_id": "951991",
+      "racecard_verified_at": "2026-12-03T06:13:04.852396780Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-03",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-12-03T06:03:12Z",
+      "added_at": "2026-12-03T06:13:04.852396780Z",
+      "user_approved_at": "2026-12-03T06:10:23Z\n/workspace/scratch/9dd95074ca5a\n.\n..\n.codex",
+      "user_approval_text": "OK, publish all.",
+      "user_approval_time_note": "First GMT clock check after publication instruction.",
+      "price_approved_at": "2026-12-03T06:10:23Z\n/workspace/scratch/9dd95074ca5a\n.\n..\n.codex",
+      "price_approval_text": "OK, publish all.",
+      "original_pre_race_review_at": "2026-12-02T21:50:04Z",
+      "original_pre_race_assessment": "Castan and Jax Edge were separated by a head in this Class 5 course and distance on 17 November. Castan has three course-and-distance wins and carries 132 lb to South Shore's 133; Jax Edge carries 135 lb. The direct 17 November race included different claims so do not treat the listed weights as a clean unchanged comparison. South Shore was only about 1¼ lengths behind in a Class 4 over this course and distance off 75 on 7 November, drops to Class 5 off 73, and won at this level on turf.",
+      "reason": "Castan and Jax Edge finished a head apart here at this distance in the same grade.",
+      "counterargument": "South Shore finished close up in a stronger race here and drops in class and handicap mark.",
+      "field_size": 12,
+      "going": "Standard",
+      "surface": "AW",
+      "race_name": "Midnite Built Different Handicap Stakes",
+      "result_status": "PENDING",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "selection_reason": {
+        "summary": "Castan and Jax Edge finished a head apart here at this distance in the same grade.",
+        "counterargument": "South Shore finished close up in a stronger race here and drops in class and handicap mark.",
+        "why_still_oppose": "Castan beat Jax Edge by a head over this course and distance in Class 5 and has three course-and-distance wins. The declared weights with no claims on the three are Castan 132, South Shore 133 and Jax Edge 135 lb. South Shore was only about 1¼ lengths behind in a Class 4 here off 75 and drops to Class 5 off 73.",
+        "challengers": [
+          "Castan",
+          "Jax Edge"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Castan",
+            "horse_id": "hrs_29918210"
+          },
+          {
+            "rank": 2,
+            "horse": "Jax Edge",
+            "horse_id": "hrs_30850463"
+          }
+        ],
+        "source": "The Racing API Pro and Sporting Life",
+        "evidence_urls": [
+          "https://www.sportinglife.com/racing/racecards/2026-12-03/southwell/racecard/951991/midnite-built-different-handicap"
+        ],
+        "checked_at": "2026-12-03T06:13:04.852396780Z",
+        "sporting_life_checked_at": "2026-12-03T06:13:04.852396780Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "identified_challengers": [
+        "Castan",
+        "Jax Edge"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Castan",
+          "horse_id": "hrs_29918210"
+        },
+        {
+          "rank": 2,
+          "horse": "Jax Edge",
+          "horse_id": "hrs_30850463"
+        }
+      ],
+      "watchlist_assessment": {
+        "strength": 3,
+        "reasons": [
+          "Castan and Jax Edge finished a head apart here at this distance in the same grade."
+        ],
+        "counterarguments": [
+          "South Shore finished close up in a stronger race here and drops in class and handicap mark."
+        ],
+        "plain_reasons": [
+          "Castan and Jax Edge finished a head apart here at this distance in the same grade."
+        ],
+        "why_not_pick": [
+          "South Shore was close in a stronger race here and drops in grade and handicap mark."
+        ]
+      },
+      "watchlist_test": "Does proven Class 5 Tapeta sprint form beat the class dropper?",
+      "lay_odds": 5.8,
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "f5a0e9a33175aa1ef658d7f57db7fc3bb8da2177",
+        "snapshot_blob_sha": "4ea1202b9d5c8ee0478541e912647432678a0a0f",
+        "started_at_utc": "2026-12-03T05:58:05.175924+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-03T05:58:06.405738+00:00",
+        "retrieved_at_utc": "2026-12-03T05:58:06.007575+00:00",
+        "retrieved_at": "2026-12-03T05:58:06.007575+00:00",
+        "market_id": "1.266326361",
+        "selection_id": 55581778,
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "original_price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 10.63,
+        "displayed_liquidity_gbp": 10.63,
+        "liquidity_gbp": 10.63,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true,
+        "quote_quality_note": "Approved Thursday delayed Betfair Exchange Lay at 2026-12-03T05:58:06.007575+00:00. £10.63 displayed. Full matching unverified."
+      },
+      "betfair_win_market_id": "1.266326361",
+      "source": "Approved Thursday delayed Betfair Exchange Lay at 2026-12-03T05:58:06.007575+00:00. £10.63 displayed. Full matching unverified.",
+      "price_record": "Approved Thursday delayed Betfair Exchange Lay at 2026-12-03T05:58:06.007575+00:00. £10.63 displayed. Full matching unverified.",
+      "available_stake_gbp": 10.63,
+      "price_observed_at": "2026-12-03T05:58:06.007575+00:00",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 104.16666666666667,
+        "required_stake_decimal": "104.166666666666666666666666666",
+        "displayed_stake_gbp": 104.16,
+        "potential_net_profit_gbp": 98.95833333333334,
+        "potential_net_profit_decimal": "98.958333333333333333333333333",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 51.02
+      },
+      "group_membership_frozen": true,
+      "historical": false,
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "f5a0e9a33175aa1ef658d7f57db7fc3bb8da2177",
+          "snapshot_blob_sha": "4ea1202b9d5c8ee0478541e912647432678a0a0f",
+          "started_at_utc": "2026-12-03T05:58:05.175924+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-03T05:58:06.405738+00:00",
+          "retrieved_at_utc": "2026-12-03T05:58:06.007575+00:00",
+          "retrieved_at": "2026-12-03T05:58:06.007575+00:00",
+          "market_id": "1.266326361",
+          "selection_id": 55581778,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 10.63,
+          "displayed_liquidity_gbp": 10.63,
+          "liquidity_gbp": 10.63,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true,
+          "quote_quality_note": "Approved Thursday delayed Betfair Exchange Lay at 2026-12-03T05:58:06.007575+00:00. £10.63 displayed. Full matching unverified.",
+          "price": 5.8
+        }
+      ],
+      "result_history": [],
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "checked_at": "2026-12-03T06:13:04.852396780Z"
+      },
+      "ranked_challengers_history": [
+        {
+          "recorded_at": "2026-12-02T21:50:04Z",
+          "horses": [
+            "Castan",
+            "Jax Edge"
+          ]
+        }
+      ]
+    },
+    {
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "original_assessment": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "official_accuracy_eligible": false,
+      "horse": "Brave Leader",
+      "course": "Southwell (AW)",
+      "country": "United Kingdom",
+      "off_time_uk": "17:30",
+      "race_id": "rac_32306403077",
+      "horse_id": "hrs_57255660",
+      "race_date": "2026-12-03",
+      "scheduled_off_dt": "2026-12-03T17:30:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-03/southwell/racecard/951544/midnite-ain-t-your-grandad-s-bookie-handicap",
+      "sporting_life_race_id": "951544",
+      "racecard_verified_at": "2026-12-03T06:13:04.852396780Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-03",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-12-03T06:03:12Z",
+      "added_at": "2026-12-03T06:13:04.852396780Z",
+      "user_approved_at": "2026-12-03T06:10:23Z\n/workspace/scratch/9dd95074ca5a\n.\n..\n.codex",
+      "user_approval_text": "OK, publish all.",
+      "user_approval_time_note": "First GMT clock check after publication instruction.",
+      "price_approved_at": "2026-12-03T06:10:23Z\n/workspace/scratch/9dd95074ca5a\n.\n..\n.codex",
+      "price_approval_text": "OK, publish all.",
+      "original_pre_race_review_at": "2026-12-02T21:50:04Z",
+      "original_pre_race_assessment": "Golspie won over this course and distance and was second over effectively the same course and distance on 22 October in Class 4. He races off the same mark as his Newcastle Class 5 second and gives 3 lb (136 versus 133). Chesneys Charm brings recent AW placings but a weaker win record and shorter-trip form. Brave Leader was sixth over this course and distance before switching yards. Since then he won over close to 11f at Kempton and was beaten narrowly over 12f at Lingfield off a mark 6 lb higher. His improvement can carry over.",
+      "reason": "Golspie has won over this course and distance. Tortured Soul finished close behind Brave Leader last time and meets him on better terms.",
+      "counterargument": "Brave Leader has improved for his new yard and was beaten a nose at Lingfield after a 6 lb rise.",
+      "field_size": 10,
+      "going": "Standard",
+      "surface": "AW",
+      "race_name": "Midnite Ain't Your Grandad's Bookie Handicap Stakes",
+      "result_status": "PENDING",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "selection_reason": {
+        "summary": "Golspie has won over this course and distance. Tortured Soul finished close behind Brave Leader last time and meets him on better terms.",
+        "counterargument": "Brave Leader has improved for his new yard and was beaten a nose at Lingfield after a 6 lb rise.",
+        "why_still_oppose": "Golspie won over this course and distance and finished second in the Class 5 here on 22 October. He carries 136 lb to Brave Leader’s 133 lb. Tortured Soul is a three-time course-and-distance winner, was within a length of Brave Leader in the same Lingfield race and improves the relative terms by 3 lb (gave 5 lb there and gives 2 lb here). Advance ranking listed Golspie then Chesneys Charm. The Thursday evidence adds Tortured Soul second and retains the original rank record.",
+        "challengers": [
+          "Golspie",
+          "Tortured Soul",
+          "Chesneys Charm"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Golspie",
+            "horse_id": "hrs_35123662"
+          },
+          {
+            "rank": 2,
+            "horse": "Tortured Soul",
+            "horse_id": "hrs_36738604"
+          },
+          {
+            "rank": 3,
+            "horse": "Chesneys Charm",
+            "horse_id": "hrs_42226226"
+          }
+        ],
+        "source": "The Racing API Pro and Sporting Life",
+        "evidence_urls": [
+          "https://www.sportinglife.com/racing/racecards/2026-12-03/southwell/racecard/951544/midnite-ain-t-your-grandad-s-bookie-handicap"
+        ],
+        "checked_at": "2026-12-03T06:13:04.852396780Z",
+        "sporting_life_checked_at": "2026-12-03T06:13:04.852396780Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "identified_challengers": [
+        "Golspie",
+        "Tortured Soul",
+        "Chesneys Charm"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Golspie",
+          "horse_id": "hrs_35123662"
+        },
+        {
+          "rank": 2,
+          "horse": "Tortured Soul",
+          "horse_id": "hrs_36738604"
+        },
+        {
+          "rank": 3,
+          "horse": "Chesneys Charm",
+          "horse_id": "hrs_42226226"
+        }
+      ],
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "Golspie has won over this course and distance. Tortured Soul finished close behind Brave Leader last time and meets him on better terms."
+        ],
+        "counterarguments": [
+          "Brave Leader has improved for his new yard and was beaten a nose at Lingfield after a 6 lb rise."
+        ],
+        "plain_reasons": [
+          "Golspie has won over this course and distance. Tortured Soul finished close behind Brave Leader last time and meets him on better terms."
+        ],
+        "why_not_pick": [
+          "Brave Leader won at Kempton for this yard and was beaten by only a nose at Lingfield after a 6 lb rise.",
+          "He receives weight from both main rivals and may still be improving."
+        ]
+      },
+      "watchlist_test": "Does proven Southwell staying form beat Brave Leader’s improvement since changing yards?",
+      "ranked_challengers_history": [
+        {
+          "recorded_at": "2026-12-02T21:50:04Z",
+          "horses": [
+            "Golspie",
+            "Chesneys Charm"
+          ]
+        }
+      ],
+      "lay_odds": 2.62,
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "f5a0e9a33175aa1ef658d7f57db7fc3bb8da2177",
+        "snapshot_blob_sha": "4ea1202b9d5c8ee0478541e912647432678a0a0f",
+        "started_at_utc": "2026-12-03T05:58:05.175924+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-03T05:58:06.405738+00:00",
+        "retrieved_at_utc": "2026-12-03T05:58:06.007575+00:00",
+        "retrieved_at": "2026-12-03T05:58:06.007575+00:00",
+        "market_id": "1.266326375",
+        "selection_id": 7450124,
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "original_price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 10.32,
+        "displayed_liquidity_gbp": 10.32,
+        "liquidity_gbp": 10.32,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true,
+        "quote_quality_note": "Approved Thursday delayed Betfair Exchange Lay at 2026-12-03T05:58:06.007575+00:00. £10.32 displayed. Full matching unverified."
+      },
+      "betfair_win_market_id": "1.266326375",
+      "source": "Approved Thursday delayed Betfair Exchange Lay at 2026-12-03T05:58:06.007575+00:00. £10.32 displayed. Full matching unverified.",
+      "price_record": "Approved Thursday delayed Betfair Exchange Lay at 2026-12-03T05:58:06.007575+00:00. £10.32 displayed. Full matching unverified.",
+      "available_stake_gbp": 10.32,
+      "price_observed_at": "2026-12-03T05:58:06.007575+00:00",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 308.641975308642,
+        "required_stake_decimal": "308.641975308641975308641975308",
+        "displayed_stake_gbp": 308.64,
+        "potential_net_profit_gbp": 293.2098765432099,
+        "potential_net_profit_decimal": "293.209876543209876543209876543",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 16.72
+      },
+      "group_membership_frozen": true,
+      "historical": false,
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "f5a0e9a33175aa1ef658d7f57db7fc3bb8da2177",
+          "snapshot_blob_sha": "4ea1202b9d5c8ee0478541e912647432678a0a0f",
+          "started_at_utc": "2026-12-03T05:58:05.175924+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-03T05:58:06.405738+00:00",
+          "retrieved_at_utc": "2026-12-03T05:58:06.007575+00:00",
+          "retrieved_at": "2026-12-03T05:58:06.007575+00:00",
+          "market_id": "1.266326375",
+          "selection_id": 7450124,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 10.32,
+          "displayed_liquidity_gbp": 10.32,
+          "liquidity_gbp": 10.32,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true,
+          "quote_quality_note": "Approved Thursday delayed Betfair Exchange Lay at 2026-12-03T05:58:06.007575+00:00. £10.32 displayed. Full matching unverified.",
+          "price": 2.62
+        }
+      ],
+      "result_history": [],
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "checked_at": "2026-12-03T06:13:04.852396780Z"
+      }
+    },
+    {
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "original_assessment": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "official_accuracy_eligible": false,
+      "horse": "Our Planet",
+      "course": "Southwell (AW)",
+      "country": "United Kingdom",
+      "off_time_uk": "20:30",
+      "race_id": "rac_32306412762",
+      "horse_id": "hrs_45662183",
+      "race_date": "2026-12-03",
+      "scheduled_off_dt": "2026-12-03T20:30:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-03/southwell/racecard/951550/midnite-its-actually-pretty-good-handicap",
+      "sporting_life_race_id": "951550",
+      "racecard_verified_at": "2026-12-03T06:13:04.852396780Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-03",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-12-03T06:03:12Z",
+      "added_at": "2026-12-03T06:13:04.852396780Z",
+      "user_approved_at": "2026-12-03T06:10:23Z\n/workspace/scratch/9dd95074ca5a\n.\n..\n.codex",
+      "user_approval_text": "OK, publish all.",
+      "user_approval_time_note": "First GMT clock check after publication instruction.",
+      "price_approved_at": "2026-12-03T06:10:23Z\n/workspace/scratch/9dd95074ca5a\n.\n..\n.codex",
+      "price_approval_text": "OK, publish all.",
+      "original_pre_race_review_at": "2026-12-02T21:50:04Z",
+      "original_pre_race_assessment": "Fantasy Obsessor has C&D placed form at this mark in Classes 4 and 5, and carries 133 lb versus 134 lb. Willolarupi is a C&D winner, second at this mark over C&D in September, and carries 135 lb. Jesse Luc is a three-time C&D winner. Our Planet was seventh of eight over 5f here on Wednesday. Starsong is doubtful on Sporting Life and removed on the advance Exchange snapshot. Our Planet has already won over 6f in Class 6 at Wolverhampton and can rebound with the drop in grade and extra furlong. Wednesday’s result was over the shorter trip and does not settle this comparison.",
+      "reason": "Fantasy Obsessor has placed several times over this course and distance in stronger races.",
+      "counterargument": "Our Planet returns to the trip and class of a recent win. Starsong’s withdrawal reduces the opposition.",
+      "field_size": 8,
+      "going": "Standard",
+      "surface": "AW",
+      "race_name": "Midnite Its Actually Pretty Good Handicap Stakes",
+      "result_status": "PENDING",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "selection_reason": {
+        "summary": "Fantasy Obsessor has placed several times over this course and distance in stronger races.",
+        "counterargument": "Our Planet returns to the trip and class of a recent win. Starsong’s withdrawal reduces the opposition.",
+        "why_still_oppose": "Fantasy Obsessor has three recent C&D placings, including stronger Class 4 and Class 5 races, and carries 133 lb to Our Planet’s 134. Willolarupi has course form and Jesse Luc is a three-time C&D winner. Starsong’s withdrawal is corroborated externally and reduces opposition. The runner was seventh here over 5f on Wednesday, but won a Class 6 over 6f at Wolverhampton for this yard and returns to those distance/class conditions.",
+        "challengers": [
+          "Fantasy Obsessor",
+          "Willolarupi",
+          "Jesse Luc"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Fantasy Obsessor",
+            "horse_id": "hrs_48112323"
+          },
+          {
+            "rank": 2,
+            "horse": "Willolarupi",
+            "horse_id": "hrs_36123241"
+          },
+          {
+            "rank": 3,
+            "horse": "Jesse Luc",
+            "horse_id": "hrs_37178477"
+          }
+        ],
+        "source": "The Racing API Pro and Sporting Life",
+        "evidence_urls": [
+          "https://www.sportinglife.com/racing/racecards/2026-12-03/southwell/racecard/951550/midnite-its-actually-pretty-good-handicap"
+        ],
+        "checked_at": "2026-12-03T06:13:04.852396780Z",
+        "sporting_life_checked_at": "2026-12-03T06:13:04.852396780Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "identified_challengers": [
+        "Fantasy Obsessor",
+        "Willolarupi",
+        "Jesse Luc"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Fantasy Obsessor",
+          "horse_id": "hrs_48112323"
+        },
+        {
+          "rank": 2,
+          "horse": "Willolarupi",
+          "horse_id": "hrs_36123241"
+        },
+        {
+          "rank": 3,
+          "horse": "Jesse Luc",
+          "horse_id": "hrs_37178477"
+        }
+      ],
+      "watchlist_assessment": {
+        "strength": 3,
+        "reasons": [
+          "Fantasy Obsessor has placed several times over this course and distance in stronger races."
+        ],
+        "counterarguments": [
+          "Our Planet returns to the trip and class of a recent win. Starsong’s withdrawal reduces the opposition."
+        ],
+        "plain_reasons": [
+          "Fantasy Obsessor has placed several times over this course and distance in stronger races."
+        ],
+        "why_not_pick": [
+          "Our Planet returns to the distance and grade of a recent win.",
+          "Starsong’s withdrawal reduces the strength of the field."
+        ]
+      },
+      "watchlist_test": "Do proven C&D sprinters beat Our Planet on his quick return?",
+      "lay_odds": 2.34,
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "f5a0e9a33175aa1ef658d7f57db7fc3bb8da2177",
+        "snapshot_blob_sha": "4ea1202b9d5c8ee0478541e912647432678a0a0f",
+        "started_at_utc": "2026-12-03T05:58:05.175924+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-03T05:58:06.405738+00:00",
+        "retrieved_at_utc": "2026-12-03T05:58:06.007575+00:00",
+        "retrieved_at": "2026-12-03T05:58:06.007575+00:00",
+        "market_id": "1.266326415",
+        "selection_id": 32663114,
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "original_price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 65.14,
+        "displayed_liquidity_gbp": 65.14,
+        "liquidity_gbp": 65.14,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true,
+        "quote_quality_note": "Approved Thursday delayed Betfair Exchange Lay at 2026-12-03T05:58:06.007575+00:00. £65.14 displayed. Full matching unverified."
+      },
+      "betfair_win_market_id": "1.266326415",
+      "source": "Approved Thursday delayed Betfair Exchange Lay at 2026-12-03T05:58:06.007575+00:00. £65.14 displayed. Full matching unverified.",
+      "price_record": "Approved Thursday delayed Betfair Exchange Lay at 2026-12-03T05:58:06.007575+00:00. £65.14 displayed. Full matching unverified.",
+      "available_stake_gbp": 65.14,
+      "price_observed_at": "2026-12-03T05:58:06.007575+00:00",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 373.134328358209,
+        "required_stake_decimal": "373.134328358208955223880597014",
+        "displayed_stake_gbp": 373.13,
+        "potential_net_profit_gbp": 354.4776119402986,
+        "potential_net_profit_decimal": "354.477611940298507462686567164",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 87.29
+      },
+      "group_membership_frozen": true,
+      "historical": false,
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "f5a0e9a33175aa1ef658d7f57db7fc3bb8da2177",
+          "snapshot_blob_sha": "4ea1202b9d5c8ee0478541e912647432678a0a0f",
+          "started_at_utc": "2026-12-03T05:58:05.175924+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-03T05:58:06.405738+00:00",
+          "retrieved_at_utc": "2026-12-03T05:58:06.007575+00:00",
+          "retrieved_at": "2026-12-03T05:58:06.007575+00:00",
+          "market_id": "1.266326415",
+          "selection_id": 32663114,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 65.14,
+          "displayed_liquidity_gbp": 65.14,
+          "liquidity_gbp": 65.14,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true,
+          "quote_quality_note": "Approved Thursday delayed Betfair Exchange Lay at 2026-12-03T05:58:06.007575+00:00. £65.14 displayed. Full matching unverified.",
+          "price": 2.34
+        }
+      ],
+      "result_history": [],
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "checked_at": "2026-12-03T06:13:04.852396780Z",
+        "non_runners": [
+          "Starsong"
+        ]
+      },
+      "ranked_challengers_history": [
+        {
+          "recorded_at": "2026-12-02T21:50:04Z",
+          "horses": [
+            "Fantasy Obsessor",
+            "Willolarupi",
+            "Jesse Luc"
+          ]
+        }
+      ]
     }
   ]
 }
