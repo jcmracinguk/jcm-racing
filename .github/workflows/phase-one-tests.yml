@@ -1,0 +1,17 @@
+name: Phase one offline tests
+on:
+  push:
+    branches: [phase-one-autonomous-research]
+    paths: ['phase-one/**', '.github/workflows/phase-one-tests.yml']
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s phase-one -v
