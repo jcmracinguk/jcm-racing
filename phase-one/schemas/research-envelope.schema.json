@@ -1,0 +1,306 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "JCM Phase One research envelope v0.1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "methodology",
+    "race_id",
+    "scheduled_off",
+    "timezone",
+    "field",
+    "evidence",
+    "reports"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.1"
+    },
+    "methodology": {
+      "const": "evidence_and_price_review_v4_2026-11-05"
+    },
+    "race_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scheduled_off": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "timezone": {
+      "const": "Europe/London"
+    },
+    "field": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "horse_id",
+          "name",
+          "status"
+        ],
+        "properties": {
+          "horse_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "enum": [
+              "declared",
+              "withdrawn"
+            ]
+          }
+        }
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "source_url",
+          "retrieved_at",
+          "observation"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_url": {
+            "type": "string",
+            "pattern": "^https://"
+          },
+          "retrieved_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "observation": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "reports": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "role",
+          "completed_at",
+          "input_snapshot_sha256",
+          "runners",
+          "shortlist",
+          "important_passes"
+        ],
+        "properties": {
+          "role": {
+            "enum": [
+              "primary",
+              "independent"
+            ]
+          },
+          "completed_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "input_snapshot_sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "runners": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "horse_id",
+                "name",
+                "assessment",
+                "evidence_ids",
+                "material_gaps"
+              ],
+              "properties": {
+                "horse_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "assessment": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "evidence_ids": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "material_gaps": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              }
+            }
+          },
+          "shortlist": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "important_passes": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      }
+    },
+    "challenge": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "horse_id",
+        "strongest_winning_case",
+        "weakening_evidence_ids",
+        "unresolved_material_objection"
+      ],
+      "properties": {
+        "horse_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "strongest_winning_case": {
+          "type": "string",
+          "minLength": 1
+        },
+        "weakening_evidence_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "unresolved_material_objection": {
+          "type": "boolean"
+        }
+      }
+    },
+    "price": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "horse_id",
+        "market_id",
+        "selection_id",
+        "side",
+        "odds",
+        "available_gbp",
+        "retrieved_at",
+        "delay_status",
+        "provenance"
+      ],
+      "properties": {
+        "horse_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "market_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "selection_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "side": {
+          "const": "LAY"
+        },
+        "odds": {
+          "type": "number",
+          "minimum": 1.01,
+          "maximum": 1000
+        },
+        "available_gbp": {
+          "type": "number",
+          "minimum": 0
+        },
+        "retrieved_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "delay_status": {
+          "enum": [
+            "delayed",
+            "live",
+            "unknown"
+          ]
+        },
+        "provenance": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "qa": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "decision",
+        "reason_codes",
+        "reviewed_at"
+      ],
+      "properties": {
+        "decision": {
+          "enum": [
+            "reject",
+            "pass",
+            "watchlist",
+            "pick"
+          ]
+        },
+        "reason_codes": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "reviewed_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    }
+  }
+}
