@@ -1,0 +1,23 @@
+# JCM Racing Phase One — Autonomous Research and Quality Assurance
+Draft v0.1 — 2026-12-03. Paper trial only. Implementation proposal, not production authorization.
+
+## Scope and constraints
+Accuracy before volume; zero selections acceptable. Preserve evidence_and_price_review_v4_2026-11-05; verify full canonical rules before implementation. No fabricated evidence or calibrated probabilities without validation, no hindsight changes, no real-money orders, no automatic methodology changes. Keep existing publication approval. No paid services without explicit authorization. Public repository must contain no private quotes, credentials, personal data or confidential research records.
+
+## Architecture
+Seven roles: data collector; primary researcher; blinded independent researcher; adversarial challenger; QA gatekeeper; publication adapter; performance/learning reviewer. Separate research sessions and frozen inputs; independent conclusions committed before disclosure. Shared models/data can create correlated errors. QA veto cannot be overridden by another agent. Deterministic validation supplements rather than replaces substantive evidence review.
+Retain existing results and publishing workflows provisionally. Betfair collection remains manual on authorized Windows runner; no evasion of geographic restrictions. Delayed prices explicitly labelled; retrieval time is not quote time. No new production connections yet.
+
+## Research contract
+Each record includes race date/time Europe/London and UTC, race and runner identifiers, full field snapshot and non-runners, source references and retrieval timestamps, methodology version, material missing data, runner-by-runner form/class/weights/trip/going/pace/draw/fitness/trainer/jockey evidence as applicable, comparative analysis, strongest opposing case, uncertainty and evidence weakening the conclusion. Distinguish demonstrated evidence, transferable evidence, revival and speculation. Preserve shortlist and important passes. Independent reports sealed before comparison.
+Price record: verified market/selection mapping, source, side, decimal odds, available size, retrieval timestamp, delay status and immutable provenance. Never substitute unrelated odds.
+QA decisions: reject, watchlist, pick, or pass; explicit reason codes and evidence references. Watchlist requires full research and explicit reason not a pick. Missing material evidence, identity mismatch, unresolved counterargument, stale/unverified required prices, or failed independent review block pick. Watchlist price exceptions only if approved methodology permits, clearly labelled. Final recheck on material changes. No guaranteed outcomes.
+
+## Persistence and safety
+Proposed private PostgreSQL store: immutable evidence snapshots, independent reports, decisions, price provenance, official results, error register, methodology versions, run health and approval records. Append-only corrections with timestamps; never rewrite pre-race decisions. Role-limited access; publication adapter only accepts validated approved records; no direct production writes in prototype. Backups and recovery tests. Daily fresh sessions with approved lessons only. Separate outcome accuracy from correctness of predicted mechanism.
+Schedule proposal (Europe/London): overnight data/research; 05–06 challenge; 06–07 price collection; 07–08 final QA; daytime change monitoring and results; evening review and backup. Adapt to race times and data availability.
+
+## Delivery and acceptance
+Week 1: isolated prototype, research schema, audit trail, deterministic gate and tests. Week 2: data and independent research adapters. Week 3: challenge/QA and publication guard. Week 4: integration and monitoring. Weeks 5–8: prospective parallel paper trial, extend if evidence insufficient. Compare frozen manual and automated decisions on comparable races; report denominators, voids, accuracy, simulated P&L under identical rules, coverage, research defects, cost, uptime and uncertainty. No launch solely on calendar or observed perfect streak.
+Prototype tests: missing runner, wrong identity, missing source, incomplete independent review, unresolved countercase, invalid/stale price, QA veto, missing human approval, duplicate decision, post-off modification, non-runner changes and successful synthetic case. No live publishing or API spend in first prototype.
+Provisional additional budget £85–375/month, initial proposed £100 cap, not authorized spend or supplier quote. Verify API limits/licensing, hosting, workflow execution history, and canonical methodology before integration. Existing workflow definitions inspected; runtime reliability not yet established. Development branch only; no merge without tests and approval.
