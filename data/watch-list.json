@@ -20128,9 +20128,9 @@
       "going": "Standard",
       "surface": "AW",
       "race_name": "Midnite Built Different Handicap Stakes",
-      "result_status": "PENDING",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
+      "result_status": "WIN",
+      "booked_profit_gbp": 98.95833333333333,
+      "booked_profit_decimal": "98.95833333333333333333333336",
       "selection_reason": {
         "summary": "Castan and Jax Edge finished a head apart here at this distance in the same grade.",
         "counterargument": "South Shore finished close up in a stronger race here and drops in class and handicap mark.",
@@ -20236,7 +20236,7 @@
         "potential_net_profit_decimal": "98.958333333333333333333333333",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": 98.95833333333333,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -20290,7 +20290,107 @@
             "Jax Edge"
           ]
         }
-      ]
+      ],
+      "position": "2",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-03",
+      "result_off_time_uk": "16:30",
+      "result_course": "Southwell (AW)",
+      "result_horse": "South Shore",
+      "result_off_dt": "2026-12-03T16:30:00+00:00",
+      "result_retrieved_at": "2026-12-03T16:49:27.695569Z",
+      "result_race_id": "rac_32306399203",
+      "result_horse_id": "hrs_35321048",
+      "result_website_race_id": "951991",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-03/southwell/951991/midnite-built-different-handicap",
+      "result_non_runners": [],
+      "result_website_horse_id": "1100887",
+      "result_stage": "WEIGHEDIN",
+      "result_amended": true,
+      "winning_margin_lengths": null,
+      "selected_beaten_lengths": null,
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Tees Spirit",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "South Shore",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": null
+        },
+        {
+          "position": "3",
+          "horse": "Alondra",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": null
+        },
+        {
+          "position": "4",
+          "horse": "Jax Edge",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": null
+        },
+        {
+          "position": "5",
+          "horse": "Sam's Hope",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": null
+        },
+        {
+          "position": "6",
+          "horse": "Castan",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": null
+        },
+        {
+          "position": "7",
+          "horse": "Popular Dream",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": null
+        },
+        {
+          "position": "8",
+          "horse": "Got The Booty",
+          "margin_from_previous": "hd",
+          "cumulative_beaten_lengths": null
+        },
+        {
+          "position": "9",
+          "horse": "Opal Storm",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": null
+        },
+        {
+          "position": "10",
+          "horse": "Mattice",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": null
+        },
+        {
+          "position": "11",
+          "horse": "Court Drive",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": null
+        },
+        {
+          "position": "12",
+          "horse": "Blinky",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": null
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-03/southwell/951991/midnite-built-different-handicap",
+      "margin_retrieved_at": "2026-12-03T16:49:27.695569Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "2nd",
+      "winner": "Tees Spirit"
     },
     {
       "tier": "watchlist",
