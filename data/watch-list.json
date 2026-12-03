@@ -20728,9 +20728,9 @@
       "going": "Standard",
       "surface": "AW",
       "race_name": "Midnite Its Actually Pretty Good Handicap Stakes",
-      "result_status": "PENDING",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
+      "result_status": "WIN",
+      "booked_profit_gbp": 354.4776119402985,
+      "booked_profit_decimal": "354.4776119402985074626865672",
       "selection_reason": {
         "summary": "Fantasy Obsessor has placed several times over this course and distance in stronger races.",
         "counterargument": "Our Planet returns to the trip and class of a recent win. Starsong’s withdrawal reduces the opposition.",
@@ -20849,7 +20849,7 @@
         "potential_net_profit_decimal": "354.477611940298507462686567164",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": 354.4776119402985,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -20907,7 +20907,84 @@
             "Jesse Luc"
           ]
         }
-      ]
+      ],
+      "position": "7",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-03",
+      "result_off_time_uk": "20:30",
+      "result_course": "Southwell (AW)",
+      "result_horse": "Our Planet",
+      "result_off_dt": "2026-12-03T20:30:00+00:00",
+      "result_retrieved_at": "2026-12-03T20:47:28.303116Z",
+      "result_race_id": "rac_32306412762",
+      "result_horse_id": "hrs_45662183",
+      "result_website_race_id": "951550",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-03/southwell/951550/midnite-its-actually-pretty-good-handicap",
+      "result_non_runners": [
+        "Starsong"
+      ],
+      "result_website_horse_id": "1161218",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "½",
+      "selected_beaten_lengths": "6.1",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Willolarupi",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Delagate This Lord",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "0.5"
+        },
+        {
+          "position": "3",
+          "horse": "Jesse Luc",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "0.8"
+        },
+        {
+          "position": "4",
+          "horse": "Harry Whodeanie",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "2.05"
+        },
+        {
+          "position": "5",
+          "horse": "Hk Fourteen",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "2.35"
+        },
+        {
+          "position": "6",
+          "horse": "Blue Force",
+          "margin_from_previous": "3",
+          "cumulative_beaten_lengths": "5.35"
+        },
+        {
+          "position": "7",
+          "horse": "Our Planet",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "6.1"
+        },
+        {
+          "position": "8",
+          "horse": "Fantasy Obsessor",
+          "margin_from_previous": "1",
+          "cumulative_beaten_lengths": "7.1"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-03/southwell/951550/midnite-its-actually-pretty-good-handicap",
+      "margin_retrieved_at": "2026-12-03T20:47:28.303116Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "7th",
+      "winner": "Willolarupi"
     }
   ]
 }
