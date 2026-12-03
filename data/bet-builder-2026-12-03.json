@@ -319,9 +319,9 @@
       "going": "Good To Firm",
       "surface": "Turf",
       "race_name": "CDS DS Mares' Novices' Hurdle Race (GBB Race)",
-      "result_status": "PENDING",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
+      "result_status": "LOSS",
+      "booked_profit_gbp": -500.0,
+      "booked_profit_decimal": "-500",
       "selection_reason": {
         "summary": "Another Classic was just half a length behind and is 3 lb better off relative to Roxy Russet after claims. Just A Heartbeat has placed at a similar trip and carries 9 lb less.",
         "counterargument": "Roxy Russet fought off Another Classic at Sedgefield and could improve again. The longer trip and faster ground make the earlier comparison less certain.",
@@ -413,7 +413,7 @@
         "potential_net_profit_decimal": "121.794871794871794871794871794",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": -500.0,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -467,7 +467,63 @@
             "Just A Heartbeat"
           ]
         }
-      ]
+      ],
+      "position": "1",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-03",
+      "result_off_time_uk": "12:32",
+      "result_course": "Wincanton",
+      "result_horse": "Roxy Russet",
+      "result_off_dt": "2026-12-03T12:32:00+00:00",
+      "result_retrieved_at": "2026-12-03T12:46:06.427187Z",
+      "result_race_id": "rac_32306418573",
+      "result_horse_id": "hrs_59710847",
+      "result_website_race_id": "951551",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-03/wincanton/951551/cds-ds-mares-novices-hurdle-gbb-race",
+      "result_non_runners": [],
+      "result_website_horse_id": "1209347",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "sh",
+      "selected_beaten_lengths": null,
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Roxy Russet",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Another Classic",
+          "margin_from_previous": "sh",
+          "cumulative_beaten_lengths": "0.1"
+        },
+        {
+          "position": "3",
+          "horse": "Maxi Mirage",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "0.4"
+        },
+        {
+          "position": "4",
+          "horse": "Briery Bluebelle",
+          "margin_from_previous": "6",
+          "cumulative_beaten_lengths": "6.4"
+        },
+        {
+          "position": "5",
+          "horse": "Just A Heartbeat",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "7.15"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-03/wincanton/951551/cds-ds-mares-novices-hurdle-gbb-race",
+      "margin_retrieved_at": "2026-12-03T12:46:06.427187Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "1st"
     }
   ],
   "simulation_note": "Approved 2 December 06:02 GMT delayed Betfair Exchange Lay quotes. £500 paper liability and 5% commission. Full matching unverified.",
