@@ -19839,9 +19839,9 @@
       "going": "Good To Soft",
       "surface": "Turf",
       "race_name": "It Pays To Buy Irish Handicap Steeple Chase",
-      "result_status": "PENDING",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
+      "result_status": "WIN",
+      "booked_profit_gbp": 118.75,
+      "booked_profit_decimal": "118.75",
       "selection_reason": {
         "summary": "Noble Recall is 7 lb higher after his last win. A Great Excuse and Mersey Street have recent form over fences at this level.",
         "counterargument": "Noble Recall has won at this track and finished second over the nominal trip. He remains lighter than the principal opponents after the rise.",
@@ -19960,7 +19960,7 @@
         "potential_net_profit_decimal": "118.75",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": 118.75,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -20019,7 +20019,78 @@
             "Woodview Lad"
           ]
         }
-      ]
+      ],
+      "position": "4",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-03",
+      "result_off_time_uk": "14:43",
+      "result_course": "Market Rasen",
+      "result_horse": "Noble Recall",
+      "result_off_dt": "2026-12-03T14:43:00+00:00",
+      "result_retrieved_at": "2026-12-03T15:02:04.437514Z",
+      "result_race_id": "rac_32306395329",
+      "result_horse_id": "hrs_39315136",
+      "result_website_race_id": "951541",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-03/market-rasen/951541/it-pays-to-buy-irish-handicap-chase",
+      "result_non_runners": [
+        "Mersey Street"
+      ],
+      "result_website_horse_id": "1133957",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "1 ¼",
+      "selected_beaten_lengths": "26.75",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "A Great Excuse",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Ostrava Du Berlais",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "1.25"
+        },
+        {
+          "position": "3",
+          "horse": "Mymilkman",
+          "margin_from_previous": "17",
+          "cumulative_beaten_lengths": "18.25"
+        },
+        {
+          "position": "4",
+          "horse": "Noble Recall",
+          "margin_from_previous": "8 ½",
+          "cumulative_beaten_lengths": "26.75"
+        },
+        {
+          "position": "5",
+          "horse": "Manowest",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "28"
+        },
+        {
+          "position": "6",
+          "horse": "Woodview Lad",
+          "margin_from_previous": "19",
+          "cumulative_beaten_lengths": "47"
+        },
+        {
+          "position": "7",
+          "horse": "Not Now Tayto",
+          "margin_from_previous": "14",
+          "cumulative_beaten_lengths": "61"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-03/market-rasen/951541/it-pays-to-buy-irish-handicap-chase",
+      "margin_retrieved_at": "2026-12-03T15:02:04.437514Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "4th",
+      "winner": "A Great Excuse"
     },
     {
       "tier": "watchlist",
