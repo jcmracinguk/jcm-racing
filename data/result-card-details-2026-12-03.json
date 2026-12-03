@@ -21,7 +21,7 @@
       "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-03/thurles/racecard/951341/racing-again-december-19th-handicap-chase-0-100",
       "sporting_life_race_id": "951341",
       "racecard_verified_at": "2026-12-03T06:13:04.852396780Z",
-      "results_url": "https://www.sportinglife.com/racing/results/2026-12-03",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-03/thurles/951341/racing-again-december-19th-handicap-chase-0-100",
       "results_link_type": "DATE_RESULTS_FALLBACK",
       "selected_at": "2026-12-03T06:03:12Z",
       "added_at": "2026-12-03T06:13:04.852396780Z",
@@ -37,10 +37,10 @@
       "field_size": 16,
       "going": "Good",
       "surface": "Turf",
-      "race_name": "Racing Again December 19th Handicap Steeplechase",
-      "result_status": "PENDING",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
+      "race_name": "Racing Again December 19th Handicap Chase (0-100)",
+      "result_status": "WIN",
+      "booked_profit_gbp": 186.27450980392157,
+      "booked_profit_decimal": "186.2745098039215686274509804",
       "selection_reason": {
         "summary": "Island McCoo was second in the same grade over virtually the same course and distance. Onefortheditch has unseated on both recent chase starts, including in that race.",
         "counterargument": "Onefortheditch won at this trip over hurdles off a mark of 108 and races off 90 here. She gives herself a strong chance if she jumps cleanly.",
@@ -120,7 +120,7 @@
         "potential_net_profit_decimal": "186.274509803921568627450980392",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": 186.27450980392157,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -174,7 +174,98 @@
             "Island McCoo"
           ]
         }
-      ]
+      ],
+      "position": "3",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-03",
+      "result_off_time_uk": "12:05",
+      "result_course": "Thurles",
+      "result_horse": "Onefortheditch",
+      "result_off_dt": "2026-12-03T12:05:00+00:00",
+      "result_retrieved_at": "2026-12-03T12:20:07.265537Z",
+      "result_race_id": "rac_32306275235",
+      "result_horse_id": "hrs_30122974",
+      "result_website_race_id": "951341",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-03/thurles/951341/racing-again-december-19th-handicap-chase-0-100",
+      "result_non_runners": [
+        "Vroomvroomboo",
+        "Doyen Wolf",
+        "Mastermind"
+      ],
+      "result_website_horse_id": "1109557",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "½",
+      "selected_beaten_lengths": "4.75",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Island Mccoo",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Mister Loolah",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "0.5"
+        },
+        {
+          "position": "3",
+          "horse": "Onefortheditch",
+          "margin_from_previous": "4 ¼",
+          "cumulative_beaten_lengths": "4.75"
+        },
+        {
+          "position": "4",
+          "horse": "Rockstown Girl",
+          "margin_from_previous": "5",
+          "cumulative_beaten_lengths": "9.75"
+        },
+        {
+          "position": "5",
+          "horse": "My Good Pal",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "10.5"
+        },
+        {
+          "position": "6",
+          "horse": "Miss Lia",
+          "margin_from_previous": "2 ½",
+          "cumulative_beaten_lengths": "13"
+        },
+        {
+          "position": "7",
+          "horse": "Orlando Spirit",
+          "margin_from_previous": "1 ½",
+          "cumulative_beaten_lengths": "14.5"
+        },
+        {
+          "position": "8",
+          "horse": "Zolpharine",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "15.75"
+        },
+        {
+          "position": "9",
+          "horse": "Futurum Regem",
+          "margin_from_previous": "21",
+          "cumulative_beaten_lengths": "36.75"
+        },
+        {
+          "position": "10",
+          "horse": "Depalma",
+          "margin_from_previous": "8 ½",
+          "cumulative_beaten_lengths": "45.25"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-03/thurles/951341/racing-again-december-19th-handicap-chase-0-100",
+      "margin_retrieved_at": "2026-12-03T12:20:07.265537Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "3rd",
+      "winner": "Island Mccoo"
     },
     {
       "tier": "selection",
