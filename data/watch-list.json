@@ -19572,9 +19572,9 @@
       "going": "Good To Soft",
       "surface": "Turf",
       "race_name": "Irish Thoroughbred Marketing Handicap Steeple Chase",
-      "result_status": "PENDING",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
+      "result_status": "WIN",
+      "booked_profit_gbp": 98.95833333333333,
+      "booked_profit_decimal": "98.95833333333333333333333336",
       "selection_reason": {
         "summary": "Moor End won over almost three miles on similar ground and carries 3 lb less.",
         "counterargument": "Enjoy Your Life has gone well fresh before and his old form makes him well handicapped if he is ready to reproduce it.",
@@ -19681,7 +19681,7 @@
         "potential_net_profit_decimal": "98.958333333333333333333333333",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": 98.95833333333333,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -19726,7 +19726,82 @@
       "pre_publication_check": {
         "decision": "KEEP",
         "checked_at": "2026-12-03T06:13:04.852396780Z"
-      }
+      },
+      "position": "2",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-03",
+      "result_off_time_uk": "14:08",
+      "result_course": "Market Rasen",
+      "result_horse": "Enjoy Your Life",
+      "result_off_dt": "2026-12-03T14:08:00+00:00",
+      "result_retrieved_at": "2026-12-03T14:26:04.971249Z",
+      "result_race_id": "rac_32306393392",
+      "result_horse_id": "hrs_21378427",
+      "result_website_race_id": "951540",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-03/market-rasen/951540/irish-thoroughbred-marketing-handicap-chase",
+      "result_non_runners": [],
+      "result_website_horse_id": "966887",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "3 ½",
+      "selected_beaten_lengths": "3.5",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Moor End",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Enjoy Your Life",
+          "margin_from_previous": "3 ½",
+          "cumulative_beaten_lengths": "3.5"
+        },
+        {
+          "position": "3",
+          "horse": "Streamsforth Lad",
+          "margin_from_previous": "7 ½",
+          "cumulative_beaten_lengths": "11"
+        },
+        {
+          "position": "4",
+          "horse": "Mixedwave",
+          "margin_from_previous": "19",
+          "cumulative_beaten_lengths": "30"
+        },
+        {
+          "position": "5",
+          "horse": "La Higuera",
+          "margin_from_previous": "2 ¼",
+          "cumulative_beaten_lengths": "32.25"
+        },
+        {
+          "position": "6",
+          "horse": "Boys Of Wexford",
+          "margin_from_previous": "7 ½",
+          "cumulative_beaten_lengths": "39.75"
+        },
+        {
+          "position": "7",
+          "horse": "Pawpaw",
+          "margin_from_previous": "14",
+          "cumulative_beaten_lengths": "53.75"
+        },
+        {
+          "position": "8",
+          "horse": "The Kings Soldier",
+          "margin_from_previous": "6 ½",
+          "cumulative_beaten_lengths": "60.25"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-03/market-rasen/951540/irish-thoroughbred-marketing-handicap-chase",
+      "margin_retrieved_at": "2026-12-03T14:26:04.971249Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "2nd",
+      "winner": "Moor End"
     },
     {
       "tier": "watchlist",
