@@ -19026,9 +19026,9 @@
       "going": "Good",
       "surface": "Turf",
       "race_name": "Thurles Racecourse Beginners Steeplechase",
-      "result_status": "PENDING",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
+      "result_status": "WIN",
+      "booked_profit_gbp": 316.6666666666667,
+      "booked_profit_decimal": "316.6666666666666666666666666",
       "selection_reason": {
         "summary": "Mode Avion has gone close twice over fences and carries 6 lb less.",
         "counterargument": "Poniros won the Triumph on his hurdle debut and can win if his Grade 1 ability transfers to fences.",
@@ -19135,7 +19135,7 @@
         "potential_net_profit_decimal": "316.666666666666666666666666666",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": 316.6666666666667,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -19193,7 +19193,90 @@
             "Le Labo"
           ]
         }
-      ]
+      ],
+      "position": "2",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-03",
+      "result_off_time_uk": "11:30",
+      "result_course": "Thurles",
+      "result_horse": "Poniros",
+      "result_off_dt": "2026-12-03T11:30:00+00:00",
+      "result_retrieved_at": "2026-12-03T11:44:06.776337Z",
+      "result_race_id": "rac_32306273298",
+      "result_horse_id": "hrs_37407377",
+      "result_website_race_id": "951340",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-03/thurles/951340/thurles-racecourse-beginners-chase",
+      "result_non_runners": [
+        "Itaintmebabe"
+      ],
+      "result_website_horse_id": "1120665",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "6",
+      "selected_beaten_lengths": "6",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Le Divin Enfant",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Poniros",
+          "margin_from_previous": "6",
+          "cumulative_beaten_lengths": "6"
+        },
+        {
+          "position": "3",
+          "horse": "Free Spirit",
+          "margin_from_previous": "1 ½",
+          "cumulative_beaten_lengths": "7.5"
+        },
+        {
+          "position": "4",
+          "horse": "Parnell Street",
+          "margin_from_previous": "7",
+          "cumulative_beaten_lengths": "14.5"
+        },
+        {
+          "position": "5",
+          "horse": "Mode Avion",
+          "margin_from_previous": "10",
+          "cumulative_beaten_lengths": "24.5"
+        },
+        {
+          "position": "6",
+          "horse": "Malbay Madness",
+          "margin_from_previous": "6",
+          "cumulative_beaten_lengths": "30.5"
+        },
+        {
+          "position": "7",
+          "horse": "Bloomhill",
+          "margin_from_previous": "19",
+          "cumulative_beaten_lengths": "49.5"
+        },
+        {
+          "position": "8",
+          "horse": "Accustomed",
+          "margin_from_previous": "1 ½",
+          "cumulative_beaten_lengths": "51"
+        },
+        {
+          "position": "9",
+          "horse": "Time Is A Thief",
+          "margin_from_previous": "10",
+          "cumulative_beaten_lengths": "61"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-03/thurles/951340/thurles-racecourse-beginners-chase",
+      "margin_retrieved_at": "2026-12-03T11:44:06.776337Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "2nd",
+      "winner": "Le Divin Enfant"
     },
     {
       "tier": "watchlist",
