@@ -19314,9 +19314,9 @@
       "going": "Good To Soft",
       "surface": "Turf",
       "race_name": "Think Thoroughbred, Think Ireland Conditional Jockeys' Handicap Hurdle Race",
-      "result_status": "PENDING",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
+      "result_status": "WIN",
+      "booked_profit_gbp": 269.8863636363636,
+      "booked_profit_decimal": "269.8863636363636363636363636",
       "selection_reason": {
         "summary": "Ballygeary has won here and carries the same weight as Final Surprise.",
         "counterargument": "Final Surprise can win by repeating his Uttoxeter form in this easier grade after a respectable Cheltenham run.",
@@ -19423,7 +19423,7 @@
         "potential_net_profit_decimal": "269.886363636363636363636363636",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": 269.8863636363636,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -19477,7 +19477,64 @@
             "Freddy Robinson"
           ]
         }
-      ]
+      ],
+      "position": "2",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-03",
+      "result_off_time_uk": "11:48",
+      "result_course": "Market Rasen",
+      "result_horse": "Final Surprise",
+      "result_off_dt": "2026-12-03T11:48:00+00:00",
+      "result_retrieved_at": "2026-12-03T12:04:06.532389Z",
+      "result_race_id": "rac_32306385644",
+      "result_horse_id": "hrs_51557975",
+      "result_website_race_id": "951536",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-03/market-rasen/951536/think-thoroughbred-think-ireland-conditional-jockeys-handicap-hurdle",
+      "result_non_runners": [],
+      "result_website_horse_id": "1207104",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "11",
+      "selected_beaten_lengths": "11",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Lightning Flash",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Final Surprise",
+          "margin_from_previous": "11",
+          "cumulative_beaten_lengths": "11"
+        },
+        {
+          "position": "3",
+          "horse": "Freddy Robinson",
+          "margin_from_previous": "1 ½",
+          "cumulative_beaten_lengths": "12.5"
+        },
+        {
+          "position": "4",
+          "horse": "Berkshire Smudge",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "13.25"
+        },
+        {
+          "position": "5",
+          "horse": "Ballygeary",
+          "margin_from_previous": "4 ¼",
+          "cumulative_beaten_lengths": "17.5"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-03/market-rasen/951536/think-thoroughbred-think-ireland-conditional-jockeys-handicap-hurdle",
+      "margin_retrieved_at": "2026-12-03T12:04:06.532389Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "2nd",
+      "winner": "Lightning Flash"
     },
     {
       "tier": "watchlist",
