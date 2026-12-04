@@ -14813,7 +14813,19 @@
       "going": "Soft",
       "surface": "Turf",
       "race_name": "2027 Ayr Racecourse Memberships Now Available Novices' Handicap Steeple Chase (Go North Forgive 'N Forget Series Qualifier)",
-      "result_status": "PENDING",
+      "result_status": "NR",
+      "position": "NR",
+      "result_source": "SPORTING_LIFE",
+      "result_stage": "MEETING_ABANDONED",
+      "result_retrieved_at": "2026-12-04T09:55:49.631Z",
+      "result_date": "2026-11-30",
+      "result_off_time_uk": "12:00",
+      "result_course": "Ayr",
+      "result_horse": "Stay Hopeful",
+      "result_off_dt": "2026-11-30T12:00:00+00:00",
+      "result_race_id": "rac_32306035047",
+      "result_horse_id": "hrs_46483024",
+      "result_source_url": "https://www.sportinglife.com/racing/news/monday-meeting-at-ayr-called-off-due-to-waterlogging-and-further-heavy-rain-in-the-forecast/235756",
       "booked_profit_gbp": 0,
       "booked_profit_decimal": "0",
       "selection_reason": {
@@ -14957,7 +14969,17 @@
           "reviewed_at": "2026-11-29T20:05:21Z"
         }
       ],
-      "result_history": []
+      "result_history": [
+        {
+          "observed_at": "2026-12-04T09:55:49.631Z",
+          "previous_status": "PENDING",
+          "status": "NR",
+          "stage": "MEETING_ABANDONED",
+          "evidence": "Ayr abandoned due to waterlogging after the 08:30 GMT inspection. Paper void.",
+          "source": "https://www.sportinglife.com/racing/news/monday-meeting-at-ayr-called-off-due-to-waterlogging-and-further-heavy-rain-in-the-forecast/235756",
+          "booked_profit_gbp": 0
+        }
+      ]
     },
     {
       "tier": "watchlist",
@@ -14995,7 +15017,19 @@
       "going": "Soft",
       "surface": "Turf",
       "race_name": "Racing To School Celebrates 25 Years Novices' Hurdle Race (Go North Night Nurse Series Qualifier) (Div I) (GBB Race)",
-      "result_status": "PENDING",
+      "result_status": "NR",
+      "position": "NR",
+      "result_source": "SPORTING_LIFE",
+      "result_stage": "MEETING_ABANDONED",
+      "result_retrieved_at": "2026-12-04T09:55:49.631Z",
+      "result_date": "2026-11-30",
+      "result_off_time_uk": "12:30",
+      "result_course": "Ayr",
+      "result_horse": "Brecharnon",
+      "result_off_dt": "2026-11-30T12:30:00+00:00",
+      "result_race_id": "rac_32306494116",
+      "result_horse_id": "hrs_50842057",
+      "result_source_url": "https://www.sportinglife.com/racing/news/monday-meeting-at-ayr-called-off-due-to-waterlogging-and-further-heavy-rain-in-the-forecast/235756",
       "booked_profit_gbp": 0,
       "booked_profit_decimal": "0",
       "selection_reason": {
@@ -15139,7 +15173,17 @@
           "reviewed_at": "2026-11-29T20:05:21Z"
         }
       ],
-      "result_history": []
+      "result_history": [
+        {
+          "observed_at": "2026-12-04T09:55:49.631Z",
+          "previous_status": "PENDING",
+          "status": "NR",
+          "stage": "MEETING_ABANDONED",
+          "evidence": "Ayr abandoned due to waterlogging after the 08:30 GMT inspection. Paper void.",
+          "source": "https://www.sportinglife.com/racing/news/monday-meeting-at-ayr-called-off-due-to-waterlogging-and-further-heavy-rain-in-the-forecast/235756",
+          "booked_profit_gbp": 0
+        }
+      ]
     },
     {
       "tier": "watchlist",
@@ -15177,7 +15221,19 @@
       "going": "Soft",
       "surface": "Turf",
       "race_name": "Nairns's Oatcakes Handicap Steeple Chase (Go North One Man Series Qualifier) (GBB Race)",
-      "result_status": "PENDING",
+      "result_status": "NR",
+      "position": "NR",
+      "result_source": "SPORTING_LIFE",
+      "result_stage": "MEETING_ABANDONED",
+      "result_retrieved_at": "2026-12-04T09:55:49.631Z",
+      "result_date": "2026-11-30",
+      "result_off_time_uk": "14:00",
+      "result_course": "Ayr",
+      "result_horse": "Minella Marathon",
+      "result_off_dt": "2026-11-30T14:00:00+00:00",
+      "result_race_id": "rac_32306040858",
+      "result_horse_id": "hrs_51341388",
+      "result_source_url": "https://www.sportinglife.com/racing/news/monday-meeting-at-ayr-called-off-due-to-waterlogging-and-further-heavy-rain-in-the-forecast/235756",
       "booked_profit_gbp": 0,
       "booked_profit_decimal": "0",
       "selection_reason": {
@@ -15334,7 +15390,17 @@
           "reviewed_at": "2026-11-29T20:05:21Z"
         }
       ],
-      "result_history": []
+      "result_history": [
+        {
+          "observed_at": "2026-12-04T09:55:49.631Z",
+          "previous_status": "PENDING",
+          "status": "NR",
+          "stage": "MEETING_ABANDONED",
+          "evidence": "Ayr abandoned due to waterlogging after the 08:30 GMT inspection. Paper void.",
+          "source": "https://www.sportinglife.com/racing/news/monday-meeting-at-ayr-called-off-due-to-waterlogging-and-further-heavy-rain-in-the-forecast/235756",
+          "booked_profit_gbp": 0
+        }
+      ]
     },
     {
       "tier": "watchlist",
