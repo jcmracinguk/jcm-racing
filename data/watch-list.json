@@ -21379,9 +21379,9 @@
       "going": "Standard",
       "surface": "AW",
       "race_name": "AWC Season 14 Has Begun Handicap Stakes (Div II)",
-      "result_status": "PENDING",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
+      "result_status": "WIN",
+      "booked_profit_gbp": 193.87755102040816,
+      "booked_profit_decimal": "193.8775510204081632653061225",
       "selection_reason": {
         "summary": "Book Of Life carries 132 lb against 135 lb and was third over this course and distance and third at Wolverhampton on his last two starts. Pallas Lord carries 129 lb and finished 2¼ lengths back over the Newcastle mile on 23 November.",
         "counterargument": "Spent All Me Money can win if his new yard recovers his Irish 7f winning form and he settles well enough from stall 3 to see out the mile.",
@@ -21489,7 +21489,7 @@
         "potential_net_profit_decimal": "193.877551020408163265306122449",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": 193.87755102040816,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -21575,7 +21575,112 @@
             "Pallas Lord"
           ]
         }
-      ]
+      ],
+      "position": "2",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-04",
+      "result_off_time_uk": "17:45",
+      "result_course": "Newcastle (AW)",
+      "result_horse": "Spent All Me Money",
+      "result_off_dt": "2026-12-04T17:45:00+00:00",
+      "result_retrieved_at": "2026-12-04T17:57:36.341533Z",
+      "result_race_id": "rac_32306887327",
+      "result_horse_id": "hrs_51308348",
+      "result_website_race_id": "951756",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-04/newcastle/951756/awc-season-14-has-begun-handicap-div-2",
+      "result_non_runners": [],
+      "result_website_horse_id": "1179223",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "sh",
+      "selected_beaten_lengths": "0.1",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Dragonflame",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Spent All Me Money",
+          "margin_from_previous": "sh",
+          "cumulative_beaten_lengths": "0.1"
+        },
+        {
+          "position": "3",
+          "horse": "Kameel",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "0.85"
+        },
+        {
+          "position": "4",
+          "horse": "Book Of Life",
+          "margin_from_previous": "1",
+          "cumulative_beaten_lengths": "1.85"
+        },
+        {
+          "position": "5",
+          "horse": "Ten Sixty Six",
+          "margin_from_previous": "2",
+          "cumulative_beaten_lengths": "3.85"
+        },
+        {
+          "position": "6",
+          "horse": "Take The A Train",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "4.35"
+        },
+        {
+          "position": "7",
+          "horse": "Pallas Lord",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "4.65"
+        },
+        {
+          "position": "8",
+          "horse": "Positive Thoughts",
+          "margin_from_previous": "1",
+          "cumulative_beaten_lengths": "5.65"
+        },
+        {
+          "position": "9",
+          "horse": "My Dad Frank",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "6.15"
+        },
+        {
+          "position": "10",
+          "horse": "One More Bottle",
+          "margin_from_previous": "4 ¼",
+          "cumulative_beaten_lengths": "10.4"
+        },
+        {
+          "position": "11",
+          "horse": "No Release",
+          "margin_from_previous": "1 ½",
+          "cumulative_beaten_lengths": "11.9"
+        },
+        {
+          "position": "12",
+          "horse": "Hale Bopp",
+          "margin_from_previous": "1 ¾",
+          "cumulative_beaten_lengths": "13.65"
+        },
+        {
+          "position": "13",
+          "horse": "Mystic Wave",
+          "margin_from_previous": "8 ½",
+          "cumulative_beaten_lengths": "22.15"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-04/newcastle/951756/awc-season-14-has-begun-handicap-div-2",
+      "margin_retrieved_at": "2026-12-04T17:57:36.341533Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "2nd",
+      "winner": "Dragonflame"
     },
     {
       "tier": "watchlist",
