@@ -21718,9 +21718,9 @@
       "going": "Standard",
       "surface": "AW",
       "race_name": "BAR 1 Betting 'Proud Sponsors Of Irish Racing' Handicap",
-      "result_status": "PENDING",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
+      "result_status": "WIN",
+      "booked_profit_gbp": 121.7948717948718,
+      "booked_profit_decimal": "121.7948717948717948717948718",
       "selection_reason": {
         "summary": "Son Of Beauty carries 117 lb after Patrick McGettigan’s 5 lb claim and won over this course and distance on 30 October. Booyea carries 123 lb and won over the same mile on 6 November. Carolina Jetstream carries 141 lb.",
         "counterargument": "Carolina Jetstream has won over this course and distance and was beaten under two lengths in Listed company here last month. A repeat gives her a realistic winning route.",
@@ -21828,7 +21828,7 @@
         "potential_net_profit_decimal": "121.794871794871794871794871795",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": 121.7948717948718,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -21917,7 +21917,91 @@
             "Booyea"
           ]
         }
-      ]
+      ],
+      "position": "3",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-04",
+      "result_off_time_uk": "18:00",
+      "result_course": "Dundalk (AW)",
+      "result_horse": "Carolina Jetstream",
+      "result_off_dt": "2026-12-04T18:00:00+00:00",
+      "result_retrieved_at": "2026-12-04T18:11:35.951408Z",
+      "result_race_id": "rac_32306623895",
+      "result_horse_id": "hrs_42780941",
+      "result_website_race_id": "951898",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-04/dundalk/951898/bar-1-betting-proud-sponsors-of-irish-racing-handicap",
+      "result_non_runners": [
+        "Pink Oxalis",
+        "She's A Nation"
+      ],
+      "result_website_horse_id": "1161733",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "nk",
+      "selected_beaten_lengths": "2.55",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Dublin's Knight",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Booyea",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "0.3"
+        },
+        {
+          "position": "3",
+          "horse": "Carolina Jetstream",
+          "margin_from_previous": "2 ¼",
+          "cumulative_beaten_lengths": "2.55"
+        },
+        {
+          "position": "4",
+          "horse": "Son Of Beauty",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "3.05"
+        },
+        {
+          "position": "5",
+          "horse": "Howyoulikethat",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "3.35"
+        },
+        {
+          "position": "6",
+          "horse": "Exquisite Acclaim",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "4.6"
+        },
+        {
+          "position": "7",
+          "horse": "Alfred Tennyson",
+          "margin_from_previous": "hd",
+          "cumulative_beaten_lengths": "4.8"
+        },
+        {
+          "position": "8",
+          "horse": "Golddream",
+          "margin_from_previous": "2 ½",
+          "cumulative_beaten_lengths": "7.3"
+        },
+        {
+          "position": "9",
+          "horse": "Eddie G",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "8.55"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-04/dundalk/951898/bar-1-betting-proud-sponsors-of-irish-racing-handicap",
+      "margin_retrieved_at": "2026-12-04T18:11:35.951408Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "3rd",
+      "winner": "Dublin's Knight"
     },
     {
       "tier": "watchlist",
