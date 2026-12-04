@@ -21051,6 +21051,1153 @@
       "margin_verification_status": "WEBSITE_CONFIRMED",
       "placing": "7th",
       "winner": "Willolarupi"
+    },
+    {
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "original_assessment": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "official_accuracy_eligible": false,
+      "horse": "Ranting Duke",
+      "course": "Newcastle (AW)",
+      "country": "United Kingdom",
+      "off_time_uk": "15:45",
+      "race_id": "rac_32306513486",
+      "horse_id": "hrs_63033985",
+      "race_date": "2026-12-04",
+      "scheduled_off_dt": "2026-12-04T15:45:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-04/newcastle/racecard/951752/all-weather-championship-is-back-ebf-restricted-novice-stakes-gbb-race",
+      "sporting_life_race_id": "951752",
+      "racecard_verified_at": "2026-12-04T10:04:09Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-04",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-12-04T09:59:06Z",
+      "added_at": "2026-12-04T10:04:09Z",
+      "user_approved_at": "2026-12-04T10:03:03Z",
+      "user_approval_text": "Ok publish to app",
+      "user_approval_time_note": "First GMT clock check after publication instruction. Exact message arrival time unavailable.",
+      "price_approved_at": "2026-12-04T10:03:03Z",
+      "price_approval_text": "Ok publish to app",
+      "original_pre_race_review_at": "2026-12-04T09:59:06Z",
+      "original_pre_race_assessment": "Can proven 5f Tapeta form and a 5 lb receipt beat Ranting Duke on his Newcastle debut? Cyberspace was second over this course and distance on 23 November and carries 128 lb after Conor Whiteley’s 5 lb claim against Ranting Duke’s 133 lb. Eleven Eighty Two was fourth in the same nursery. Ranting Duke crossed second in a stronger 6f York novice before disqualification and can win if the class drop, new yard and first-time cheekpieces restore that form.",
+      "reason": "Cyberspace was second over this course and distance on 23 November and carries 128 lb after Conor Whiteley’s 5 lb claim against Ranting Duke’s 133 lb. Eleven Eighty Two was fourth in the same nursery.",
+      "counterargument": "Ranting Duke crossed second in a stronger 6f York novice before disqualification and can win if the class drop, new yard and first-time cheekpieces restore that form.",
+      "field_size": 5,
+      "going": "Standard",
+      "surface": "AW",
+      "race_name": "All-Weather Championship Is Back EBF Restricted Novice Stakes (For Horses In Bands C And D) (GBB Race)",
+      "result_status": "PENDING",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "selection_reason": {
+        "summary": "Cyberspace was second over this course and distance on 23 November and carries 128 lb after Conor Whiteley’s 5 lb claim against Ranting Duke’s 133 lb. Eleven Eighty Two was fourth in the same nursery.",
+        "counterargument": "Ranting Duke crossed second in a stronger 6f York novice before disqualification and can win if the class drop, new yard and first-time cheekpieces restore that form.",
+        "why_still_oppose": "Cyberspace was second over this course and distance on 23 November and carries 128 lb after Conor Whiteley’s 5 lb claim against Ranting Duke’s 133 lb. Eleven Eighty Two was fourth in the same nursery.",
+        "challengers": [
+          "Cyberspace",
+          "Eleven Eighty Two"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Cyberspace",
+            "horse_id": "hrs_17391718050"
+          },
+          {
+            "rank": 2,
+            "horse": "Eleven Eighty Two",
+            "horse_id": "hrs_65036111"
+          }
+        ],
+        "source": "The Racing API Pro and Sporting Life",
+        "evidence_urls": [
+          "https://www.sportinglife.com/racing/racecards/2026-12-04/newcastle/racecard/951752/all-weather-championship-is-back-ebf-restricted-novice-stakes-gbb-race",
+          "https://www.sportinglife.com/racing/non-runners"
+        ],
+        "checked_at": "2026-12-04T10:04:09Z",
+        "sporting_life_checked_at": "2026-12-04T10:04:09Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "identified_challengers": [
+        "Cyberspace",
+        "Eleven Eighty Two"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Cyberspace",
+          "horse_id": "hrs_17391718050"
+        },
+        {
+          "rank": 2,
+          "horse": "Eleven Eighty Two",
+          "horse_id": "hrs_65036111"
+        }
+      ],
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "Cyberspace was second over this course and distance on 23 November and carries 128 lb after Conor Whiteley’s 5 lb claim against Ranting Duke’s 133 lb. Eleven Eighty Two was fourth in the same nursery."
+        ],
+        "plain_reasons": [
+          "Cyberspace was second over this course and distance on 23 November and carries 128 lb after Conor Whiteley’s 5 lb claim against Ranting Duke’s 133 lb. Eleven Eighty Two was fourth in the same nursery."
+        ],
+        "counterarguments": [
+          "Ranting Duke crossed second in a stronger 6f York novice before disqualification and can win if the class drop, new yard and first-time cheekpieces restore that form."
+        ],
+        "why_not_pick": [
+          "Ranting Duke’s best run came in stronger company and could be good enough here.",
+          "Cyberspace has finished second four times in a row and is still looking for his first win."
+        ]
+      },
+      "watchlist_test": "Can proven 5f Tapeta form and a 5 lb receipt beat Ranting Duke on his Newcastle debut?",
+      "lay_odds": 2.48,
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "852d5bbca106a9d0349eea63beb3c1842891ac17",
+        "snapshot_blob_sha": "ffa7bb63def38927fc250859bf7c7223a419e448",
+        "started_at_utc": "2026-12-04T07:28:34.628661+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-04T07:28:35.668083+00:00",
+        "retrieved_at_utc": "2026-12-04T07:28:35.182902+00:00",
+        "retrieved_at": "2026-12-04T07:28:35.182902+00:00",
+        "market_id": "1.266382862",
+        "selection_id": 97220519,
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "original_price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 15.4,
+        "displayed_liquidity_gbp": 15.4,
+        "liquidity_gbp": 15.4,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true,
+        "quote_quality_note": "Approved Friday delayed Betfair Exchange Lay. Book retrieved 2026-12-04T07:28:35.182902+00:00. £15.40 displayed. Full-stake matching unverified."
+      },
+      "betfair_win_market_id": "1.266382862",
+      "source": "Approved Friday delayed Betfair Exchange Lay. Book retrieved 2026-12-04T07:28:35.182902+00:00. £15.40 displayed. Full-stake matching unverified.",
+      "price_record": "Approved Friday delayed Betfair Exchange Lay. Book retrieved 2026-12-04T07:28:35.182902+00:00. £15.40 displayed. Full-stake matching unverified.",
+      "available_stake_gbp": 15.4,
+      "price_observed_at": "2026-12-04T07:28:35.182902+00:00",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 337.8378378378378,
+        "required_stake_decimal": "337.837837837837837837837837838",
+        "displayed_stake_gbp": 337.83,
+        "potential_net_profit_gbp": 320.94594594594594,
+        "potential_net_profit_decimal": "320.945945945945945945945945946",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 22.79
+      },
+      "group_membership_frozen": true,
+      "historical": false,
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "f5a0e9a33175aa1ef658d7f57db7fc3bb8da2177",
+          "snapshot_blob_sha": "4ea1202b9d5c8ee0478541e912647432678a0a0f",
+          "started_at_utc": "2026-12-03T05:58:05.175924+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-03T05:58:06.405738+00:00",
+          "retrieved_at_utc": "2026-12-03T05:58:06.404524+00:00",
+          "retrieved_at": "2026-12-03T05:58:06.404524+00:00",
+          "market_id": "1.266382862",
+          "selection_id": 97220519,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 2.52,
+          "displayed_liquidity_gbp": 2.52,
+          "liquidity_gbp": 2.52,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "ADVANCE_OBSERVATION",
+          "race_day_capture": false,
+          "quote_quality_note": "Thursday advance ceiling print. Excluded from price-move inference.",
+          "price": 1000
+        },
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "852d5bbca106a9d0349eea63beb3c1842891ac17",
+          "snapshot_blob_sha": "ffa7bb63def38927fc250859bf7c7223a419e448",
+          "started_at_utc": "2026-12-04T07:28:34.628661+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-04T07:28:35.668083+00:00",
+          "retrieved_at_utc": "2026-12-04T07:28:35.182902+00:00",
+          "retrieved_at": "2026-12-04T07:28:35.182902+00:00",
+          "market_id": "1.266382862",
+          "selection_id": 97220519,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 15.4,
+          "displayed_liquidity_gbp": 15.4,
+          "liquidity_gbp": 15.4,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true,
+          "quote_quality_note": "Approved Friday delayed Betfair Exchange Lay. Book retrieved 2026-12-04T07:28:35.182902+00:00. £15.40 displayed. Full-stake matching unverified.",
+          "price": 2.48
+        }
+      ],
+      "result_history": [],
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "checked_at": "2026-12-04T10:04:09Z",
+        "non_runners": [],
+        "source": "Sporting Life non-runners and Racing API Pro declarations"
+      },
+      "ranked_challengers_history": [
+        {
+          "recorded_at": "2026-12-04T09:59:06Z",
+          "horses": [
+            "Cyberspace",
+            "Eleven Eighty Two"
+          ]
+        }
+      ]
+    },
+    {
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "original_assessment": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "official_accuracy_eligible": false,
+      "horse": "Spent All Me Money",
+      "course": "Newcastle (AW)",
+      "country": "United Kingdom",
+      "off_time_uk": "17:45",
+      "race_id": "rac_32306887327",
+      "horse_id": "hrs_51308348",
+      "race_date": "2026-12-04",
+      "scheduled_off_dt": "2026-12-04T17:45:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-04/newcastle/racecard/951756/awc-season-14-has-begun-handicap-div-2",
+      "sporting_life_race_id": "951756",
+      "racecard_verified_at": "2026-12-04T10:04:09Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-04",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-12-04T09:59:06Z",
+      "added_at": "2026-12-04T10:04:09Z",
+      "user_approved_at": "2026-12-04T10:03:03Z",
+      "user_approval_text": "Ok publish to app",
+      "user_approval_time_note": "First GMT clock check after publication instruction. Exact message arrival time unavailable.",
+      "price_approved_at": "2026-12-04T10:03:03Z",
+      "price_approval_text": "Ok publish to app",
+      "original_pre_race_review_at": "2026-12-04T09:59:06Z",
+      "original_pre_race_assessment": "Can recent Class 6 Tapeta form beat a first-time all-weather runner with two well-beaten turf runs at a mile this year? Book Of Life carries 132 lb against 135 lb and was third over this course and distance and third at Wolverhampton on his last two starts. Pallas Lord carries 129 lb and finished 2¼ lengths back over the Newcastle mile on 23 November. Spent All Me Money can win if his new yard recovers his Irish 7f winning form and he settles well enough from stall 3 to see out the mile.",
+      "reason": "Book Of Life carries 132 lb against 135 lb and was third over this course and distance and third at Wolverhampton on his last two starts. Pallas Lord carries 129 lb and finished 2¼ lengths back over the Newcastle mile on 23 November.",
+      "counterargument": "Spent All Me Money can win if his new yard recovers his Irish 7f winning form and he settles well enough from stall 3 to see out the mile.",
+      "field_size": 13,
+      "going": "Standard",
+      "surface": "AW",
+      "race_name": "AWC Season 14 Has Begun Handicap Stakes (Div II)",
+      "result_status": "PENDING",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "selection_reason": {
+        "summary": "Book Of Life carries 132 lb against 135 lb and was third over this course and distance and third at Wolverhampton on his last two starts. Pallas Lord carries 129 lb and finished 2¼ lengths back over the Newcastle mile on 23 November.",
+        "counterargument": "Spent All Me Money can win if his new yard recovers his Irish 7f winning form and he settles well enough from stall 3 to see out the mile.",
+        "why_still_oppose": "Book Of Life carries 132 lb against 135 lb and was third over this course and distance and third at Wolverhampton on his last two starts. Pallas Lord carries 129 lb and finished 2¼ lengths back over the Newcastle mile on 23 November.",
+        "challengers": [
+          "Book Of Life",
+          "Pallas Lord"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Book Of Life",
+            "horse_id": "hrs_31966137"
+          },
+          {
+            "rank": 2,
+            "horse": "Pallas Lord",
+            "horse_id": "hrs_24651375"
+          }
+        ],
+        "source": "The Racing API Pro and Sporting Life",
+        "evidence_urls": [
+          "https://www.sportinglife.com/racing/racecards/2026-12-04/newcastle/racecard/951756/awc-season-14-has-begun-handicap-div-2",
+          "https://www.sportinglife.com/racing/non-runners"
+        ],
+        "checked_at": "2026-12-04T10:04:09Z",
+        "sporting_life_checked_at": "2026-12-04T10:04:09Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "identified_challengers": [
+        "Book Of Life",
+        "Pallas Lord"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Book Of Life",
+          "horse_id": "hrs_31966137"
+        },
+        {
+          "rank": 2,
+          "horse": "Pallas Lord",
+          "horse_id": "hrs_24651375"
+        }
+      ],
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "Book Of Life carries 132 lb against 135 lb and was third over this course and distance and third at Wolverhampton on his last two starts. Pallas Lord carries 129 lb and finished 2¼ lengths back over the Newcastle mile on 23 November."
+        ],
+        "plain_reasons": [
+          "Book Of Life carries 132 lb against 135 lb and was third over this course and distance and third at Wolverhampton on his last two starts. Pallas Lord carries 129 lb and finished 2¼ lengths back over the Newcastle mile on 23 November."
+        ],
+        "counterarguments": [
+          "Spent All Me Money can win if his new yard recovers his Irish 7f winning form and he settles well enough from stall 3 to see out the mile."
+        ],
+        "why_not_pick": [
+          "The drop into Class 6 gives Spent All Me Money room to win if he takes to Tapeta.",
+          "Book Of Life keeps placing at this level and needs a clear run to turn that form into a win."
+        ]
+      },
+      "watchlist_test": "Can recent Class 6 Tapeta form beat a first-time all-weather runner with two well-beaten turf runs at a mile this year?",
+      "lay_odds": 3.45,
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "852d5bbca106a9d0349eea63beb3c1842891ac17",
+        "snapshot_blob_sha": "ffa7bb63def38927fc250859bf7c7223a419e448",
+        "started_at_utc": "2026-12-04T07:28:34.628661+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-04T07:28:35.668083+00:00",
+        "retrieved_at_utc": "2026-12-04T07:28:35.182902+00:00",
+        "retrieved_at": "2026-12-04T07:28:35.182902+00:00",
+        "market_id": "1.266383020",
+        "selection_id": 81862489,
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "original_price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 11.9,
+        "displayed_liquidity_gbp": 11.9,
+        "liquidity_gbp": 11.9,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true,
+        "quote_quality_note": "Approved Friday delayed Betfair Exchange Lay. Book retrieved 2026-12-04T07:28:35.182902+00:00. £11.90 displayed. Full-stake matching unverified."
+      },
+      "betfair_win_market_id": "1.266383020",
+      "source": "Approved Friday delayed Betfair Exchange Lay. Book retrieved 2026-12-04T07:28:35.182902+00:00. £11.90 displayed. Full-stake matching unverified.",
+      "price_record": "Approved Friday delayed Betfair Exchange Lay. Book retrieved 2026-12-04T07:28:35.182902+00:00. £11.90 displayed. Full-stake matching unverified.",
+      "available_stake_gbp": 11.9,
+      "price_observed_at": "2026-12-04T07:28:35.182902+00:00",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 204.08163265306123,
+        "required_stake_decimal": "204.081632653061224489795918367",
+        "displayed_stake_gbp": 204.08,
+        "potential_net_profit_gbp": 193.87755102040816,
+        "potential_net_profit_decimal": "193.877551020408163265306122449",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 29.16
+      },
+      "group_membership_frozen": true,
+      "historical": false,
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "f5a0e9a33175aa1ef658d7f57db7fc3bb8da2177",
+          "snapshot_blob_sha": "4ea1202b9d5c8ee0478541e912647432678a0a0f",
+          "started_at_utc": "2026-12-03T05:58:05.175924+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-03T05:58:06.405738+00:00",
+          "retrieved_at_utc": "2026-12-03T05:58:06.404524+00:00",
+          "retrieved_at": "2026-12-03T05:58:06.404524+00:00",
+          "market_id": "1.266383020",
+          "selection_id": 81862489,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 2.56,
+          "displayed_liquidity_gbp": 2.56,
+          "liquidity_gbp": 2.56,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "ADVANCE_OBSERVATION",
+          "race_day_capture": false,
+          "quote_quality_note": "Thursday advance ceiling print. Excluded from price-move inference.",
+          "price": 1000
+        },
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "852d5bbca106a9d0349eea63beb3c1842891ac17",
+          "snapshot_blob_sha": "ffa7bb63def38927fc250859bf7c7223a419e448",
+          "started_at_utc": "2026-12-04T07:28:34.628661+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-04T07:28:35.668083+00:00",
+          "retrieved_at_utc": "2026-12-04T07:28:35.182902+00:00",
+          "retrieved_at": "2026-12-04T07:28:35.182902+00:00",
+          "market_id": "1.266383020",
+          "selection_id": 81862489,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 11.9,
+          "displayed_liquidity_gbp": 11.9,
+          "liquidity_gbp": 11.9,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true,
+          "quote_quality_note": "Approved Friday delayed Betfair Exchange Lay. Book retrieved 2026-12-04T07:28:35.182902+00:00. £11.90 displayed. Full-stake matching unverified.",
+          "price": 3.45
+        }
+      ],
+      "result_history": [],
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "checked_at": "2026-12-04T10:04:09Z",
+        "non_runners": [],
+        "source": "Sporting Life non-runners and Racing API Pro declarations"
+      },
+      "ranked_challengers_history": [
+        {
+          "recorded_at": "2026-12-04T09:59:06Z",
+          "horses": [
+            "Book Of Life",
+            "Pallas Lord"
+          ]
+        }
+      ]
+    },
+    {
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "original_assessment": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "official_accuracy_eligible": false,
+      "horse": "Carolina Jetstream",
+      "course": "Dundalk (AW)",
+      "country": "Ireland",
+      "off_time_uk": "18:00",
+      "race_id": "rac_32306623895",
+      "horse_id": "hrs_42780941",
+      "race_date": "2026-12-04",
+      "scheduled_off_dt": "2026-12-04T18:00:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-04/dundalk/racecard/951898/bar-1-betting-proud-sponsors-of-irish-racing-handicap",
+      "sporting_life_race_id": "951898",
+      "racecard_verified_at": "2026-12-04T10:04:09Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-04",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-12-04T09:59:06Z",
+      "added_at": "2026-12-04T10:04:09Z",
+      "user_approved_at": "2026-12-04T10:03:03Z",
+      "user_approval_text": "Ok publish to app",
+      "user_approval_time_note": "First GMT clock check after publication instruction. Exact message arrival time unavailable.",
+      "price_approved_at": "2026-12-04T10:03:03Z",
+      "price_approval_text": "Ok publish to app",
+      "original_pre_race_review_at": "2026-12-04T09:59:06Z",
+      "original_pre_race_assessment": "Can recent Dundalk mile winners use their weight receipts to beat a mare dropping back from Listed company? Son Of Beauty carries 117 lb after Patrick McGettigan’s 5 lb claim and won over this course and distance on 30 October. Booyea carries 123 lb and won over the same mile on 6 November. Carolina Jetstream carries 141 lb. Carolina Jetstream has won over this course and distance and was beaten under two lengths in Listed company here last month. A repeat gives her a realistic winning route.",
+      "reason": "Son Of Beauty carries 117 lb after Patrick McGettigan’s 5 lb claim and won over this course and distance on 30 October. Booyea carries 123 lb and won over the same mile on 6 November. Carolina Jetstream carries 141 lb.",
+      "counterargument": "Carolina Jetstream has won over this course and distance and was beaten under two lengths in Listed company here last month. A repeat gives her a realistic winning route.",
+      "field_size": 9,
+      "going": "Standard",
+      "surface": "AW",
+      "race_name": "BAR 1 Betting 'Proud Sponsors Of Irish Racing' Handicap",
+      "result_status": "PENDING",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "selection_reason": {
+        "summary": "Son Of Beauty carries 117 lb after Patrick McGettigan’s 5 lb claim and won over this course and distance on 30 October. Booyea carries 123 lb and won over the same mile on 6 November. Carolina Jetstream carries 141 lb.",
+        "counterargument": "Carolina Jetstream has won over this course and distance and was beaten under two lengths in Listed company here last month. A repeat gives her a realistic winning route.",
+        "why_still_oppose": "Son Of Beauty carries 117 lb after Patrick McGettigan’s 5 lb claim and won over this course and distance on 30 October. Booyea carries 123 lb and won over the same mile on 6 November. Carolina Jetstream carries 141 lb.",
+        "challengers": [
+          "Son Of Beauty",
+          "Booyea"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Son Of Beauty",
+            "horse_id": "hrs_59862467"
+          },
+          {
+            "rank": 2,
+            "horse": "Booyea",
+            "horse_id": "hrs_34874343"
+          }
+        ],
+        "source": "The Racing API Pro and Sporting Life",
+        "evidence_urls": [
+          "https://www.sportinglife.com/racing/racecards/2026-12-04/dundalk/racecard/951898/bar-1-betting-proud-sponsors-of-irish-racing-handicap",
+          "https://www.sportinglife.com/racing/non-runners"
+        ],
+        "checked_at": "2026-12-04T10:04:09Z",
+        "sporting_life_checked_at": "2026-12-04T10:04:09Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "identified_challengers": [
+        "Son Of Beauty",
+        "Booyea"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Son Of Beauty",
+          "horse_id": "hrs_59862467"
+        },
+        {
+          "rank": 2,
+          "horse": "Booyea",
+          "horse_id": "hrs_34874343"
+        }
+      ],
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "Son Of Beauty carries 117 lb after Patrick McGettigan’s 5 lb claim and won over this course and distance on 30 October. Booyea carries 123 lb and won over the same mile on 6 November. Carolina Jetstream carries 141 lb."
+        ],
+        "plain_reasons": [
+          "Son Of Beauty carries 117 lb after Patrick McGettigan’s 5 lb claim and won over this course and distance on 30 October. Booyea carries 123 lb and won over the same mile on 6 November. Carolina Jetstream carries 141 lb."
+        ],
+        "counterarguments": [
+          "Carolina Jetstream has won over this course and distance and was beaten under two lengths in Listed company here last month. A repeat gives her a realistic winning route."
+        ],
+        "why_not_pick": [
+          "Carolina Jetstream has already won over this mile and brings the strongest recent class form.",
+          "Neither rival has shown they can reliably beat her best Dundalk run."
+        ]
+      },
+      "watchlist_test": "Can recent Dundalk mile winners use their weight receipts to beat a mare dropping back from Listed company?",
+      "lay_odds": 4.9,
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "852d5bbca106a9d0349eea63beb3c1842891ac17",
+        "snapshot_blob_sha": "ffa7bb63def38927fc250859bf7c7223a419e448",
+        "started_at_utc": "2026-12-04T07:28:34.628661+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-04T07:28:35.668083+00:00",
+        "retrieved_at_utc": "2026-12-04T07:28:35.182902+00:00",
+        "retrieved_at": "2026-12-04T07:28:35.182902+00:00",
+        "market_id": "1.266382269",
+        "selection_id": 74585732,
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "original_price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 20,
+        "displayed_liquidity_gbp": 20,
+        "liquidity_gbp": 20,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true,
+        "quote_quality_note": "Approved Friday delayed Betfair Exchange Lay. Book retrieved 2026-12-04T07:28:35.182902+00:00. £20.00 displayed. Full-stake matching unverified."
+      },
+      "betfair_win_market_id": "1.266382269",
+      "source": "Approved Friday delayed Betfair Exchange Lay. Book retrieved 2026-12-04T07:28:35.182902+00:00. £20.00 displayed. Full-stake matching unverified.",
+      "price_record": "Approved Friday delayed Betfair Exchange Lay. Book retrieved 2026-12-04T07:28:35.182902+00:00. £20.00 displayed. Full-stake matching unverified.",
+      "available_stake_gbp": 20,
+      "price_observed_at": "2026-12-04T07:28:35.182902+00:00",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 128.2051282051282,
+        "required_stake_decimal": "128.205128205128205128205128205",
+        "displayed_stake_gbp": 128.2,
+        "potential_net_profit_gbp": 121.7948717948718,
+        "potential_net_profit_decimal": "121.794871794871794871794871795",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 78
+      },
+      "group_membership_frozen": true,
+      "historical": false,
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "f5a0e9a33175aa1ef658d7f57db7fc3bb8da2177",
+          "snapshot_blob_sha": "4ea1202b9d5c8ee0478541e912647432678a0a0f",
+          "started_at_utc": "2026-12-03T05:58:05.175924+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-03T05:58:06.405738+00:00",
+          "retrieved_at_utc": "2026-12-03T05:58:06.404524+00:00",
+          "retrieved_at": "2026-12-03T05:58:06.404524+00:00",
+          "market_id": "1.266382269",
+          "selection_id": 74585732,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 2.63,
+          "displayed_liquidity_gbp": 2.63,
+          "liquidity_gbp": 2.63,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "ADVANCE_OBSERVATION",
+          "race_day_capture": false,
+          "quote_quality_note": "Thursday advance ceiling print. Excluded from price-move inference.",
+          "price": 1000
+        },
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "852d5bbca106a9d0349eea63beb3c1842891ac17",
+          "snapshot_blob_sha": "ffa7bb63def38927fc250859bf7c7223a419e448",
+          "started_at_utc": "2026-12-04T07:28:34.628661+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-04T07:28:35.668083+00:00",
+          "retrieved_at_utc": "2026-12-04T07:28:35.182902+00:00",
+          "retrieved_at": "2026-12-04T07:28:35.182902+00:00",
+          "market_id": "1.266382269",
+          "selection_id": 74585732,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 20,
+          "displayed_liquidity_gbp": 20,
+          "liquidity_gbp": 20,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true,
+          "quote_quality_note": "Approved Friday delayed Betfair Exchange Lay. Book retrieved 2026-12-04T07:28:35.182902+00:00. £20.00 displayed. Full-stake matching unverified.",
+          "price": 4.9
+        }
+      ],
+      "result_history": [],
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "checked_at": "2026-12-04T10:04:09Z",
+        "non_runners": [
+          "She's A Nation",
+          "Pink Oxalis"
+        ],
+        "source": "Sporting Life non-runners and Racing API Pro declarations"
+      },
+      "ranked_challengers_history": [
+        {
+          "recorded_at": "2026-12-04T09:59:06Z",
+          "horses": [
+            "Son Of Beauty",
+            "Booyea"
+          ]
+        }
+      ]
+    },
+    {
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "original_assessment": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "official_accuracy_eligible": false,
+      "horse": "Sunatia",
+      "course": "Dundalk (AW)",
+      "country": "Ireland",
+      "off_time_uk": "19:30",
+      "race_id": "rac_32306627769",
+      "horse_id": "hrs_65974475",
+      "race_date": "2026-12-04",
+      "scheduled_off_dt": "2026-12-04T19:30:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-04/dundalk/racecard/951901/gorman-gearboxes-ltd-maiden",
+      "sporting_life_race_id": "951901",
+      "racecard_verified_at": "2026-12-04T10:04:09Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-04",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-12-04T09:59:06Z",
+      "added_at": "2026-12-04T10:04:09Z",
+      "user_approved_at": "2026-12-04T10:03:03Z",
+      "user_approval_text": "Ok publish to app",
+      "user_approval_time_note": "First GMT clock check after publication instruction. Exact message arrival time unavailable.",
+      "price_approved_at": "2026-12-04T10:03:03Z",
+      "price_approval_text": "Ok publish to app",
+      "original_pre_race_review_at": "2026-12-04T09:59:06Z",
+      "original_pre_race_assessment": "Can proven Dundalk Polytrack form from stall 2 beat a filly drawn 14 on her Polytrack debut? Let’s Smash It was third over this trip in July and third here over 1m4f on 25 November. He carries 134 lb against Sunatia’s 129 lb. Sunatia’s four straight turf seconds include a half-length defeat at Navan over 10f. She can win if that form transfers and she finds a good position from the outside draw.",
+      "reason": "Let’s Smash It was third over this trip in July and third here over 1m4f on 25 November. He carries 134 lb against Sunatia’s 129 lb.",
+      "counterargument": "Sunatia’s four straight turf seconds include a half-length defeat at Navan over 10f. She can win if that form transfers and she finds a good position from the outside draw.",
+      "field_size": 14,
+      "going": "Standard",
+      "surface": "AW",
+      "race_name": "Gorman Gearboxes Ltd. Maiden",
+      "result_status": "PENDING",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "selection_reason": {
+        "summary": "Let’s Smash It was third over this trip in July and third here over 1m4f on 25 November. He carries 134 lb against Sunatia’s 129 lb.",
+        "counterargument": "Sunatia’s four straight turf seconds include a half-length defeat at Navan over 10f. She can win if that form transfers and she finds a good position from the outside draw.",
+        "why_still_oppose": "Let’s Smash It was third over this trip in July and third here over 1m4f on 25 November. He carries 134 lb against Sunatia’s 129 lb.",
+        "challengers": [
+          "Let's Smash It"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Let's Smash It",
+            "horse_id": "hrs_59367210"
+          }
+        ],
+        "source": "The Racing API Pro and Sporting Life",
+        "evidence_urls": [
+          "https://www.sportinglife.com/racing/racecards/2026-12-04/dundalk/racecard/951901/gorman-gearboxes-ltd-maiden",
+          "https://www.sportinglife.com/racing/non-runners"
+        ],
+        "checked_at": "2026-12-04T10:04:09Z",
+        "sporting_life_checked_at": "2026-12-04T10:04:09Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "identified_challengers": [
+        "Let's Smash It"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Let's Smash It",
+          "horse_id": "hrs_59367210"
+        }
+      ],
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "Let’s Smash It was third over this trip in July and third here over 1m4f on 25 November. He carries 134 lb against Sunatia’s 129 lb."
+        ],
+        "plain_reasons": [
+          "Let’s Smash It was third over this trip in July and third here over 1m4f on 25 November. He carries 134 lb against Sunatia’s 129 lb."
+        ],
+        "counterarguments": [
+          "Sunatia’s four straight turf seconds include a half-length defeat at Navan over 10f. She can win if that form transfers and she finds a good position from the outside draw."
+        ],
+        "why_not_pick": [
+          "Sunatia has repeatedly run well around this trip and gets 5 lb from the main rival.",
+          "Let’s Smash It’s best run here leaves room for Sunatia to beat him."
+        ]
+      },
+      "watchlist_test": "Can proven Dundalk Polytrack form from stall 2 beat a filly drawn 14 on her Polytrack debut?",
+      "lay_odds": 2.18,
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "852d5bbca106a9d0349eea63beb3c1842891ac17",
+        "snapshot_blob_sha": "ffa7bb63def38927fc250859bf7c7223a419e448",
+        "started_at_utc": "2026-12-04T07:28:34.628661+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-04T07:28:35.668083+00:00",
+        "retrieved_at_utc": "2026-12-04T07:28:35.351960+00:00",
+        "retrieved_at": "2026-12-04T07:28:35.351960+00:00",
+        "market_id": "1.266382307",
+        "selection_id": 99931615,
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "original_price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 11,
+        "displayed_liquidity_gbp": 11,
+        "liquidity_gbp": 11,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true,
+        "quote_quality_note": "Approved Friday delayed Betfair Exchange Lay. Book retrieved 2026-12-04T07:28:35.351960+00:00. £11.00 displayed. Full-stake matching unverified."
+      },
+      "betfair_win_market_id": "1.266382307",
+      "source": "Approved Friday delayed Betfair Exchange Lay. Book retrieved 2026-12-04T07:28:35.351960+00:00. £11.00 displayed. Full-stake matching unverified.",
+      "price_record": "Approved Friday delayed Betfair Exchange Lay. Book retrieved 2026-12-04T07:28:35.351960+00:00. £11.00 displayed. Full-stake matching unverified.",
+      "available_stake_gbp": 11,
+      "price_observed_at": "2026-12-04T07:28:35.351960+00:00",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 423.728813559322,
+        "required_stake_decimal": "423.728813559322033898305084746",
+        "displayed_stake_gbp": 423.72,
+        "potential_net_profit_gbp": 402.54237288135596,
+        "potential_net_profit_decimal": "402.542372881355932203389830508",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 12.98
+      },
+      "group_membership_frozen": true,
+      "historical": false,
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "f5a0e9a33175aa1ef658d7f57db7fc3bb8da2177",
+          "snapshot_blob_sha": "4ea1202b9d5c8ee0478541e912647432678a0a0f",
+          "started_at_utc": "2026-12-03T05:58:05.175924+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-03T05:58:06.405738+00:00",
+          "retrieved_at_utc": "2026-12-03T05:58:06.404524+00:00",
+          "retrieved_at": "2026-12-03T05:58:06.404524+00:00",
+          "market_id": "1.266382307",
+          "selection_id": 99931615,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 2.59,
+          "displayed_liquidity_gbp": 2.59,
+          "liquidity_gbp": 2.59,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "ADVANCE_OBSERVATION",
+          "race_day_capture": false,
+          "quote_quality_note": "Thursday advance ceiling print. Excluded from price-move inference.",
+          "price": 1000
+        },
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "852d5bbca106a9d0349eea63beb3c1842891ac17",
+          "snapshot_blob_sha": "ffa7bb63def38927fc250859bf7c7223a419e448",
+          "started_at_utc": "2026-12-04T07:28:34.628661+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-04T07:28:35.668083+00:00",
+          "retrieved_at_utc": "2026-12-04T07:28:35.351960+00:00",
+          "retrieved_at": "2026-12-04T07:28:35.351960+00:00",
+          "market_id": "1.266382307",
+          "selection_id": 99931615,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 11,
+          "displayed_liquidity_gbp": 11,
+          "liquidity_gbp": 11,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true,
+          "quote_quality_note": "Approved Friday delayed Betfair Exchange Lay. Book retrieved 2026-12-04T07:28:35.351960+00:00. £11.00 displayed. Full-stake matching unverified.",
+          "price": 2.18
+        }
+      ],
+      "result_history": [],
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "checked_at": "2026-12-04T10:04:09Z",
+        "non_runners": [],
+        "source": "Sporting Life non-runners and Racing API Pro declarations"
+      },
+      "ranked_challengers_history": [
+        {
+          "recorded_at": "2026-12-04T09:59:06Z",
+          "horses": [
+            "Let's Smash It"
+          ]
+        }
+      ]
+    },
+    {
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "original_assessment": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "official_accuracy_eligible": false,
+      "horse": "Aeronautic",
+      "course": "Dundalk (AW)",
+      "country": "Ireland",
+      "off_time_uk": "20:30",
+      "race_id": "rac_32306631643",
+      "horse_id": "hrs_40260612",
+      "race_date": "2026-12-04",
+      "scheduled_off_dt": "2026-12-04T20:30:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-04/dundalk/racecard/951903/book-online-at-dundalkstadium-com-handicap",
+      "sporting_life_race_id": "951903",
+      "racecard_verified_at": "2026-12-04T10:04:09Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-04",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-12-04T09:59:06Z",
+      "added_at": "2026-12-04T10:04:09Z",
+      "user_approved_at": "2026-12-04T10:03:03Z",
+      "user_approval_text": "Ok publish to app",
+      "user_approval_time_note": "First GMT clock check after publication instruction. Exact message arrival time unavailable.",
+      "price_approved_at": "2026-12-04T10:03:03Z",
+      "price_approval_text": "Ok publish to app",
+      "original_pre_race_review_at": "2026-12-04T09:59:06Z",
+      "original_pre_race_assessment": "Can recent Dundalk 1m4f form and a 13 lb receipt beat a stronger-class horse first time back after 125 days? Serenity Blue carries 127 lb against Aeronautic’s 140 lb. He won over this course and distance in October and was beaten 1¾ lengths here next time. Aeronautic has won at Dundalk over shorter and was beaten three lengths in a Class 2 over 1m6f at Goodwood. He can win if he reproduces that level fresh and gets a strong pace over the shorter trip.",
+      "reason": "Serenity Blue carries 127 lb against Aeronautic’s 140 lb. He won over this course and distance in October and was beaten 1¾ lengths here next time.",
+      "counterargument": "Aeronautic has won at Dundalk over shorter and was beaten three lengths in a Class 2 over 1m6f at Goodwood. He can win if he reproduces that level fresh and gets a strong pace over the shorter trip.",
+      "field_size": 6,
+      "going": "Standard",
+      "surface": "AW",
+      "race_name": "Book Online At DundalkStadium.com Handicap",
+      "result_status": "PENDING",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "selection_reason": {
+        "summary": "Serenity Blue carries 127 lb against Aeronautic’s 140 lb. He won over this course and distance in October and was beaten 1¾ lengths here next time.",
+        "counterargument": "Aeronautic has won at Dundalk over shorter and was beaten three lengths in a Class 2 over 1m6f at Goodwood. He can win if he reproduces that level fresh and gets a strong pace over the shorter trip.",
+        "why_still_oppose": "Serenity Blue carries 127 lb against Aeronautic’s 140 lb. He won over this course and distance in October and was beaten 1¾ lengths here next time.",
+        "challengers": [
+          "Serenity Blue"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Serenity Blue",
+            "horse_id": "hrs_46295816"
+          }
+        ],
+        "source": "The Racing API Pro and Sporting Life",
+        "evidence_urls": [
+          "https://www.sportinglife.com/racing/racecards/2026-12-04/dundalk/racecard/951903/book-online-at-dundalkstadium-com-handicap",
+          "https://www.sportinglife.com/racing/non-runners"
+        ],
+        "checked_at": "2026-12-04T10:04:09Z",
+        "sporting_life_checked_at": "2026-12-04T10:04:09Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "identified_challengers": [
+        "Serenity Blue"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Serenity Blue",
+          "horse_id": "hrs_46295816"
+        }
+      ],
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "Serenity Blue carries 127 lb against Aeronautic’s 140 lb. He won over this course and distance in October and was beaten 1¾ lengths here next time."
+        ],
+        "plain_reasons": [
+          "Serenity Blue carries 127 lb against Aeronautic’s 140 lb. He won over this course and distance in October and was beaten 1¾ lengths here next time."
+        ],
+        "counterarguments": [
+          "Aeronautic has won at Dundalk over shorter and was beaten three lengths in a Class 2 over 1m6f at Goodwood. He can win if he reproduces that level fresh and gets a strong pace over the shorter trip."
+        ],
+        "why_not_pick": [
+          "Aeronautic has already won on this surface and has run well in stronger company.",
+          "Serenity Blue’s recent course form gives him a chance, and Aeronautic remains dangerous on his best form."
+        ]
+      },
+      "watchlist_test": "Can recent Dundalk 1m4f form and a 13 lb receipt beat a stronger-class horse first time back after 125 days?",
+      "lay_odds": 3.25,
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "852d5bbca106a9d0349eea63beb3c1842891ac17",
+        "snapshot_blob_sha": "ffa7bb63def38927fc250859bf7c7223a419e448",
+        "started_at_utc": "2026-12-04T07:28:34.628661+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-04T07:28:35.668083+00:00",
+        "retrieved_at_utc": "2026-12-04T07:28:35.351960+00:00",
+        "retrieved_at": "2026-12-04T07:28:35.351960+00:00",
+        "market_id": "1.266382322",
+        "selection_id": 8351787,
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "original_price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 12.81,
+        "displayed_liquidity_gbp": 12.81,
+        "liquidity_gbp": 12.81,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true,
+        "quote_quality_note": "Approved Friday delayed Betfair Exchange Lay. Book retrieved 2026-12-04T07:28:35.351960+00:00. £12.81 displayed. Full-stake matching unverified."
+      },
+      "betfair_win_market_id": "1.266382322",
+      "source": "Approved Friday delayed Betfair Exchange Lay. Book retrieved 2026-12-04T07:28:35.351960+00:00. £12.81 displayed. Full-stake matching unverified.",
+      "price_record": "Approved Friday delayed Betfair Exchange Lay. Book retrieved 2026-12-04T07:28:35.351960+00:00. £12.81 displayed. Full-stake matching unverified.",
+      "available_stake_gbp": 12.81,
+      "price_observed_at": "2026-12-04T07:28:35.351960+00:00",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 222.22222222222223,
+        "required_stake_decimal": "222.222222222222222222222222222",
+        "displayed_stake_gbp": 222.22,
+        "potential_net_profit_gbp": 211.11111111111111,
+        "potential_net_profit_decimal": "211.111111111111111111111111111",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 28.82
+      },
+      "group_membership_frozen": true,
+      "historical": false,
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "f5a0e9a33175aa1ef658d7f57db7fc3bb8da2177",
+          "snapshot_blob_sha": "4ea1202b9d5c8ee0478541e912647432678a0a0f",
+          "started_at_utc": "2026-12-03T05:58:05.175924+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-03T05:58:06.405738+00:00",
+          "retrieved_at_utc": "2026-12-03T05:58:06.404524+00:00",
+          "retrieved_at": "2026-12-03T05:58:06.404524+00:00",
+          "market_id": "1.266382322",
+          "selection_id": 8351787,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 2.54,
+          "displayed_liquidity_gbp": 2.54,
+          "liquidity_gbp": 2.54,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "ADVANCE_OBSERVATION",
+          "race_day_capture": false,
+          "quote_quality_note": "Thursday advance ceiling print. Excluded from price-move inference.",
+          "price": 1000
+        },
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "852d5bbca106a9d0349eea63beb3c1842891ac17",
+          "snapshot_blob_sha": "ffa7bb63def38927fc250859bf7c7223a419e448",
+          "started_at_utc": "2026-12-04T07:28:34.628661+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-04T07:28:35.668083+00:00",
+          "retrieved_at_utc": "2026-12-04T07:28:35.351960+00:00",
+          "retrieved_at": "2026-12-04T07:28:35.351960+00:00",
+          "market_id": "1.266382322",
+          "selection_id": 8351787,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 12.81,
+          "displayed_liquidity_gbp": 12.81,
+          "liquidity_gbp": 12.81,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true,
+          "quote_quality_note": "Approved Friday delayed Betfair Exchange Lay. Book retrieved 2026-12-04T07:28:35.351960+00:00. £12.81 displayed. Full-stake matching unverified.",
+          "price": 3.25
+        }
+      ],
+      "result_history": [],
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "checked_at": "2026-12-04T10:04:09Z",
+        "non_runners": [],
+        "source": "Sporting Life non-runners and Racing API Pro declarations"
+      },
+      "ranked_challengers_history": [
+        {
+          "recorded_at": "2026-12-04T09:59:06Z",
+          "horses": [
+            "Serenity Blue"
+          ]
+        }
+      ]
     }
   ]
 }
