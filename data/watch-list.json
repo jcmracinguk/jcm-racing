@@ -21088,9 +21088,9 @@
       "going": "Standard",
       "surface": "AW",
       "race_name": "All-Weather Championship Is Back EBF Restricted Novice Stakes (For Horses In Bands C And D) (GBB Race)",
-      "result_status": "PENDING",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
+      "result_status": "LOSS",
+      "booked_profit_gbp": -500.0,
+      "booked_profit_decimal": "-500",
       "selection_reason": {
         "summary": "Cyberspace was second over this course and distance on 23 November and carries 128 lb after Conor Whiteley’s 5 lb claim against Ranting Duke’s 133 lb. Eleven Eighty Two was fourth in the same nursery.",
         "counterargument": "Ranting Duke crossed second in a stronger 6f York novice before disqualification and can win if the class drop, new yard and first-time cheekpieces restore that form.",
@@ -21198,7 +21198,7 @@
         "potential_net_profit_decimal": "320.945945945945945945945945946",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": -500.0,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -21284,7 +21284,64 @@
             "Eleven Eighty Two"
           ]
         }
-      ]
+      ],
+      "position": "1",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-04",
+      "result_off_time_uk": "15:45",
+      "result_course": "Newcastle (AW)",
+      "result_horse": "Ranting Duke",
+      "result_off_dt": "2026-12-04T15:45:00+00:00",
+      "result_retrieved_at": "2026-12-04T15:57:04.426874Z",
+      "result_race_id": "rac_32306513486",
+      "result_horse_id": "hrs_63033985",
+      "result_website_race_id": "951752",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-04/newcastle/951752/all-weather-championship-is-back-ebf-restricted-novice-stakes-gbb-race",
+      "result_non_runners": [],
+      "result_website_horse_id": "1219084",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "½",
+      "selected_beaten_lengths": null,
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Ranting Duke",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Madeleine",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "0.5"
+        },
+        {
+          "position": "3",
+          "horse": "Cyberspace",
+          "margin_from_previous": "sh",
+          "cumulative_beaten_lengths": "0.6"
+        },
+        {
+          "position": "4",
+          "horse": "Eleven Eighty Two",
+          "margin_from_previous": "2 ½",
+          "cumulative_beaten_lengths": "3.1"
+        },
+        {
+          "position": "5",
+          "horse": "Melody Man",
+          "margin_from_previous": "2 ¾",
+          "cumulative_beaten_lengths": "5.85"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-04/newcastle/951752/all-weather-championship-is-back-ebf-restricted-novice-stakes-gbb-race",
+      "margin_retrieved_at": "2026-12-04T15:57:04.426874Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "1st",
+      "winner": "Ranting Duke"
     },
     {
       "tier": "watchlist",
