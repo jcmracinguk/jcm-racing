@@ -22371,9 +22371,9 @@
       "going": "Standard",
       "surface": "AW",
       "race_name": "Book Online At DundalkStadium.com Handicap",
-      "result_status": "PENDING",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
+      "result_status": "WIN",
+      "booked_profit_gbp": 211.11111111111111,
+      "booked_profit_decimal": "211.1111111111111111111111111",
       "selection_reason": {
         "summary": "Serenity Blue carries 127 lb against Aeronautic’s 140 lb. He won over this course and distance in October and was beaten 1¾ lengths here next time.",
         "counterargument": "Aeronautic has won at Dundalk over shorter and was beaten three lengths in a Class 2 over 1m6f at Goodwood. He can win if he reproduces that level fresh and gets a strong pace over the shorter trip.",
@@ -22469,7 +22469,7 @@
         "potential_net_profit_decimal": "211.111111111111111111111111111",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": 211.11111111111111,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -22554,7 +22554,70 @@
             "Serenity Blue"
           ]
         }
-      ]
+      ],
+      "position": "4",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-04",
+      "result_off_time_uk": "20:30",
+      "result_course": "Dundalk (AW)",
+      "result_horse": "Aeronautic",
+      "result_off_dt": "2026-12-04T20:30:00+00:00",
+      "result_retrieved_at": "2026-12-04T20:41:35.802017Z",
+      "result_race_id": "rac_32306631643",
+      "result_horse_id": "hrs_40260612",
+      "result_website_race_id": "951903",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-04/dundalk/951903/book-online-at-dundalkstadiumcom-handicap",
+      "result_non_runners": [],
+      "result_website_horse_id": "1148765",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "1 ¾",
+      "selected_beaten_lengths": "5.75",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Serenity Blue",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Star Harbour",
+          "margin_from_previous": "1 ¾",
+          "cumulative_beaten_lengths": "1.75"
+        },
+        {
+          "position": "3",
+          "horse": "Delta",
+          "margin_from_previous": "2 ½",
+          "cumulative_beaten_lengths": "4.25"
+        },
+        {
+          "position": "4",
+          "horse": "Aeronautic",
+          "margin_from_previous": "1 ½",
+          "cumulative_beaten_lengths": "5.75"
+        },
+        {
+          "position": "5",
+          "horse": "Tatateo",
+          "margin_from_previous": "nse",
+          "cumulative_beaten_lengths": "5.8"
+        },
+        {
+          "position": "6",
+          "horse": "Kilt",
+          "margin_from_previous": "11",
+          "cumulative_beaten_lengths": "16.8"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-04/dundalk/951903/book-online-at-dundalkstadiumcom-handicap",
+      "margin_retrieved_at": "2026-12-04T20:41:35.802017Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "4th",
+      "winner": "Serenity Blue"
     }
   ]
 }
