@@ -23726,6 +23726,478 @@
       "margin_verification_status": "WEBSITE_CONFIRMED",
       "placing": "3rd",
       "winner": "Lessay"
+    },
+    {
+      "race_date": "2026-12-06",
+      "selected_at": "2026-12-05T20:04:35Z",
+      "original_pre_race_review_at": "2026-12-05T20:04:35Z",
+      "added_at": "2026-12-05T20:12:01Z",
+      "user_approved_at": "2026-12-05T20:12:01Z",
+      "user_approval_text": "Approve and add to app. We can check again in the morning with updated prices.",
+      "user_approval_time_note": "Recorded during the publication turn.",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "review_stage": "APPROVED_ADVANCE_FORM",
+      "price_review_stage": "AWAITING_SUNDAY_PRICE_APPROVAL",
+      "price_approved_at": null,
+      "lay_odds": null,
+      "available_stake_gbp": null,
+      "price_observed_at": null,
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "result_status": "PENDING",
+      "researchOnly": true,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "horse": "Nobody Told Me",
+      "horse_id": "hrs_31259193",
+      "race_id": "rac_32306695564",
+      "course": "Huntingdon",
+      "country": "United Kingdom",
+      "off_time_uk": "12:15",
+      "scheduled_off_dt": "2026-12-06T12:15:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-06/huntingdon/racecard/951944/sky-bet-for-the-fans-conditional-jockeys-handicap-hurdle",
+      "sporting_life_race_id": "951944",
+      "racecard_verified_at": "2026-12-05T20:12:01Z",
+      "race_name": "Sky Bet For The Fans Conditional Jockeys' Handicap Hurdle",
+      "going": "Good",
+      "surface": "Turf",
+      "field_size": 6,
+      "reason": "Molly's Lad made all to win at Stratford over 2m2½f on good to soft. Asta La Vista was second over about 2m3½f on good at Bangor.",
+      "counterargument": "Nobody Told Me won by 13 lengths on Thursday, his third win since changing yards. A repeat of that improvement gives him a winning route.",
+      "original_pre_race_assessment": "Molly's Lad made all to win at Stratford over 2m2½f on good to soft. Asta La Vista was second over about 2m3½f on good at Bangor.",
+      "identified_challengers": [
+        "Molly's Lad",
+        "Asta La Vista"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Molly's Lad",
+          "horse_id": "hrs_57686993"
+        },
+        {
+          "rank": 2,
+          "horse": "Asta La Vista",
+          "horse_id": "hrs_56338317"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Molly's Lad made all to win at Stratford over 2m2½f on good to soft. Asta La Vista was second over about 2m3½f on good at Bangor.",
+        "counterargument": "Nobody Told Me won by 13 lengths on Thursday, his third win since changing yards. A repeat of that improvement gives him a winning route.",
+        "challengers": [
+          "Molly's Lad",
+          "Asta La Vista"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Molly's Lad",
+            "horse_id": "hrs_57686993"
+          },
+          {
+            "rank": 2,
+            "horse": "Asta La Vista",
+            "horse_id": "hrs_56338317"
+          }
+        ],
+        "checked_at": "2026-12-05T20:04:35Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "betfair_win_market_id": "1.266474614",
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266474614",
+      "betfair_selection_id": 229049,
+      "market_identity_source": {
+        "capture_commit": "d5f4df658cb74ac1dfa25cfafc56c7eb93fce60a",
+        "blob": "281ffee381d249768b774c0258d8fb4ece63033a",
+        "snapshot_at": "2026-12-05T07:46:05.617646Z",
+        "use": "MARKET_IDENTITY_ONLY"
+      },
+      "source": "Advance review. Sunday delayed Lay price and approval pending.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "form_decision": "KEEP",
+        "checked_at": "2026-12-05T20:12:01Z",
+        "source": "Racing API Pro, Sporting Life and Timeform",
+        "notes": "Selected horse and ranked rivals declared. Final race-day declaration check pending."
+      },
+      "watchlist_test": "Can Molly’s Lad make the longer trip and Class 4 company count?",
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "Molly's Lad made all to win at Stratford over 2m2½f on good to soft. Asta La Vista was second over about 2m3½f on good at Bangor."
+        ],
+        "plain_reasons": [
+          "Molly's Lad made all to win at Stratford over 2m2½f on good to soft. Asta La Vista was second over about 2m3½f on good at Bangor."
+        ],
+        "counterarguments": [
+          "Nobody Told Me won by 13 lengths on Thursday, his third win since changing yards. A repeat of that improvement gives him a winning route."
+        ],
+        "why_not_pick": [
+          "Nobody Told Me won by 13 lengths on Thursday and could carry his improvement up in trip.",
+          "Molly’s Lad gives him 16 lb after claims and is also stepping up in trip."
+        ]
+      }
+    },
+    {
+      "race_date": "2026-12-06",
+      "selected_at": "2026-12-05T20:04:35Z",
+      "original_pre_race_review_at": "2026-12-05T20:04:35Z",
+      "added_at": "2026-12-05T20:12:01Z",
+      "user_approved_at": "2026-12-05T20:12:01Z",
+      "user_approval_text": "Approve and add to app. We can check again in the morning with updated prices.",
+      "user_approval_time_note": "Recorded during the publication turn.",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "review_stage": "APPROVED_ADVANCE_FORM",
+      "price_review_stage": "AWAITING_SUNDAY_PRICE_APPROVAL",
+      "price_approved_at": null,
+      "lay_odds": null,
+      "available_stake_gbp": null,
+      "price_observed_at": null,
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "result_status": "PENDING",
+      "researchOnly": true,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "horse": "Kargese",
+      "horse_id": "hrs_34733055",
+      "race_id": "rac_32306780792",
+      "course": "Cork",
+      "country": "Ireland",
+      "off_time_uk": "14:30",
+      "scheduled_off_dt": "2026-12-06T14:30:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-06/cork/racecard/952073/bar-1-betting-hilly-way-chase-grade-2",
+      "sporting_life_race_id": "952073",
+      "racecard_verified_at": "2026-12-05T20:12:01Z",
+      "race_name": "BAR 1 Betting Hilly Way Chase (Grade 2)",
+      "going": "Yielding To Soft",
+      "surface": "Turf",
+      "field_size": 6,
+      "reason": "Found A Fifty won this race last year and beat Touch Me Not in the November Fortria. He beat Dinoblue by 5 lengths in the 2025 Fortria at the same relative weights as Sunday.",
+      "counterargument": "Kargese can repeat her Grade 1 Arkle jumping and receives 3 lb from Found A Fifty.",
+      "original_pre_race_assessment": "Found A Fifty won this race last year and beat Touch Me Not in the November Fortria. He beat Dinoblue by 5 lengths in the 2025 Fortria at the same relative weights as Sunday.",
+      "identified_challengers": [
+        "Found A Fifty",
+        "Dinoblue",
+        "Salvator Mundi"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Found A Fifty",
+          "horse_id": "hrs_27794151"
+        },
+        {
+          "rank": 2,
+          "horse": "Dinoblue",
+          "horse_id": "hrs_28191121"
+        },
+        {
+          "rank": 3,
+          "horse": "Salvator Mundi",
+          "horse_id": "hrs_35150724"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Found A Fifty won this race last year and beat Touch Me Not in the November Fortria. He beat Dinoblue by 5 lengths in the 2025 Fortria at the same relative weights as Sunday.",
+        "counterargument": "Kargese can repeat her Grade 1 Arkle jumping and receives 3 lb from Found A Fifty.",
+        "challengers": [
+          "Found A Fifty",
+          "Dinoblue",
+          "Salvator Mundi"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Found A Fifty",
+            "horse_id": "hrs_27794151"
+          },
+          {
+            "rank": 2,
+            "horse": "Dinoblue",
+            "horse_id": "hrs_28191121"
+          },
+          {
+            "rank": 3,
+            "horse": "Salvator Mundi",
+            "horse_id": "hrs_35150724"
+          }
+        ],
+        "checked_at": "2026-12-05T20:04:35Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "betfair_win_market_id": "1.266483471",
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266483471",
+      "betfair_selection_id": 53776926,
+      "market_identity_source": {
+        "capture_commit": "d5f4df658cb74ac1dfa25cfafc56c7eb93fce60a",
+        "blob": "281ffee381d249768b774c0258d8fb4ece63033a",
+        "snapshot_at": "2026-12-05T07:46:05.617646Z",
+        "use": "MARKET_IDENTITY_ONLY"
+      },
+      "source": "Advance review. Sunday delayed Lay price and approval pending.",
+      "pre_publication_check": {
+        "decision": "UNVERIFIED",
+        "form_decision": "KEEP",
+        "checked_at": "2026-12-05T20:12:01Z",
+        "source": "Racing API Pro, Sporting Life and Timeform",
+        "notes": "Cork ground reports differ. Final going unverified."
+      },
+      "watchlist_test": "Can race-fit Found A Fifty beat the returning Arkle winner at Cork?",
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "Found A Fifty won this race last year and beat Touch Me Not in the November Fortria. He beat Dinoblue by 5 lengths in the 2025 Fortria at the same relative weights as Sunday."
+        ],
+        "plain_reasons": [
+          "Found A Fifty won this race last year and beat Touch Me Not in the November Fortria. He beat Dinoblue by 5 lengths in the 2025 Fortria at the same relative weights as Sunday."
+        ],
+        "counterarguments": [
+          "Kargese can repeat her Grade 1 Arkle jumping and receives 3 lb from Found A Fifty."
+        ],
+        "why_not_pick": [
+          "Kargese has Grade 1 chase form and gets 3 lb from Found A Fifty.",
+          "Her readiness and the precise Cork ground remain unverified."
+        ]
+      }
+    },
+    {
+      "race_date": "2026-12-06",
+      "selected_at": "2026-12-05T20:04:35Z",
+      "original_pre_race_review_at": "2026-12-05T20:04:35Z",
+      "added_at": "2026-12-05T20:12:01Z",
+      "user_approved_at": "2026-12-05T20:12:01Z",
+      "user_approval_text": "Approve and add to app. We can check again in the morning with updated prices.",
+      "user_approval_time_note": "Recorded during the publication turn.",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "review_stage": "APPROVED_ADVANCE_FORM",
+      "price_review_stage": "AWAITING_SUNDAY_PRICE_APPROVAL",
+      "price_approved_at": null,
+      "lay_odds": null,
+      "available_stake_gbp": null,
+      "price_observed_at": null,
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "result_status": "PENDING",
+      "researchOnly": true,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "horse": "Stride On",
+      "horse_id": "hrs_46450362",
+      "race_id": "rac_32306716871",
+      "course": "Kelso",
+      "country": "United Kingdom",
+      "off_time_uk": "14:45",
+      "scheduled_off_dt": "2026-12-06T14:45:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-06/kelso/racecard/951935/paxtons-are-no-1-for-kverneland-machinery-novices-limited-handicap-chase-gbb-race",
+      "sporting_life_race_id": "951935",
+      "racecard_verified_at": "2026-12-05T20:12:01Z",
+      "race_name": "Paxtons Are No.1 For Kverneland Machinery Novices' Limited Handicap Chase (GBB Race)",
+      "going": "Good To Soft",
+      "surface": "Turf",
+      "field_size": 5,
+      "reason": "Welonlyhavedone made all and beat Stride On by 7 lengths at Ayr over 2m4½f on good, good to soft in places, at 159 lb each. He carries 164 lb to Stride On’s 158 lb here.",
+      "counterargument": "Stride On has scope to improve from his chase debut. He gets 6 lb back and has run well over 2m5f on heavy over hurdles.",
+      "original_pre_race_assessment": "Welonlyhavedone made all and beat Stride On by 7 lengths at Ayr over 2m4½f on good, good to soft in places, at 159 lb each. He carries 164 lb to Stride On’s 158 lb here.",
+      "identified_challengers": [
+        "Welonlyhavedone"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Welonlyhavedone",
+          "horse_id": "hrs_40920187"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Welonlyhavedone made all and beat Stride On by 7 lengths at Ayr over 2m4½f on good, good to soft in places, at 159 lb each. He carries 164 lb to Stride On’s 158 lb here.",
+        "counterargument": "Stride On has scope to improve from his chase debut. He gets 6 lb back and has run well over 2m5f on heavy over hurdles.",
+        "challengers": [
+          "Welonlyhavedone"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Welonlyhavedone",
+            "horse_id": "hrs_40920187"
+          }
+        ],
+        "checked_at": "2026-12-05T20:04:35Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "betfair_win_market_id": "1.266468147",
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266468147",
+      "betfair_selection_id": 75556615,
+      "market_identity_source": {
+        "capture_commit": "d5f4df658cb74ac1dfa25cfafc56c7eb93fce60a",
+        "blob": "281ffee381d249768b774c0258d8fb4ece63033a",
+        "snapshot_at": "2026-12-05T07:46:05.617646Z",
+        "use": "MARKET_IDENTITY_ONLY"
+      },
+      "source": "Advance review. Sunday delayed Lay price and approval pending.",
+      "pre_publication_check": {
+        "decision": "UNVERIFIED",
+        "form_decision": "KEEP",
+        "checked_at": "2026-12-05T20:12:01Z",
+        "source": "Racing API Pro, Sporting Life and Timeform",
+        "notes": "08:00 GMT precautionary inspection pending. Final going unverified."
+      },
+      "watchlist_test": "Can Welonlyhavedone repeat the Ayr win over a longer trip and potentially softer ground?",
+      "watchlist_assessment": {
+        "strength": 3,
+        "reasons": [
+          "Welonlyhavedone made all and beat Stride On by 7 lengths at Ayr over 2m4½f on good, good to soft in places, at 159 lb each. He carries 164 lb to Stride On’s 158 lb here."
+        ],
+        "plain_reasons": [
+          "Welonlyhavedone made all and beat Stride On by 7 lengths at Ayr over 2m4½f on good, good to soft in places, at 159 lb each. He carries 164 lb to Stride On’s 158 lb here."
+        ],
+        "counterarguments": [
+          "Stride On has scope to improve from his chase debut. He gets 6 lb back and has run well over 2m5f on heavy over hurdles."
+        ],
+        "why_not_pick": [
+          "Stride On gets 6 lb back and can improve from his chase debut.",
+          "The longer trip and potentially softer ground give Stride On a credible winning route."
+        ]
+      }
+    },
+    {
+      "race_date": "2026-12-06",
+      "selected_at": "2026-12-05T20:04:35Z",
+      "original_pre_race_review_at": "2026-12-05T20:04:35Z",
+      "added_at": "2026-12-05T20:12:01Z",
+      "user_approved_at": "2026-12-05T20:12:01Z",
+      "user_approval_text": "Approve and add to app. We can check again in the morning with updated prices.",
+      "user_approval_time_note": "Recorded during the publication turn.",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "review_stage": "APPROVED_ADVANCE_FORM",
+      "price_review_stage": "AWAITING_SUNDAY_PRICE_APPROVAL",
+      "price_approved_at": null,
+      "lay_odds": null,
+      "available_stake_gbp": null,
+      "price_observed_at": null,
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "result_status": "PENDING",
+      "researchOnly": true,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "horse": "Lulamba",
+      "horse_id": "hrs_46045482",
+      "race_id": "rac_32306705249",
+      "course": "Huntingdon",
+      "country": "United Kingdom",
+      "off_time_uk": "15:00",
+      "scheduled_off_dt": "2026-12-06T15:00:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-06/huntingdon/racecard/951949/sky-bet-peterborough-chase-grade-2-gbb-race",
+      "sporting_life_race_id": "951949",
+      "racecard_verified_at": "2026-12-05T20:12:01Z",
+      "race_name": "Sky Bet Peterborough Chase (Grade 2) (GBB Race)",
+      "going": "Good",
+      "surface": "Turf",
+      "field_size": 6,
+      "reason": "JPR One won a Class 2 chase at Musselburgh around 2½m and carries 158 lb to Lulamba’s 162 lb. Blueking d’Oroux has strong completed form near the trip including his November Cheltenham second.",
+      "counterargument": "Lulamba has beaten Steel Ally, Saint Segal and Be Aware over fences and can win if he jumps cleanly.",
+      "original_pre_race_assessment": "JPR One won a Class 2 chase at Musselburgh around 2½m and carries 158 lb to Lulamba’s 162 lb. Blueking d’Oroux has strong completed form near the trip including his November Cheltenham second.",
+      "identified_challengers": [
+        "JPR One",
+        "Blueking d'Oroux"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "JPR One",
+          "horse_id": "hrs_27414744"
+        },
+        {
+          "rank": 2,
+          "horse": "Blueking d'Oroux",
+          "horse_id": "hrs_29785756"
+        }
+      ],
+      "selection_reason": {
+        "summary": "JPR One won a Class 2 chase at Musselburgh around 2½m and carries 158 lb to Lulamba’s 162 lb. Blueking d’Oroux has strong completed form near the trip including his November Cheltenham second.",
+        "counterargument": "Lulamba has beaten Steel Ally, Saint Segal and Be Aware over fences and can win if he jumps cleanly.",
+        "challengers": [
+          "JPR One",
+          "Blueking d'Oroux"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "JPR One",
+            "horse_id": "hrs_27414744"
+          },
+          {
+            "rank": 2,
+            "horse": "Blueking d'Oroux",
+            "horse_id": "hrs_29785756"
+          }
+        ],
+        "checked_at": "2026-12-05T20:04:35Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "betfair_win_market_id": "1.266482893",
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266482893",
+      "betfair_selection_id": 74746421,
+      "market_identity_source": {
+        "capture_commit": "d5f4df658cb74ac1dfa25cfafc56c7eb93fce60a",
+        "blob": "281ffee381d249768b774c0258d8fb4ece63033a",
+        "snapshot_at": "2026-12-05T07:46:05.617646Z",
+        "use": "MARKET_IDENTITY_ONLY"
+      },
+      "source": "Advance review. Sunday delayed Lay price and approval pending.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "form_decision": "KEEP",
+        "checked_at": "2026-12-05T20:12:01Z",
+        "source": "Racing API Pro, Sporting Life and Timeform",
+        "notes": "Selected horse and ranked rivals declared. Final race-day declaration check pending."
+      },
+      "watchlist_test": "Can JPR One bring his winning Musselburgh form around 2½m into the Peterborough Chase?",
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "JPR One won a Class 2 chase at Musselburgh around 2½m and carries 158 lb to Lulamba’s 162 lb. Blueking d’Oroux has strong completed form near the trip including his November Cheltenham second."
+        ],
+        "plain_reasons": [
+          "JPR One won a Class 2 chase at Musselburgh around 2½m and carries 158 lb to Lulamba’s 162 lb. Blueking d’Oroux has strong completed form near the trip including his November Cheltenham second."
+        ],
+        "counterarguments": [
+          "Lulamba has beaten Steel Ally, Saint Segal and Be Aware over fences and can win if he jumps cleanly."
+        ],
+        "why_not_pick": [
+          "Lulamba has beaten three active rivals over fences.",
+          "JPR One’s near-trip win came in a handicap and he was beaten over 16 lengths in two spring Grade 1s near this trip."
+        ]
+      }
     }
   ]
 }

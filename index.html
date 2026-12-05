@@ -268,7 +268,7 @@ window.jcmAcceptedResult = function(r) {
 };
 </script><script>
 window.jcmIsSettledPick = row =>
- ['WIN','LOSS','NR'].includes(row.result_status) &&
+ !row.researchOnly && ['WIN','LOSS','NR'].includes(row.result_status) &&
  Date.parse(row.scheduled_off_dt || row.result_off_dt) <= Date.now() &&
  window.jcmAcceptedResult(row);
 function streakHistory(rows){
@@ -401,7 +401,7 @@ function raceInformationLink(metadata,row){
   return {url:sportingLife+'/racing/results/'+row.race_date,label:'Sporting Life date results'};
  }
  const exchange=betfairWinMarketUrl(row);
- if(exchange)return {url:exchange};
+ if(exchange&&!row.researchOnly)return {url:exchange};
  const cardDate=new Date(row.race_date+'T12:00:00Z').toLocaleDateString('en-GB',{
   day:'2-digit',month:'long',year:'numeric',timeZone:'Europe/London',
  }).replaceAll(' ','-').toLowerCase();
@@ -522,10 +522,13 @@ window.jcmShowResearchCard=(r,m=null)=>{
  const upcoming=activeView==='todays-bets'&&r.race_date===today()&&view.css==='pending'&&
   !r.researchOnly&&r.result_status!=='NR'&&Date.parse(r.scheduled_off_dt)>Date.now();
  const stake=activeView==='todays-bets'&&odds!==null?layStakeForPrice(odds):null;
- const exchangeUrl=upcoming?betfairWinMarketUrl(r):null;
+ const advanceMarket=activeView==='todays-bets'&&r.review_stage==='APPROVED_ADVANCE_FORM'&&
+  r.researchOnly&&r.result_status==='PENDING'&&Date.parse(r.scheduled_off_dt)>Date.now();
+ const exchangeUrl=upcoming||advanceMarket?betfairWinMarketUrl(r):null;
  const exchangeLink=exchangeUrl?'<a class="jcm-race-action jcm-exchange-link" href="'+safe(exchangeUrl)+
-  '" target="_blank" rel="noopener noreferrer">Open Betfair Exchange</a><small>Find '+safe(r.horse)+
-  ' and choose the pink Lay price. Check the odds before using this stake.</small>':'';
+  '" target="_blank" rel="noopener noreferrer">'+(advanceMarket?'Betfair Win market':'Open Betfair Exchange')+
+  '</a>'+(advanceMarket?'':'<small>Find '+safe(r.horse)+
+  ' and choose the pink Lay price. Check the odds before using this stake.</small>'):'';
  const priceTile=tile('Lay',stat('Lay odds',odds===null?'Unavailable':odds.toFixed(2))+
   (activeView==='todays-bets'?stat('Lay stake for £500 liability',stake===null?'Unavailable':gbp.format(stake)):'')+
   stat('Net if beaten (£500 liability)',odds===null?'—':gbp.format(layLiabilityGbp*.95/(odds-1)))+

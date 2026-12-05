@@ -1210,6 +1210,77 @@
         }
       ],
       "research": []
+    },
+    {
+      "date": "2026-12-06",
+      "picks": [],
+      "watchlist": [],
+      "research": [
+        {
+          "race_date": "2026-12-06",
+          "selected_at": "2026-12-05T20:04:35Z",
+          "original_pre_race_review_at": "2026-12-05T20:04:35Z",
+          "added_at": "2026-12-05T20:12:01Z",
+          "user_approved_at": "2026-12-05T20:12:01Z",
+          "user_approval_text": "Approve and add to app. We can check again in the morning with updated prices.",
+          "user_approval_time_note": "Recorded during the publication turn.",
+          "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+          "review_stage": "APPROVED_ADVANCE_FORM",
+          "price_review_stage": "AWAITING_SUNDAY_PRICE_APPROVAL",
+          "price_approved_at": null,
+          "lay_odds": null,
+          "available_stake_gbp": null,
+          "price_observed_at": null,
+          "booked_profit_gbp": 0,
+          "booked_profit_decimal": "0",
+          "result_status": "PENDING",
+          "researchOnly": true,
+          "group_membership_frozen": true,
+          "official_accuracy_eligible": false,
+          "historical": false,
+          "horse": "Johnny Roque",
+          "course": "Auteuil",
+          "country": "France",
+          "off_time_uk": "13:15",
+          "off_time_local": "14:15",
+          "local_timezone": "Europe/Paris",
+          "scheduled_off_dt": "2026-12-06T13:15:00+00:00",
+          "race_id": "rac_32307152696",
+          "horse_id": "hrs_34652800",
+          "race_name": "Prix Georges Courtois",
+          "racecard_url": "https://www.attheraces.com/racecard/Auteuil/06-December-2026/1315",
+          "racecard_verified_at": "2026-12-05T20:12:01Z",
+          "identified_challengers": [
+            "Gold Tweet",
+            "Lagon Bleu"
+          ],
+          "ranked_challengers": [
+            {
+              "rank": 1,
+              "horse": "Gold Tweet",
+              "horse_id": "hrs_21660170"
+            },
+            {
+              "rank": 2,
+              "horse": "Lagon Bleu",
+              "horse_id": "hrs_17393039531"
+            }
+          ],
+          "reason": "Gold Tweet won a Grade 2 over this course and distance. Lagon Bleu won a Grade 3 over course and distance on heavy last month.",
+          "counterargument": "Johnny Roque has a heavy-ground course-and-distance win and finished fourth in a Grade 1 last time.",
+          "watchlist_assessment": {
+            "strength": 2
+          },
+          "field_size": 8,
+          "going": "Heavy",
+          "surface": "Turf",
+          "betfair_win_market_id": null,
+          "betfair_win_url": null,
+          "market_verification_status": "UNVERIFIED",
+          "price_verification_status": "UNVERIFIED",
+          "source": "France Galop, At The Races and Racing API Pro. Form only."
+        }
+      ]
     }
   ]
 }

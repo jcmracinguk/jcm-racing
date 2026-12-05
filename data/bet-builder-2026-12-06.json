@@ -1,0 +1,138 @@
+{
+  "schema_version": 2,
+  "fictional_only": true,
+  "opening_balance_gbp": 0,
+  "commission_rate": 0.05,
+  "bank_trial": {
+    "start_date": "2026-10-23",
+    "accounting_model": "ZERO_START_UNLIMITED_SIMULATED_OVERDRAFT",
+    "initial_balance_gbp": 0,
+    "percentage_benchmark_gbp": 10000,
+    "automatic_deposits": false,
+    "deposits": [],
+    "withdrawals": [],
+    "results_publish_when": "ALL_DAILY_RACES_FINISHED_AND_RESULTS_VERIFIED",
+    "performance_formula": "cumulative net profit or loss / 10000 * 100",
+    "authorization": "User replaced funded banks and top-ups with zero-start unlimited simulated overdraft; simplified results to the single £500-per-race view."
+  },
+  "preserve_device_choices": true,
+  "date": "2026-12-06",
+  "introduced_at": "2026-12-05T20:12:01Z",
+  "rows": [
+    {
+      "race_date": "2026-12-06",
+      "selected_at": "2026-12-05T20:04:35Z",
+      "original_pre_race_review_at": "2026-12-05T20:04:35Z",
+      "added_at": "2026-12-05T20:12:01Z",
+      "user_approved_at": "2026-12-05T20:12:01Z",
+      "user_approval_text": "Approve and add to app. We can check again in the morning with updated prices.",
+      "user_approval_time_note": "Recorded during the publication turn.",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "review_stage": "APPROVED_ADVANCE_FORM",
+      "price_review_stage": "AWAITING_SUNDAY_PRICE_APPROVAL",
+      "price_approved_at": null,
+      "lay_odds": null,
+      "available_stake_gbp": null,
+      "price_observed_at": null,
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "result_status": "PENDING",
+      "researchOnly": true,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "selection",
+      "original_status": "Selection",
+      "display_status": "Selection",
+      "selection_status": "SELECTION",
+      "original_assessment": "Strong candidate",
+      "horse": "Hold The Serve",
+      "horse_id": "hrs_47620937",
+      "race_id": "rac_32306718808",
+      "course": "Kelso",
+      "country": "United Kingdom",
+      "off_time_uk": "15:15",
+      "scheduled_off_dt": "2026-12-06T15:15:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-06/kelso/racecard/951936/tamdhu-richard-landale-handicap-chase-gbb-race",
+      "sporting_life_race_id": "951936",
+      "racecard_verified_at": "2026-12-05T20:12:01Z",
+      "race_name": "Tamdhu Richard Landale Handicap Chase (GBB Race)",
+      "going": "Good To Soft",
+      "surface": "Turf",
+      "field_size": 8,
+      "reason": "Traprain Law beat Doyen Du Bar by 3 lengths at Wetherby and came within ¾ length of JPR One in a Cheltenham Class 2. He runs at 156 lb after his 7 lb claim versus 159 lb for Hold The Serve. Doyen Du Bar won over this course and distance by 10 lengths and carries 168 lb.",
+      "counterargument": "Hold The Serve won his 2m Uttoxeter maiden chase by 4½ lengths and can improve on his handicap chase debut off 130.",
+      "original_pre_race_assessment": "Traprain Law beat Doyen Du Bar by 3 lengths at Wetherby and came within ¾ length of JPR One in a Cheltenham Class 2. He runs at 156 lb after his 7 lb claim versus 159 lb for Hold The Serve. Doyen Du Bar won over this course and distance by 10 lengths and carries 168 lb.",
+      "identified_challengers": [
+        "Traprain Law",
+        "Doyen du Bar"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Traprain Law",
+          "horse_id": "hrs_26988367"
+        },
+        {
+          "rank": 2,
+          "horse": "Doyen du Bar",
+          "horse_id": "hrs_24277197"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Traprain Law beat Doyen Du Bar by 3 lengths at Wetherby and came within ¾ length of JPR One in a Cheltenham Class 2. He runs at 156 lb after his 7 lb claim versus 159 lb for Hold The Serve. Doyen Du Bar won over this course and distance by 10 lengths and carries 168 lb.",
+        "counterargument": "Hold The Serve won his 2m Uttoxeter maiden chase by 4½ lengths and can improve on his handicap chase debut off 130.",
+        "challengers": [
+          "Traprain Law",
+          "Doyen du Bar"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Traprain Law",
+            "horse_id": "hrs_26988367"
+          },
+          {
+            "rank": 2,
+            "horse": "Doyen du Bar",
+            "horse_id": "hrs_24277197"
+          }
+        ],
+        "checked_at": "2026-12-05T20:04:35Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "betfair_win_market_id": "1.266468153",
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266468153",
+      "betfair_selection_id": 90808388,
+      "market_identity_source": {
+        "capture_commit": "d5f4df658cb74ac1dfa25cfafc56c7eb93fce60a",
+        "blob": "281ffee381d249768b774c0258d8fb4ece63033a",
+        "snapshot_at": "2026-12-05T07:46:05.617646Z",
+        "use": "MARKET_IDENTITY_ONLY"
+      },
+      "source": "Advance review. Sunday delayed Lay price and approval pending.",
+      "pre_publication_check": {
+        "decision": "UNVERIFIED",
+        "form_decision": "KEEP",
+        "checked_at": "2026-12-05T20:12:01Z",
+        "source": "Racing API Pro, Sporting Life and Timeform",
+        "notes": "08:00 GMT precautionary inspection pending. Final going unverified."
+      }
+    }
+  ],
+  "simulation_note": "Advance form only. Sunday pricing remains pending.",
+  "published_simulations": {
+    "recorded_at": "2026-12-05T20:12:01Z",
+    "race": {
+      "entries": []
+    },
+    "fixed": {
+      "entries": []
+    },
+    "manual": {
+      "entries": []
+    }
+  },
+  "published_simulation_history": []
+}

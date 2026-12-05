@@ -1,6 +1,6 @@
 (() => {
   let request;
-  const isSettled = row => ['WIN', 'LOSS', 'NR'].includes(row.result_status) &&
+  const isSettled = row => !(row.researchOnly && row.review_stage === 'APPROVED_ADVANCE_FORM') && ['WIN', 'LOSS', 'NR'].includes(row.result_status) &&
     Date.parse(row.scheduled_off_dt) <= Date.now() &&
     (!row.researchOnly || window.jcmAcceptedResult(row));
 

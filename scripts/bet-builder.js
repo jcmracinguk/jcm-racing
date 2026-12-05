@@ -18,7 +18,7 @@ const cents=v=>{const raw=String(v).trim(),n=Number(raw),c=Math.round(n*100);ret
 const price=v=>{const raw=String(v??'').trim(),n=Number(raw);return raw&&Number.isFinite(n)&&n>=1.01&&n<=1000?n:null;};
 const off=r=>Date.parse(r.scheduled_off_dt);
 const withdrawn=r=>r.withdrawal_status==='SCREENSHOT_NR';
-const status=r=>withdrawn(r)?'NR':Date.now()>=off(r)&&window.jcmAcceptedResult(r)&&(r.result_source!=='THE_RACING_API'||(!r.race_id||r.result_race_id===r.race_id)&&(!r.horse_id||r.result_horse_id===r.horse_id))&&['WIN','LOSS','NR'].includes(r.result_status)?r.result_status:'PENDING';
+const status=r=>withdrawn(r)?'NR':!r.researchOnly&&Date.now()>=off(r)&&window.jcmAcceptedResult(r)&&(r.result_source!=='THE_RACING_API'||(!r.race_id||r.result_race_id===r.race_id)&&(!r.horse_id||r.result_horse_id===r.horse_id))&&['WIN','LOSS','NR'].includes(r.result_status)?r.result_status:'PENDING';
 function stop(){window.jcmBuilderLegacyActive=false;generation++;clearTimeout(lockTimer);clearInterval(refreshTimer);window.jcmStopLegacyAccount?.();window.jcmStopFixedTimer?.();}
 window.jcmAddAccountSwitch=function(node){
  node.querySelector('.jcm-account-switch')?.remove();
@@ -249,9 +249,10 @@ async function raceProfitSummary(days){
  let total=0,wins=0,losses=0,pending=0,estimated=0,activeDays=0;const weeks=new Map();
  for(const d of [...days.days].sort()){
   const c=await card(d),plan=c.published_simulations?.race;
-  if(Array.isArray(c.rows)&&c.rows.length){activeDays++;const week=weekCommencing(d),current=weeks.get(week)||{profit:0,estimated:0,entries:[],activeDays:0};current.activeDays++;weeks.set(week,current);}
+  if(c.rows.some(row=>!row.researchOnly)){activeDays++;const week=weekCommencing(d),current=weeks.get(week)||{profit:0,estimated:0,entries:[],activeDays:0};current.activeDays++;weeks.set(week,current);}
   if(plan&&!Array.isArray(plan.entries))throw Error('Invalid recorded £500 plan');
   for(const row of c.rows){
+   if(row.researchOnly)continue;
    const entries=(plan?.entries||[]).filter(entry=>row.race_id===entry.race_id&&row.horse_id===entry.horse_id);
    if(entries.length>1)throw Error('Duplicate recorded £500 bet');
    const entry=entries[0]||null;
