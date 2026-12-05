@@ -55,9 +55,9 @@
       "going": "YIELDING, Good to yielding in places",
       "surface": "Turf",
       "race_name": "Tote 20k Placepot Foxrock Handicap Steeplechase (Listed)",
-      "result_status": "PENDING",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
+      "result_status": "WIN",
+      "booked_profit_gbp": 182.69230769230768,
+      "booked_profit_decimal": "182.6923076923076923076923077",
       "selection_reason": {
         "summary": "Shuffle The Deck finished 16¾ lengths ahead of Wingmen in a Listed chase over nearly the same trip on yielding. He is 7 lb better off relative to Wingmen and carries 152 lb against 158 lb. Jacob’s Ladder brings a Navan Grade 3 win and a Down Royal Grade 2 second, and carries 161 lb after his claim.",
         "counterargument": "Wingmen won here on yielding 21 days ago over about 17f and had the resolve to rally when headed. Shuffle The Deck is returning after 218 days. Wingmen’s race fitness and proven course form give him a winning route.",
@@ -150,7 +150,7 @@
         "potential_net_profit_decimal": "182.692307692307692307692307692",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": 182.69230769230768,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -213,7 +213,117 @@
             "Jacob's Ladder"
           ]
         }
-      ]
+      ],
+      "position": "2",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-05",
+      "result_off_time_uk": "14:30",
+      "result_course": "Navan",
+      "result_horse": "Wingmen",
+      "result_off_dt": "2026-12-05T14:30:00+00:00",
+      "result_retrieved_at": "2026-12-05T14:47:57.023961Z",
+      "result_race_id": "rac_32306846650",
+      "result_horse_id": "hrs_29523263",
+      "result_website_race_id": "952066",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-05/navan/952066/tote-20k-placepot-foxrock-handicap-chase-0-150-listed",
+      "result_non_runners": [],
+      "result_website_horse_id": "1128265",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "nk",
+      "selected_beaten_lengths": "0.3",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Shuffle The Deck",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Wingmen",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "0.3"
+        },
+        {
+          "position": "3",
+          "horse": "Release The Beast",
+          "margin_from_previous": "7 ½",
+          "cumulative_beaten_lengths": "7.8"
+        },
+        {
+          "position": "4",
+          "horse": "Thedevilscoachman",
+          "margin_from_previous": "3 ½",
+          "cumulative_beaten_lengths": "11.3"
+        },
+        {
+          "position": "5",
+          "horse": "Jacob's Ladder",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "11.6"
+        },
+        {
+          "position": "6",
+          "horse": "Sa Fureur",
+          "margin_from_previous": "6",
+          "cumulative_beaten_lengths": "17.6"
+        },
+        {
+          "position": "7",
+          "horse": "O'Toole",
+          "margin_from_previous": "4",
+          "cumulative_beaten_lengths": "21.6"
+        },
+        {
+          "position": "8",
+          "horse": "Da Capo Glory",
+          "margin_from_previous": "6",
+          "cumulative_beaten_lengths": "27.6"
+        },
+        {
+          "position": "9",
+          "horse": "Raglan Road",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "27.9"
+        },
+        {
+          "position": "10",
+          "horse": "Senior Chief",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "28.65"
+        },
+        {
+          "position": "11",
+          "horse": "Sportinthepark",
+          "margin_from_previous": "3",
+          "cumulative_beaten_lengths": "31.65"
+        },
+        {
+          "position": "12",
+          "horse": "The Busy Fool",
+          "margin_from_previous": "3 ¾",
+          "cumulative_beaten_lengths": "35.4"
+        },
+        {
+          "position": "13",
+          "horse": "Croke Park",
+          "margin_from_previous": "8 ½",
+          "cumulative_beaten_lengths": "43.9"
+        },
+        {
+          "position": "14",
+          "horse": "Answer To Kayf",
+          "margin_from_previous": "4 ¾",
+          "cumulative_beaten_lengths": "48.65"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-05/navan/952066/tote-20k-placepot-foxrock-handicap-chase-0-150-listed",
+      "margin_retrieved_at": "2026-12-05T14:47:57.023961Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "2nd"
     }
   ],
   "simulation_note": "Approved Saturday 07:46 GMT delayed Betfair Exchange Lay quote. £500 paper liability and 5% commission. Full matching unverified.",
