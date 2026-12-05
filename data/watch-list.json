@@ -23195,9 +23195,9 @@
       "going": "TAPETA: STANDARD",
       "surface": "AW",
       "race_name": "Midnite: Built For 2026 Not 2006 Handicap Stakes",
-      "result_status": "PENDING",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
+      "result_status": "WIN",
+      "booked_profit_gbp": 143.93939393939394,
+      "booked_profit_decimal": "143.9393939393939393939393939",
       "selection_reason": {
         "summary": "King’s Crown won over this 5f course and distance on standard Tapeta and receives 7 lb after his claim. Justmyluck also won recently over the course and distance.",
         "counterargument": "Lion’s House has won under these conditions from a 3 lb higher mark and finished ahead of King’s Crown in their prior November meeting.",
@@ -23304,7 +23304,7 @@
         "potential_net_profit_decimal": "143.939393939393939393939393939",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": 143.93939393939394,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -23360,7 +23360,94 @@
             "Justmyluck"
           ]
         }
-      ]
+      ],
+      "position": "2",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-05",
+      "result_off_time_uk": "18:20",
+      "result_course": "Newcastle (AW)",
+      "result_horse": "Lion's House",
+      "result_off_dt": "2026-12-05T18:20:00+00:00",
+      "result_retrieved_at": "2026-12-05T18:31:58.937358Z",
+      "result_race_id": "rac_32306654887",
+      "result_horse_id": "hrs_36207598",
+      "result_website_race_id": "951929",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-05/newcastle/951929/midnite-built-for-2026-not-2006-handicap",
+      "result_non_runners": [],
+      "result_website_horse_id": "1109690",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "1",
+      "selected_beaten_lengths": "1",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Justmyluck",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Lion's House",
+          "margin_from_previous": "1",
+          "cumulative_beaten_lengths": "1"
+        },
+        {
+          "position": "3",
+          "horse": "Powernap",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "1.75"
+        },
+        {
+          "position": "4",
+          "horse": "King's Crown",
+          "margin_from_previous": "hd",
+          "cumulative_beaten_lengths": "1.95"
+        },
+        {
+          "position": "5",
+          "horse": "Frantic",
+          "margin_from_previous": "1",
+          "cumulative_beaten_lengths": "2.95"
+        },
+        {
+          "position": "6",
+          "horse": "Koffee And Kale",
+          "margin_from_previous": "sh",
+          "cumulative_beaten_lengths": "3.05"
+        },
+        {
+          "position": "7",
+          "horse": "Tommy McJohn",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "4.3"
+        },
+        {
+          "position": "8",
+          "horse": "Dinamo",
+          "margin_from_previous": "1 ¾",
+          "cumulative_beaten_lengths": "6.05"
+        },
+        {
+          "position": "9",
+          "horse": "Bonito Cavalo",
+          "margin_from_previous": "hd",
+          "cumulative_beaten_lengths": "6.25"
+        },
+        {
+          "position": "10",
+          "horse": "The Tunguska Event",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "6.55"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-05/newcastle/951929/midnite-built-for-2026-not-2006-handicap",
+      "margin_retrieved_at": "2026-12-05T18:31:58.937358Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "2nd",
+      "winner": "Justmyluck"
     },
     {
       "tier": "watchlist",
