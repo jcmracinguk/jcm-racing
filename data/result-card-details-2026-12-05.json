@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "details": [
+    {
+      "tier": "selection",
+      "original_status": "Selection",
+      "display_status": "Selection",
+      "original_assessment": "Strong candidate",
+      "selection_status": "SELECTION",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "official_accuracy_eligible": false,
+      "horse": "Wingmen",
+      "course": "Navan",
+      "country": "Ireland",
+      "off_time_uk": "14:30",
+      "race_id": "rac_32306846650",
+      "horse_id": "hrs_29523263",
+      "race_date": "2026-12-05",
+      "scheduled_off_dt": "2026-12-05T14:30:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-05/navan/racecard/952066/tote-20k-placepot-foxrock-handicap-chase-0-150-listed",
+      "sporting_life_race_id": "952066",
+      "racecard_verified_at": "2026-12-05T08:30:45.561Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-05",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-12-05T07:40:41Z",
+      "added_at": "2026-12-05T08:30:45.561Z",
+      "user_approved_at": "2026-12-05T08:30:45.561Z",
+      "user_approval_text": "Publish to app",
+      "user_approval_time_note": "Recorded during the publication turn. Exact message arrival time unavailable.",
+      "price_approved_at": "2026-12-05T08:30:45.561Z",
+      "price_approval_text": "Publish to app",
+      "original_pre_race_review_at": "2026-12-05T07:40:41Z",
+      "original_pre_race_assessment": "Shuffle The Deck finished 16¾ lengths ahead of Wingmen in a Listed chase over nearly the same trip on yielding. He is 7 lb better off relative to Wingmen and carries 152 lb against 158 lb. Jacob’s Ladder brings a Navan Grade 3 win and a Down Royal Grade 2 second, and carries 161 lb after his claim.",
+      "reason": "Shuffle The Deck finished 16¾ lengths ahead of Wingmen in a Listed chase over nearly the same trip on yielding. He is 7 lb better off relative to Wingmen and carries 152 lb against 158 lb. Jacob’s Ladder brings a Navan Grade 3 win and a Down Royal Grade 2 second, and carries 161 lb after his claim.",
+      "counterargument": "Wingmen won here on yielding 21 days ago over about 17f and had the resolve to rally when headed. Shuffle The Deck is returning after 218 days. Wingmen’s race fitness and proven course form give him a winning route.",
+      "field_size": 14,
+      "going": "YIELDING, Good to yielding in places",
+      "surface": "Turf",
+      "race_name": "Tote 20k Placepot Foxrock Handicap Steeplechase (Listed)",
+      "result_status": "PENDING",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "selection_reason": {
+        "summary": "Shuffle The Deck finished 16¾ lengths ahead of Wingmen in a Listed chase over nearly the same trip on yielding. He is 7 lb better off relative to Wingmen and carries 152 lb against 158 lb. Jacob’s Ladder brings a Navan Grade 3 win and a Down Royal Grade 2 second, and carries 161 lb after his claim.",
+        "counterargument": "Wingmen won here on yielding 21 days ago over about 17f and had the resolve to rally when headed. Shuffle The Deck is returning after 218 days. Wingmen’s race fitness and proven course form give him a winning route.",
+        "why_still_oppose": "Shuffle The Deck finished 16¾ lengths ahead of Wingmen in a Listed chase over nearly the same trip on yielding. He is 7 lb better off relative to Wingmen and carries 152 lb against 158 lb. Jacob’s Ladder brings a Navan Grade 3 win and a Down Royal Grade 2 second, and carries 161 lb after his claim.",
+        "challengers": [
+          "Shuffle The Deck",
+          "Jacob's Ladder"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Shuffle The Deck",
+            "horse_id": "hrs_39699009"
+          },
+          {
+            "rank": 2,
+            "horse": "Jacob's Ladder",
+            "horse_id": "hrs_38433493"
+          }
+        ],
+        "source": "The Racing API Pro and Sporting Life",
+        "evidence_urls": [
+          "https://www.sportinglife.com/racing/racecards/2026-12-05/navan/racecard/952066/tote-20k-placepot-foxrock-handicap-chase-0-150-listed"
+        ],
+        "checked_at": "2026-12-05T08:30:45.561Z",
+        "sporting_life_checked_at": "2026-12-05T08:30:45.561Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "identified_challengers": [
+        "Shuffle The Deck",
+        "Jacob's Ladder"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Shuffle The Deck",
+          "horse_id": "hrs_39699009"
+        },
+        {
+          "rank": 2,
+          "horse": "Jacob's Ladder",
+          "horse_id": "hrs_38433493"
+        }
+      ],
+      "interest_rank": 1,
+      "competition_confidence_percent": null,
+      "lay_odds": 3.6,
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "d5f4df658cb74ac1dfa25cfafc56c7eb93fce60a",
+        "snapshot_blob_sha": "281ffee381d249768b774c0258d8fb4ece63033a",
+        "started_at_utc": "2026-12-05T07:46:04.470274+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-05T07:46:05.617646+00:00",
+        "retrieved_at_utc": "2026-12-05T07:46:05.183028+00:00",
+        "retrieved_at": "2026-12-05T07:46:05.183028+00:00",
+        "market_id": "1.266420081",
+        "selection_id": 96512238,
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "original_price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 14.62,
+        "displayed_liquidity_gbp": 14.62,
+        "liquidity_gbp": 14.62,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true,
+        "quote_quality_note": "Saturday delayed Betfair Exchange Lay at 3.60. £14.62 available at the quoted price. Full-stake matching unverified."
+      },
+      "betfair_win_market_id": "1.266420081",
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266420081",
+      "source": "Saturday delayed Betfair Exchange Lay at 3.60. £14.62 available at the quoted price. Full-stake matching unverified.",
+      "price_record": "Saturday delayed Betfair Exchange Lay at 3.60. £14.62 available at the quoted price. Full-stake matching unverified.",
+      "available_stake_gbp": 14.62,
+      "price_observed_at": "2026-12-05T07:46:05.183028+00:00",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 192.3076923076923,
+        "required_stake_decimal": "192.307692307692307692307692307",
+        "displayed_stake_gbp": 192.3,
+        "potential_net_profit_gbp": 182.69230769230768,
+        "potential_net_profit_decimal": "182.692307692307692307692307692",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 38.01
+      },
+      "group_membership_frozen": true,
+      "historical": false,
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "d5f4df658cb74ac1dfa25cfafc56c7eb93fce60a",
+          "snapshot_blob_sha": "281ffee381d249768b774c0258d8fb4ece63033a",
+          "started_at_utc": "2026-12-05T07:46:04.470274+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-05T07:46:05.617646+00:00",
+          "retrieved_at_utc": "2026-12-05T07:46:05.183028+00:00",
+          "retrieved_at": "2026-12-05T07:46:05.183028+00:00",
+          "market_id": "1.266420081",
+          "selection_id": 96512238,
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "original_price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 14.62,
+          "displayed_liquidity_gbp": 14.62,
+          "liquidity_gbp": 14.62,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true,
+          "quote_quality_note": "Saturday delayed Betfair Exchange Lay at 3.60. £14.62 available at the quoted price. Full-stake matching unverified.",
+          "price": 3.6
+        }
+      ],
+      "result_history": [],
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "checked_at": "2026-12-05T08:30:45.561Z",
+        "non_runners": [],
+        "source": "Racing API Pro declarations and Sporting Life"
+      },
+      "ranked_challengers_history": [
+        {
+          "recorded_at": "2026-12-05T07:27:36Z",
+          "horses": [
+            "Jacob's Ladder",
+            "Shuffle The Deck"
+          ]
+        },
+        {
+          "recorded_at": "2026-12-05T07:40:41Z",
+          "horses": [
+            "Shuffle The Deck",
+            "Jacob's Ladder"
+          ]
+        }
+      ]
+    }
+  ]
+}
