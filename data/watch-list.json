@@ -22927,9 +22927,9 @@
       "going": "GOOD, Good to soft in places (GoingStick: 5.1)",
       "surface": "Turf",
       "race_name": "Happy 18th Birthday Alex Cliffe Handicap Steeple Chase",
-      "result_status": "PENDING",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
+      "result_status": "WIN",
+      "booked_profit_gbp": 161.01694915254237,
+      "booked_profit_decimal": "161.0169491525423728813559322",
       "selection_reason": {
         "summary": "Empty Nest has a course-and-distance win and carries 166 lb against 168 lb. He has twice placed in recent similar-distance chases.",
         "counterargument": "Athair Mor was placed repeatedly last season and can improve from his comeback with first-time cheekpieces.",
@@ -23036,7 +23036,7 @@
         "potential_net_profit_decimal": "161.016949152542372881355932203",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": 161.01694915254237,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -23092,7 +23092,72 @@
             "Pescatorius"
           ]
         }
-      ]
+      ],
+      "position": "3",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-05",
+      "result_off_time_uk": "12:50",
+      "result_course": "Wetherby",
+      "result_horse": "Athair Mor",
+      "result_off_dt": "2026-12-05T12:50:00+00:00",
+      "result_retrieved_at": "2026-12-05T13:07:56.782914Z",
+      "result_race_id": "rac_32306672320",
+      "result_horse_id": "hrs_34194293",
+      "result_website_race_id": "951907",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-05/wetherby/951907/happy-18th-birthday-alex-cliffe-handicap-chase",
+      "result_non_runners": [
+        "Cave Hill"
+      ],
+      "result_website_horse_id": "1091817",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "½",
+      "selected_beaten_lengths": "2",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Empty Nest",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Misteroddsocks",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "0.5"
+        },
+        {
+          "position": "3",
+          "horse": "Athair Mor",
+          "margin_from_previous": "1 ½",
+          "cumulative_beaten_lengths": "2"
+        },
+        {
+          "position": "4",
+          "horse": "Pescatorius",
+          "margin_from_previous": "18",
+          "cumulative_beaten_lengths": "20"
+        },
+        {
+          "position": "5",
+          "horse": "Military Saint",
+          "margin_from_previous": "9 ½",
+          "cumulative_beaten_lengths": "29.5"
+        },
+        {
+          "position": "6",
+          "horse": "Chateau Du Lys",
+          "margin_from_previous": "2 ½",
+          "cumulative_beaten_lengths": "32"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-05/wetherby/951907/happy-18th-birthday-alex-cliffe-handicap-chase",
+      "margin_retrieved_at": "2026-12-05T13:07:56.782914Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "3rd",
+      "winner": "Empty Nest"
     },
     {
       "tier": "watchlist",
