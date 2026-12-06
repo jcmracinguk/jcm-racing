@@ -24792,6 +24792,488 @@
       "margin_verification_status": "WEBSITE_CONFIRMED",
       "placing": "1st",
       "winner": "Lulamba"
+    },
+    {
+      "race_date": "2026-12-07",
+      "selected_at": "2026-12-06T17:37:27Z",
+      "original_pre_race_review_at": "2026-12-06T17:37:27Z",
+      "added_at": "2026-12-06T17:59:15Z",
+      "user_approved_at": "2026-12-06T17:59:15Z",
+      "user_approval_text": "Ok add them all to the app please",
+      "user_approval_time_note": "Recorded during the publication turn.",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "review_stage": "APPROVED_ADVANCE_FORM",
+      "price_review_stage": "AWAITING_MONDAY_PRICE_APPROVAL",
+      "price_approved_at": null,
+      "lay_odds": null,
+      "available_stake_gbp": null,
+      "price_observed_at": null,
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "result_status": "PENDING",
+      "researchOnly": true,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "horse": "Kaiser Ball",
+      "horse_id": "hrs_49609105",
+      "race_id": "rac_32307210806",
+      "course": "Ffos Las",
+      "country": "United Kingdom",
+      "off_time_uk": "12:25",
+      "scheduled_off_dt": "2026-12-07T12:25:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-07/ffos-las/racecard/952834/diplomat-hotel-llanelli-novices-hurdle-gbb-race-div-1",
+      "sporting_life_race_id": "952834",
+      "racecard_verified_at": "2026-12-06T17:59:15Z",
+      "race_name": "Diplomat Hotel Llanelli Novices' Hurdle Race (Div I) (GBB Race)",
+      "going": "Good To Soft",
+      "surface": "Turf",
+      "field_size": 13,
+      "reason": "No Walkover won here on good to soft by 3¼ lengths and can press on early, conceding 7 lb. The Flaggy Shore is a course-and-distance winner at level weights with Kaiser Ball and has led in Class 2. Headofthevalley adds pace pressure after winning here prominently on heavy ground.",
+      "counterargument": "Kaiser Ball was third, 5¾ lengths behind subsequent Grade 1 winner King Rasko Grey, after stumbling two out at Limerick. He can win if he returns ready to repeat that form after 344 days.",
+      "original_pre_race_assessment": "No Walkover won here on good to soft by 3¼ lengths and can press on early, conceding 7 lb. The Flaggy Shore is a course-and-distance winner at level weights with Kaiser Ball and has led in Class 2. Headofthevalley adds pace pressure after winning here prominently on heavy ground.",
+      "identified_challengers": [
+        "No Walkover",
+        "The Flaggy Shore",
+        "Headofthevalley"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "No Walkover",
+          "horse_id": "hrs_50188922"
+        },
+        {
+          "rank": 2,
+          "horse": "The Flaggy Shore",
+          "horse_id": "hrs_52495646"
+        },
+        {
+          "rank": 3,
+          "horse": "Headofthevalley",
+          "horse_id": "hrs_48112232"
+        }
+      ],
+      "selection_reason": {
+        "summary": "No Walkover won here on good to soft by 3¼ lengths and can press on early, conceding 7 lb. The Flaggy Shore is a course-and-distance winner at level weights with Kaiser Ball and has led in Class 2. Headofthevalley adds pace pressure after winning here prominently on heavy ground.",
+        "counterargument": "Kaiser Ball was third, 5¾ lengths behind subsequent Grade 1 winner King Rasko Grey, after stumbling two out at Limerick. He can win if he returns ready to repeat that form after 344 days.",
+        "challengers": [
+          "No Walkover",
+          "The Flaggy Shore",
+          "Headofthevalley"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "No Walkover",
+            "horse_id": "hrs_50188922"
+          },
+          {
+            "rank": 2,
+            "horse": "The Flaggy Shore",
+            "horse_id": "hrs_52495646"
+          },
+          {
+            "rank": 3,
+            "horse": "Headofthevalley",
+            "horse_id": "hrs_48112232"
+          }
+        ],
+        "checked_at": "2026-12-06T17:37:27Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "betfair_win_market_id": "1.266506741",
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266506741",
+      "betfair_selection_id": 79786020,
+      "market_identity_source": {
+        "capture_commit": "5a42e0586e0cbc71b3e1bc6a13403196200294f0",
+        "blob": "b14307bba57332d5ed30fccfbef9d5055870eae7",
+        "snapshot_at": "2026-12-06T09:41:44.714021+00:00",
+        "use": "MARKET_IDENTITY_ONLY"
+      },
+      "source": "Advance form review. Race-day Lay price and stake approval pending.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "form_decision": "KEEP",
+        "checked_at": "2026-12-06T17:59:15Z",
+        "source": "Racing API Pro and Sporting Life",
+        "notes": "Selected horse and ranked rivals active in the advance check. Race-day declarations, inspection status and Lay price pending."
+      },
+      "watchlist_test": "Can the proven local hurdle winners put enough pressure on Kaiser Ball?",
+      "watchlist_assessment": {
+        "strength": 3,
+        "reasons": [
+          "No Walkover won here on good to soft by 3¼ lengths and can press on early, conceding 7 lb. The Flaggy Shore is a course-and-distance winner at level weights with Kaiser Ball and has led in Class 2. Headofthevalley adds pace pressure after winning here prominently on heavy ground."
+        ],
+        "plain_reasons": [
+          "No Walkover won here on good to soft by 3¼ lengths and can press on early, conceding 7 lb. The Flaggy Shore is a course-and-distance winner at level weights with Kaiser Ball and has led in Class 2. Headofthevalley adds pace pressure after winning here prominently on heavy ground."
+        ],
+        "counterarguments": [
+          "Kaiser Ball was third, 5¾ lengths behind subsequent Grade 1 winner King Rasko Grey, after stumbling two out at Limerick. He can win if he returns ready to repeat that form after 344 days."
+        ],
+        "why_not_pick": [
+          "Kaiser Ball’s Limerick form gives him a credible class advantage if he returns ready. No Walkover’s local win came against weaker opposition."
+        ]
+      }
+    },
+    {
+      "race_date": "2026-12-07",
+      "selected_at": "2026-12-06T17:37:27Z",
+      "original_pre_race_review_at": "2026-12-06T17:37:27Z",
+      "added_at": "2026-12-06T17:59:15Z",
+      "user_approved_at": "2026-12-06T17:59:15Z",
+      "user_approval_text": "Ok add them all to the app please",
+      "user_approval_time_note": "Recorded during the publication turn.",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "review_stage": "APPROVED_ADVANCE_FORM",
+      "price_review_stage": "AWAITING_MONDAY_PRICE_APPROVAL",
+      "price_approved_at": null,
+      "lay_odds": null,
+      "available_stake_gbp": null,
+      "price_observed_at": null,
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "result_status": "PENDING",
+      "researchOnly": true,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "horse": "Urumita",
+      "horse_id": "hrs_17391345699",
+      "race_id": "rac_32306792414",
+      "course": "Lingfield (AW)",
+      "country": "United Kingdom",
+      "off_time_uk": "13:07",
+      "scheduled_off_dt": "2026-12-07T13:07:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-07/lingfield/racecard/952101/awc-season-14-nursery",
+      "sporting_life_race_id": "952101",
+      "racecard_verified_at": "2026-12-06T17:59:15Z",
+      "race_name": "AWC Season 14 Nursery Handicap Stakes",
+      "going": "Standard",
+      "surface": "AW",
+      "field_size": 7,
+      "reason": "Naval Cop made all over this 5f Polytrack course and distance by 1½ lengths and receives 8 lb. He can challenge Urumita early from stall 5. Birkacre Brow won here over the same trip in Class 5 and has the inside option from stall 2.",
+      "counterargument": "Urumita can lead from stall 6 and repeat her Class 4 Bath win. She also has a recent Class 4 third over 5f on Southwell Tapeta.",
+      "original_pre_race_assessment": "Naval Cop made all over this 5f Polytrack course and distance by 1½ lengths and receives 8 lb. He can challenge Urumita early from stall 5. Birkacre Brow won here over the same trip in Class 5 and has the inside option from stall 2.",
+      "identified_challengers": [
+        "Naval Cop",
+        "Birkacre Brow"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Naval Cop",
+          "horse_id": "hrs_62169464"
+        },
+        {
+          "rank": 2,
+          "horse": "Birkacre Brow",
+          "horse_id": "hrs_65005199"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Naval Cop made all over this 5f Polytrack course and distance by 1½ lengths and receives 8 lb. He can challenge Urumita early from stall 5. Birkacre Brow won here over the same trip in Class 5 and has the inside option from stall 2.",
+        "counterargument": "Urumita can lead from stall 6 and repeat her Class 4 Bath win. She also has a recent Class 4 third over 5f on Southwell Tapeta.",
+        "challengers": [
+          "Naval Cop",
+          "Birkacre Brow"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Naval Cop",
+            "horse_id": "hrs_62169464"
+          },
+          {
+            "rank": 2,
+            "horse": "Birkacre Brow",
+            "horse_id": "hrs_65005199"
+          }
+        ],
+        "checked_at": "2026-12-06T17:37:27Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "betfair_win_market_id": "1.266506709",
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266506709",
+      "betfair_selection_id": 102037619,
+      "market_identity_source": {
+        "capture_commit": "5a42e0586e0cbc71b3e1bc6a13403196200294f0",
+        "blob": "b14307bba57332d5ed30fccfbef9d5055870eae7",
+        "snapshot_at": "2026-12-06T09:41:44.714021+00:00",
+        "use": "MARKET_IDENTITY_ONLY"
+      },
+      "source": "Advance form review. Race-day Lay price and stake approval pending.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "form_decision": "KEEP",
+        "checked_at": "2026-12-06T17:59:15Z",
+        "source": "Racing API Pro and Sporting Life",
+        "notes": "Selected horse and ranked rivals active in the advance check. Race-day declarations, inspection status and Lay price pending."
+      },
+      "watchlist_test": "Can the two course-and-distance winners stop Urumita controlling the pace?",
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "Naval Cop made all over this 5f Polytrack course and distance by 1½ lengths and receives 8 lb. He can challenge Urumita early from stall 5. Birkacre Brow won here over the same trip in Class 5 and has the inside option from stall 2."
+        ],
+        "plain_reasons": [
+          "Naval Cop made all over this 5f Polytrack course and distance by 1½ lengths and receives 8 lb. He can challenge Urumita early from stall 5. Birkacre Brow won here over the same trip in Class 5 and has the inside option from stall 2."
+        ],
+        "counterarguments": [
+          "Urumita can lead from stall 6 and repeat her Class 4 Bath win. She also has a recent Class 4 third over 5f on Southwell Tapeta."
+        ],
+        "why_not_pick": [
+          "Naval Cop’s Class 6 win came with a clear lead. Urumita has stronger recent class evidence, with transfer to Lingfield Polytrack unverified.",
+          "The bookmaker screen and racecard forecast differed on the market leader."
+        ]
+      }
+    },
+    {
+      "race_date": "2026-12-07",
+      "selected_at": "2026-12-06T17:37:27Z",
+      "original_pre_race_review_at": "2026-12-06T17:37:27Z",
+      "added_at": "2026-12-06T17:59:15Z",
+      "user_approved_at": "2026-12-06T17:59:15Z",
+      "user_approval_text": "Ok add them all to the app please",
+      "user_approval_time_note": "Recorded during the publication turn.",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "review_stage": "APPROVED_ADVANCE_FORM",
+      "price_review_stage": "AWAITING_MONDAY_PRICE_APPROVAL",
+      "price_approved_at": null,
+      "lay_odds": null,
+      "available_stake_gbp": null,
+      "price_observed_at": null,
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "result_status": "PENDING",
+      "researchOnly": true,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "horse": "Kientzheim",
+      "horse_id": "hrs_46295074",
+      "race_id": "rac_32306833091",
+      "course": "Musselburgh",
+      "country": "United Kingdom",
+      "off_time_uk": "13:45",
+      "scheduled_off_dt": "2026-12-07T13:45:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-07/musselburgh/racecard/952080/jamieson-novices-handicap-chase-gbb-race",
+      "sporting_life_race_id": "952080",
+      "racecard_verified_at": "2026-12-06T17:59:15Z",
+      "race_name": "Jamieson Novices' Handicap Steeple Chase (Go North Forgive 'N Forget Series Qualifier) (GBB Race)",
+      "going": "Good To Soft",
+      "surface": "Turf",
+      "field_size": 5,
+      "reason": "Jentobello won a Class 4 chase over a similar trip at Kelso by 4½ lengths and receives 6 lb. He can track the leader or make the pace. Jericoacoara also won a Class 4 chase at Kelso over slightly farther and receives 4 lb.",
+      "counterargument": "Kientzheim made all over about 2½m at Carlisle and rises 3 lb. She has already won over this trip over hurdles at Musselburgh on good to soft and can control the pace again.",
+      "original_pre_race_assessment": "Jentobello won a Class 4 chase over a similar trip at Kelso by 4½ lengths and receives 6 lb. He can track the leader or make the pace. Jericoacoara also won a Class 4 chase at Kelso over slightly farther and receives 4 lb.",
+      "identified_challengers": [
+        "Jentobello",
+        "Jericoacoara"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Jentobello",
+          "horse_id": "hrs_51557646"
+        },
+        {
+          "rank": 2,
+          "horse": "Jericoacoara",
+          "horse_id": "hrs_34623190"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Jentobello won a Class 4 chase over a similar trip at Kelso by 4½ lengths and receives 6 lb. He can track the leader or make the pace. Jericoacoara also won a Class 4 chase at Kelso over slightly farther and receives 4 lb.",
+        "counterargument": "Kientzheim made all over about 2½m at Carlisle and rises 3 lb. She has already won over this trip over hurdles at Musselburgh on good to soft and can control the pace again.",
+        "challengers": [
+          "Jentobello",
+          "Jericoacoara"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Jentobello",
+            "horse_id": "hrs_51557646"
+          },
+          {
+            "rank": 2,
+            "horse": "Jericoacoara",
+            "horse_id": "hrs_34623190"
+          }
+        ],
+        "checked_at": "2026-12-06T17:37:27Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "betfair_win_market_id": "1.266506791",
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266506791",
+      "betfair_selection_id": 65024482,
+      "market_identity_source": {
+        "capture_commit": "5a42e0586e0cbc71b3e1bc6a13403196200294f0",
+        "blob": "b14307bba57332d5ed30fccfbef9d5055870eae7",
+        "snapshot_at": "2026-12-06T09:41:44.714021+00:00",
+        "use": "MARKET_IDENTITY_ONLY"
+      },
+      "source": "Advance form review. Race-day Lay price and stake approval pending.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "form_decision": "KEEP",
+        "checked_at": "2026-12-06T17:59:15Z",
+        "source": "Racing API Pro and Sporting Life",
+        "notes": "Selected horse and ranked rivals active in the advance check. Race-day declarations, inspection status and Lay price pending."
+      },
+      "watchlist_test": "Can Jentobello use his chase form and 6 lb receipt to challenge Kientzheim?",
+      "watchlist_assessment": {
+        "strength": 3,
+        "reasons": [
+          "Jentobello won a Class 4 chase over a similar trip at Kelso by 4½ lengths and receives 6 lb. He can track the leader or make the pace. Jericoacoara also won a Class 4 chase at Kelso over slightly farther and receives 4 lb."
+        ],
+        "plain_reasons": [
+          "Jentobello won a Class 4 chase over a similar trip at Kelso by 4½ lengths and receives 6 lb. He can track the leader or make the pace. Jericoacoara also won a Class 4 chase at Kelso over slightly farther and receives 4 lb."
+        ],
+        "counterarguments": [
+          "Kientzheim made all over about 2½m at Carlisle and rises 3 lb. She has already won over this trip over hurdles at Musselburgh on good to soft and can control the pace again."
+        ],
+        "why_not_pick": [
+          "The Carlisle win was a genuine step forward and her rise is only 3 lb.",
+          "Jentobello’s chase win came in a three-runner race on good to firm. His ability to press Kientzheim on this ground is unverified."
+        ]
+      }
+    },
+    {
+      "race_date": "2026-12-07",
+      "selected_at": "2026-12-06T17:37:27Z",
+      "original_pre_race_review_at": "2026-12-06T17:37:27Z",
+      "added_at": "2026-12-06T17:59:15Z",
+      "user_approved_at": "2026-12-06T17:59:15Z",
+      "user_approval_text": "Ok add them all to the app please",
+      "user_approval_time_note": "Recorded during the publication turn.",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "review_stage": "APPROVED_ADVANCE_FORM",
+      "price_review_stage": "AWAITING_MONDAY_PRICE_APPROVAL",
+      "price_approved_at": null,
+      "lay_odds": null,
+      "available_stake_gbp": null,
+      "price_observed_at": null,
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "result_status": "PENDING",
+      "researchOnly": true,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "horse": "Beaumadier",
+      "horse_id": "hrs_29748383",
+      "race_id": "rac_32306800162",
+      "course": "Lingfield (AW)",
+      "country": "United Kingdom",
+      "off_time_uk": "15:07",
+      "scheduled_off_dt": "2026-12-07T15:07:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-07/lingfield/racecard/952105/midnite-a-next-generation-betting-app-handicap",
+      "sporting_life_race_id": "952105",
+      "racecard_verified_at": "2026-12-06T17:59:15Z",
+      "race_name": "Midnite A Next Generation Betting App Handicap Stakes",
+      "going": "Standard",
+      "surface": "AW",
+      "field_size": 5,
+      "reason": "Mick’s Spirit beat Beaumadier in two Class 5 races over this course and distance by 1 length and 2¼ lengths. He gets 7 lb today versus 4 lb then and can lead from stall 2. Course-and-distance winner Diomed Spirit can take advantage of a strong pace.",
+      "counterargument": "Beaumadier can break sharply and repeat Friday’s Class 4 Newcastle win. He carries 131 lb including the 5 lb penalty and after Hope Regan’s 7 lb claim.",
+      "original_pre_race_assessment": "Mick’s Spirit beat Beaumadier in two Class 5 races over this course and distance by 1 length and 2¼ lengths. He gets 7 lb today versus 4 lb then and can lead from stall 2. Course-and-distance winner Diomed Spirit can take advantage of a strong pace.",
+      "identified_challengers": [
+        "Mick's Spirit",
+        "Diomed Spirit"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Mick's Spirit",
+          "horse_id": "hrs_22034474"
+        },
+        {
+          "rank": 2,
+          "horse": "Diomed Spirit",
+          "horse_id": "hrs_30123499"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Mick’s Spirit beat Beaumadier in two Class 5 races over this course and distance by 1 length and 2¼ lengths. He gets 7 lb today versus 4 lb then and can lead from stall 2. Course-and-distance winner Diomed Spirit can take advantage of a strong pace.",
+        "counterargument": "Beaumadier can break sharply and repeat Friday’s Class 4 Newcastle win. He carries 131 lb including the 5 lb penalty and after Hope Regan’s 7 lb claim.",
+        "challengers": [
+          "Mick's Spirit",
+          "Diomed Spirit"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Mick's Spirit",
+            "horse_id": "hrs_22034474"
+          },
+          {
+            "rank": 2,
+            "horse": "Diomed Spirit",
+            "horse_id": "hrs_30123499"
+          }
+        ],
+        "checked_at": "2026-12-06T17:37:27Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "betfair_win_market_id": "1.266506734",
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266506734",
+      "betfair_selection_id": 51418441,
+      "market_identity_source": {
+        "capture_commit": "5a42e0586e0cbc71b3e1bc6a13403196200294f0",
+        "blob": "b14307bba57332d5ed30fccfbef9d5055870eae7",
+        "snapshot_at": "2026-12-06T09:41:44.714021+00:00",
+        "use": "MARKET_IDENTITY_ONLY"
+      },
+      "source": "Advance form review. Race-day Lay price and stake approval pending.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "form_decision": "KEEP",
+        "checked_at": "2026-12-06T17:59:15Z",
+        "source": "Racing API Pro and Sporting Life",
+        "notes": "Selected horse and ranked rivals active in the advance check. Race-day declarations, inspection status and Lay price pending. Sonic Si confirmed non-runner."
+      },
+      "watchlist_test": "Can Mick’s Spirit repeat his direct Lingfield wins against Beaumadier?",
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "Mick’s Spirit beat Beaumadier in two Class 5 races over this course and distance by 1 length and 2¼ lengths. He gets 7 lb today versus 4 lb then and can lead from stall 2. Course-and-distance winner Diomed Spirit can take advantage of a strong pace."
+        ],
+        "plain_reasons": [
+          "Mick’s Spirit beat Beaumadier in two Class 5 races over this course and distance by 1 length and 2¼ lengths. He gets 7 lb today versus 4 lb then and can lead from stall 2. Course-and-distance winner Diomed Spirit can take advantage of a strong pace."
+        ],
+        "counterarguments": [
+          "Beaumadier can break sharply and repeat Friday’s Class 4 Newcastle win. He carries 131 lb including the 5 lb penalty and after Hope Regan’s 7 lb claim."
+        ],
+        "why_not_pick": [
+          "Mick’s Spirit has been off for 102 days and finished last on his most recent course-and-distance run. He needs to find his spring form against a current Class 4 winner."
+        ]
+      }
     }
   ]
 }

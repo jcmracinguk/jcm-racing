@@ -1,0 +1,162 @@
+{
+  "schema_version": 2,
+  "fictional_only": true,
+  "opening_balance_gbp": 0,
+  "commission_rate": 0.05,
+  "bank_trial": {
+    "start_date": "2026-10-23",
+    "accounting_model": "ZERO_START_UNLIMITED_SIMULATED_OVERDRAFT",
+    "initial_balance_gbp": 0,
+    "percentage_benchmark_gbp": 10000,
+    "automatic_deposits": false,
+    "deposits": [],
+    "withdrawals": [],
+    "results_publish_when": "ALL_DAILY_RACES_FINISHED_AND_RESULTS_VERIFIED",
+    "performance_formula": "cumulative net profit or loss / 10000 * 100",
+    "authorization": "User replaced funded banks and top-ups with zero-start unlimited simulated overdraft; simplified results to the single £500-per-race view."
+  },
+  "preserve_device_choices": true,
+  "date": "2026-12-07",
+  "introduced_at": "2026-12-06T17:59:15Z",
+  "rows": [
+    {
+      "race_date": "2026-12-07",
+      "selected_at": "2026-12-06T17:37:27Z",
+      "original_pre_race_review_at": "2026-12-06T17:37:27Z",
+      "added_at": "2026-12-06T17:59:15Z",
+      "user_approved_at": "2026-12-06T17:59:15Z",
+      "user_approval_text": "Ok add them all to the app please",
+      "user_approval_time_note": "Recorded during the publication turn.",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "review_stage": "APPROVED_ADVANCE_FORM",
+      "price_review_stage": "AWAITING_MONDAY_PRICE_APPROVAL",
+      "price_approved_at": null,
+      "lay_odds": null,
+      "available_stake_gbp": null,
+      "price_observed_at": null,
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "result_status": "PENDING",
+      "researchOnly": true,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "selection",
+      "original_status": "Selection",
+      "display_status": "Selection",
+      "selection_status": "SELECTION",
+      "original_assessment": "Strong candidate",
+      "horse": "Makerstoun",
+      "horse_id": "hrs_63618772",
+      "race_id": "rac_32306811784",
+      "course": "Wolverhampton (AW)",
+      "country": "United Kingdom",
+      "off_time_uk": "19:30",
+      "scheduled_off_dt": "2026-12-07T19:30:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-07/wolverhampton/racecard/952095/midnite-built-different-handicap",
+      "sporting_life_race_id": "952095",
+      "racecard_verified_at": "2026-12-06T17:59:15Z",
+      "race_name": "Midnite Built Different Handicap Stakes",
+      "going": "Standard",
+      "surface": "AW",
+      "field_size": 9,
+      "reason": "Knebworth won a Class 3 over this 6f course and distance and returns with 128 lb after the 5 lb claim, just 1 lb more than Makerstoun. From stall 2 he can track Desert Falcon, who led and finished within 1¾ lengths here on 24 November. Alfa Kellenic closed to the same beaten margin and Silent Strike was beaten 2 lengths.",
+      "counterargument": "Makerstoun can sit close to the speed from stall 5 with 127 lb. He was beaten half a length over 7f on Kempton Polytrack. A sharp break and a sharper trip could help him finish the job. This is his first 6f run and Tapeta start, after 194 days.",
+      "original_pre_race_assessment": "Knebworth won a Class 3 over this 6f course and distance and returns with 128 lb after the 5 lb claim, just 1 lb more than Makerstoun. From stall 2 he can track Desert Falcon, who led and finished within 1¾ lengths here on 24 November. Alfa Kellenic closed to the same beaten margin and Silent Strike was beaten 2 lengths.",
+      "identified_challengers": [
+        "Knebworth",
+        "Desert Falcon",
+        "Alfa Kellenic",
+        "Silent Strike"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Knebworth",
+          "horse_id": "hrs_29227856"
+        },
+        {
+          "rank": 2,
+          "horse": "Desert Falcon",
+          "horse_id": "hrs_32210332"
+        },
+        {
+          "rank": 3,
+          "horse": "Alfa Kellenic",
+          "horse_id": "hrs_37890748"
+        },
+        {
+          "rank": 4,
+          "horse": "Silent Strike",
+          "horse_id": "hrs_53994038"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Knebworth won a Class 3 over this 6f course and distance and returns with 128 lb after the 5 lb claim, just 1 lb more than Makerstoun. From stall 2 he can track Desert Falcon, who led and finished within 1¾ lengths here on 24 November. Alfa Kellenic closed to the same beaten margin and Silent Strike was beaten 2 lengths.",
+        "counterargument": "Makerstoun can sit close to the speed from stall 5 with 127 lb. He was beaten half a length over 7f on Kempton Polytrack. A sharp break and a sharper trip could help him finish the job. This is his first 6f run and Tapeta start, after 194 days.",
+        "challengers": [
+          "Knebworth",
+          "Desert Falcon",
+          "Alfa Kellenic",
+          "Silent Strike"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Knebworth",
+            "horse_id": "hrs_29227856"
+          },
+          {
+            "rank": 2,
+            "horse": "Desert Falcon",
+            "horse_id": "hrs_32210332"
+          },
+          {
+            "rank": 3,
+            "horse": "Alfa Kellenic",
+            "horse_id": "hrs_37890748"
+          },
+          {
+            "rank": 4,
+            "horse": "Silent Strike",
+            "horse_id": "hrs_53994038"
+          }
+        ],
+        "checked_at": "2026-12-06T17:37:27Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "betfair_win_market_id": "1.266506867",
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266506867",
+      "betfair_selection_id": 97372238,
+      "market_identity_source": {
+        "capture_commit": "5a42e0586e0cbc71b3e1bc6a13403196200294f0",
+        "blob": "b14307bba57332d5ed30fccfbef9d5055870eae7",
+        "snapshot_at": "2026-12-06T09:41:44.714021+00:00",
+        "use": "MARKET_IDENTITY_ONLY"
+      },
+      "source": "Advance form review. Race-day Lay price and stake approval pending.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "form_decision": "KEEP",
+        "checked_at": "2026-12-06T17:59:15Z",
+        "source": "Racing API Pro and Sporting Life",
+        "notes": "Selected horse and ranked rivals active in the advance check. Race-day declarations, inspection status and Lay price pending."
+      }
+    }
+  ],
+  "simulation_note": "Advance form review. Race-day Lay price and stake approval pending.",
+  "published_simulations": {
+    "recorded_at": "2026-12-06T17:59:15Z",
+    "race": {
+      "entries": []
+    },
+    "fixed": {
+      "entries": []
+    },
+    "manual": {
+      "entries": []
+    }
+  },
+  "published_simulation_history": []
+}
