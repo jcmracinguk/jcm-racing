@@ -1274,11 +1274,21 @@
           "field_size": 8,
           "going": "Heavy",
           "surface": "Turf",
-          "betfair_win_market_id": null,
-          "betfair_win_url": null,
-          "market_verification_status": "UNVERIFIED",
-          "price_verification_status": "UNVERIFIED",
-          "source": "France Galop, At The Races and Racing API Pro. Form only."
+          "betfair_win_market_id": "1.266502904",
+          "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266502904",
+          "market_verification_status": "VERIFIED_WIN_MARKET_IDENTITY",
+          "price_verification_status": "NO_OBSERVED_LAY",
+          "source": "France Galop, At The Races and Racing API Pro. Matched delayed Betfair Win market, no Lay offer. Form only. Lays booked at £0.",
+          "betfair_selection_id": 53615270,
+          "back_observation": {
+            "price": 2.32,
+            "size_gbp": 62.44
+          },
+          "book_retrieved_at": "2026-12-06T09:41:44.122020+00:00",
+          "is_market_data_delayed": true,
+          "day_review_decision": "KEEP_FORM_ONLY",
+          "quoted_lay_size_gbp": 0,
+          "booked_gbp": 0
         }
       ]
     }
