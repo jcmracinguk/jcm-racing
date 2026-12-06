@@ -24537,9 +24537,9 @@
       "lay_odds": 1.86,
       "available_stake_gbp": 47.06,
       "price_observed_at": "2026-12-06T09:41:44.315087+00:00",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
-      "result_status": "PENDING",
+      "booked_profit_gbp": -500.0,
+      "booked_profit_decimal": "-500",
+      "result_status": "LOSS",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -24720,7 +24720,7 @@
         "potential_net_profit_decimal": "552.3255813953488372093023255",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": -500.0,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -24728,7 +24728,70 @@
       },
       "results_url": "https://www.sportinglife.com/racing/results/2026-12-06",
       "results_link_type": "DATE_RESULTS_FALLBACK",
-      "result_history": []
+      "result_history": [],
+      "position": "1",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-06",
+      "result_off_time_uk": "15:00",
+      "result_course": "Huntingdon",
+      "result_horse": "Lulamba",
+      "result_off_dt": "2026-12-06T15:00:00+00:00",
+      "result_retrieved_at": "2026-12-06T15:17:07.180033Z",
+      "result_race_id": "rac_32306705249",
+      "result_horse_id": "hrs_46045482",
+      "result_website_race_id": "951949",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-06/huntingdon/951949/sky-bet-peterborough-chase-grade-2-gbb-race",
+      "result_non_runners": [],
+      "result_website_horse_id": "1162318",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "3 ½",
+      "selected_beaten_lengths": null,
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Lulamba",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Blueking D'oroux",
+          "margin_from_previous": "3 ½",
+          "cumulative_beaten_lengths": "3.5"
+        },
+        {
+          "position": "3",
+          "horse": "Be Aware",
+          "margin_from_previous": "8 ½",
+          "cumulative_beaten_lengths": "12"
+        },
+        {
+          "position": "4",
+          "horse": "Saint Segal",
+          "margin_from_previous": "12",
+          "cumulative_beaten_lengths": "24"
+        },
+        {
+          "position": "5",
+          "horse": "Steel Ally",
+          "margin_from_previous": "2 ¼",
+          "cumulative_beaten_lengths": "26.25"
+        },
+        {
+          "position": "6",
+          "horse": "JPR One",
+          "margin_from_previous": "3",
+          "cumulative_beaten_lengths": "29.25"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-06/huntingdon/951949/sky-bet-peterborough-chase-grade-2-gbb-race",
+      "margin_retrieved_at": "2026-12-06T15:17:07.180033Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "1st",
+      "winner": "Lulamba"
     }
   ]
 }
