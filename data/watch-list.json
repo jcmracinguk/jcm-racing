@@ -23742,9 +23742,9 @@
       "lay_odds": 2.08,
       "available_stake_gbp": 43.95,
       "price_observed_at": "2026-12-06T09:41:44.122020+00:00",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
-      "result_status": "PENDING",
+      "booked_profit_gbp": -500.0,
+      "booked_profit_decimal": "-500",
+      "result_status": "LOSS",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -23925,7 +23925,7 @@
         "potential_net_profit_decimal": "439.8148148148148148148148148",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": -500.0,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -23933,7 +23933,70 @@
       },
       "results_url": "https://www.sportinglife.com/racing/results/2026-12-06",
       "results_link_type": "DATE_RESULTS_FALLBACK",
-      "result_history": []
+      "result_history": [],
+      "position": "1",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-06",
+      "result_off_time_uk": "12:15",
+      "result_course": "Huntingdon",
+      "result_horse": "Nobody Told Me",
+      "result_off_dt": "2026-12-06T12:15:00+00:00",
+      "result_retrieved_at": "2026-12-06T12:31:06.427019Z",
+      "result_race_id": "rac_32306695564",
+      "result_horse_id": "hrs_31259193",
+      "result_website_race_id": "951944",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-06/huntingdon/951944/sky-bet-for-the-fans-conditional-jockeys-handicap-hurdle",
+      "result_non_runners": [],
+      "result_website_horse_id": "1070334",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "2 ½",
+      "selected_beaten_lengths": null,
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Nobody Told Me",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Molly's Lad",
+          "margin_from_previous": "2 ½",
+          "cumulative_beaten_lengths": "2.5"
+        },
+        {
+          "position": "3",
+          "horse": "Asta La Vista",
+          "margin_from_previous": "10",
+          "cumulative_beaten_lengths": "12.5"
+        },
+        {
+          "position": "4",
+          "horse": "A Good Yomp",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "13"
+        },
+        {
+          "position": "5",
+          "horse": "Easter Icon",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "13.75"
+        },
+        {
+          "position": "6",
+          "horse": "Greatness Awaits",
+          "margin_from_previous": "30",
+          "cumulative_beaten_lengths": "43.75"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-06/huntingdon/951944/sky-bet-for-the-fans-conditional-jockeys-handicap-hurdle",
+      "margin_retrieved_at": "2026-12-06T12:31:06.427019Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "1st",
+      "winner": "Nobody Told Me"
     },
     {
       "race_date": "2026-12-06",
