@@ -34,9 +34,9 @@
       "lay_odds": 2.88,
       "available_stake_gbp": 10.52,
       "price_observed_at": "2026-12-06T09:41:44.315087+00:00",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
-      "result_status": "PENDING",
+      "booked_profit_gbp": 252.6595744680851,
+      "booked_profit_decimal": "252.6595744680851063829787234",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -200,7 +200,7 @@
         "potential_net_profit_decimal": "252.6595744680851063829787234",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": 252.6595744680851,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -212,7 +212,75 @@
       "unbooked_simulation_modes": [
         "fixed",
         "manual"
-      ]
+      ],
+      "position": "3",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-06",
+      "result_off_time_uk": "15:15",
+      "result_course": "Kelso",
+      "result_horse": "Hold The Serve",
+      "result_off_dt": "2026-12-06T15:15:00+00:00",
+      "result_retrieved_at": "2026-12-06T15:29:07.114476Z",
+      "result_race_id": "rac_32306718808",
+      "result_horse_id": "hrs_47620937",
+      "result_website_race_id": "951936",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-06/kelso/951936/tamdhu-richard-landale-handicap-chase-gbb-race",
+      "result_non_runners": [],
+      "result_website_horse_id": "1180826",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "6 ½",
+      "selected_beaten_lengths": "9.25",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Spectacularsunrise",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Brookie",
+          "margin_from_previous": "6 ½",
+          "cumulative_beaten_lengths": "6.5"
+        },
+        {
+          "position": "3",
+          "horse": "Hold The Serve",
+          "margin_from_previous": "2 ¾",
+          "cumulative_beaten_lengths": "9.25"
+        },
+        {
+          "position": "4",
+          "horse": "Traprain Law",
+          "margin_from_previous": "3 ½",
+          "cumulative_beaten_lengths": "12.75"
+        },
+        {
+          "position": "5",
+          "horse": "Doyen Du Bar",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "13.25"
+        },
+        {
+          "position": "6",
+          "horse": "Coup De Coeur",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "14.5"
+        },
+        {
+          "position": "7",
+          "horse": "Daytime Dreaming",
+          "margin_from_previous": "2 ¾",
+          "cumulative_beaten_lengths": "17.25"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-06/kelso/951936/tamdhu-richard-landale-handicap-chase-gbb-race",
+      "margin_retrieved_at": "2026-12-06T15:29:07.114476Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "3rd"
     }
   ],
   "simulation_note": "Approved Sunday Picks at £500 paper liability per race and 5% commission. Watchlist remains separate.",
