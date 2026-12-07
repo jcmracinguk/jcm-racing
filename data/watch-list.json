@@ -25112,16 +25112,16 @@
       "user_approval_text": "Ok add them all to the app please",
       "user_approval_time_note": "Recorded during the publication turn.",
       "methodology_version": "evidence_and_price_review_v4_2026-11-05",
-      "review_stage": "APPROVED_ADVANCE_FORM",
-      "price_review_stage": "RACE_ELAPSED_UNAPPROVED",
-      "price_approved_at": null,
-      "lay_odds": null,
+      "review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_review_stage": "RETROSPECTIVE_PAPER_BOOKING",
+      "price_approved_at": "2026-12-07T15:01:28Z",
+      "lay_odds": 3.6,
       "available_stake_gbp": 55.21,
       "price_observed_at": "2026-12-07T06:21:00.480065+00:00",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
+      "booked_profit_gbp": 182.69230769230768,
+      "booked_profit_decimal": "182.6923076923076923076923077",
       "result_status": "WIN",
-      "researchOnly": true,
+      "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
       "historical": false,
@@ -25195,7 +25195,7 @@
         "snapshot_at": "2026-12-06T09:41:44.714021+00:00",
         "use": "MARKET_IDENTITY_ONLY"
       },
-      "source": "Advance form review. Race-day Lay price and stake approval pending.",
+      "source": "Retrospective paper booking using the original Monday 06:21 GMT delayed Lay quote of 3.60. Full-stake matching unverified.",
       "pre_publication_check": {
         "decision": "KEEP",
         "form_decision": "KEEP",
@@ -25243,7 +25243,7 @@
         "provider": "Betfair Exchange",
         "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
         "verification_status": "VERIFIED_API_LAY",
-        "capture_type": "RACE_DAY_INDICATIVE_PRICE",
+        "capture_type": "PRE_RACE_QUOTE_RETROSPECTIVELY_BOOKED",
         "race_day_capture": true,
         "quote_quality_note": "Monday delayed Betfair Exchange Lay at 3.60, with £55.21 displayed. Full-stake matching unverified."
       },
@@ -25278,8 +25278,8 @@
         }
       ],
       "day_review_at": "2026-12-07T06:23:26Z",
-      "day_review_decision": "EXPIRED_UNAPPROVED",
-      "day_review_reason": "The 13:07 scheduled off had already passed when publication was approved. Advance research only. No paper stake or result booked.",
+      "day_review_decision": "KEEP",
+      "day_review_reason": "KEEP as Watchlist. Naval Cop and Birkacre Brow remain declared and have won over this course and distance. Urumita’s stronger Class 4 evidence keeps this a test. Sunday’s form approval and Monday’s pre-race quote were already recorded. Paper booking was authorised after the result.",
       "day_review_active_rivals": [
         {
           "rank": 1,
@@ -25367,7 +25367,46 @@
       "margin_verification_status": "WEBSITE_CONFIRMED",
       "placing": "2nd",
       "winner": "Wopbopaloomop",
-      "publication_cutoff_checked_at": "2026-12-07T14:37:20Z"
+      "publication_cutoff_checked_at": "2026-12-07T14:37:20Z",
+      "price_approval_text": "Please add them as booked and resulted. I said to approve them yesterday.",
+      "booking_timing": "POST_RESULT_USER_APPROVED",
+      "booked_at": "2026-12-07T15:01:28Z",
+      "prospective_price_approval": false,
+      "original_day_review_reason": "KEEP as Watchlist. Naval Cop and Birkacre Brow remain declared and have won over this course and distance. Urumita’s stronger Class 4 evidence keeps this a test.",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 192.30769230769232,
+        "required_stake_decimal": "192.3076923076923076923076923",
+        "displayed_stake_gbp": 192.3,
+        "potential_net_profit_gbp": 182.69230769230768,
+        "potential_net_profit_decimal": "182.6923076923076923076923077",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 182.69230769230768,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 143.55
+      },
+      "result_history": [
+        {
+          "recorded_at": "2026-12-07T15:01:28Z",
+          "original_result_observed_at": "2026-12-07T13:19:23.432455Z",
+          "result_status": "WIN",
+          "position": "2",
+          "winner": "Wopbopaloomop",
+          "stage": "WEIGHEDIN",
+          "source_url": "https://www.sportinglife.com/racing/results/2026-12-07/lingfield/952101/awc-season-14-nursery",
+          "booked_profit_gbp": 182.69230769230768,
+          "classification": "RETROSPECTIVE_PAPER_BOOKING"
+        }
+      ],
+      "result_audit": {
+        "ranked_rival_won": false,
+        "winner_original_rank": null,
+        "reason_supported": "LAY_OUTCOME_ONLY_NAMED_RIVALS_DID_NOT_WIN"
+      }
     },
     {
       "race_date": "2026-12-07",
@@ -25378,16 +25417,16 @@
       "user_approval_text": "Ok add them all to the app please",
       "user_approval_time_note": "Recorded during the publication turn.",
       "methodology_version": "evidence_and_price_review_v4_2026-11-05",
-      "review_stage": "APPROVED_ADVANCE_FORM",
-      "price_review_stage": "RACE_ELAPSED_UNAPPROVED",
-      "price_approved_at": null,
-      "lay_odds": null,
+      "review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_review_stage": "RETROSPECTIVE_PAPER_BOOKING",
+      "price_approved_at": "2026-12-07T15:01:28Z",
+      "lay_odds": 4.8,
       "available_stake_gbp": 16.46,
       "price_observed_at": "2026-12-07T06:21:00.480065+00:00",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
+      "booked_profit_gbp": 125,
+      "booked_profit_decimal": "125.0000000000000000000000000",
       "result_status": "WIN",
-      "researchOnly": true,
+      "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
       "historical": false,
@@ -25461,7 +25500,7 @@
         "snapshot_at": "2026-12-06T09:41:44.714021+00:00",
         "use": "MARKET_IDENTITY_ONLY"
       },
-      "source": "Advance form review. Race-day Lay price and stake approval pending.",
+      "source": "Retrospective paper booking using the original Monday 06:21 GMT delayed Lay quote of 4.80. Full-stake matching unverified.",
       "pre_publication_check": {
         "decision": "KEEP",
         "form_decision": "KEEP",
@@ -25509,7 +25548,7 @@
         "provider": "Betfair Exchange",
         "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
         "verification_status": "VERIFIED_API_LAY",
-        "capture_type": "RACE_DAY_INDICATIVE_PRICE",
+        "capture_type": "PRE_RACE_QUOTE_RETROSPECTIVELY_BOOKED",
         "race_day_capture": true,
         "quote_quality_note": "Monday delayed Betfair Exchange Lay at 4.80, with £16.46 displayed. Full-stake matching unverified."
       },
@@ -25544,8 +25583,8 @@
         }
       ],
       "day_review_at": "2026-12-07T06:23:26Z",
-      "day_review_decision": "EXPIRED_UNAPPROVED",
-      "day_review_reason": "The 13:45 scheduled off had already passed when publication was approved. Advance research only. No paper stake or result booked.",
+      "day_review_decision": "KEEP",
+      "day_review_reason": "KEEP as Watchlist. Jentobello now has the shortest quote in this capture. His 6 lb receipt and proven chase win matter, but that win came in a three-runner race on good to firm. Kientzheim’s only 3 lb rise and course hurdle form support her countercase. Sunday’s form approval and Monday’s pre-race quote were already recorded. Paper booking was authorised after the result.",
       "day_review_active_rivals": [
         {
           "rank": 1,
@@ -25615,7 +25654,46 @@
       "margin_verification_status": "WEBSITE_CONFIRMED",
       "placing": "3rd",
       "winner": "Jentobello",
-      "publication_cutoff_checked_at": "2026-12-07T14:37:20Z"
+      "publication_cutoff_checked_at": "2026-12-07T14:37:20Z",
+      "price_approval_text": "Please add them as booked and resulted. I said to approve them yesterday.",
+      "booking_timing": "POST_RESULT_USER_APPROVED",
+      "booked_at": "2026-12-07T15:01:28Z",
+      "prospective_price_approval": false,
+      "original_day_review_reason": "KEEP as Watchlist. Jentobello now has the shortest quote in this capture. His 6 lb receipt and proven chase win matter, but that win came in a three-runner race on good to firm. Kientzheim’s only 3 lb rise and course hurdle form support her countercase.",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 131.57894736842104,
+        "required_stake_decimal": "131.5789473684210526315789474",
+        "displayed_stake_gbp": 131.57,
+        "potential_net_profit_gbp": 125,
+        "potential_net_profit_decimal": "125.0000000000000000000000000",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 125,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 62.55
+      },
+      "result_history": [
+        {
+          "recorded_at": "2026-12-07T15:01:28Z",
+          "original_result_observed_at": "2026-12-07T13:59:23.420361Z",
+          "result_status": "WIN",
+          "position": "3",
+          "winner": "Jentobello",
+          "stage": "WEIGHEDIN",
+          "source_url": "https://www.sportinglife.com/racing/results/2026-12-07/musselburgh/952080/jamieson-novices-handicap-chase-gbb-race",
+          "booked_profit_gbp": 125,
+          "classification": "RETROSPECTIVE_PAPER_BOOKING"
+        }
+      ],
+      "result_audit": {
+        "ranked_rival_won": true,
+        "winner_original_rank": 1,
+        "reason_supported": "RANKED_RIVAL_WON"
+      }
     },
     {
       "race_date": "2026-12-07",
