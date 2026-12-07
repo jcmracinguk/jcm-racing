@@ -16,9 +16,9 @@
       "price_approved_at": "2026-12-07T14:37:20Z",
       "available_stake_gbp": 10,
       "price_observed_at": "2026-12-07T06:21:00.739119+00:00",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
-      "result_status": "PENDING",
+      "booked_profit_gbp": 148.4375,
+      "booked_profit_decimal": "148.4375",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -38,7 +38,7 @@
       "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-07/wolverhampton/racecard/952095/midnite-built-different-handicap",
       "sporting_life_race_id": "952095",
       "racecard_verified_at": "2026-12-06T17:59:15Z",
-      "race_name": "Midnite Built Different Handicap Stakes",
+      "race_name": "Midnite Built Different Handicap",
       "going": "Standard",
       "surface": "AW",
       "field_size": 9,
@@ -211,7 +211,7 @@
       "day_review_non_runners": [],
       "day_review_field_size": 9,
       "day_review_going": "TAPETA: STANDARD",
-      "results_url": "https://www.sportinglife.com/racing/results/2026-12-07",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-07/wolverhampton/952095/midnite-built-different-handicap",
       "results_link_type": "DATE_RESULTS_FALLBACK",
       "indicative_lay_odds": 4.2,
       "lay_odds": 4.2,
@@ -226,7 +226,7 @@
         "potential_net_profit_decimal": "148.437500000000000000000000000",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": 148.4375,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -236,7 +236,88 @@
       "unbooked_simulation_modes": [
         "fixed",
         "manual"
-      ]
+      ],
+      "position": "3",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-07",
+      "result_off_time_uk": "19:30",
+      "result_course": "Wolverhampton (AW)",
+      "result_horse": "Makerstoun",
+      "result_off_dt": "2026-12-07T19:30:00+00:00",
+      "result_retrieved_at": "2026-12-07T20:07:39.540683Z",
+      "result_race_id": "rac_32306811784",
+      "result_horse_id": "hrs_63618772",
+      "result_website_race_id": "952095",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-07/wolverhampton/952095/midnite-built-different-handicap",
+      "result_non_runners": [],
+      "result_website_horse_id": "1220750",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "½",
+      "selected_beaten_lengths": "1.5",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Alfa Kellenic",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Paris Babe",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "0.5"
+        },
+        {
+          "position": "3",
+          "horse": "Makerstoun",
+          "margin_from_previous": "1",
+          "cumulative_beaten_lengths": "1.5"
+        },
+        {
+          "position": "4",
+          "horse": "Seven Questions",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "2.75"
+        },
+        {
+          "position": "5",
+          "horse": "Desert Falcon",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "3.05"
+        },
+        {
+          "position": "6",
+          "horse": "Jel Pepper",
+          "margin_from_previous": "hd",
+          "cumulative_beaten_lengths": "3.25"
+        },
+        {
+          "position": "7",
+          "horse": "Knebworth",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "4.5"
+        },
+        {
+          "position": "8",
+          "horse": "Silent Strike",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "4.8"
+        },
+        {
+          "position": "9",
+          "horse": "El Bufalo",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "5.1"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-07/wolverhampton/952095/midnite-built-different-handicap",
+      "margin_retrieved_at": "2026-12-07T20:07:39.540683Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "3rd",
+      "winner": "Alfa Kellenic"
     }
   ]
 }
