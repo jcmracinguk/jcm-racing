@@ -24803,11 +24803,11 @@
       "user_approval_time_note": "Recorded during the publication turn.",
       "methodology_version": "evidence_and_price_review_v4_2026-11-05",
       "review_stage": "APPROVED_ADVANCE_FORM",
-      "price_review_stage": "AWAITING_MONDAY_PRICE_APPROVAL",
+      "price_review_stage": "DAY_REVIEW_AWAITING_EXACT_APPROVAL",
       "price_approved_at": null,
       "lay_odds": null,
-      "available_stake_gbp": null,
-      "price_observed_at": null,
+      "available_stake_gbp": 14.46,
+      "price_observed_at": "2026-12-07T06:21:00.480065+00:00",
       "booked_profit_gbp": 0,
       "booked_profit_decimal": "0",
       "result_status": "PENDING",
@@ -24920,7 +24920,87 @@
         "why_not_pick": [
           "Kaiser Ball’s Limerick form gives him a credible class advantage if he returns ready. No Walkover’s local win came against weaker opposition."
         ]
-      }
+      },
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "fd0fbad37f61f1332719d29cc0f62df9d068cc7e",
+        "snapshot_blob_sha": "9f7cd7af7d14ef5bf71e8b3861c2fb9ce09966ba",
+        "started_at_utc": "2026-12-07T06:21:00.084106+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-07T06:21:01.111047+00:00",
+        "retrieved_at_utc": "2026-12-07T06:21:00.480065+00:00",
+        "retrieved_at": "2026-12-07T06:21:00.480065+00:00",
+        "market_id": "1.266506741",
+        "selection_id": 79786020,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 14.46,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "RACE_DAY_INDICATIVE_PRICE",
+        "race_day_capture": true,
+        "quote_quality_note": "Monday delayed Betfair Exchange Lay at 1.68, with £14.46 displayed. Full-stake matching unverified."
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "fd0fbad37f61f1332719d29cc0f62df9d068cc7e",
+          "snapshot_blob_sha": "9f7cd7af7d14ef5bf71e8b3861c2fb9ce09966ba",
+          "started_at_utc": "2026-12-07T06:21:00.084106+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-07T06:21:01.111047+00:00",
+          "retrieved_at_utc": "2026-12-07T06:21:00.480065+00:00",
+          "retrieved_at": "2026-12-07T06:21:00.480065+00:00",
+          "market_id": "1.266506741",
+          "selection_id": 79786020,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 14.46,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "RACE_DAY_INDICATIVE_PRICE",
+          "race_day_capture": true,
+          "quote_quality_note": "Monday delayed Betfair Exchange Lay at 1.68, with £14.46 displayed. Full-stake matching unverified.",
+          "price": 1.68
+        }
+      ],
+      "day_review_at": "2026-12-07T06:23:26Z",
+      "day_review_decision": "PASS",
+      "day_review_reason": "PASS. No Walkover is a confirmed non-runner and was the strongest rival in Sunday’s review. The Flaggy Shore remains a proven course-and-distance rival at level weights, and Headofthevalley can press the pace. Kaiser Ball’s Limerick form gives him the stronger class case if he returns ready. The quote is shown for reference.",
+      "day_review_active_rivals": [
+        {
+          "rank": 2,
+          "horse": "The Flaggy Shore",
+          "horse_id": "hrs_52495646"
+        },
+        {
+          "rank": 3,
+          "horse": "Headofthevalley",
+          "horse_id": "hrs_48112232"
+        }
+      ],
+      "day_review_non_runners": [
+        "No Walkover"
+      ],
+      "day_review_field_size": 12,
+      "day_review_going": "GOOD TO SOFT, Soft in places (GoingStick: 5.6)",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-07",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "indicative_lay_odds": 1.68
     },
     {
       "race_date": "2026-12-07",
@@ -24932,11 +25012,11 @@
       "user_approval_time_note": "Recorded during the publication turn.",
       "methodology_version": "evidence_and_price_review_v4_2026-11-05",
       "review_stage": "APPROVED_ADVANCE_FORM",
-      "price_review_stage": "AWAITING_MONDAY_PRICE_APPROVAL",
+      "price_review_stage": "DAY_REVIEW_AWAITING_EXACT_APPROVAL",
       "price_approved_at": null,
       "lay_odds": null,
-      "available_stake_gbp": null,
-      "price_observed_at": null,
+      "available_stake_gbp": 55.21,
+      "price_observed_at": "2026-12-07T06:21:00.480065+00:00",
       "booked_profit_gbp": 0,
       "booked_profit_decimal": "0",
       "result_status": "PENDING",
@@ -25038,7 +25118,85 @@
           "Naval Cop’s Class 6 win came with a clear lead. Urumita has stronger recent class evidence, with transfer to Lingfield Polytrack unverified.",
           "The bookmaker screen and racecard forecast differed on the market leader."
         ]
-      }
+      },
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "fd0fbad37f61f1332719d29cc0f62df9d068cc7e",
+        "snapshot_blob_sha": "9f7cd7af7d14ef5bf71e8b3861c2fb9ce09966ba",
+        "started_at_utc": "2026-12-07T06:21:00.084106+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-07T06:21:01.111047+00:00",
+        "retrieved_at_utc": "2026-12-07T06:21:00.480065+00:00",
+        "retrieved_at": "2026-12-07T06:21:00.480065+00:00",
+        "market_id": "1.266506709",
+        "selection_id": 102037619,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 55.21,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "RACE_DAY_INDICATIVE_PRICE",
+        "race_day_capture": true,
+        "quote_quality_note": "Monday delayed Betfair Exchange Lay at 3.60, with £55.21 displayed. Full-stake matching unverified."
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "fd0fbad37f61f1332719d29cc0f62df9d068cc7e",
+          "snapshot_blob_sha": "9f7cd7af7d14ef5bf71e8b3861c2fb9ce09966ba",
+          "started_at_utc": "2026-12-07T06:21:00.084106+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-07T06:21:01.111047+00:00",
+          "retrieved_at_utc": "2026-12-07T06:21:00.480065+00:00",
+          "retrieved_at": "2026-12-07T06:21:00.480065+00:00",
+          "market_id": "1.266506709",
+          "selection_id": 102037619,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 55.21,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "RACE_DAY_INDICATIVE_PRICE",
+          "race_day_capture": true,
+          "quote_quality_note": "Monday delayed Betfair Exchange Lay at 3.60, with £55.21 displayed. Full-stake matching unverified.",
+          "price": 3.6
+        }
+      ],
+      "day_review_at": "2026-12-07T06:23:26Z",
+      "day_review_decision": "KEEP",
+      "day_review_reason": "KEEP as Watchlist. Naval Cop and Birkacre Brow remain declared and have won over this course and distance. Urumita’s stronger Class 4 evidence keeps this a test.",
+      "day_review_active_rivals": [
+        {
+          "rank": 1,
+          "horse": "Naval Cop",
+          "horse_id": "hrs_62169464"
+        },
+        {
+          "rank": 2,
+          "horse": "Birkacre Brow",
+          "horse_id": "hrs_65005199"
+        }
+      ],
+      "day_review_non_runners": [],
+      "day_review_field_size": 7,
+      "day_review_going": "POLYTRACK: STANDARD",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-07",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "indicative_lay_odds": 3.6
     },
     {
       "race_date": "2026-12-07",
@@ -25050,11 +25208,11 @@
       "user_approval_time_note": "Recorded during the publication turn.",
       "methodology_version": "evidence_and_price_review_v4_2026-11-05",
       "review_stage": "APPROVED_ADVANCE_FORM",
-      "price_review_stage": "AWAITING_MONDAY_PRICE_APPROVAL",
+      "price_review_stage": "DAY_REVIEW_AWAITING_EXACT_APPROVAL",
       "price_approved_at": null,
       "lay_odds": null,
-      "available_stake_gbp": null,
-      "price_observed_at": null,
+      "available_stake_gbp": 16.46,
+      "price_observed_at": "2026-12-07T06:21:00.480065+00:00",
       "booked_profit_gbp": 0,
       "booked_profit_decimal": "0",
       "result_status": "PENDING",
@@ -25156,7 +25314,85 @@
           "The Carlisle win was a genuine step forward and her rise is only 3 lb.",
           "Jentobello’s chase win came in a three-runner race on good to firm. His ability to press Kientzheim on this ground is unverified."
         ]
-      }
+      },
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "fd0fbad37f61f1332719d29cc0f62df9d068cc7e",
+        "snapshot_blob_sha": "9f7cd7af7d14ef5bf71e8b3861c2fb9ce09966ba",
+        "started_at_utc": "2026-12-07T06:21:00.084106+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-07T06:21:01.111047+00:00",
+        "retrieved_at_utc": "2026-12-07T06:21:00.480065+00:00",
+        "retrieved_at": "2026-12-07T06:21:00.480065+00:00",
+        "market_id": "1.266506791",
+        "selection_id": 65024482,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 16.46,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "RACE_DAY_INDICATIVE_PRICE",
+        "race_day_capture": true,
+        "quote_quality_note": "Monday delayed Betfair Exchange Lay at 4.80, with £16.46 displayed. Full-stake matching unverified."
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "fd0fbad37f61f1332719d29cc0f62df9d068cc7e",
+          "snapshot_blob_sha": "9f7cd7af7d14ef5bf71e8b3861c2fb9ce09966ba",
+          "started_at_utc": "2026-12-07T06:21:00.084106+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-07T06:21:01.111047+00:00",
+          "retrieved_at_utc": "2026-12-07T06:21:00.480065+00:00",
+          "retrieved_at": "2026-12-07T06:21:00.480065+00:00",
+          "market_id": "1.266506791",
+          "selection_id": 65024482,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 16.46,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "RACE_DAY_INDICATIVE_PRICE",
+          "race_day_capture": true,
+          "quote_quality_note": "Monday delayed Betfair Exchange Lay at 4.80, with £16.46 displayed. Full-stake matching unverified.",
+          "price": 4.8
+        }
+      ],
+      "day_review_at": "2026-12-07T06:23:26Z",
+      "day_review_decision": "KEEP",
+      "day_review_reason": "KEEP as Watchlist. Jentobello now has the shortest quote in this capture. His 6 lb receipt and proven chase win matter, but that win came in a three-runner race on good to firm. Kientzheim’s only 3 lb rise and course hurdle form support her countercase.",
+      "day_review_active_rivals": [
+        {
+          "rank": 1,
+          "horse": "Jentobello",
+          "horse_id": "hrs_51557646"
+        },
+        {
+          "rank": 2,
+          "horse": "Jericoacoara",
+          "horse_id": "hrs_34623190"
+        }
+      ],
+      "day_review_non_runners": [],
+      "day_review_field_size": 5,
+      "day_review_going": "GOOD TO SOFT (GoingStick: 5.8)",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-07",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "indicative_lay_odds": 4.8
     },
     {
       "race_date": "2026-12-07",
@@ -25168,11 +25404,11 @@
       "user_approval_time_note": "Recorded during the publication turn.",
       "methodology_version": "evidence_and_price_review_v4_2026-11-05",
       "review_stage": "APPROVED_ADVANCE_FORM",
-      "price_review_stage": "AWAITING_MONDAY_PRICE_APPROVAL",
+      "price_review_stage": "DAY_REVIEW_AWAITING_EXACT_APPROVAL",
       "price_approved_at": null,
       "lay_odds": null,
-      "available_stake_gbp": null,
-      "price_observed_at": null,
+      "available_stake_gbp": 14.15,
+      "price_observed_at": "2026-12-07T06:21:00.626190+00:00",
       "booked_profit_gbp": 0,
       "booked_profit_decimal": "0",
       "result_status": "PENDING",
@@ -25273,7 +25509,87 @@
         "why_not_pick": [
           "Mick’s Spirit has been off for 102 days and finished last on his most recent course-and-distance run. He needs to find his spring form against a current Class 4 winner."
         ]
-      }
+      },
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "fd0fbad37f61f1332719d29cc0f62df9d068cc7e",
+        "snapshot_blob_sha": "9f7cd7af7d14ef5bf71e8b3861c2fb9ce09966ba",
+        "started_at_utc": "2026-12-07T06:21:00.084106+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-07T06:21:01.111047+00:00",
+        "retrieved_at_utc": "2026-12-07T06:21:00.626190+00:00",
+        "retrieved_at": "2026-12-07T06:21:00.626190+00:00",
+        "market_id": "1.266506734",
+        "selection_id": 51418441,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 14.15,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "RACE_DAY_INDICATIVE_PRICE",
+        "race_day_capture": true,
+        "quote_quality_note": "Monday delayed Betfair Exchange Lay at 2.50, with £14.15 displayed. Full-stake matching unverified."
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "fd0fbad37f61f1332719d29cc0f62df9d068cc7e",
+          "snapshot_blob_sha": "9f7cd7af7d14ef5bf71e8b3861c2fb9ce09966ba",
+          "started_at_utc": "2026-12-07T06:21:00.084106+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-07T06:21:01.111047+00:00",
+          "retrieved_at_utc": "2026-12-07T06:21:00.626190+00:00",
+          "retrieved_at": "2026-12-07T06:21:00.626190+00:00",
+          "market_id": "1.266506734",
+          "selection_id": 51418441,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 14.15,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "RACE_DAY_INDICATIVE_PRICE",
+          "race_day_capture": true,
+          "quote_quality_note": "Monday delayed Betfair Exchange Lay at 2.50, with £14.15 displayed. Full-stake matching unverified.",
+          "price": 2.5
+        }
+      ],
+      "day_review_at": "2026-12-07T06:23:26Z",
+      "day_review_decision": "KEEP",
+      "day_review_reason": "KEEP as Watchlist. Sonic Si remains a non-runner. Mick’s Spirit is active and has beaten Beaumadier twice over this course and distance, but returns after 102 days and needs to revive. Diomed Spirit remains active.",
+      "day_review_active_rivals": [
+        {
+          "rank": 1,
+          "horse": "Mick's Spirit",
+          "horse_id": "hrs_22034474"
+        },
+        {
+          "rank": 2,
+          "horse": "Diomed Spirit",
+          "horse_id": "hrs_30123499"
+        }
+      ],
+      "day_review_non_runners": [
+        "Sonic Si"
+      ],
+      "day_review_field_size": 5,
+      "day_review_going": "POLYTRACK: STANDARD",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-07",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "indicative_lay_odds": 2.5
     }
   ]
 }

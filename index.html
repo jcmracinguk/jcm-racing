@@ -428,6 +428,7 @@ function resultView(r){
  const settled=r.watchList?window.jcmWatchList.isSettled(r):window.jcmIsSettledPick(r);
  const labels={WIN:['Horse lost','win'],LOSS:['Horse won','loss'],NR:['NR','nr']};
  const value=settled?labels[r.result_status]:null;
+ if(r.researchOnly&&r.day_review_decision==='PASS')return {label:'Pass',css:'pending'};
  return value?{label:value[0],css:value[1]}:{label:r.researchOnly?'Form review':'Pending',css:'pending'};
 }
 const flagCountries={gb:'United Kingdom',ie:'Ireland',fr:'France',za:'South Africa',ae:'United Arab Emirates',
@@ -472,7 +473,7 @@ function entriesHtml(rows){
   const status=resultView(r);
   return '<button type="button" class="jcm-row jcm-research-row jcm-rating-'+confidenceTier(r)+
    (r.watchList?' jcm-watch-row':'')+'" data-research-index="'+i+'">'+raceLocationHtml(r)+'<span class="jcm-horse">'+safe(r.horse)+
-   '<small class="jcm-entry-group">'+(r.watchList?'Watchlist':'Pick')+watchlistStars(r)+'</small></span><span class="jcm-status '+status.css+'">'+
+   '<small class="jcm-entry-group">'+(r.researchOnly&&r.day_review_decision==='PASS'?'Advance Watchlist':(r.watchList?'Watchlist':'Pick')+watchlistStars(r))+'</small></span><span class="jcm-status '+status.css+'">'+
    safe(status.label)+'</span></button>';
  }).join('');
 }
@@ -505,7 +506,10 @@ window.jcmShowResearchCard=(r,m=null)=>{
  const reasonContent='<p>'+safe(roundup)+'</p>'+(hasReason?'<p><strong>Counterargument</strong><br>'+safe(reason.counterargument||'Not supplied.')+'</p>'+(Array.isArray(reason.challengers)&&reason.challengers.length?'<p><strong>Main challengers</strong><br>'+safe(reason.challengers.join(', '))+'</p>':'')+'<small>'+safe(reason.evidence_status==='RACING_API_PRO_AND_SPORTING_LIFE'?'The Racing API Pro + Sporting Life pre-race assessment':reason.evidence_status==='RACING_API_AND_USER_ASSESSMENT'?'User-confirmed pre-race assessment':reason.evidence_status==='ORIGINAL_SCREENSHOT_ANALYSIS'?'Original pre-race assessment':'Recovered morning research · underlying source data not reverified.')+'</small>':'');
  const view=resultView(r),accepted=view.css!=='pending'&&m&&m.race_id===r.result_race_id&&m.horse_id===r.result_horse_id&&m.position===r.position&&((r.result_status==='LOSS'&&m.position==='1')||(r.result_status==='WIN'&&(Number(m.position)>1||(m.position==='PU'&&r.result_stage==='WEIGHEDIN'))))&&(!r.placing||r.placing===ordinal(m.position));
  const card=raceInformationLink(m,r);
- const finish=view.css==='pending'?(r.researchOnly?'Awaiting a verified Exchange Lay quote':'Pending'):accepted?(m.position==='PU'?'Pulled up':'Finished '+ordinal(m.position)+(m.dead_heat_place?' (joint)':'')+' of '+m.field_size):String(r.placing??r.position??'Not supplied');
+ const indicative=r.researchOnly&&Number.isFinite(r.indicative_lay_odds)&&r.indicative_lay_odds>1;
+ const passed=r.researchOnly&&r.day_review_decision==='PASS';
+ const pendingText=passed?'Passed in the Day review':indicative?'Delayed Lay quote · awaiting paper approval':r.researchOnly?'Awaiting a verified Exchange Lay quote':'Pending';
+ const finish=view.css==='pending'?pendingText:accepted?(m.position==='PU'?'Pulled up':'Finished '+ordinal(m.position)+(m.dead_heat_place?' (joint)':'')+' of '+m.field_size):String(r.placing??r.position??'Not supplied');
  const stat=(label,value)=>'<div class="jcm-result-stat"><small>'+safe(label)+'</small><strong>'+safe(value)+'</strong></div>';
  const tile=(title,content)=>'<section class="jcm-result-tile"><h3>'+safe(title)+'</h3>'+content+'</section>';
  const watchlistAssessment=r.watchList?r.watchlist_assessment:null;
@@ -518,10 +522,11 @@ window.jcmShowResearchCard=(r,m=null)=>{
   tile('Why it missed the Picks list',whyNotPick||watchlistBullets(['Our original record has no separate explanation for why this horse stayed on the Watchlist.'])):
   tile(r.researchOnly?'Reason for review':'Reason for selection',reasonContent);
  const winner=stat('Winner',accepted||r.watchList&&m?.winner?m.winner:'Not yet available')+stat('Winning margin',accepted?margin(m.winning_margin_lengths):'Not yet available')+(view.css==='loss'?'':stat('Selected horse beaten by',accepted?(m.position==='PU'?'Not applicable — pulled up':margin(m.selected_beaten_lengths)):'Not yet available'));
- const odds=displayedLayOdds(r);
+ const dayReview=r.day_review_reason?tile('Day review','<p>'+safe(r.day_review_reason)+'</p>'):'';
+ const odds=indicative?r.indicative_lay_odds:displayedLayOdds(r);
  const upcoming=activeView==='todays-bets'&&r.race_date===today()&&view.css==='pending'&&
   !r.researchOnly&&r.result_status!=='NR'&&Date.parse(r.scheduled_off_dt)>Date.now();
- const stake=activeView==='todays-bets'&&odds!==null?layStakeForPrice(odds):null;
+ const stake=activeView==='todays-bets'&&!passed&&odds!==null?layStakeForPrice(odds):null;
  const advanceMarket=activeView==='todays-bets'&&r.review_stage==='APPROVED_ADVANCE_FORM'&&
   r.researchOnly&&r.result_status==='PENDING'&&Date.parse(r.scheduled_off_dt)>Date.now();
  const exchangeUrl=upcoming||advanceMarket?betfairWinMarketUrl(r):null;
@@ -529,12 +534,13 @@ window.jcmShowResearchCard=(r,m=null)=>{
   '" target="_blank" rel="noopener noreferrer">'+(advanceMarket?'Betfair Win market':'Open Betfair Exchange')+
   '</a>'+(advanceMarket?'':'<small>Find '+safe(r.horse)+
   ' and choose the pink Lay price. Check the odds before using this stake.</small>'):'';
- const priceTile=tile('Lay',stat('Lay odds',odds===null?'Unavailable':odds.toFixed(2))+
-  (activeView==='todays-bets'?stat('Lay stake for £500 liability',stake===null?'Unavailable':gbp.format(stake)):'')+
-  stat('Net if beaten (£500 liability)',odds===null?'—':gbp.format(layLiabilityGbp*.95/(odds-1)))+
+ const priceTile=tile('Lay',stat(indicative?'Indicative Lay odds':'Lay odds',odds===null?'Unavailable':odds.toFixed(2))+
+  (indicative?stat('Displayed at this price',gbp.format(r.available_stake_gbp)):'')+
+  (activeView==='todays-bets'&&!passed?stat(indicative?'Indicative stake for £500 liability':'Lay stake for £500 liability',stake===null?'Unavailable':gbp.format(stake)):'')+
+  (passed?'':stat('Net if beaten (£500 liability)',odds===null?'—':gbp.format(layLiabilityGbp*.95/(odds-1))))+
   exchangeLink);
  const raceAction=card?'<button type="button" class="jcm-race-action">'+safe(card.label??'Race information')+'</button>':'';
- overlay.querySelector('#jcm-detail-content').innerHTML='<article class="jcm-result-card"><div class="jcm-result-top"><span class="jcm-result-time">'+safe(r.off_time_uk)+'</span><div class="jcm-result-course"><strong class="jcm-race-off">'+raceFlag(r)+safe(r.course)+'</strong><small>'+safe(new Date(day+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'Europe/London'}))+' · UK time</small></div>'+confidenceBox(r,true)+'</div><div class="jcm-result-summary"><span class="jcm-result-outcome '+view.css+'">'+safe(view.label)+'</span><strong class="jcm-result-finish">'+safe(finish)+'</strong></div><div class="jcm-result-body">'+tile('Selected horse','<h2>'+safe(r.horse)+'</h2><p>'+safe(m?.race_name||'Race details not supplied')+'</p>')+tile('Race winner',winner)+assessmentTiles+priceTile+raceAction+'</div></article>';
+ overlay.querySelector('#jcm-detail-content').innerHTML='<article class="jcm-result-card"><div class="jcm-result-top"><span class="jcm-result-time">'+safe(r.off_time_uk)+'</span><div class="jcm-result-course"><strong class="jcm-race-off">'+raceFlag(r)+safe(r.course)+'</strong><small>'+safe(new Date(day+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'Europe/London'}))+' · UK time</small></div>'+confidenceBox(r,true)+'</div><div class="jcm-result-summary"><span class="jcm-result-outcome '+view.css+'">'+safe(view.label)+'</span><strong class="jcm-result-finish">'+safe(finish)+'</strong></div><div class="jcm-result-body">'+tile('Selected horse','<h2>'+safe(r.horse)+'</h2><p>'+safe(m?.race_name||'Race details not supplied')+'</p>')+tile('Race winner',winner)+dayReview+assessmentTiles+priceTile+raceAction+'</div></article>';
  if(card)overlay.querySelector('button.jcm-race-action').addEventListener('click',()=>{
   const latest=[...detailRows,...researchRows].find(row=>row.race_date===r.race_date&&row.off_time_uk===r.off_time_uk&&
    row.course===r.course&&row.horse===r.horse&&Boolean(row.watchList)===Boolean(r.watchList));

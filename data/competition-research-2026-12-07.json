@@ -6,7 +6,7 @@
   "review_stage": "APPROVED_ADVANCE_FORM",
   "approval_recorded_at": "2026-12-06T17:59:15Z",
   "last_price_approval_recorded_at": null,
-  "price_capture_note": "Advance form review. Race-day Lay price and stake approval pending.",
+  "price_capture_note": "Monday 06:21 GMT delayed Lay quotes are indicative and await exact paper approval.",
   "high_competition": [
     {
       "race_date": "2026-12-07",
@@ -18,11 +18,10 @@
       "user_approval_time_note": "Recorded during the publication turn.",
       "methodology_version": "evidence_and_price_review_v4_2026-11-05",
       "review_stage": "APPROVED_ADVANCE_FORM",
-      "price_review_stage": "AWAITING_MONDAY_PRICE_APPROVAL",
+      "price_review_stage": "DAY_REVIEW_AWAITING_EXACT_APPROVAL",
       "price_approved_at": null,
-      "lay_odds": null,
-      "available_stake_gbp": null,
-      "price_observed_at": null,
+      "available_stake_gbp": 10,
+      "price_observed_at": "2026-12-07T06:21:00.739119+00:00",
       "booked_profit_gbp": 0,
       "booked_profit_decimal": "0",
       "result_status": "PENDING",
@@ -131,7 +130,96 @@
         "checked_at": "2026-12-06T17:59:15Z",
         "source": "Racing API Pro and Sporting Life",
         "notes": "Selected horse and ranked rivals active in the advance check. Race-day declarations, inspection status and Lay price pending."
-      }
+      },
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "fd0fbad37f61f1332719d29cc0f62df9d068cc7e",
+        "snapshot_blob_sha": "9f7cd7af7d14ef5bf71e8b3861c2fb9ce09966ba",
+        "started_at_utc": "2026-12-07T06:21:00.084106+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-07T06:21:01.111047+00:00",
+        "retrieved_at_utc": "2026-12-07T06:21:00.739119+00:00",
+        "retrieved_at": "2026-12-07T06:21:00.739119+00:00",
+        "market_id": "1.266506867",
+        "selection_id": 97372238,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 10,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "RACE_DAY_INDICATIVE_PRICE",
+        "race_day_capture": true,
+        "quote_quality_note": "Monday delayed Betfair Exchange Lay at 4.20, with £10.00 displayed. Full-stake matching unverified."
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "fd0fbad37f61f1332719d29cc0f62df9d068cc7e",
+          "snapshot_blob_sha": "9f7cd7af7d14ef5bf71e8b3861c2fb9ce09966ba",
+          "started_at_utc": "2026-12-07T06:21:00.084106+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-07T06:21:01.111047+00:00",
+          "retrieved_at_utc": "2026-12-07T06:21:00.739119+00:00",
+          "retrieved_at": "2026-12-07T06:21:00.739119+00:00",
+          "market_id": "1.266506867",
+          "selection_id": 97372238,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 10,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "RACE_DAY_INDICATIVE_PRICE",
+          "race_day_capture": true,
+          "quote_quality_note": "Monday delayed Betfair Exchange Lay at 4.20, with £10.00 displayed. Full-stake matching unverified.",
+          "price": 4.2
+        }
+      ],
+      "day_review_at": "2026-12-07T06:23:26Z",
+      "day_review_decision": "KEEP",
+      "day_review_reason": "KEEP as Pick. Knebworth and the other ranked rivals remain declared. Knebworth has won this Class 3 course-and-distance test and carries 128 lb after the 5 lb claim, versus 127 lb for Makerstoun. The fresh quote gives the form case a usable paper reference.",
+      "day_review_active_rivals": [
+        {
+          "rank": 1,
+          "horse": "Knebworth",
+          "horse_id": "hrs_29227856"
+        },
+        {
+          "rank": 2,
+          "horse": "Desert Falcon",
+          "horse_id": "hrs_32210332"
+        },
+        {
+          "rank": 3,
+          "horse": "Alfa Kellenic",
+          "horse_id": "hrs_37890748"
+        },
+        {
+          "rank": 4,
+          "horse": "Silent Strike",
+          "horse_id": "hrs_53994038"
+        }
+      ],
+      "day_review_non_runners": [],
+      "day_review_field_size": 9,
+      "day_review_going": "TAPETA: STANDARD",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-07",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "indicative_lay_odds": 4.2,
+      "lay_odds": null
     }
   ],
   "competition_watchlist": []
