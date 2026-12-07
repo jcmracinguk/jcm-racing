@@ -429,6 +429,7 @@ function resultView(r){
  const labels={WIN:['Horse lost','win'],LOSS:['Horse won','loss'],NR:['NR','nr']};
  const value=settled?labels[r.result_status]:null;
  if(r.researchOnly&&r.day_review_decision==='PASS')return {label:'Pass',css:'pending'};
+ if(r.researchOnly&&r.day_review_decision==='EXPIRED_UNAPPROVED')return {label:'Unbooked',css:'pending'};
  return value?{label:value[0],css:value[1]}:{label:r.researchOnly?'Form review':'Pending',css:'pending'};
 }
 const flagCountries={gb:'United Kingdom',ie:'Ireland',fr:'France',za:'South Africa',ae:'United Arab Emirates',
@@ -508,7 +509,8 @@ window.jcmShowResearchCard=(r,m=null)=>{
  const card=raceInformationLink(m,r);
  const indicative=r.researchOnly&&Number.isFinite(r.indicative_lay_odds)&&r.indicative_lay_odds>1;
  const passed=r.researchOnly&&r.day_review_decision==='PASS';
- const pendingText=passed?'Passed in the Day review':indicative?'Delayed Lay quote · awaiting paper approval':r.researchOnly?'Awaiting a verified Exchange Lay quote':'Pending';
+ const expired=r.researchOnly&&r.day_review_decision==='EXPIRED_UNAPPROVED';
+ const pendingText=expired?'Race closed before paper approval':passed?'Passed in the Day review':indicative?'Delayed Lay quote · awaiting paper approval':r.researchOnly?'Awaiting a verified Exchange Lay quote':'Pending';
  const finish=view.css==='pending'?pendingText:accepted?(m.position==='PU'?'Pulled up':'Finished '+ordinal(m.position)+(m.dead_heat_place?' (joint)':'')+' of '+m.field_size):String(r.placing??r.position??'Not supplied');
  const stat=(label,value)=>'<div class="jcm-result-stat"><small>'+safe(label)+'</small><strong>'+safe(value)+'</strong></div>';
  const tile=(title,content)=>'<section class="jcm-result-tile"><h3>'+safe(title)+'</h3>'+content+'</section>';
@@ -526,7 +528,7 @@ window.jcmShowResearchCard=(r,m=null)=>{
  const odds=indicative?r.indicative_lay_odds:displayedLayOdds(r);
  const upcoming=activeView==='todays-bets'&&r.race_date===today()&&view.css==='pending'&&
   !r.researchOnly&&r.result_status!=='NR'&&Date.parse(r.scheduled_off_dt)>Date.now();
- const stake=activeView==='todays-bets'&&!passed&&odds!==null?layStakeForPrice(odds):null;
+ const stake=activeView==='todays-bets'&&!passed&&!expired&&odds!==null?layStakeForPrice(odds):null;
  const advanceMarket=activeView==='todays-bets'&&r.review_stage==='APPROVED_ADVANCE_FORM'&&
   r.researchOnly&&r.result_status==='PENDING'&&Date.parse(r.scheduled_off_dt)>Date.now();
  const exchangeUrl=upcoming||advanceMarket?betfairWinMarketUrl(r):null;
@@ -536,8 +538,8 @@ window.jcmShowResearchCard=(r,m=null)=>{
   ' and choose the pink Lay price. Check the odds before using this stake.</small>'):'';
  const priceTile=tile('Lay',stat(indicative?'Indicative Lay odds':'Lay odds',odds===null?'Unavailable':odds.toFixed(2))+
   (indicative?stat('Displayed at this price',gbp.format(r.available_stake_gbp)):'')+
-  (activeView==='todays-bets'&&!passed?stat(indicative?'Indicative stake for £500 liability':'Lay stake for £500 liability',stake===null?'Unavailable':gbp.format(stake)):'')+
-  (passed?'':stat('Net if beaten (£500 liability)',odds===null?'—':gbp.format(layLiabilityGbp*.95/(odds-1))))+
+  (activeView==='todays-bets'&&!passed&&!expired?stat(indicative?'Indicative stake for £500 liability':'Lay stake for £500 liability',stake===null?'Unavailable':gbp.format(stake)):'')+
+  (passed||expired?'':stat('Net if beaten (£500 liability)',odds===null?'—':gbp.format(layLiabilityGbp*.95/(odds-1))))+
   exchangeLink);
  const raceAction=card?'<button type="button" class="jcm-race-action">'+safe(card.label??'Race information')+'</button>':'';
  overlay.querySelector('#jcm-detail-content').innerHTML='<article class="jcm-result-card"><div class="jcm-result-top"><span class="jcm-result-time">'+safe(r.off_time_uk)+'</span><div class="jcm-result-course"><strong class="jcm-race-off">'+raceFlag(r)+safe(r.course)+'</strong><small>'+safe(new Date(day+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'Europe/London'}))+' · UK time</small></div>'+confidenceBox(r,true)+'</div><div class="jcm-result-summary"><span class="jcm-result-outcome '+view.css+'">'+safe(view.label)+'</span><strong class="jcm-result-finish">'+safe(finish)+'</strong></div><div class="jcm-result-body">'+tile('Selected horse','<h2>'+safe(r.horse)+'</h2><p>'+safe(m?.race_name||'Race details not supplied')+'</p>')+tile('Race winner',winner)+dayReview+assessmentTiles+priceTile+raceAction+'</div></article>';

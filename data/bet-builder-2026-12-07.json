@@ -28,15 +28,15 @@
       "user_approval_text": "Ok add them all to the app please",
       "user_approval_time_note": "Recorded during the publication turn.",
       "methodology_version": "evidence_and_price_review_v4_2026-11-05",
-      "review_stage": "APPROVED_ADVANCE_FORM",
-      "price_review_stage": "DAY_REVIEW_AWAITING_EXACT_APPROVAL",
-      "price_approved_at": null,
+      "review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_approved_at": "2026-12-07T14:37:20Z",
       "available_stake_gbp": 10,
       "price_observed_at": "2026-12-07T06:21:00.739119+00:00",
       "booked_profit_gbp": 0,
       "booked_profit_decimal": "0",
       "result_status": "PENDING",
-      "researchOnly": true,
+      "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
       "historical": false,
@@ -134,13 +134,13 @@
         "snapshot_at": "2026-12-06T09:41:44.714021+00:00",
         "use": "MARKET_IDENTITY_ONLY"
       },
-      "source": "Advance form review. Race-day Lay price and stake approval pending.",
+      "source": "Approved Monday paper Lay at 4.20 from the 06:21 GMT delayed Exchange capture. £10.00 displayed. Full-stake matching unverified.",
       "pre_publication_check": {
         "decision": "KEEP",
-        "form_decision": "KEEP",
-        "checked_at": "2026-12-06T17:59:15Z",
-        "source": "Racing API Pro and Sporting Life",
-        "notes": "Selected horse and ranked rivals active in the advance check. Race-day declarations, inspection status and Lay price pending."
+        "checked_at": "2026-12-07T14:37:20Z",
+        "non_runners": [],
+        "source": "Racing API Pro declarations, existing Sporting Life exact racecard and delayed Betfair Win market",
+        "notes": "Selected horse and ranked rivals active. Scheduled off is still ahead."
       },
       "lay_price_provenance": {
         "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
@@ -165,7 +165,7 @@
         "provider": "Betfair Exchange",
         "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
         "verification_status": "VERIFIED_API_LAY",
-        "capture_type": "RACE_DAY_INDICATIVE_PRICE",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
         "race_day_capture": true,
         "quote_quality_note": "Monday delayed Betfair Exchange Lay at 4.20, with £10.00 displayed. Full-stake matching unverified."
       },
@@ -230,14 +230,44 @@
       "results_url": "https://www.sportinglife.com/racing/results/2026-12-07",
       "results_link_type": "DATE_RESULTS_FALLBACK",
       "indicative_lay_odds": 4.2,
-      "lay_odds": null
+      "lay_odds": 4.2,
+      "price_approval_text": "Can you publish today’s horses and set the results checker off please",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 156.25,
+        "required_stake_decimal": "156.250000000000000000000000000",
+        "displayed_stake_gbp": 156.25,
+        "potential_net_profit_gbp": 148.4375,
+        "potential_net_profit_decimal": "148.437500000000000000000000000",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 32
+      },
+      "result_history": [],
+      "unbooked_simulation_modes": [
+        "fixed",
+        "manual"
+      ]
     }
   ],
-  "simulation_note": "Monday delayed Lay quotes are indicative. No paper stakes are booked.",
+  "simulation_note": "Approved Monday Pick at £500 paper liability and 5% commission. Watchlist booked separately.",
   "published_simulations": {
-    "recorded_at": "2026-12-06T17:59:15Z",
+    "recorded_at": "2026-12-07T14:37:20Z",
+    "authorization": "Can you publish today’s horses and set the results checker off please",
     "race": {
-      "entries": []
+      "entries": [
+        {
+          "race_id": "rac_32306811784",
+          "horse_id": "hrs_63618772",
+          "odds": 4.2,
+          "liability_cents": 50000
+        }
+      ]
     },
     "fixed": {
       "entries": []
@@ -246,5 +276,21 @@
       "entries": []
     }
   },
-  "published_simulation_history": []
+  "published_simulation_history": [
+    {
+      "recorded_at": "2026-12-06T17:59:15Z",
+      "race": {
+        "entries": []
+      },
+      "fixed": {
+        "entries": []
+      },
+      "manual": {
+        "entries": []
+      }
+    }
+  ],
+  "sync_published_default_entry_keys": [
+    "19:30|Wolverhampton (AW)|Makerstoun"
+  ]
 }
