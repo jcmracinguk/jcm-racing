@@ -25120,7 +25120,7 @@
       "price_observed_at": "2026-12-07T06:21:00.480065+00:00",
       "booked_profit_gbp": 0,
       "booked_profit_decimal": "0",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": true,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -25297,7 +25297,76 @@
       "day_review_going": "POLYTRACK: STANDARD",
       "results_url": "https://www.sportinglife.com/racing/results/2026-12-07",
       "results_link_type": "DATE_RESULTS_FALLBACK",
-      "indicative_lay_odds": 3.6
+      "indicative_lay_odds": 3.6,
+      "position": "2",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-07",
+      "result_off_time_uk": "13:07",
+      "result_course": "Lingfield (AW)",
+      "result_horse": "Urumita",
+      "result_off_dt": "2026-12-07T13:07:00+00:00",
+      "result_retrieved_at": "2026-12-07T13:19:23.432455Z",
+      "result_race_id": "rac_32306792414",
+      "result_horse_id": "hrs_17391345699",
+      "result_website_race_id": "952101",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-07/lingfield/952101/awc-season-14-nursery",
+      "result_non_runners": [],
+      "result_website_horse_id": "1236191",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "hd",
+      "selected_beaten_lengths": "0.2",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Wopbopaloomop",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Urumita",
+          "margin_from_previous": "hd",
+          "cumulative_beaten_lengths": "0.2"
+        },
+        {
+          "position": "3",
+          "horse": "Go Go Girl",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "0.7"
+        },
+        {
+          "position": "4",
+          "horse": "Birkacre Brow",
+          "margin_from_previous": "1",
+          "cumulative_beaten_lengths": "1.7"
+        },
+        {
+          "position": "5",
+          "horse": "Halliwell Stream",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "2.95"
+        },
+        {
+          "position": "6",
+          "horse": "Naval Cop",
+          "margin_from_previous": "sh",
+          "cumulative_beaten_lengths": "3.05"
+        },
+        {
+          "position": "7",
+          "horse": "Romeo Guest",
+          "margin_from_previous": "1",
+          "cumulative_beaten_lengths": "4.05"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-07/lingfield/952101/awc-season-14-nursery",
+      "margin_retrieved_at": "2026-12-07T13:19:23.432455Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "2nd",
+      "winner": "Wopbopaloomop"
     },
     {
       "race_date": "2026-12-07",
