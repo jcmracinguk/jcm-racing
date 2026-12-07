@@ -25385,7 +25385,7 @@
       "price_observed_at": "2026-12-07T06:21:00.480065+00:00",
       "booked_profit_gbp": 0,
       "booked_profit_decimal": "0",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": true,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -25562,7 +25562,58 @@
       "day_review_going": "GOOD TO SOFT (GoingStick: 5.8)",
       "results_url": "https://www.sportinglife.com/racing/results/2026-12-07",
       "results_link_type": "DATE_RESULTS_FALLBACK",
-      "indicative_lay_odds": 4.8
+      "indicative_lay_odds": 4.8,
+      "position": "3",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-07",
+      "result_off_time_uk": "13:45",
+      "result_course": "Musselburgh",
+      "result_horse": "Kientzheim",
+      "result_off_dt": "2026-12-07T13:45:00+00:00",
+      "result_retrieved_at": "2026-12-07T13:59:23.420361Z",
+      "result_race_id": "rac_32306833091",
+      "result_horse_id": "hrs_46295074",
+      "result_website_race_id": "952080",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-07/musselburgh/952080/jamieson-novices-handicap-chase-gbb-race",
+      "result_non_runners": [],
+      "result_website_horse_id": "1133298",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "10",
+      "selected_beaten_lengths": "16.5",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Jentobello",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Jericoacoara",
+          "margin_from_previous": "10",
+          "cumulative_beaten_lengths": "10"
+        },
+        {
+          "position": "3",
+          "horse": "Kientzheim",
+          "margin_from_previous": "6 ½",
+          "cumulative_beaten_lengths": "16.5"
+        },
+        {
+          "position": "4",
+          "horse": "Le Coup D'envoi",
+          "margin_from_previous": "16",
+          "cumulative_beaten_lengths": "32.5"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-07/musselburgh/952080/jamieson-novices-handicap-chase-gbb-race",
+      "margin_retrieved_at": "2026-12-07T13:59:23.420361Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "3rd",
+      "winner": "Jentobello"
     },
     {
       "race_date": "2026-12-07",
