@@ -25710,9 +25710,9 @@
       "lay_odds": 2.5,
       "available_stake_gbp": 14.15,
       "price_observed_at": "2026-12-07T06:21:00.626190+00:00",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
-      "result_status": "PENDING",
+      "booked_profit_gbp": 316.6666666666667,
+      "booked_profit_decimal": "316.6666666666666666666666666",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -25904,7 +25904,7 @@
         "potential_net_profit_decimal": "316.666666666666666666666666667",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": 316.6666666666667,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -25914,7 +25914,66 @@
       "unbooked_simulation_modes": [
         "fixed",
         "manual"
-      ]
+      ],
+      "position": "2",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-07",
+      "result_off_time_uk": "15:07",
+      "result_course": "Lingfield (AW)",
+      "result_horse": "Beaumadier",
+      "result_off_dt": "2026-12-07T15:07:00+00:00",
+      "result_retrieved_at": "2026-12-07T15:19:23.420487Z",
+      "result_race_id": "rac_32306800162",
+      "result_horse_id": "hrs_29748383",
+      "result_website_race_id": "952105",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-07/lingfield/952105/midnite-a-next-generation-betting-app-handicap",
+      "result_non_runners": [
+        "Sonic Si"
+      ],
+      "result_website_horse_id": "1057720",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "1 ¼",
+      "selected_beaten_lengths": "1.25",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Diomed Spirit",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Beaumadier",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "1.25"
+        },
+        {
+          "position": "3",
+          "horse": "Brave Nation",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "1.55"
+        },
+        {
+          "position": "4",
+          "horse": "Recon Mission",
+          "margin_from_previous": "5",
+          "cumulative_beaten_lengths": "6.55"
+        },
+        {
+          "position": "5",
+          "horse": "Mick's Spirit",
+          "margin_from_previous": "3 ¾",
+          "cumulative_beaten_lengths": "10.3"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-07/lingfield/952105/midnite-a-next-generation-betting-app-handicap",
+      "margin_retrieved_at": "2026-12-07T15:19:23.420487Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "2nd",
+      "winner": "Diomed Spirit"
     }
   ]
 }
