@@ -26269,9 +26269,9 @@
       "indicative_lay_odds": 2.94,
       "available_stake_gbp": 25.33,
       "price_observed_at": "2026-12-08T06:21:06.393470+00:00",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
-      "result_status": "PENDING",
+      "booked_profit_gbp": 244.84536082474227,
+      "booked_profit_decimal": "244.8453608247422680412371134",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -26433,7 +26433,7 @@
         "potential_net_profit_decimal": "244.845360824742268041237113402",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": 244.84536082474227,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -26459,7 +26459,73 @@
         "why_not_pick": [
           "Ami Bondhu carries 6 lb more than for his win and faces quicker ground. Hillwalk has scope to improve in his second handicap."
         ]
-      }
+      },
+      "position": "6",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-08",
+      "result_off_time_uk": "14:17",
+      "result_course": "Fontwell",
+      "result_horse": "Hillwalk",
+      "result_off_dt": "2026-12-08T14:17:00+00:00",
+      "result_retrieved_at": "2026-12-08T14:34:05.053028Z",
+      "result_race_id": "rac_32306897012",
+      "result_horse_id": "hrs_40647250",
+      "result_website_race_id": "952167",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-08/fontwell/952167/last-drop-of-red-a-racing-thriller-handicap-hurdle",
+      "result_non_runners": [
+        "Ami Bondhu",
+        "Taymount"
+      ],
+      "result_website_horse_id": "1166355",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "5 ½",
+      "selected_beaten_lengths": "50",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Shengai Enki",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Mutley Crew",
+          "margin_from_previous": "5 ½",
+          "cumulative_beaten_lengths": "5.5"
+        },
+        {
+          "position": "3",
+          "horse": "County Champs",
+          "margin_from_previous": "10",
+          "cumulative_beaten_lengths": "15.5"
+        },
+        {
+          "position": "4",
+          "horse": "Brave Jen",
+          "margin_from_previous": "1 ½",
+          "cumulative_beaten_lengths": "17"
+        },
+        {
+          "position": "5",
+          "horse": "No Rematch",
+          "margin_from_previous": "25",
+          "cumulative_beaten_lengths": "42"
+        },
+        {
+          "position": "6",
+          "horse": "Hillwalk",
+          "margin_from_previous": "8",
+          "cumulative_beaten_lengths": "50"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-08/fontwell/952167/last-drop-of-red-a-racing-thriller-handicap-hurdle",
+      "margin_retrieved_at": "2026-12-08T14:34:05.053028Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "6th",
+      "winner": "Shengai Enki"
     },
     {
       "race_date": "2026-12-08",
