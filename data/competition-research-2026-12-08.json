@@ -26,9 +26,9 @@
       "indicative_lay_odds": 2.5,
       "available_stake_gbp": 24.78,
       "price_observed_at": "2026-12-08T06:21:06.596821+00:00",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
-      "result_status": "PENDING",
+      "booked_profit_gbp": -500.0,
+      "booked_profit_decimal": "-500",
+      "result_status": "LOSS",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -190,7 +190,7 @@
         "potential_net_profit_decimal": "316.666666666666666666666666667",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": -500.0,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -200,7 +200,81 @@
       "unbooked_simulation_modes": [
         "fixed",
         "manual"
-      ]
+      ],
+      "position": "1",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-08",
+      "result_off_time_uk": "17:30",
+      "result_course": "Wolverhampton (AW)",
+      "result_horse": "Clarice Starling",
+      "result_off_dt": "2026-12-08T17:30:00+00:00",
+      "result_retrieved_at": "2026-12-08T17:44:04.475573Z",
+      "result_race_id": "rac_32306920256",
+      "result_horse_id": "hrs_63811419",
+      "result_website_race_id": "952171",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-08/wolverhampton/952171/aw-trials-day-lingfield-2nd-jan-2027-ebf-fillies-restricted-novice-stakes-gbb-race",
+      "result_non_runners": [],
+      "result_website_horse_id": "1221462",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "½",
+      "selected_beaten_lengths": null,
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Clarice Starling",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Aintnostoppinusnow",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "0.5"
+        },
+        {
+          "position": "3",
+          "horse": "On The Queue Tee",
+          "margin_from_previous": "hd",
+          "cumulative_beaten_lengths": "0.7"
+        },
+        {
+          "position": "4",
+          "horse": "Fear The Dark",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "1.95"
+        },
+        {
+          "position": "5",
+          "horse": "Obsidian Bay",
+          "margin_from_previous": "3",
+          "cumulative_beaten_lengths": "4.95"
+        },
+        {
+          "position": "6",
+          "horse": "Clueisinthetitle",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "5.7"
+        },
+        {
+          "position": "7",
+          "horse": "Faster Love",
+          "margin_from_previous": "2 ½",
+          "cumulative_beaten_lengths": "8.2"
+        },
+        {
+          "position": "8",
+          "horse": "Gizzakiss",
+          "margin_from_previous": "35",
+          "cumulative_beaten_lengths": "43.2"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-08/wolverhampton/952171/aw-trials-day-lingfield-2nd-jan-2027-ebf-fillies-restricted-novice-stakes-gbb-race",
+      "margin_retrieved_at": "2026-12-08T17:44:04.475573Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "1st"
     }
   ],
   "competition_watchlist": []
