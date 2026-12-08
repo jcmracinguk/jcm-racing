@@ -21089,7 +21089,7 @@
       "surface": "AW",
       "race_name": "All-Weather Championship Is Back EBF Restricted Novice Stakes (For Horses In Bands C And D) (GBB Race)",
       "result_status": "LOSS",
-      "booked_profit_gbp": -500.0,
+      "booked_profit_gbp": -500,
       "booked_profit_decimal": "-500",
       "selection_reason": {
         "summary": "Cyberspace was second over this course and distance on 23 November and carries 128 lb after Conor Whiteley’s 5 lb claim against Ranting Duke’s 133 lb. Eleven Eighty Two was fourth in the same nursery.",
@@ -21198,7 +21198,7 @@
         "potential_net_profit_decimal": "320.945945945945945945945945946",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": -500.0,
+        "booked_profit_gbp": -500,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -22040,7 +22040,7 @@
       "surface": "AW",
       "race_name": "Gorman Gearboxes Ltd. Maiden",
       "result_status": "LOSS",
-      "booked_profit_gbp": -500.0,
+      "booked_profit_gbp": -500,
       "booked_profit_decimal": "-500",
       "selection_reason": {
         "summary": "Let’s Smash It was third over this trip in July and third here over 1m4f on 25 November. He carries 134 lb against Sunatia’s 129 lb.",
@@ -22137,7 +22137,7 @@
         "potential_net_profit_decimal": "402.542372881355932203389830508",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": -500.0,
+        "booked_profit_gbp": -500,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -23742,7 +23742,7 @@
       "lay_odds": 2.08,
       "available_stake_gbp": 43.95,
       "price_observed_at": "2026-12-06T09:41:44.122020+00:00",
-      "booked_profit_gbp": -500.0,
+      "booked_profit_gbp": -500,
       "booked_profit_decimal": "-500",
       "result_status": "LOSS",
       "researchOnly": false,
@@ -23925,7 +23925,7 @@
         "potential_net_profit_decimal": "439.8148148148148148148148148",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": -500.0,
+        "booked_profit_gbp": -500,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -24013,7 +24013,7 @@
       "lay_odds": 3.15,
       "available_stake_gbp": 10,
       "price_observed_at": "2026-12-06T09:41:44.315087+00:00",
-      "booked_profit_gbp": -500.0,
+      "booked_profit_gbp": -500,
       "booked_profit_decimal": "-500",
       "result_status": "LOSS",
       "researchOnly": false,
@@ -24150,9 +24150,9 @@
         "price_side": "LAY",
         "original_price_side": "LAY",
         "currency": "GBP",
-        "displayed_amount_gbp": 10.0,
-        "displayed_liquidity_gbp": 10.0,
-        "liquidity_gbp": 10.0,
+        "displayed_amount_gbp": 10,
+        "displayed_liquidity_gbp": 10,
+        "liquidity_gbp": 10,
         "is_market_data_delayed": true,
         "quote_timestamp": null,
         "exact_delay_seconds": null,
@@ -24182,9 +24182,9 @@
           "price_side": "LAY",
           "original_price_side": "LAY",
           "currency": "GBP",
-          "displayed_amount_gbp": 10.0,
-          "displayed_liquidity_gbp": 10.0,
-          "liquidity_gbp": 10.0,
+          "displayed_amount_gbp": 10,
+          "displayed_liquidity_gbp": 10,
+          "liquidity_gbp": 10,
           "is_market_data_delayed": true,
           "quote_timestamp": null,
           "exact_delay_seconds": null,
@@ -24208,7 +24208,7 @@
         "potential_net_profit_decimal": "220.9302325581395348837209302",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": -500.0,
+        "booked_profit_gbp": -500,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -24296,7 +24296,7 @@
       "lay_odds": 3.5,
       "available_stake_gbp": 27,
       "price_observed_at": "2026-12-06T09:41:44.315087+00:00",
-      "booked_profit_gbp": 190.0,
+      "booked_profit_gbp": 190,
       "booked_profit_decimal": "190.0",
       "result_status": "WIN",
       "researchOnly": false,
@@ -24409,9 +24409,9 @@
         "price_side": "LAY",
         "original_price_side": "LAY",
         "currency": "GBP",
-        "displayed_amount_gbp": 27.0,
-        "displayed_liquidity_gbp": 27.0,
-        "liquidity_gbp": 27.0,
+        "displayed_amount_gbp": 27,
+        "displayed_liquidity_gbp": 27,
+        "liquidity_gbp": 27,
         "is_market_data_delayed": true,
         "quote_timestamp": null,
         "exact_delay_seconds": null,
@@ -24441,9 +24441,9 @@
           "price_side": "LAY",
           "original_price_side": "LAY",
           "currency": "GBP",
-          "displayed_amount_gbp": 27.0,
-          "displayed_liquidity_gbp": 27.0,
-          "liquidity_gbp": 27.0,
+          "displayed_amount_gbp": 27,
+          "displayed_liquidity_gbp": 27,
+          "liquidity_gbp": 27,
           "is_market_data_delayed": true,
           "quote_timestamp": null,
           "exact_delay_seconds": null,
@@ -24460,14 +24460,14 @@
       "simulation": {
         "liability_gbp": 500,
         "commission_rate": 0.05,
-        "required_stake_gbp": 200.0,
+        "required_stake_gbp": 200,
         "required_stake_decimal": "2.0E+2",
-        "displayed_stake_gbp": 200.0,
-        "potential_net_profit_gbp": 190.0,
+        "displayed_stake_gbp": 200,
+        "potential_net_profit_gbp": 190,
         "potential_net_profit_decimal": "190.0",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 190.0,
+        "booked_profit_gbp": 190,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -24537,7 +24537,7 @@
       "lay_odds": 1.86,
       "available_stake_gbp": 47.06,
       "price_observed_at": "2026-12-06T09:41:44.315087+00:00",
-      "booked_profit_gbp": -500.0,
+      "booked_profit_gbp": -500,
       "booked_profit_decimal": "-500",
       "result_status": "LOSS",
       "researchOnly": false,
@@ -24720,7 +24720,7 @@
         "potential_net_profit_decimal": "552.3255813953488372093023255",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": -500.0,
+        "booked_profit_gbp": -500,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -25974,6 +25974,862 @@
       "margin_verification_status": "WEBSITE_CONFIRMED",
       "placing": "2nd",
       "winner": "Diomed Spirit"
+    },
+    {
+      "race_date": "2026-12-08",
+      "selected_at": "2026-12-08T05:53:29Z",
+      "original_pre_race_review_at": "2026-12-08T05:53:29Z",
+      "added_at": "2026-12-08T07:02:52Z",
+      "booked_at": "2026-12-08T07:02:52Z",
+      "booking_type": "PRE_OFF",
+      "user_approved_at": "2026-12-08T07:00:33Z",
+      "user_approval_text": "Publish to app",
+      "user_approval_time_note": "Recorded at the first clock check in the publication turn.",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_approved_at": "2026-12-08T07:00:33Z",
+      "lay_odds": 2.64,
+      "indicative_lay_odds": 2.64,
+      "available_stake_gbp": 25.61,
+      "price_observed_at": "2026-12-08T06:21:06.183886+00:00",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Secondary candidate",
+      "horse": "Apache Tribe",
+      "horse_id": "hrs_47620965",
+      "race_id": "rac_32306970618",
+      "course": "Punchestown",
+      "country": "Ireland",
+      "off_time_uk": "12:00",
+      "scheduled_off_dt": "2026-12-08T12:00:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-08/punchestown/racecard/952450/irish-stallion-farms-ebf-beginners-chase",
+      "sporting_life_race_id": "952450",
+      "racecard_verified_at": "2026-12-08T07:02:52Z",
+      "race_name": "Irish Stallion Farms EBF Beginners Steeplechase",
+      "going": "Good to yielding",
+      "surface": "Turf",
+      "field_size": 7,
+      "reason": "At equal weights of 11 st 12 lb, Built By Ballymore can use his experience and press on. He was still in front at the last in the near-3m Leinster National. You Proof adds Grade 1 hurdle form on his chase debut.",
+      "counterargument": "Apache Tribe beat Stride On by 5½ lengths at level weights over 2m5f at Ayr. His point experience and a clean round could let him carry that progress into this near-3m chase.",
+      "original_pre_race_assessment": "At equal weights of 11 st 12 lb, Built By Ballymore can use his experience and press on. He was still in front at the last in the near-3m Leinster National. You Proof adds Grade 1 hurdle form on his chase debut.",
+      "identified_challengers": [
+        "Built By Ballymore",
+        "You Proof"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Built By Ballymore",
+          "horse_id": "hrs_29842484"
+        },
+        {
+          "rank": 2,
+          "horse": "You Proof",
+          "horse_id": "hrs_39699107"
+        }
+      ],
+      "selection_reason": {
+        "summary": "At equal weights of 11 st 12 lb, Built By Ballymore can use his experience and press on. He was still in front at the last in the near-3m Leinster National. You Proof adds Grade 1 hurdle form on his chase debut.",
+        "counterargument": "Apache Tribe beat Stride On by 5½ lengths at level weights over 2m5f at Ayr. His point experience and a clean round could let him carry that progress into this near-3m chase.",
+        "challengers": [
+          "Built By Ballymore",
+          "You Proof"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Built By Ballymore",
+            "horse_id": "hrs_29842484"
+          },
+          {
+            "rank": 2,
+            "horse": "You Proof",
+            "horse_id": "hrs_39699107"
+          }
+        ],
+        "checked_at": "2026-12-08T05:53:29Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "betfair_win_market_id": "1.266549344",
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266549344",
+      "betfair_selection_id": 86601800,
+      "market_identity_source": {
+        "capture_commit": "b0e31d8bf2574a323adb75f0f9d2cb72c2c9bf7f",
+        "blob": "4d631368fbbc91c7438747f99307d90128c78472",
+        "snapshot_at": "2026-12-08T06:21:07.411466+00:00",
+        "use": "MARKET_IDENTITY_AND_PRICE"
+      },
+      "source": "Tuesday delayed Lay at 2.64, with £25.61 displayed. Full-stake matching unverified.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "checked_at": "2026-12-08T07:02:52Z",
+        "non_runners": [],
+        "source": "Racing API Pro declarations, exact Sporting Life racecard and Timeform non-runner feed",
+        "notes": "Selected horse and named rivals appear on the current card. Scheduled off is still ahead."
+      },
+      "day_review_at": "2026-12-08T06:26:51Z",
+      "day_review_decision": "KEEP",
+      "day_review_reason": "At equal weights of 11 st 12 lb, Built By Ballymore can use his experience and press on. He was still in front at the last in the near-3m Leinster National. You Proof adds Grade 1 hurdle form on his chase debut.",
+      "day_review_active_rivals": [
+        "Built By Ballymore",
+        "You Proof"
+      ],
+      "day_review_non_runners": [],
+      "day_review_field_size": 7,
+      "day_review_going": "Good to yielding",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-08",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "price_approval_text": "Publish to app",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "b0e31d8bf2574a323adb75f0f9d2cb72c2c9bf7f",
+        "snapshot_blob_sha": "4d631368fbbc91c7438747f99307d90128c78472",
+        "started_at_utc": "2026-12-08T06:21:05.743742+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-08T06:21:07.411466+00:00",
+        "retrieved_at_utc": "2026-12-08T06:21:06.183886+00:00",
+        "retrieved_at": "2026-12-08T06:21:06.183886+00:00",
+        "market_id": "1.266549344",
+        "selection_id": 86601800,
+        "country_code": "IE",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 25.61,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true,
+        "quote_quality_note": "Tuesday delayed Lay at 2.64, with £25.61 displayed. Full-stake matching unverified."
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "b0e31d8bf2574a323adb75f0f9d2cb72c2c9bf7f",
+          "snapshot_blob_sha": "4d631368fbbc91c7438747f99307d90128c78472",
+          "started_at_utc": "2026-12-08T06:21:05.743742+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-08T06:21:07.411466+00:00",
+          "retrieved_at_utc": "2026-12-08T06:21:06.183886+00:00",
+          "retrieved_at": "2026-12-08T06:21:06.183886+00:00",
+          "market_id": "1.266549344",
+          "selection_id": 86601800,
+          "country_code": "IE",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 25.61,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true,
+          "quote_quality_note": "Tuesday delayed Lay at 2.64, with £25.61 displayed. Full-stake matching unverified."
+        }
+      ],
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 304.8780487804878,
+        "required_stake_decimal": "304.878048780487804878048780488",
+        "displayed_stake_gbp": 304.87,
+        "potential_net_profit_gbp": 289.6341463414634,
+        "potential_net_profit_decimal": "289.634146341463414634146341463",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 42
+      },
+      "result_history": [],
+      "unbooked_simulation_modes": [
+        "fixed",
+        "manual"
+      ],
+      "watchlist_test": "Can Built By Ballymore beat Apache Tribe under today’s race terms?",
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "At equal weights of 11 st 12 lb, Built By Ballymore can use his experience and press on. He was still in front at the last in the near-3m Leinster National. You Proof adds Grade 1 hurdle form on his chase debut."
+        ],
+        "plain_reasons": [
+          "At equal weights of 11 st 12 lb, Built By Ballymore can use his experience and press on. He was still in front at the last in the near-3m Leinster National. You Proof adds Grade 1 hurdle form on his chase debut."
+        ],
+        "counterarguments": [
+          "Apache Tribe beat Stride On by 5½ lengths at level weights over 2m5f at Ayr. His point experience and a clean round could let him carry that progress into this near-3m chase."
+        ],
+        "why_not_pick": [
+          "Built By Ballymore’s best chase run was on softer ground and he pulled up next time. Apache Tribe brings substantial improvement over hurdles."
+        ]
+      },
+      "fixed_theory_ids": [
+        "JCM_CHASE_DEBUT_TRANSFER_COMPETITION"
+      ]
+    },
+    {
+      "race_date": "2026-12-08",
+      "selected_at": "2026-12-08T05:53:29Z",
+      "original_pre_race_review_at": "2026-12-08T05:53:29Z",
+      "added_at": "2026-12-08T07:02:52Z",
+      "booked_at": "2026-12-08T07:02:52Z",
+      "booking_type": "PRE_OFF",
+      "user_approved_at": "2026-12-08T07:00:33Z",
+      "user_approval_text": "Publish to app",
+      "user_approval_time_note": "Recorded at the first clock check in the publication turn.",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_approved_at": "2026-12-08T07:00:33Z",
+      "lay_odds": 2.94,
+      "indicative_lay_odds": 2.94,
+      "available_stake_gbp": 25.33,
+      "price_observed_at": "2026-12-08T06:21:06.393470+00:00",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Secondary candidate",
+      "horse": "Hillwalk",
+      "horse_id": "hrs_40647250",
+      "race_id": "rac_32306897012",
+      "course": "Fontwell",
+      "country": "United Kingdom",
+      "off_time_uk": "14:17",
+      "scheduled_off_dt": "2026-12-08T14:17:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-08/fontwell/racecard/952167/last-drop-of-red-a-racing-thriller-handicap-hurdle",
+      "sporting_life_race_id": "952167",
+      "racecard_verified_at": "2026-12-08T07:02:52Z",
+      "race_name": "Last Drop Of Red - A Racing Thriller Handicap Hurdle Race",
+      "going": "Good to soft, good in places",
+      "surface": "Turf",
+      "field_size": 10,
+      "reason": "Ami Bondhu won over this course and distance on soft by 2½ lengths 23 days ago and can make the same sustained move from three out. Both carry 11 st 11 lb without a claim. County Champs has placed over this course and distance and unseated in Ami Bondhu’s win.",
+      "counterargument": "Hillwalk stayed on for second on his Chepstow handicap debut, beaten 11 lengths. He can improve on that effort over this longer trip off the same mark.",
+      "original_pre_race_assessment": "Ami Bondhu won over this course and distance on soft by 2½ lengths 23 days ago and can make the same sustained move from three out. Both carry 11 st 11 lb without a claim. County Champs has placed over this course and distance and unseated in Ami Bondhu’s win.",
+      "identified_challengers": [
+        "Ami Bondhu",
+        "County Champs"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Ami Bondhu",
+          "horse_id": "hrs_34637813"
+        },
+        {
+          "rank": 2,
+          "horse": "County Champs",
+          "horse_id": "hrs_39978197"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Ami Bondhu won over this course and distance on soft by 2½ lengths 23 days ago and can make the same sustained move from three out. Both carry 11 st 11 lb without a claim. County Champs has placed over this course and distance and unseated in Ami Bondhu’s win.",
+        "counterargument": "Hillwalk stayed on for second on his Chepstow handicap debut, beaten 11 lengths. He can improve on that effort over this longer trip off the same mark.",
+        "challengers": [
+          "Ami Bondhu",
+          "County Champs"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Ami Bondhu",
+            "horse_id": "hrs_34637813"
+          },
+          {
+            "rank": 2,
+            "horse": "County Champs",
+            "horse_id": "hrs_39978197"
+          }
+        ],
+        "checked_at": "2026-12-08T05:53:29Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "betfair_win_market_id": "1.266549435",
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266549435",
+      "betfair_selection_id": 76678360,
+      "market_identity_source": {
+        "capture_commit": "b0e31d8bf2574a323adb75f0f9d2cb72c2c9bf7f",
+        "blob": "4d631368fbbc91c7438747f99307d90128c78472",
+        "snapshot_at": "2026-12-08T06:21:07.411466+00:00",
+        "use": "MARKET_IDENTITY_AND_PRICE"
+      },
+      "source": "Tuesday delayed Lay at 2.94, with £25.33 displayed. Full-stake matching unverified.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "checked_at": "2026-12-08T07:02:52Z",
+        "non_runners": [],
+        "source": "Racing API Pro declarations, exact Sporting Life racecard and Timeform non-runner feed",
+        "notes": "Selected horse and named rivals appear on the current card. Scheduled off is still ahead."
+      },
+      "day_review_at": "2026-12-08T06:26:51Z",
+      "day_review_decision": "KEEP",
+      "day_review_reason": "Ami Bondhu won over this course and distance on soft by 2½ lengths 23 days ago and can make the same sustained move from three out. Both carry 11 st 11 lb without a claim. County Champs has placed over this course and distance and unseated in Ami Bondhu’s win.",
+      "day_review_active_rivals": [
+        "Ami Bondhu",
+        "County Champs"
+      ],
+      "day_review_non_runners": [],
+      "day_review_field_size": 10,
+      "day_review_going": "Good to soft, good in places",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-08",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "price_approval_text": "Publish to app",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "b0e31d8bf2574a323adb75f0f9d2cb72c2c9bf7f",
+        "snapshot_blob_sha": "4d631368fbbc91c7438747f99307d90128c78472",
+        "started_at_utc": "2026-12-08T06:21:05.743742+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-08T06:21:07.411466+00:00",
+        "retrieved_at_utc": "2026-12-08T06:21:06.393470+00:00",
+        "retrieved_at": "2026-12-08T06:21:06.393470+00:00",
+        "market_id": "1.266549435",
+        "selection_id": 76678360,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 25.33,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true,
+        "quote_quality_note": "Tuesday delayed Lay at 2.94, with £25.33 displayed. Full-stake matching unverified."
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "b0e31d8bf2574a323adb75f0f9d2cb72c2c9bf7f",
+          "snapshot_blob_sha": "4d631368fbbc91c7438747f99307d90128c78472",
+          "started_at_utc": "2026-12-08T06:21:05.743742+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-08T06:21:07.411466+00:00",
+          "retrieved_at_utc": "2026-12-08T06:21:06.393470+00:00",
+          "retrieved_at": "2026-12-08T06:21:06.393470+00:00",
+          "market_id": "1.266549435",
+          "selection_id": 76678360,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 25.33,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true,
+          "quote_quality_note": "Tuesday delayed Lay at 2.94, with £25.33 displayed. Full-stake matching unverified."
+        }
+      ],
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 257.7319587628866,
+        "required_stake_decimal": "257.731958762886597938144329897",
+        "displayed_stake_gbp": 257.73,
+        "potential_net_profit_gbp": 244.84536082474227,
+        "potential_net_profit_decimal": "244.845360824742268041237113402",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 49.14
+      },
+      "result_history": [],
+      "unbooked_simulation_modes": [
+        "fixed",
+        "manual"
+      ],
+      "watchlist_test": "Can Ami Bondhu beat Hillwalk under today’s race terms?",
+      "watchlist_assessment": {
+        "strength": 3,
+        "reasons": [
+          "Ami Bondhu won over this course and distance on soft by 2½ lengths 23 days ago and can make the same sustained move from three out. Both carry 11 st 11 lb without a claim. County Champs has placed over this course and distance and unseated in Ami Bondhu’s win."
+        ],
+        "plain_reasons": [
+          "Ami Bondhu won over this course and distance on soft by 2½ lengths 23 days ago and can make the same sustained move from three out. Both carry 11 st 11 lb without a claim. County Champs has placed over this course and distance and unseated in Ami Bondhu’s win."
+        ],
+        "counterarguments": [
+          "Hillwalk stayed on for second on his Chepstow handicap debut, beaten 11 lengths. He can improve on that effort over this longer trip off the same mark."
+        ],
+        "why_not_pick": [
+          "Ami Bondhu carries 6 lb more than for his win and faces quicker ground. Hillwalk has scope to improve in his second handicap."
+        ]
+      }
+    },
+    {
+      "race_date": "2026-12-08",
+      "selected_at": "2026-12-08T05:53:29Z",
+      "original_pre_race_review_at": "2026-12-08T05:53:29Z",
+      "added_at": "2026-12-08T07:02:52Z",
+      "booked_at": "2026-12-08T07:02:52Z",
+      "booking_type": "PRE_OFF",
+      "user_approved_at": "2026-12-08T07:00:33Z",
+      "user_approval_text": "Publish to app",
+      "user_approval_time_note": "Recorded at the first clock check in the publication turn.",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_approved_at": "2026-12-08T07:00:33Z",
+      "lay_odds": 2.92,
+      "indicative_lay_odds": 2.92,
+      "available_stake_gbp": 49.9,
+      "price_observed_at": "2026-12-08T06:21:06.596821+00:00",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Secondary candidate",
+      "horse": "Bacha",
+      "horse_id": "hrs_65974594",
+      "race_id": "rac_32306914445",
+      "course": "Southwell (AW)",
+      "country": "United Kingdom",
+      "off_time_uk": "17:15",
+      "scheduled_off_dt": "2026-12-08T17:15:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-08/southwell/racecard/952184/aw-trials-day-lingfield-2nd-jan-2027-nursery",
+      "sporting_life_race_id": "952184",
+      "racecard_verified_at": "2026-12-08T07:02:52Z",
+      "race_name": "AW Trials Day - Lingfield 2nd Jan 2027 Nursery Handicap Stakes",
+      "going": "Standard",
+      "surface": "AW",
+      "field_size": 8,
+      "reason": "True Charm won a Class 5 6f nursery at Lingfield by ¾ length. She can sit handy from stall 2 and carries 130 lb to Bacha’s 131 lb. Wedyan has a 6f novice win and Enamored was second in a 6f AW nursery.",
+      "counterargument": "Bacha’s 7f Lingfield second shows what she can do when she settles. She raced wide and faded over 7f here last time. Six furlongs and a cleaner trip could bring her back into the race.",
+      "original_pre_race_assessment": "True Charm won a Class 5 6f nursery at Lingfield by ¾ length. She can sit handy from stall 2 and carries 130 lb to Bacha’s 131 lb. Wedyan has a 6f novice win and Enamored was second in a 6f AW nursery.",
+      "identified_challengers": [
+        "True Charm",
+        "Wedyan",
+        "Enamored"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "True Charm",
+          "horse_id": "hrs_64968008"
+        },
+        {
+          "rank": 2,
+          "horse": "Wedyan",
+          "horse_id": "hrs_17392758964"
+        },
+        {
+          "rank": 3,
+          "horse": "Enamored",
+          "horse_id": "hrs_65775003"
+        }
+      ],
+      "selection_reason": {
+        "summary": "True Charm won a Class 5 6f nursery at Lingfield by ¾ length. She can sit handy from stall 2 and carries 130 lb to Bacha’s 131 lb. Wedyan has a 6f novice win and Enamored was second in a 6f AW nursery.",
+        "counterargument": "Bacha’s 7f Lingfield second shows what she can do when she settles. She raced wide and faded over 7f here last time. Six furlongs and a cleaner trip could bring her back into the race.",
+        "challengers": [
+          "True Charm",
+          "Wedyan",
+          "Enamored"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "True Charm",
+            "horse_id": "hrs_64968008"
+          },
+          {
+            "rank": 2,
+            "horse": "Wedyan",
+            "horse_id": "hrs_17392758964"
+          },
+          {
+            "rank": 3,
+            "horse": "Enamored",
+            "horse_id": "hrs_65775003"
+          }
+        ],
+        "checked_at": "2026-12-08T05:53:29Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "betfair_win_market_id": "1.266550114",
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266550114",
+      "betfair_selection_id": 1076570,
+      "market_identity_source": {
+        "capture_commit": "b0e31d8bf2574a323adb75f0f9d2cb72c2c9bf7f",
+        "blob": "4d631368fbbc91c7438747f99307d90128c78472",
+        "snapshot_at": "2026-12-08T06:21:07.411466+00:00",
+        "use": "MARKET_IDENTITY_AND_PRICE"
+      },
+      "source": "Tuesday delayed Lay at 2.92, with £49.90 displayed. Full-stake matching unverified.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "checked_at": "2026-12-08T07:02:52Z",
+        "non_runners": [],
+        "source": "Racing API Pro declarations, exact Sporting Life racecard and Timeform non-runner feed",
+        "notes": "Selected horse and named rivals appear on the current card. Scheduled off is still ahead."
+      },
+      "day_review_at": "2026-12-08T06:26:51Z",
+      "day_review_decision": "KEEP",
+      "day_review_reason": "True Charm won a Class 5 6f nursery at Lingfield by ¾ length. She can sit handy from stall 2 and carries 130 lb to Bacha’s 131 lb. Wedyan has a 6f novice win and Enamored was second in a 6f AW nursery.",
+      "day_review_active_rivals": [
+        "True Charm",
+        "Wedyan",
+        "Enamored"
+      ],
+      "day_review_non_runners": [],
+      "day_review_field_size": 8,
+      "day_review_going": "Standard",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-08",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "price_approval_text": "Publish to app",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "b0e31d8bf2574a323adb75f0f9d2cb72c2c9bf7f",
+        "snapshot_blob_sha": "4d631368fbbc91c7438747f99307d90128c78472",
+        "started_at_utc": "2026-12-08T06:21:05.743742+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-08T06:21:07.411466+00:00",
+        "retrieved_at_utc": "2026-12-08T06:21:06.596821+00:00",
+        "retrieved_at": "2026-12-08T06:21:06.596821+00:00",
+        "market_id": "1.266550114",
+        "selection_id": 1076570,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 49.9,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true,
+        "quote_quality_note": "Tuesday delayed Lay at 2.92, with £49.90 displayed. Full-stake matching unverified."
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "b0e31d8bf2574a323adb75f0f9d2cb72c2c9bf7f",
+          "snapshot_blob_sha": "4d631368fbbc91c7438747f99307d90128c78472",
+          "started_at_utc": "2026-12-08T06:21:05.743742+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-08T06:21:07.411466+00:00",
+          "retrieved_at_utc": "2026-12-08T06:21:06.596821+00:00",
+          "retrieved_at": "2026-12-08T06:21:06.596821+00:00",
+          "market_id": "1.266550114",
+          "selection_id": 1076570,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 49.9,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true,
+          "quote_quality_note": "Tuesday delayed Lay at 2.92, with £49.90 displayed. Full-stake matching unverified."
+        }
+      ],
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 260.4166666666667,
+        "required_stake_decimal": "260.416666666666666666666666667",
+        "displayed_stake_gbp": 260.41,
+        "potential_net_profit_gbp": 247.39583333333334,
+        "potential_net_profit_decimal": "247.395833333333333333333333333",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 95.81
+      },
+      "result_history": [],
+      "unbooked_simulation_modes": [
+        "fixed",
+        "manual"
+      ],
+      "watchlist_test": "Can True Charm beat Bacha under today’s race terms?",
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "True Charm won a Class 5 6f nursery at Lingfield by ¾ length. She can sit handy from stall 2 and carries 130 lb to Bacha’s 131 lb. Wedyan has a 6f novice win and Enamored was second in a 6f AW nursery."
+        ],
+        "plain_reasons": [
+          "True Charm won a Class 5 6f nursery at Lingfield by ¾ length. She can sit handy from stall 2 and carries 130 lb to Bacha’s 131 lb. Wedyan has a 6f novice win and Enamored was second in a 6f AW nursery."
+        ],
+        "counterarguments": [
+          "Bacha’s 7f Lingfield second shows what she can do when she settles. She raced wide and faded over 7f here last time. Six furlongs and a cleaner trip could bring her back into the race."
+        ],
+        "why_not_pick": [
+          "True Charm is up 5 lb and must reproduce her Polytrack run on Tapeta. Bacha has a plausible route to improvement back at 6f."
+        ]
+      }
+    },
+    {
+      "race_date": "2026-12-08",
+      "selected_at": "2026-12-08T05:53:29Z",
+      "original_pre_race_review_at": "2026-12-08T05:53:29Z",
+      "added_at": "2026-12-08T07:02:52Z",
+      "booked_at": "2026-12-08T07:02:52Z",
+      "booking_type": "PRE_OFF",
+      "user_approved_at": "2026-12-08T07:00:33Z",
+      "user_approval_text": "Publish to app",
+      "user_approval_time_note": "Recorded at the first clock check in the publication turn.",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_approved_at": "2026-12-08T07:00:33Z",
+      "lay_odds": 2.6,
+      "indicative_lay_odds": 2.6,
+      "available_stake_gbp": 13.1,
+      "price_observed_at": "2026-12-08T06:21:06.596821+00:00",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Secondary candidate",
+      "horse": "Cornichon",
+      "horse_id": "hrs_17392412688",
+      "race_id": "rac_32306922193",
+      "course": "Wolverhampton (AW)",
+      "country": "United Kingdom",
+      "off_time_uk": "18:00",
+      "scheduled_off_dt": "2026-12-08T18:00:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-08/wolverhampton/racecard/952172/make-the-move-to-midnite-nursery",
+      "sporting_life_race_id": "952172",
+      "racecard_verified_at": "2026-12-08T07:02:52Z",
+      "race_name": "Make The Move To Midnite Nursery Handicap Stakes",
+      "going": "Standard",
+      "surface": "AW",
+      "field_size": 6,
+      "reason": "Undercover Affair won over 5f on Southwell Tapeta and was second there on his latest start. He can test the pace early. Divine Whisper has a 5f turf win and a recent 6f Kempton nursery second, carrying 137 lb to Cornichon’s 126 lb.",
+      "counterargument": "Cornichon won a 5f Newcastle Tapeta novice by 3¼ lengths. From stall 2 he can track the speed on nursery debut. The Wolverhampton bend is a fresh test.",
+      "original_pre_race_assessment": "Undercover Affair won over 5f on Southwell Tapeta and was second there on his latest start. He can test the pace early. Divine Whisper has a 5f turf win and a recent 6f Kempton nursery second, carrying 137 lb to Cornichon’s 126 lb.",
+      "identified_challengers": [
+        "Undercover Affair",
+        "Divine Whisper"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Undercover Affair",
+          "horse_id": "hrs_64073086"
+        },
+        {
+          "rank": 2,
+          "horse": "Divine Whisper",
+          "horse_id": "hrs_64847062"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Undercover Affair won over 5f on Southwell Tapeta and was second there on his latest start. He can test the pace early. Divine Whisper has a 5f turf win and a recent 6f Kempton nursery second, carrying 137 lb to Cornichon’s 126 lb.",
+        "counterargument": "Cornichon won a 5f Newcastle Tapeta novice by 3¼ lengths. From stall 2 he can track the speed on nursery debut. The Wolverhampton bend is a fresh test.",
+        "challengers": [
+          "Undercover Affair",
+          "Divine Whisper"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Undercover Affair",
+            "horse_id": "hrs_64073086"
+          },
+          {
+            "rank": 2,
+            "horse": "Divine Whisper",
+            "horse_id": "hrs_64847062"
+          }
+        ],
+        "checked_at": "2026-12-08T05:53:29Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "betfair_win_market_id": "1.266550163",
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266550163",
+      "betfair_selection_id": 102878209,
+      "market_identity_source": {
+        "capture_commit": "b0e31d8bf2574a323adb75f0f9d2cb72c2c9bf7f",
+        "blob": "4d631368fbbc91c7438747f99307d90128c78472",
+        "snapshot_at": "2026-12-08T06:21:07.411466+00:00",
+        "use": "MARKET_IDENTITY_AND_PRICE"
+      },
+      "source": "Tuesday delayed Lay at 2.60, with £13.10 displayed. Full-stake matching unverified.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "checked_at": "2026-12-08T07:02:52Z",
+        "non_runners": [],
+        "source": "Racing API Pro declarations, exact Sporting Life racecard and Timeform non-runner feed",
+        "notes": "Selected horse and named rivals appear on the current card. Scheduled off is still ahead."
+      },
+      "day_review_at": "2026-12-08T06:26:51Z",
+      "day_review_decision": "KEEP",
+      "day_review_reason": "Undercover Affair won over 5f on Southwell Tapeta and was second there on his latest start. He can test the pace early. Divine Whisper has a 5f turf win and a recent 6f Kempton nursery second, carrying 137 lb to Cornichon’s 126 lb.",
+      "day_review_active_rivals": [
+        "Undercover Affair",
+        "Divine Whisper"
+      ],
+      "day_review_non_runners": [],
+      "day_review_field_size": 6,
+      "day_review_going": "Standard",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-08",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "price_approval_text": "Publish to app",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "b0e31d8bf2574a323adb75f0f9d2cb72c2c9bf7f",
+        "snapshot_blob_sha": "4d631368fbbc91c7438747f99307d90128c78472",
+        "started_at_utc": "2026-12-08T06:21:05.743742+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-08T06:21:07.411466+00:00",
+        "retrieved_at_utc": "2026-12-08T06:21:06.596821+00:00",
+        "retrieved_at": "2026-12-08T06:21:06.596821+00:00",
+        "market_id": "1.266550163",
+        "selection_id": 102878209,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 13.1,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true,
+        "quote_quality_note": "Tuesday delayed Lay at 2.60, with £13.10 displayed. Full-stake matching unverified."
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "b0e31d8bf2574a323adb75f0f9d2cb72c2c9bf7f",
+          "snapshot_blob_sha": "4d631368fbbc91c7438747f99307d90128c78472",
+          "started_at_utc": "2026-12-08T06:21:05.743742+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-08T06:21:07.411466+00:00",
+          "retrieved_at_utc": "2026-12-08T06:21:06.596821+00:00",
+          "retrieved_at": "2026-12-08T06:21:06.596821+00:00",
+          "market_id": "1.266550163",
+          "selection_id": 102878209,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 13.1,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true,
+          "quote_quality_note": "Tuesday delayed Lay at 2.60, with £13.10 displayed. Full-stake matching unverified."
+        }
+      ],
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 312.5,
+        "required_stake_decimal": "312.500000000000000000000000000",
+        "displayed_stake_gbp": 312.5,
+        "potential_net_profit_gbp": 296.875,
+        "potential_net_profit_decimal": "296.875000000000000000000000000",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 20.96
+      },
+      "result_history": [],
+      "unbooked_simulation_modes": [
+        "fixed",
+        "manual"
+      ],
+      "watchlist_test": "Can Undercover Affair beat Cornichon under today’s race terms?",
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "Undercover Affair won over 5f on Southwell Tapeta and was second there on his latest start. He can test the pace early. Divine Whisper has a 5f turf win and a recent 6f Kempton nursery second, carrying 137 lb to Cornichon’s 126 lb."
+        ],
+        "plain_reasons": [
+          "Undercover Affair won over 5f on Southwell Tapeta and was second there on his latest start. He can test the pace early. Divine Whisper has a 5f turf win and a recent 6f Kempton nursery second, carrying 137 lb to Cornichon’s 126 lb."
+        ],
+        "counterarguments": [
+          "Cornichon won a 5f Newcastle Tapeta novice by 3¼ lengths. From stall 2 he can track the speed on nursery debut. The Wolverhampton bend is a fresh test."
+        ],
+        "why_not_pick": [
+          "Cornichon already has a decisive win at the trip on Tapeta. Divine Whisper gives him the full 11 lb ratings gap and had a 7 lb claim at Kempton."
+        ]
+      }
     }
   ]
 }
