@@ -25993,9 +25993,9 @@
       "indicative_lay_odds": 2.64,
       "available_stake_gbp": 25.61,
       "price_observed_at": "2026-12-08T06:21:06.183886+00:00",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
-      "result_status": "PENDING",
+      "booked_profit_gbp": -500.0,
+      "booked_profit_decimal": "-500",
+      "result_status": "LOSS",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -26157,7 +26157,7 @@
         "potential_net_profit_decimal": "289.634146341463414634146341463",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": -500.0,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -26186,7 +26186,70 @@
       },
       "fixed_theory_ids": [
         "JCM_CHASE_DEBUT_TRANSFER_COMPETITION"
-      ]
+      ],
+      "position": "1",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-08",
+      "result_off_time_uk": "12:00",
+      "result_course": "Punchestown",
+      "result_horse": "Apache Tribe",
+      "result_off_dt": "2026-12-08T12:00:00+00:00",
+      "result_retrieved_at": "2026-12-08T12:52:41.539524Z",
+      "result_race_id": "rac_32306970618",
+      "result_horse_id": "hrs_47620965",
+      "result_website_race_id": "952450",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-08/punchestown/952450/irish-stallion-farms-ebf-beginners-chase",
+      "result_non_runners": [],
+      "result_website_horse_id": "1193871",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "11",
+      "selected_beaten_lengths": null,
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Apache Tribe",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Built By Ballymore",
+          "margin_from_previous": "11",
+          "cumulative_beaten_lengths": "11"
+        },
+        {
+          "position": "3",
+          "horse": "You Proof",
+          "margin_from_previous": "1 ¾",
+          "cumulative_beaten_lengths": "12.75"
+        },
+        {
+          "position": "4",
+          "horse": "Kalypso'chance",
+          "margin_from_previous": "20",
+          "cumulative_beaten_lengths": "32.75"
+        },
+        {
+          "position": "5",
+          "horse": "Hens Tooth",
+          "margin_from_previous": "1 ¾",
+          "cumulative_beaten_lengths": "34.5"
+        },
+        {
+          "position": "6",
+          "horse": "Melbourne Shamrock",
+          "margin_from_previous": "12",
+          "cumulative_beaten_lengths": "46.5"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-08/punchestown/952450/irish-stallion-farms-ebf-beginners-chase",
+      "margin_retrieved_at": "2026-12-08T12:52:41.539524Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "1st",
+      "winner": "Apache Tribe"
     },
     {
       "race_date": "2026-12-08",
