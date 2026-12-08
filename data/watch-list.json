@@ -26545,9 +26545,9 @@
       "indicative_lay_odds": 2.92,
       "available_stake_gbp": 49.9,
       "price_observed_at": "2026-12-08T06:21:06.596821+00:00",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
-      "result_status": "PENDING",
+      "booked_profit_gbp": -500.0,
+      "booked_profit_decimal": "-500",
+      "result_status": "LOSS",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -26722,7 +26722,7 @@
         "potential_net_profit_decimal": "247.395833333333333333333333333",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": -500.0,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -26748,7 +26748,82 @@
         "why_not_pick": [
           "True Charm is up 5 lb and must reproduce her Polytrack run on Tapeta. Bacha has a plausible route to improvement back at 6f."
         ]
-      }
+      },
+      "position": "1",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-08",
+      "result_off_time_uk": "17:15",
+      "result_course": "Southwell (AW)",
+      "result_horse": "Bacha",
+      "result_off_dt": "2026-12-08T17:15:00+00:00",
+      "result_retrieved_at": "2026-12-08T17:28:04.681727Z",
+      "result_race_id": "rac_32306914445",
+      "result_horse_id": "hrs_65974594",
+      "result_website_race_id": "952184",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-08/southwell/952184/aw-trials-day-lingfield-2nd-jan-2027-nursery",
+      "result_non_runners": [],
+      "result_website_horse_id": "1229191",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "¾",
+      "selected_beaten_lengths": null,
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Bacha",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "True Charm",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "0.75"
+        },
+        {
+          "position": "3",
+          "horse": "Wedyan",
+          "margin_from_previous": "1 ½",
+          "cumulative_beaten_lengths": "2.25"
+        },
+        {
+          "position": "4",
+          "horse": "Enamored",
+          "margin_from_previous": "1 ¾",
+          "cumulative_beaten_lengths": "4"
+        },
+        {
+          "position": "5",
+          "horse": "Green Star",
+          "margin_from_previous": "2 ¾",
+          "cumulative_beaten_lengths": "6.75"
+        },
+        {
+          "position": "6",
+          "horse": "Cloud Summit",
+          "margin_from_previous": "1",
+          "cumulative_beaten_lengths": "7.75"
+        },
+        {
+          "position": "7",
+          "horse": "Tango Hotel",
+          "margin_from_previous": "1 ¾",
+          "cumulative_beaten_lengths": "9.5"
+        },
+        {
+          "position": "8",
+          "horse": "Jolly Good Fellows",
+          "margin_from_previous": "9",
+          "cumulative_beaten_lengths": "18.5"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-08/southwell/952184/aw-trials-day-lingfield-2nd-jan-2027-nursery",
+      "margin_retrieved_at": "2026-12-08T17:28:04.681727Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "1st",
+      "winner": "Bacha"
     },
     {
       "race_date": "2026-12-08",
