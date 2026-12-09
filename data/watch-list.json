@@ -27382,9 +27382,9 @@
       "indicative_lay_odds": 2.98,
       "available_stake_gbp": 16.21,
       "price_observed_at": "2026-12-09T07:14:59.140993+00:00",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
-      "result_status": "PENDING",
+      "booked_profit_gbp": 239.8989898989899,
+      "booked_profit_decimal": "239.8989898989898989898989899",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -27533,7 +27533,7 @@
         "potential_net_profit_decimal": "239.8989898989898989898989899",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": 239.8989898989899,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -27560,7 +27560,70 @@
           "Lady Boujee can improve on the bare margins in her first handicap.",
           "Getarose made jumping errors at Hereford and needs to reproduce her Plumpton or Chepstow jumping."
         ]
-      }
+      },
+      "position": "2",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-09",
+      "result_off_time_uk": "14:45",
+      "result_course": "Leicester",
+      "result_horse": "Lady Boujee",
+      "result_off_dt": "2026-12-09T14:45:00+00:00",
+      "result_retrieved_at": "2026-12-09T15:23:39.238190Z",
+      "result_race_id": "rac_32307017106",
+      "result_horse_id": "hrs_58993228",
+      "result_website_race_id": "952461",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-09/leicester/952461/weatherbys-racing-bank-mares-handicap-hurdle",
+      "result_non_runners": [],
+      "result_website_horse_id": "1207106",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "½",
+      "selected_beaten_lengths": "0.5",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Polkaface",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Lady Boujee",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "0.5"
+        },
+        {
+          "position": "3",
+          "horse": "Footage Detectives",
+          "margin_from_previous": "7 ½",
+          "cumulative_beaten_lengths": "8"
+        },
+        {
+          "position": "4",
+          "horse": "Getarose",
+          "margin_from_previous": "6",
+          "cumulative_beaten_lengths": "14"
+        },
+        {
+          "position": "5",
+          "horse": "Ritaan",
+          "margin_from_previous": "5 ½",
+          "cumulative_beaten_lengths": "19.5"
+        },
+        {
+          "position": "6",
+          "horse": "Lady Of The Isles",
+          "margin_from_previous": "6 ½",
+          "cumulative_beaten_lengths": "26"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-09/leicester/952461/weatherbys-racing-bank-mares-handicap-hurdle",
+      "margin_retrieved_at": "2026-12-09T15:23:39.238190Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "2nd",
+      "winner": "Polkaface"
     },
     {
       "race_date": "2026-12-09",

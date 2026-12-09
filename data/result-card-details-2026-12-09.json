@@ -20,9 +20,9 @@
       "indicative_lay_odds": 4,
       "available_stake_gbp": 29.16,
       "price_observed_at": "2026-12-09T07:14:58.932577+00:00",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
-      "result_status": "PENDING",
+      "booked_profit_gbp": 158.33333333333334,
+      "booked_profit_decimal": "158.3333333333333333333333334",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -45,7 +45,7 @@
       "race_name": "Ursa Major Racing - Home Of The Battenburg Silks Handicap Chase (GBB Race)",
       "going": "Good",
       "surface": "Turf",
-      "field_size": 11,
+      "field_size": 10,
       "reason": "Halpha Soleil made all to win over this course and distance on 18 November and was beaten a quarter-length here on good in June. He can contest the lead. Drop Kick was 2½ lengths second to him on chase debut and receives 10 lb today versus 6 lb then. He can track the pace and finish strongly.",
       "counterargument": "Party In The Park made the running on chase debut at Newcastle over 2m4f on good and was only 1½ lengths behind Treaty Boy. A more fluent late round and control of the pace could bring further improvement.",
       "original_pre_race_assessment": "Halpha Soleil made all to win over this course and distance on 18 November and was beaten a quarter-length here on good in June. He can contest the lead. Drop Kick was 2½ lengths second to him on chase debut and receives 10 lb today versus 6 lb then. He can track the pace and finish strongly.",
@@ -115,7 +115,7 @@
       "day_review_non_runners": [],
       "day_review_field_size": 11,
       "day_review_going": "Good",
-      "results_url": "https://www.sportinglife.com/racing/results/2026-12-09",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-09/hexham/952473/ursa-major-racing-home-of-the-battenburg-silks-handicap-chase-gbb-race",
       "results_link_type": "DATE_RESULTS_FALLBACK",
       "price_approval_text": "Approve and add to app",
       "lay_price_provenance": {
@@ -184,7 +184,7 @@
         "potential_net_profit_decimal": "158.3333333333333333333333334",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": 158.33333333333334,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -194,7 +194,90 @@
       "unbooked_simulation_modes": [
         "fixed",
         "manual"
-      ]
+      ],
+      "position": "3",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-09",
+      "result_off_time_uk": "13:31",
+      "result_course": "Hexham",
+      "result_horse": "Party In The Park",
+      "result_off_dt": "2026-12-09T13:31:00+00:00",
+      "result_retrieved_at": "2026-12-09T15:23:39.238190Z",
+      "result_race_id": "rac_32306988051",
+      "result_horse_id": "hrs_52495709",
+      "result_website_race_id": "952473",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-09/hexham/952473/ursa-major-racing-home-of-the-battenburg-silks-handicap-chase-gbb-race",
+      "result_non_runners": [
+        "Halpha Soleil"
+      ],
+      "result_website_horse_id": "1204570",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "¾",
+      "selected_beaten_lengths": "24.75",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Drop Kick",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Heeztheboy",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "0.75"
+        },
+        {
+          "position": "3",
+          "horse": "Party In The Park",
+          "margin_from_previous": "24",
+          "cumulative_beaten_lengths": "24.75"
+        },
+        {
+          "position": "4",
+          "horse": "Flash Du Pistolet",
+          "margin_from_previous": "4 ¾",
+          "cumulative_beaten_lengths": "29.5"
+        },
+        {
+          "position": "5",
+          "horse": "Celestial Fashion",
+          "margin_from_previous": "4",
+          "cumulative_beaten_lengths": "33.5"
+        },
+        {
+          "position": "6",
+          "horse": "Cowboy Cooper",
+          "margin_from_previous": "8 ½",
+          "cumulative_beaten_lengths": "42"
+        },
+        {
+          "position": "7",
+          "horse": "Parish Quiz",
+          "margin_from_previous": "13",
+          "cumulative_beaten_lengths": "55"
+        },
+        {
+          "position": "8",
+          "horse": "Chapel Green",
+          "margin_from_previous": "8 ½",
+          "cumulative_beaten_lengths": "63.5"
+        },
+        {
+          "position": "9",
+          "horse": "Divas Doyen",
+          "margin_from_previous": "29",
+          "cumulative_beaten_lengths": "92.5"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-09/hexham/952473/ursa-major-racing-home-of-the-battenburg-silks-handicap-chase-gbb-race",
+      "margin_retrieved_at": "2026-12-09T15:23:39.238190Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "3rd",
+      "winner": "Drop Kick"
     }
   ]
 }
