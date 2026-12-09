@@ -300,8 +300,10 @@ body[data-racing-view] main > :not(#jcm-official-panel,.jcm-results-profit,#jcm-
 #jcm-official-panel .jcm-entry-group{display:block;margin-top:4px;font-size:11px;color:var(--gold);font-weight:800}
 .jcm-race-off{display:flex;align-items:center;gap:4px}
 .jcm-race-flag{width:15px;height:15px;flex:none;object-fit:cover;border-radius:50%;box-shadow:0 0 0 1px #fff4}
-#jcm-official-panel .jcm-research-row[data-research-index]{border-inline-start:4px solid var(--gold)}
-#jcm-official-panel .jcm-watch-row[data-research-index]{border-inline-start-color:var(--jcm-watch-accent,#62e7db)}
+#jcm-official-panel .jcm-research-row[data-research-index],
+.jcm-calculator-group [data-calculator-runner]{border-inline-start:4px solid var(--gold)}
+#jcm-official-panel .jcm-watch-row[data-research-index],
+.jcm-calculator-watch-group [data-calculator-runner]{border-inline-start-color:var(--jcm-watch-accent,#62e7db)}
 #jcm-official-panel .jcm-watch-row .jcm-entry-group{
  display:flex;flex-wrap:wrap;align-items:baseline;gap:1px 6px;color:var(--jcm-watch-accent,#62e7db)
 }
