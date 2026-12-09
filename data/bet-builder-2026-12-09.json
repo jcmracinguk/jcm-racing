@@ -26,13 +26,13 @@
       "added_at": "2026-12-09T08:31:38Z",
       "booked_at": "2026-12-09T08:31:38Z",
       "booking_type": "PRE_OFF",
-      "user_approved_at": "2026-12-09T08:29:08Z\n/workspace/scratch/5ed4907b6b86\n.\n..\n.codex\n/usr/bin/gh",
+      "user_approved_at": "2026-12-09T08:29:08Z",
       "user_approval_text": "Approve and add to app",
       "user_approval_time_note": "Recorded at the first clock check in the publication turn.",
       "methodology_version": "evidence_and_price_review_v4_2026-11-05",
       "review_stage": "APPROVED_RACE_DAY_BASELINE",
       "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
-      "price_approved_at": "2026-12-09T08:29:08Z\n/workspace/scratch/5ed4907b6b86\n.\n..\n.codex\n/usr/bin/gh",
+      "price_approved_at": "2026-12-09T08:29:08Z",
       "lay_odds": 4,
       "indicative_lay_odds": 4,
       "available_stake_gbp": 29.16,
@@ -216,7 +216,7 @@
   ],
   "simulation_note": "Approved Wednesday Pick at £500 paper liability and 5% commission. Watchlist booked separately.",
   "published_simulations": {
-    "recorded_at": "2026-12-09T08:29:08Z\n/workspace/scratch/5ed4907b6b86\n.\n..\n.codex\n/usr/bin/gh",
+    "recorded_at": "2026-12-09T08:29:08Z",
     "authorization": "Approve and add to app",
     "race": {
       "entries": [
