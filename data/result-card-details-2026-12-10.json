@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-10",
+  "details": [
+    {
+      "race_date": "2026-12-10",
+      "selected_at": "2026-12-09T16:28:34Z",
+      "original_pre_race_review_at": "2026-12-09T16:28:34Z",
+      "added_at": "2026-12-09T16:30:53Z",
+      "user_approved_at": "2026-12-09T16:30:53Z",
+      "user_approval_text": "Ok add them all to the app please",
+      "user_approval_time_note": "Recorded during the publication turn.",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "review_stage": "APPROVED_ADVANCE_FORM",
+      "price_review_stage": "AWAITING_THURSDAY_PRICE_APPROVAL",
+      "price_approved_at": null,
+      "lay_odds": null,
+      "available_stake_gbp": null,
+      "price_observed_at": null,
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "result_status": "PENDING",
+      "researchOnly": true,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "selection",
+      "original_status": "Selection",
+      "display_status": "Selection",
+      "selection_status": "SELECTION",
+      "original_assessment": "Strong candidate",
+      "horse": "Lightning Flash",
+      "horse_id": "hrs_37686894",
+      "race_id": "rac_32307121704",
+      "course": "Taunton",
+      "country": "United Kingdom",
+      "off_time_uk": "14:05",
+      "scheduled_off_dt": "2026-12-10T14:05:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-10/taunton/racecard/952653/prestige-travel-with-dave-criddle-travel-handicap-hurdle",
+      "sporting_life_race_id": "952653",
+      "racecard_verified_at": "2026-12-09T16:31:56Z",
+      "race_name": "Prestige Travel With Dave Criddle Travel Handicap Hurdle Race",
+      "going": "Good To Firm",
+      "surface": "Turf",
+      "field_size": 7,
+      "reason": "Fidendum has won from the front and was beaten two lengths at Huntingdon over 2m3½f last time. He can take on the favourite for the lead and sustain the effort. Lightning Flash's two recent wins came around 2m½f on good to soft, and he was sixth over 2m5½f on good to firm.",
+      "counterargument": "Lightning Flash won by 11 lengths at Market Rasen seven days ago and remains on OR 110. He carries 151 lb after a 7 lb claim and can make that weight tell if he controls the pace again. Fidendum gives him 14 lb after claims.",
+      "original_pre_race_assessment": "Fidendum has won from the front and was beaten two lengths at Huntingdon over 2m3½f last time. He can take on the favourite for the lead and sustain the effort. Lightning Flash's two recent wins came around 2m½f on good to soft, and he was sixth over 2m5½f on good to firm.",
+      "identified_challengers": [
+        "Fidendum"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Fidendum",
+          "horse_id": "hrs_40942118"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Fidendum has won from the front and was beaten two lengths at Huntingdon over 2m3½f last time. He can take on the favourite for the lead and sustain the effort. Lightning Flash's two recent wins came around 2m½f on good to soft, and he was sixth over 2m5½f on good to firm.",
+        "counterargument": "Lightning Flash won by 11 lengths at Market Rasen seven days ago and remains on OR 110. He carries 151 lb after a 7 lb claim and can make that weight tell if he controls the pace again. Fidendum gives him 14 lb after claims.",
+        "challengers": [
+          "Fidendum"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Fidendum",
+            "horse_id": "hrs_40942118"
+          }
+        ],
+        "checked_at": "2026-12-09T16:28:34Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "betfair_win_market_id": "1.266641754",
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266641754",
+      "betfair_selection_id": 919109,
+      "market_identity_source": {
+        "capture_commit": "d16657c8316f79feb1ed6ab7748a853719318727",
+        "blob": "dcc04bb3d0b4d8114dc912e149621f2e73d55898",
+        "snapshot_at": "2026-12-09T07:14:59.642206+00:00",
+        "book_retrieved_at": "2026-12-09T07:14:59.330359+00:00",
+        "use": "MARKET_IDENTITY_ONLY"
+      },
+      "source": "Advance form review. Race-day Lay price and stake approval pending.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "form_decision": "KEEP",
+        "checked_at": "2026-12-09T16:31:56Z",
+        "source": "Racing API Pro and Sporting Life",
+        "notes": "Selected horse and named rivals were listed in the refreshed declarations. Day review and price approval pending."
+      },
+      "user_approved_text": "Add to app",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-10",
+      "results_link_type": "Sporting Life date results — exact result pending",
+      "date": "2026-12-10"
+    },
+    {
+      "race_date": "2026-12-10",
+      "selected_at": "2026-12-09T16:28:34Z",
+      "original_pre_race_review_at": "2026-12-09T16:28:34Z",
+      "added_at": "2026-12-09T16:30:53Z",
+      "user_approved_at": "2026-12-09T16:30:53Z",
+      "user_approval_text": "Ok add them all to the app please",
+      "user_approval_time_note": "Recorded during the publication turn.",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "review_stage": "APPROVED_ADVANCE_FORM",
+      "price_review_stage": "AWAITING_THURSDAY_PRICE_APPROVAL",
+      "price_approved_at": null,
+      "lay_odds": null,
+      "available_stake_gbp": null,
+      "price_observed_at": null,
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "result_status": "PENDING",
+      "researchOnly": true,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "selection",
+      "original_status": "Selection",
+      "display_status": "Selection",
+      "selection_status": "SELECTION",
+      "original_assessment": "Strong candidate",
+      "horse": "Exotic Baby",
+      "horse_id": "hrs_56219436",
+      "race_id": "rac_32307096523",
+      "course": "Chelmsford (AW)",
+      "country": "United Kingdom",
+      "off_time_uk": "19:00",
+      "scheduled_off_dt": "2026-12-10T19:00:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-10/chelmsford-city/racecard/952667/make-the-move-to-midnite-handicap",
+      "sporting_life_race_id": "952667",
+      "racecard_verified_at": "2026-12-09T16:31:56Z",
+      "race_name": "Make The Move To Midnite Handicap Stakes",
+      "going": "Standard",
+      "surface": "AW",
+      "field_size": 11,
+      "reason": "Solanna is a course-and-distance winner and was beaten a length in a Class 5 at Newmarket last time. Stall 1 can save ground against Exotic Baby in stall 10, although Solanna gives him 5 lb. Super Hit adds a second route from stall 2 after making the frame over this course and distance in Class 4. Sources disagree on his exact placing.",
+      "counterargument": "Exotic Baby won by two lengths on his first try at 1m1½f for these connections at Wolverhampton. He finished strongly, is up only 3 lb and keeps Billy Loughnane. Further improvement over 1m2f could be enough.",
+      "original_pre_race_assessment": "Solanna is a course-and-distance winner and was beaten a length in a Class 5 at Newmarket last time. Stall 1 can save ground against Exotic Baby in stall 10, although Solanna gives him 5 lb. Super Hit adds a second route from stall 2 after making the frame over this course and distance in Class 4. Sources disagree on his exact placing.",
+      "identified_challengers": [
+        "Solanna",
+        "Super Hit"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Solanna",
+          "horse_id": "hrs_25412338"
+        },
+        {
+          "rank": 2,
+          "horse": "Super Hit",
+          "horse_id": "hrs_36529045"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Solanna is a course-and-distance winner and was beaten a length in a Class 5 at Newmarket last time. Stall 1 can save ground against Exotic Baby in stall 10, although Solanna gives him 5 lb. Super Hit adds a second route from stall 2 after making the frame over this course and distance in Class 4. Sources disagree on his exact placing.",
+        "counterargument": "Exotic Baby won by two lengths on his first try at 1m1½f for these connections at Wolverhampton. He finished strongly, is up only 3 lb and keeps Billy Loughnane. Further improvement over 1m2f could be enough.",
+        "challengers": [
+          "Solanna",
+          "Super Hit"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Solanna",
+            "horse_id": "hrs_25412338"
+          },
+          {
+            "rank": 2,
+            "horse": "Super Hit",
+            "horse_id": "hrs_36529045"
+          }
+        ],
+        "checked_at": "2026-12-09T16:28:34Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "betfair_win_market_id": "1.266641835",
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266641835",
+      "betfair_selection_id": 87999510,
+      "market_identity_source": {
+        "capture_commit": "d16657c8316f79feb1ed6ab7748a853719318727",
+        "blob": "dcc04bb3d0b4d8114dc912e149621f2e73d55898",
+        "snapshot_at": "2026-12-09T07:14:59.642206+00:00",
+        "book_retrieved_at": "2026-12-09T07:14:59.641121+00:00",
+        "use": "MARKET_IDENTITY_ONLY"
+      },
+      "source": "Advance form review. Race-day Lay price and stake approval pending.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "form_decision": "KEEP",
+        "checked_at": "2026-12-09T16:31:56Z",
+        "source": "Racing API Pro and Sporting Life",
+        "notes": "Selected horse and named rivals were listed in the refreshed declarations. Day review and price approval pending."
+      },
+      "user_approved_text": "Add to app",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-10",
+      "results_link_type": "Sporting Life date results — exact result pending",
+      "date": "2026-12-10"
+    }
+  ]
+}

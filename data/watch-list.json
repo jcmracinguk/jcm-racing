@@ -27925,6 +27925,372 @@
       "margin_verification_status": "WEBSITE_CONFIRMED",
       "placing": "10th",
       "winner": "Caledonian"
+    },
+    {
+      "race_date": "2026-12-10",
+      "selected_at": "2026-12-09T16:28:34Z",
+      "original_pre_race_review_at": "2026-12-09T16:28:34Z",
+      "added_at": "2026-12-09T16:30:53Z",
+      "user_approved_at": "2026-12-09T16:30:53Z",
+      "user_approval_text": "Ok add them all to the app please",
+      "user_approval_time_note": "Recorded during the publication turn.",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "review_stage": "APPROVED_ADVANCE_FORM",
+      "price_review_stage": "AWAITING_THURSDAY_PRICE_APPROVAL",
+      "price_approved_at": null,
+      "lay_odds": null,
+      "available_stake_gbp": null,
+      "price_observed_at": null,
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "result_status": "PENDING",
+      "researchOnly": true,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "horse": "Miss Wood",
+      "horse_id": "hrs_41324717",
+      "race_id": "rac_32307133326",
+      "course": "Warwick",
+      "country": "United Kingdom",
+      "off_time_uk": "13:55",
+      "scheduled_off_dt": "2026-12-10T13:55:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-10/warwick/racecard/952674/eventmasters-co-uk-lady-godiva-mares-novices-chase-listed-gbb-race",
+      "sporting_life_race_id": "952674",
+      "racecard_verified_at": "2026-12-09T16:31:56Z",
+      "race_name": "eventmasters.co.uk Lady Godiva Mares' Novices' Steeple Chase (Listed Race) (GBB Race)",
+      "going": "Good To Soft",
+      "surface": "Turf",
+      "field_size": 7,
+      "reason": "Getawhisky won a Listed chase at Bangor and can use her jumping and forward position. Onefournine was half a length behind, receives 3 lb from Getawhisky and steps back up in trip.",
+      "counterargument": "The French Grade 3 hurdle winner can win if she transfers that class to fences.",
+      "original_pre_race_assessment": "Getawhisky won a Listed chase at Bangor and can use her jumping and forward position. Onefournine was half a length behind, receives 3 lb from Getawhisky and steps back up in trip.",
+      "identified_challengers": [
+        "Getawhisky",
+        "Onefournine"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Getawhisky",
+          "horse_id": "hrs_45887688"
+        },
+        {
+          "rank": 2,
+          "horse": "Onefournine",
+          "horse_id": "hrs_40493908"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Getawhisky won a Listed chase at Bangor and can use her jumping and forward position. Onefournine was half a length behind, receives 3 lb from Getawhisky and steps back up in trip.",
+        "counterargument": "The French Grade 3 hurdle winner can win if she transfers that class to fences.",
+        "challengers": [
+          "Getawhisky",
+          "Onefournine"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Getawhisky",
+            "horse_id": "hrs_45887688"
+          },
+          {
+            "rank": 2,
+            "horse": "Onefournine",
+            "horse_id": "hrs_40493908"
+          }
+        ],
+        "checked_at": "2026-12-09T16:28:34Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "betfair_win_market_id": "1.266641898",
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266641898",
+      "betfair_selection_id": 13361631,
+      "market_identity_source": {
+        "capture_commit": "d16657c8316f79feb1ed6ab7748a853719318727",
+        "blob": "dcc04bb3d0b4d8114dc912e149621f2e73d55898",
+        "snapshot_at": "2026-12-09T07:14:59.642206+00:00",
+        "book_retrieved_at": "2026-12-09T07:14:59.330359+00:00",
+        "use": "MARKET_IDENTITY_ONLY"
+      },
+      "source": "Advance form review. Race-day Lay price and stake approval pending.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "form_decision": "KEEP",
+        "checked_at": "2026-12-09T16:31:56Z",
+        "source": "Racing API Pro and Sporting Life",
+        "notes": "Selected horse and named rivals were listed in the refreshed declarations. Day review and price approval pending."
+      },
+      "watchlist_test": "Getawhisky won a Listed chase at Bangor and can use her jumping and forward position. Onefournine was half a length behind, receives 3 lb from Getawhisky and steps back up in trip.",
+      "watchlist_assessment": {
+        "strength": 3,
+        "reasons": [
+          "Getawhisky won a Listed chase at Bangor and can use her jumping and forward position. Onefournine was half a length behind, receives 3 lb from Getawhisky and steps back up in trip."
+        ],
+        "plain_reasons": [
+          "Getawhisky won a Listed chase at Bangor and can use her jumping and forward position. Onefournine was half a length behind, receives 3 lb from Getawhisky and steps back up in trip."
+        ],
+        "counterarguments": [
+          "The French Grade 3 hurdle winner can win if she transfers that class to fences."
+        ],
+        "why_not_pick": [
+          "Her hurdle class provides a genuine winning route.",
+          "Chase jumping and fitness after 198 days are unverified."
+        ]
+      },
+      "user_approved_text": "Add to app",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-10",
+      "results_link_type": "Sporting Life date results — exact result pending"
+    },
+    {
+      "race_date": "2026-12-10",
+      "selected_at": "2026-12-09T16:28:34Z",
+      "original_pre_race_review_at": "2026-12-09T16:28:34Z",
+      "added_at": "2026-12-09T16:30:53Z",
+      "user_approved_at": "2026-12-09T16:30:53Z",
+      "user_approval_text": "Ok add them all to the app please",
+      "user_approval_time_note": "Recorded during the publication turn.",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "review_stage": "APPROVED_ADVANCE_FORM",
+      "price_review_stage": "AWAITING_THURSDAY_PRICE_APPROVAL",
+      "price_approved_at": null,
+      "lay_odds": null,
+      "available_stake_gbp": null,
+      "price_observed_at": null,
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "result_status": "PENDING",
+      "researchOnly": true,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "horse": "Diamond Dealer",
+      "horse_id": "hrs_34252841",
+      "race_id": "rac_32307112019",
+      "course": "Newcastle",
+      "country": "United Kingdom",
+      "off_time_uk": "14:45",
+      "scheduled_off_dt": "2026-12-10T14:45:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-10/newcastle/racecard/952660/free-race-replays-on-attheraces-com-handicap-chase-gbb-race",
+      "sporting_life_race_id": "952660",
+      "racecard_verified_at": "2026-12-09T16:31:56Z",
+      "race_name": "Free Race Replays On attheraces.com Handicap Steeple Chase (Go North Monet's Garden Series Qualifier) (GBB Race)",
+      "going": "Good",
+      "surface": "Turf",
+      "field_size": 10,
+      "reason": "Always A Reason was second to Diamond Dealer in the Class 2 Kelso chase and has won over this Newcastle course and distance. He receives 16 lb and can close if Tanking Along takes on Diamond Dealer for the lead.",
+      "counterargument": "The drop back from 3m1f gives Diamond Dealer a credible route to repeat his Class 2 Kelso chase win from the front.",
+      "original_pre_race_assessment": "Always A Reason was second to Diamond Dealer in the Class 2 Kelso chase and has won over this Newcastle course and distance. He receives 16 lb and can close if Tanking Along takes on Diamond Dealer for the lead.",
+      "identified_challengers": [
+        "Always A Reason",
+        "Tanking Along"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Always A Reason",
+          "horse_id": "hrs_34073158"
+        },
+        {
+          "rank": 2,
+          "horse": "Tanking Along",
+          "horse_id": "hrs_38979192"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Always A Reason was second to Diamond Dealer in the Class 2 Kelso chase and has won over this Newcastle course and distance. He receives 16 lb and can close if Tanking Along takes on Diamond Dealer for the lead.",
+        "counterargument": "The drop back from 3m1f gives Diamond Dealer a credible route to repeat his Class 2 Kelso chase win from the front.",
+        "challengers": [
+          "Always A Reason",
+          "Tanking Along"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Always A Reason",
+            "horse_id": "hrs_34073158"
+          },
+          {
+            "rank": 2,
+            "horse": "Tanking Along",
+            "horse_id": "hrs_38979192"
+          }
+        ],
+        "checked_at": "2026-12-09T16:28:34Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "betfair_win_market_id": "1.266641792",
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266641792",
+      "betfair_selection_id": 733112,
+      "market_identity_source": {
+        "capture_commit": "d16657c8316f79feb1ed6ab7748a853719318727",
+        "blob": "dcc04bb3d0b4d8114dc912e149621f2e73d55898",
+        "snapshot_at": "2026-12-09T07:14:59.642206+00:00",
+        "book_retrieved_at": "2026-12-09T07:14:59.641121+00:00",
+        "use": "MARKET_IDENTITY_ONLY"
+      },
+      "source": "Advance form review. Race-day Lay price and stake approval pending.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "form_decision": "KEEP",
+        "checked_at": "2026-12-09T16:31:56Z",
+        "source": "Racing API Pro and Sporting Life",
+        "notes": "Selected horse and named rivals were listed in the refreshed declarations. Day review and price approval pending."
+      },
+      "watchlist_test": "Always A Reason was second to Diamond Dealer in the Class 2 Kelso chase and has won over this Newcastle course and distance. He receives 16 lb and can close if Tanking Along takes on Diamond Dealer for the lead.",
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "Always A Reason was second to Diamond Dealer in the Class 2 Kelso chase and has won over this Newcastle course and distance. He receives 16 lb and can close if Tanking Along takes on Diamond Dealer for the lead."
+        ],
+        "plain_reasons": [
+          "Always A Reason was second to Diamond Dealer in the Class 2 Kelso chase and has won over this Newcastle course and distance. He receives 16 lb and can close if Tanking Along takes on Diamond Dealer for the lead."
+        ],
+        "counterarguments": [
+          "The drop back from 3m1f gives Diamond Dealer a credible route to repeat his Class 2 Kelso chase win from the front."
+        ],
+        "why_not_pick": [
+          "Always A Reason's race fitness on return is unverified.",
+          "Tanking Along can force the pace, but he weakened off today's mark last time."
+        ]
+      },
+      "user_approved_text": "Add to app",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-10",
+      "results_link_type": "Sporting Life date results — exact result pending"
+    },
+    {
+      "race_date": "2026-12-10",
+      "selected_at": "2026-12-09T16:28:34Z",
+      "original_pre_race_review_at": "2026-12-09T16:28:34Z",
+      "added_at": "2026-12-09T16:30:53Z",
+      "user_approved_at": "2026-12-09T16:30:53Z",
+      "user_approval_text": "Ok add them all to the app please",
+      "user_approval_time_note": "Recorded during the publication turn.",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "review_stage": "APPROVED_ADVANCE_FORM",
+      "price_review_stage": "AWAITING_THURSDAY_PRICE_APPROVAL",
+      "price_approved_at": null,
+      "lay_odds": null,
+      "available_stake_gbp": null,
+      "price_observed_at": null,
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "result_status": "PENDING",
+      "researchOnly": true,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "horse": "Asuka",
+      "horse_id": "hrs_42912506",
+      "race_id": "rac_32307100397",
+      "course": "Chelmsford (AW)",
+      "country": "United Kingdom",
+      "off_time_uk": "20:00",
+      "scheduled_off_dt": "2026-12-10T20:00:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-10/chelmsford-city/racecard/952669/awc-season-14-has-begun-handicap",
+      "sporting_life_race_id": "952669",
+      "racecard_verified_at": "2026-12-09T16:31:56Z",
+      "race_name": "AWC Season 14 Has Begun Handicap Stakes",
+      "going": "Standard",
+      "surface": "AW",
+      "field_size": 8,
+      "reason": "Cosi Bello is a Chelmsford winner and finished second in a Class 2 on Kempton Polytrack. He receives 8 lb and can close late if Advancing sets a strong pace.",
+      "counterargument": "Asuka won his last two AW starts, including a Class 2 at Wolverhampton, and can race handy from stall 2.",
+      "original_pre_race_assessment": "Cosi Bello is a Chelmsford winner and finished second in a Class 2 on Kempton Polytrack. He receives 8 lb and can close late if Advancing sets a strong pace.",
+      "identified_challengers": [
+        "Cosi Bello",
+        "Advancing"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Cosi Bello",
+          "horse_id": "hrs_47868632"
+        },
+        {
+          "rank": 2,
+          "horse": "Advancing",
+          "horse_id": "hrs_49821590"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Cosi Bello is a Chelmsford winner and finished second in a Class 2 on Kempton Polytrack. He receives 8 lb and can close late if Advancing sets a strong pace.",
+        "counterargument": "Asuka won his last two AW starts, including a Class 2 at Wolverhampton, and can race handy from stall 2.",
+        "challengers": [
+          "Cosi Bello",
+          "Advancing"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Cosi Bello",
+            "horse_id": "hrs_47868632"
+          },
+          {
+            "rank": 2,
+            "horse": "Advancing",
+            "horse_id": "hrs_49821590"
+          }
+        ],
+        "checked_at": "2026-12-09T16:28:34Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "betfair_win_market_id": "1.266641848",
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266641848",
+      "betfair_selection_id": 27961303,
+      "market_identity_source": {
+        "capture_commit": "d16657c8316f79feb1ed6ab7748a853719318727",
+        "blob": "dcc04bb3d0b4d8114dc912e149621f2e73d55898",
+        "snapshot_at": "2026-12-09T07:14:59.642206+00:00",
+        "book_retrieved_at": "2026-12-09T07:14:59.641121+00:00",
+        "use": "MARKET_IDENTITY_ONLY"
+      },
+      "source": "Advance form review. Race-day Lay price and stake approval pending.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "form_decision": "KEEP",
+        "checked_at": "2026-12-09T16:31:56Z",
+        "source": "Racing API Pro and Sporting Life",
+        "notes": "Selected horse and named rivals were listed in the refreshed declarations. Day review and price approval pending."
+      },
+      "watchlist_test": "Cosi Bello is a Chelmsford winner and finished second in a Class 2 on Kempton Polytrack. He receives 8 lb and can close late if Advancing sets a strong pace.",
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "Cosi Bello is a Chelmsford winner and finished second in a Class 2 on Kempton Polytrack. He receives 8 lb and can close late if Advancing sets a strong pace."
+        ],
+        "plain_reasons": [
+          "Cosi Bello is a Chelmsford winner and finished second in a Class 2 on Kempton Polytrack. He receives 8 lb and can close late if Advancing sets a strong pace."
+        ],
+        "counterarguments": [
+          "Asuka won his last two AW starts, including a Class 2 at Wolverhampton, and can race handy from stall 2."
+        ],
+        "why_not_pick": [
+          "His latest win already meets Thursday's class.",
+          "Cosi Bello's route depends on a strong enough pace."
+        ]
+      },
+      "user_approved_text": "Add to app",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-10",
+      "results_link_type": "Sporting Life date results — exact result pending"
     }
   ]
 }
