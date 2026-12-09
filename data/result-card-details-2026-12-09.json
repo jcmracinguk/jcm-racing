@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-09",
+  "details": [
+    {
+      "race_date": "2026-12-09",
+      "selected_at": "2026-12-09T07:27:29Z",
+      "original_pre_race_review_at": "2026-12-09T07:27:29Z",
+      "added_at": "2026-12-09T08:31:38Z",
+      "booked_at": "2026-12-09T08:31:38Z",
+      "booking_type": "PRE_OFF",
+      "user_approved_at": "2026-12-09T08:29:08Z\n/workspace/scratch/5ed4907b6b86\n.\n..\n.codex\n/usr/bin/gh",
+      "user_approval_text": "Approve and add to app",
+      "user_approval_time_note": "Recorded at the first clock check in the publication turn.",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_approved_at": "2026-12-09T08:29:08Z\n/workspace/scratch/5ed4907b6b86\n.\n..\n.codex\n/usr/bin/gh",
+      "lay_odds": 4,
+      "indicative_lay_odds": 4,
+      "available_stake_gbp": 29.16,
+      "price_observed_at": "2026-12-09T07:14:58.932577+00:00",
+      "booked_profit_gbp": 0,
+      "booked_profit_decimal": "0",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "selection",
+      "original_status": "Selection",
+      "display_status": "Selection",
+      "selection_status": "SELECTION",
+      "original_assessment": "Strong candidate",
+      "horse": "Party In The Park",
+      "horse_id": "hrs_52495709",
+      "race_id": "rac_32306988051",
+      "course": "Hexham",
+      "country": "United Kingdom",
+      "off_time_uk": "13:31",
+      "scheduled_off_dt": "2026-12-09T13:31:00+00:00",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-09/hexham/racecard/952473/ursa-major-racing-home-of-the-battenburg-silks-handicap-chase-gbb-race",
+      "sporting_life_race_id": "952473",
+      "racecard_verified_at": "2026-12-09T08:31:38Z",
+      "race_name": "Ursa Major Racing - Home Of The Battenburg Silks Handicap Chase (GBB Race)",
+      "going": "Good",
+      "surface": "Turf",
+      "field_size": 11,
+      "reason": "Halpha Soleil made all to win over this course and distance on 18 November and was beaten a quarter-length here on good in June. He can contest the lead. Drop Kick was 2½ lengths second to him on chase debut and receives 10 lb today versus 6 lb then. He can track the pace and finish strongly.",
+      "counterargument": "Party In The Park made the running on chase debut at Newcastle over 2m4f on good and was only 1½ lengths behind Treaty Boy. A more fluent late round and control of the pace could bring further improvement.",
+      "original_pre_race_assessment": "Halpha Soleil made all to win over this course and distance on 18 November and was beaten a quarter-length here on good in June. He can contest the lead. Drop Kick was 2½ lengths second to him on chase debut and receives 10 lb today versus 6 lb then. He can track the pace and finish strongly.",
+      "identified_challengers": [
+        "Halpha Soleil",
+        "Drop Kick"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Halpha Soleil",
+          "horse_id": "hrs_24616606"
+        },
+        {
+          "rank": 2,
+          "horse": "Drop Kick",
+          "horse_id": "hrs_50188397"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Halpha Soleil made all to win over this course and distance on 18 November and was beaten a quarter-length here on good in June. He can contest the lead. Drop Kick was 2½ lengths second to him on chase debut and receives 10 lb today versus 6 lb then. He can track the pace and finish strongly.",
+        "counterargument": "Party In The Park made the running on chase debut at Newcastle over 2m4f on good and was only 1½ lengths behind Treaty Boy. A more fluent late round and control of the pace could bring further improvement.",
+        "challengers": [
+          "Halpha Soleil",
+          "Drop Kick"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Halpha Soleil",
+            "horse_id": "hrs_24616606"
+          },
+          {
+            "rank": 2,
+            "horse": "Drop Kick",
+            "horse_id": "hrs_50188397"
+          }
+        ],
+        "checked_at": "2026-12-09T07:27:29Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "betfair_win_market_id": "1.266598703",
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266598703",
+      "betfair_selection_id": 2382833,
+      "market_identity_source": {
+        "capture_commit": "d16657c8316f79feb1ed6ab7748a853719318727",
+        "blob": "dcc04bb3d0b4d8114dc912e149621f2e73d55898",
+        "snapshot_at": "2026-12-09T07:14:59.642206+00:00",
+        "use": "MARKET_IDENTITY_AND_PRICE"
+      },
+      "source": "Wednesday delayed Lay at 4.00, with £29.16 displayed. Full-stake matching unverified.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "checked_at": "2026-12-09T08:31:38Z",
+        "non_runners": [],
+        "source": "Racing API Pro declarations, exact Sporting Life racecards and Sporting Life non-runners",
+        "notes": "Selected horse and named rivals are declared. Scheduled off is ahead."
+      },
+      "day_review_at": "2026-12-09T07:27:29Z",
+      "day_review_decision": "KEEP",
+      "day_review_reason": "Halpha Soleil made all to win over this course and distance on 18 November and was beaten a quarter-length here on good in June. He can contest the lead. Drop Kick was 2½ lengths second to him on chase debut and receives 10 lb today versus 6 lb then. He can track the pace and finish strongly.",
+      "day_review_active_rivals": [
+        "Halpha Soleil",
+        "Drop Kick"
+      ],
+      "day_review_non_runners": [],
+      "day_review_field_size": 11,
+      "day_review_going": "Good",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-09",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "price_approval_text": "Approve and add to app",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "d16657c8316f79feb1ed6ab7748a853719318727",
+        "snapshot_blob_sha": "dcc04bb3d0b4d8114dc912e149621f2e73d55898",
+        "started_at_utc": "2026-12-09T07:14:58.410914+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-09T07:14:59.642206+00:00",
+        "retrieved_at_utc": "2026-12-09T07:14:58.932577+00:00",
+        "retrieved_at": "2026-12-09T07:14:58.932577+00:00",
+        "market_id": "1.266598703",
+        "selection_id": 2382833,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "displayed_amount_gbp": 29.16,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true,
+        "quote_quality_note": "Wednesday delayed Lay at 4.00, with £29.16 displayed. Full-stake matching unverified."
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "d16657c8316f79feb1ed6ab7748a853719318727",
+          "snapshot_blob_sha": "dcc04bb3d0b4d8114dc912e149621f2e73d55898",
+          "started_at_utc": "2026-12-09T07:14:58.410914+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-09T07:14:59.642206+00:00",
+          "retrieved_at_utc": "2026-12-09T07:14:58.932577+00:00",
+          "retrieved_at": "2026-12-09T07:14:58.932577+00:00",
+          "market_id": "1.266598703",
+          "selection_id": 2382833,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "displayed_amount_gbp": 29.16,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true,
+          "quote_quality_note": "Wednesday delayed Lay at 4.00, with £29.16 displayed. Full-stake matching unverified."
+        }
+      ],
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 166.66666666666666,
+        "required_stake_decimal": "166.6666666666666666666666667",
+        "displayed_stake_gbp": 166.66,
+        "potential_net_profit_gbp": 158.33333333333334,
+        "potential_net_profit_decimal": "158.3333333333333333333333334",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 87.48
+      },
+      "result_history": [],
+      "unbooked_simulation_modes": [
+        "fixed",
+        "manual"
+      ]
+    }
+  ]
+}
