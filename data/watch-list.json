@@ -27116,9 +27116,9 @@
       "indicative_lay_odds": 4.5,
       "available_stake_gbp": 23.16,
       "price_observed_at": "2026-12-09T07:14:58.932577+00:00",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
-      "result_status": "PENDING",
+      "booked_profit_gbp": 135.71428571428572,
+      "booked_profit_decimal": "135.7142857142857142857142858",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -27267,7 +27267,7 @@
         "potential_net_profit_decimal": "135.7142857142857142857142858",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": 135.71428571428572,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -27293,7 +27293,76 @@
         "why_not_pick": [
           "Their direct margin was narrow and Calshot Spit can set the fractions. His subsequent Kempton fourth is less comparable."
         ]
-      }
+      },
+      "position": "3",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-09",
+      "result_off_time_uk": "13:24",
+      "result_course": "Lingfield (AW)",
+      "result_horse": "Calshot Spit",
+      "result_off_dt": "2026-12-09T13:24:00+00:00",
+      "result_retrieved_at": "2026-12-09T13:43:50.319146Z",
+      "result_race_id": "rac_32307026791",
+      "result_horse_id": "hrs_37446850",
+      "result_website_race_id": "952466",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-09/lingfield/952466/midnite-a-next-generation-betting-app-handicap",
+      "result_non_runners": [],
+      "result_website_horse_id": "1120959",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "nk",
+      "selected_beaten_lengths": "2.55",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Stitching Wheel",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Beggarman",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "0.3"
+        },
+        {
+          "position": "3",
+          "horse": "Calshot Spit",
+          "margin_from_previous": "2 ¼",
+          "cumulative_beaten_lengths": "2.55"
+        },
+        {
+          "position": "4",
+          "horse": "Abila",
+          "margin_from_previous": "1 ¾",
+          "cumulative_beaten_lengths": "4.3"
+        },
+        {
+          "position": "5",
+          "horse": "Everest",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "4.6"
+        },
+        {
+          "position": "6",
+          "horse": "Lunar Power",
+          "margin_from_previous": "nse",
+          "cumulative_beaten_lengths": "4.65"
+        },
+        {
+          "position": "7",
+          "horse": "Notable Charm",
+          "margin_from_previous": "hd",
+          "cumulative_beaten_lengths": "4.85"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-09/lingfield/952466/midnite-a-next-generation-betting-app-handicap",
+      "margin_retrieved_at": "2026-12-09T13:43:50.319146Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "3rd",
+      "winner": "Stitching Wheel"
     },
     {
       "race_date": "2026-12-09",
