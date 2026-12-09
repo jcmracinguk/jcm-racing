@@ -594,6 +594,62 @@ test('liability calculator updates both ways in one mobile row',async({page})=>{
  await expect(price).toBeVisible();
 });
 
+test('liability calculator loads today’s runners and applies their group presets',async({page})=>{
+ await page.setViewportSize({width:320,height:780});
+ await page.clock.install({time:new Date('2026-12-09T09:00:00Z')});
+ await page.goto(url+'#todays-bets');
+ const date=page.locator('#date');
+ await date.locator('option[value="2026-12-08"]').waitFor({state:'attached'});
+ await date.selectOption('2026-12-08');
+ await expect(page.getByRole('button',{name:/Clarice Starling.*Pick/})).toBeVisible();
+ await page.getByRole('button',{name:'Return to JCM Hub'}).click();
+ await page.getByRole('button',{name:'Liability Calculator',exact:true}).click();
+ const roster=page.getByRole('region',{name:'Today’s runners'});
+ const price=page.getByRole('textbox',{name:'Lay Price'});
+ const liability=page.getByRole('textbox',{name:'Liability'});
+ const payout=page.getByRole('textbox',{name:'Payout'});
+ const stake=page.getByLabel('Lay Stake');
+ await expect(roster.getByRole('button')).toHaveCount(4);
+ await expect(roster).not.toContainText('Clarice Starling');
+ await expect(roster.getByRole('heading',{name:'Picks £500 liability'})).toBeVisible();
+ await expect(roster.getByRole('heading',{name:'Watchlist £250 liability'})).toBeVisible();
+ await roster.getByRole('button',{name:/Party In The Park.*4\.00/}).click();
+ await expect(price).toHaveValue('4.00');
+ await expect(liability).toHaveValue('500');
+ await expect(stake).toHaveText('£166.66');
+ await expect(payout).toHaveValue('158.33');
+ await payout.fill('100');
+ await roster.getByRole('button',{name:/Calshot Spit.*4\.50/}).click();
+ await expect(price).toHaveValue('4.50');
+ await expect(liability).toHaveValue('250');
+ await expect(stake).toHaveText('£71.42');
+ await expect(payout).toHaveValue('67.85');
+ await price.fill('6');
+ await expect(stake).toHaveText('£50.00');
+ await expect(roster.getByRole('button',{name:/Calshot Spit.*4\.50/})).toBeVisible();
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBeTruthy();
+});
+
+test('liability calculator shows unpriced runners without reusing a previous runner’s odds',async({page})=>{
+ const date='2026-12-09';
+ const entries=[
+  {horse:'Price available',lay_odds:3,off_time_uk:'12:00',result_status:'PENDING'},
+  {horse:'Price missing',off_time_uk:'12:30',result_status:'PENDING'},
+  {horse:'Withdrawn runner',lay_odds:5,off_time_uk:'13:00',result_status:'NR'},
+ ].map(row=>({...row,course:'Lingfield (AW)',race_date:date,scheduled_off_dt:date+'T'+row.off_time_uk+':00Z'}));
+ await page.route('**/data/watch-list.json',route=>route.fulfill({json:{schema_version:1,entries}}));
+ await page.clock.install({time:new Date(date+'T09:00:00Z')});
+ await page.goto(url+'#liability-calculator');
+ const roster=page.getByRole('region',{name:'Today’s runners'});
+ await roster.getByRole('button',{name:/Price available/}).click();
+ await expect(page.getByLabel('Lay Stake')).toHaveText('£125.00');
+ await roster.getByRole('button',{name:/Price missing.*Price unavailable/}).click();
+ await expect(page.getByRole('textbox',{name:'Lay Price'})).toHaveValue('');
+ await expect(page.getByRole('textbox',{name:'Liability'})).toHaveValue('250');
+ await expect(page.getByLabel('Lay Stake')).toHaveText('—');
+ await expect(roster.getByRole('button',{name:/Withdrawn runner.*Non-runner/})).toBeDisabled();
+});
+
 test('Watchlist stars match the heading and detailed cases are readable on mobile',async({page})=>{
  await page.setViewportSize({width:320,height:780});
  await page.clock.install({time:new Date('2026-11-29T09:00:00Z')});

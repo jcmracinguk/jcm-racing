@@ -6,7 +6,7 @@ if (new URLSearchParams(location.search).get('region') === 'international') {
  document.documentElement.dataset.region = 'international';
  document.querySelector('meta[name="theme-color"]').content = '#0d3032';
 }
-</script><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="JCM Racing"><link rel="stylesheet" href="scripts/jcm-shell.css?v=20261130-seamless-flames"><link rel="stylesheet" href="scripts/sport-switch.css?v=20261116-weekly-profit-switch-fix">
+</script><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="JCM Racing"><link rel="stylesheet" href="scripts/jcm-shell.css?v=20261209-calculator-runners"><link rel="stylesheet" href="scripts/sport-switch.css?v=20261116-weekly-profit-switch-fix">
 <style>#jcm-official-panel .jcm-research-row.jcm-competition-watchlist{border-color:#edbd57}.jcm-competition-watchlist .jcm-confidence.low{background:#70521b;border-color:#edbd57}</style>
 <style>
 #jcm-field-test{max-width:900px;margin:18px auto;padding:0 16px}#jcm-field-test[hidden]{display:none!important}.jcm-ft-wrap{border:1px solid #77623a;background:#202b3e;border-radius:14px;padding:16px}.jcm-ft-wrap h2{margin:0 0 7px;color:#ffd700;font-size:18px}.jcm-ft-note{font-size:12px;line-height:1.6;color:#d4dce9}.jcm-ft-card{background:#182336;border:1px solid #42516b;border-radius:10px;margin:9px 0;padding:12px;display:flex;align-items:center;justify-content:space-between;gap:10px}.jcm-ft-name{font-weight:800}.jcm-ft-where{color:#d0d9e6;font-size:12px;margin-top:4px}.jcm-ft-rating{white-space:nowrap;color:#fff;background:#42506a;padding:7px;border-radius:7px;font-size:12px;font-weight:800}.jcm-ft-hub{border:1px solid #77623a!important}
@@ -65,9 +65,9 @@ const streakTile=id=>'<span id="'+id+'" class="jcm-streak">'+
  '<span class="jcm-streak-line"><strong>— In A Row</strong><span class="jcm-streak-fires" aria-hidden="true"></span>'+
  '<span class="jcm-streak-new" hidden><span aria-hidden="true">👑</span> New Record</span></span>'+
  '<span class="jcm-streak-record" hidden><span aria-hidden="true">👑</span> <span></span></span></span>';
+const jcmEscapeHtml=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 (function(){
  const main=document.querySelector('main'),date=document.getElementById('date');
- const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;','\'':'&#39;'}[c]));
  const official=document.createElement('section');official.className='jcm-panel';official.id='jcm-official-panel';
  main.prepend(official);
  const overlay=document.createElement('div');overlay.className='jcm-overlay';overlay.id='jcm-detail-overlay';
@@ -97,7 +97,7 @@ const streakTile=id=>'<span id="'+id+'" class="jcm-streak">'+
    /* Cumulative descriptive research records; official eligibility is unchanged. */
    const items=(metrics===watchMetrics?window.jcmWatchRows:window.jcmOverallRows)?.filter(r=>r.status===category)||[];
    overlay.querySelector('#jcm-detail-content').innerHTML='<h2>'+officialCategoryLabels[category]+'</h2>'+
-    (items.length?'<div class="jcm-category-list">'+items.map(r=>'<div class="jcm-category-row"><div><div class="jcm-time">'+esc(r.time)+'</div><div class="jcm-ground">'+esc(r.course)+(r.date?' · '+esc(r.date):'')+'</div></div><div class="jcm-horse">'+esc(r.horse)+'</div></div>').join('')+'</div>':'<p>No accepted research results in this category.</p>');
+    (items.length?'<div class="jcm-category-list">'+items.map(r=>'<div class="jcm-category-row"><div><div class="jcm-time">'+jcmEscapeHtml(r.time)+'</div><div class="jcm-ground">'+jcmEscapeHtml(r.course)+(r.date?' · '+jcmEscapeHtml(r.date):'')+'</div></div><div class="jcm-horse">'+jcmEscapeHtml(r.horse)+'</div></div>').join('')+'</div>':'<p>No accepted research results in this category.</p>');
    overlay.classList.add('open');overlay.querySelector('.jcm-close').focus();
   }
   card.addEventListener('click',showCategory);
@@ -157,15 +157,23 @@ const streakTile=id=>'<span id="'+id+'" class="jcm-streak">'+
     <output id="jcm-lay-stake" for="jcm-lay-price jcm-liability jcm-payout" class="jcm-calculator-input">—</output>
    </div>
   </div>
-  <p id="jcm-calculator-commission">Payout is net profit after 5% commission.</p>`;
+  <p id="jcm-calculator-commission">Payout is net profit after 5% commission.</p>
+  <p class="jcm-calculator-selection" role="status" hidden></p>
+  <section class="jcm-calculator-roster" aria-labelledby="jcm-calculator-roster-heading">
+   <h3 id="jcm-calculator-roster-heading">Today’s runners</h3>
+   <div id="jcm-calculator-runners"><p role="status">Loading today’s runners…</p></div>
+  </section>`;
  document.querySelector('main').append(calculator);
  const price=calculator.querySelector('#jcm-lay-price');
  const liability=calculator.querySelector('#jcm-liability');
  const payout=calculator.querySelector('#jcm-payout');
  const stakeOutput=calculator.querySelector('#jcm-lay-stake');
+ const runnerList=calculator.querySelector('#jcm-calculator-runners');
+ const selection=calculator.querySelector('.jcm-calculator-selection');
  const pounds=new Intl.NumberFormat('en-GB',{style:'currency',currency:'GBP'});
  const netRate=0.95;
  let enteredAmount=liability;
+ let runners=[],renderedRoster,rosterDay;
 
  function decimalValue(input){
   const value=input.value.trim();
@@ -179,7 +187,8 @@ const streakTile=id=>'<span id="'+id+'" class="jcm-streak">'+
   const otherAmount=fromLiability?payout:liability;
   const validPrice=Number.isFinite(odds)&&odds>1;
   const validAmount=Number.isFinite(amount);
-  const stake=fromLiability?amount/(odds-1):amount/netRate;
+  const exactStake=fromLiability?amount/(odds-1):amount/netRate;
+  const stake=fromLiability?Math.floor(exactStake*100+Number.EPSILON*exactStake*100)/100:exactStake;
   const result=fromLiability?stake*netRate:stake*(odds-1);
   price.setAttribute('aria-invalid',String(price.value.trim()!==''&&!validPrice));
   enteredAmount.setAttribute('aria-invalid',String(enteredAmount.value.trim()!==''&&!validAmount));
@@ -191,6 +200,46 @@ const streakTile=id=>'<span id="'+id+'" class="jcm-streak">'+
  for(const field of [liability,payout])field.addEventListener('input',()=>{
   enteredAmount=field;
   updateCalculator();
+ });
+ calculator.addEventListener('jcm-calculator-roster',({detail})=>{
+  if(rosterDay&&rosterDay!==detail.day&&!selection.hidden){
+   price.value=liability.value='';
+   enteredAmount=liability;
+   selection.hidden=true;
+   updateCalculator();
+  }
+  rosterDay=detail.day;
+  runners=detail.runners;
+  const group=(label,watchList)=>`<section class="jcm-calculator-group"><h4>${label} <small>${watchList?'£250':'£500'} liability</small></h4>${
+   runners.map((runner,index)=>{
+    if(runner.watchList!==watchList)return '';
+    const summary=runner.nonRunner?'Non-runner':runner.odds===null?'Price unavailable':runner.odds.toFixed(2);
+    return `<button type="button" data-calculator-runner="${index}"${runner.nonRunner?' disabled':''}>
+     <span><strong>${jcmEscapeHtml(runner.horse)}</strong><small>${jcmEscapeHtml(runner.time)} · ${jcmEscapeHtml(runner.course)}</small></span>
+     <span class="jcm-calculator-runner-price">${summary}</span>
+    </button>`;
+   }).join('')}</section>`;
+  const markup=detail.state==='loading'?'<p role="status">Loading today’s runners…</p>':
+   detail.state==='error'?'<p role="status">Could not load today’s runners. You can enter a price manually.</p>':
+   !runners.length?'<p role="status">No Picks or Watchlist runners published today.</p>':
+   (runners.some(r=>!r.watchList)?group('Picks',false):'')+(runners.some(r=>r.watchList)?group('Watchlist',true):'');
+  if(markup!==renderedRoster){
+   runnerList.innerHTML=markup;
+   renderedRoster=markup;
+  }
+ });
+ runnerList.addEventListener('click',event=>{
+  const button=event.target.closest('[data-calculator-runner]');
+  if(!button)return;
+  const runner=runners[Number(button.dataset.calculatorRunner)];
+  if(!runner||runner.nonRunner)return;
+  price.value=runner.odds===null?'':runner.odds.toFixed(2);
+  liability.value=runner.watchList?'250':'500';
+  enteredAmount=liability;
+  selection.hidden=false;
+  selection.textContent=runner.horse+(runner.odds===null?' · Enter a Lay price to calculate the stake.':' · '+(runner.watchList?'Watchlist':'Pick'));
+  updateCalculator();
+  calculator.querySelector('h2').focus();
  });
  const profitCards=new Map([
   ['picks-results','jcm-profit-summary'],
@@ -341,6 +390,7 @@ const refreshPickMetrics=window.jcmRefreshPickMetrics=(function(){
 (function(){
 const date=document.getElementById('date'),panel=document.getElementById('jcm-official-panel');
 if(!date||!panel)return;
+const calculator=document.getElementById('jcm-liability-calculator');
 const watchMetrics=document.getElementById('jcm-watch-metrics');
 const londonDate=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/London'});
 const today=()=>londonDate.format(new Date());
@@ -418,7 +468,7 @@ function raceInformationLink(metadata,row){
  }
  return null;
 }
-function safe(v){return String(v==null?'':v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+const safe=jcmEscapeHtml;
 function confidenceTier(r){
  const p=r.competition_confidence_percent;
  return typeof p==='number'&&Number.isFinite(p)&&p>=0&&p<=100?(p>=80?'high':p>=70?'medium':'low'):'unrated';
@@ -479,6 +529,13 @@ function entriesHtml(rows){
  }).join('');
 }
 function paint(){
+ if(activeView==='liability-calculator'){
+  calculator.dispatchEvent(new CustomEvent('jcm-calculator-roster',{detail:{state,day,runners:state==='ready'?detailRows.map(row=>({
+   horse:row.horse,course:row.course,time:row.off_time_uk,watchList:Boolean(row.watchList),
+   odds:displayedLayOdds(row),nonRunner:row.result_status==='NR',
+  })):[]}}));
+  return;
+ }
  const results=activeView!=='todays-bets';
  const title=viewTitles[activeView];
  let content;
@@ -596,9 +653,10 @@ async function loadDay(){
   }catch(_){if(version===loadVersion)displayStreak('jcm-watch-streak',null);}
   return;
  }
- if(!Object.hasOwn(viewTitles,view))return;
+ const calculatorView=view==='liability-calculator';
+ if(!calculatorView&&!Object.hasOwn(viewTitles,view))return;
  if(view==='picks-results')refreshPickMetrics();
- const requested=selectedDate||today();
+ const requested=calculatorView?today():selectedDate||today();
  const showPicks=view!=='watchlist-results';
  const showWatchlist=view!=='picks-results';
  if(activeView!==view||day!==requested||state!=='ready'){
@@ -616,13 +674,15 @@ async function loadDay(){
    /^data\/competition-research-(\d{4}-\d{2}-\d{2})\.json$/.exec(path)?.[1]).filter(Boolean)]:[];
   const watchDates=ledger?.entries.map(r=>r.race_date)??[];
   const dates=[...new Set([today(),...pickDates,...watchDates,...(international?source.map(r=>r.date):[])])].sort().reverse();
-  date.replaceChildren(...dates.map(value=>new Option(window.jcmWatchList.dateLabel(value),value)));
   day=dates.includes(requested)?requested:today();
-  date.value=day;
+  if(!calculatorView){
+   date.replaceChildren(...dates.map(value=>new Option(window.jcmWatchList.dateLabel(value),value)));
+   date.value=day;
+  }
   const internationalDay=international?source.find(record=>record.date===day):null;
   const [picks,metadata]=await Promise.all([
    showPicks&&international?(internationalDay?.picks??[]):pickDates.includes(day)?readPicks(day):[],
-   showPicks&&(internationalDay||pickDates.includes(day))?window.jcmReadRacingData('data/result-card-details-'+day+'.json').catch(()=>null):null,
+   !calculatorView&&showPicks&&(internationalDay||pickDates.includes(day))?window.jcmReadRacingData('data/result-card-details-'+day+'.json').catch(()=>null):null,
   ]);
   if(version!==loadVersion)return;
   const watchRows=(ledger?.entries??[]).filter(r=>r.race_date===day).map(row=>({
@@ -633,7 +693,7 @@ async function loadDay(){
   }
   researchRows=[...(internationalDay?.research??[])].sort(raceOrder);
   detailRows=[...picks,...watchRows].sort(raceOrder);
-  if(view!=='todays-bets')detailRows=detailRows.filter(r=>resultView(r).css!=='pending');
+  if(!calculatorView&&view!=='todays-bets')detailRows=detailRows.filter(r=>resultView(r).css!=='pending');
   const pickDetails=metadata?.schema_version===1&&metadata.date===day&&Array.isArray(metadata.details)?metadata.details:[];
   cardDetails=[...pickDetails,...watchRows.map(row=>({...row,date:row.race_date,results_url:row.result_source_url}))];
   state='ready';paint();
