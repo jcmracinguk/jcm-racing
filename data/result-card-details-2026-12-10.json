@@ -7,20 +7,20 @@
       "selected_at": "2026-12-09T16:28:34Z",
       "original_pre_race_review_at": "2026-12-09T16:28:34Z",
       "added_at": "2026-12-09T16:30:53Z",
-      "user_approved_at": "2026-12-09T16:30:53Z",
-      "user_approval_text": "Ok add them all to the app please",
-      "user_approval_time_note": "Recorded during the publication turn.",
+      "user_approved_at": "2026-12-10T13:06:38Z",
+      "user_approval_text": "Approve horses at recent prices and add to app please.",
+      "user_approval_time_note": "Recorded at the first clock check in the publication turn.",
       "methodology_version": "evidence_and_price_review_v4_2026-11-05",
-      "review_stage": "APPROVED_ADVANCE_FORM",
-      "price_review_stage": "DAY_REVIEW_AWAITING_EXACT_APPROVAL",
-      "price_approved_at": null,
-      "lay_odds": null,
+      "review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_approved_at": "2026-12-10T13:06:38Z",
+      "lay_odds": 3.65,
       "available_stake_gbp": 10,
       "price_observed_at": "2026-12-10T09:07:30.564713+00:00",
       "booked_profit_gbp": 0,
       "booked_profit_decimal": "0",
       "result_status": "PENDING",
-      "researchOnly": true,
+      "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
       "historical": false,
@@ -87,13 +87,13 @@
       "pre_publication_check": {
         "decision": "KEEP",
         "form_decision": "KEEP",
-        "checked_at": "2026-12-09T16:31:56Z",
+        "checked_at": "2026-12-10T13:07:26Z",
         "source": "Racing API Pro and Sporting Life",
-        "notes": "Selected horse and named rivals were listed in the refreshed declarations. Day review and price approval pending."
+        "notes": "Scheduled off remains ahead of publication. Main rivals are declared and the exact delayed quote is frozen for paper settlement."
       },
       "user_approved_text": "Add to app",
       "results_url": "https://www.sportinglife.com/racing/results/2026-12-10",
-      "results_link_type": "Sporting Life date results — exact result pending",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
       "date": "2026-12-10",
       "indicative_lay_odds": 3.65,
       "lay_price_provenance": {
@@ -120,7 +120,7 @@
         "provider": "Betfair Exchange",
         "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
         "verification_status": "VERIFIED_API_LAY",
-        "capture_type": "RACE_DAY_INDICATIVE_PRICE",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
         "race_day_capture": true,
         "quote_quality_note": "£10.00 displayed at 3.65 against £188.67 for £500 paper liability. Full-stake matching unverified."
       },
@@ -182,7 +182,7 @@
           "quote_quality_note": "£10.00 displayed at 3.65 against £188.67 for £500 paper liability. Full-stake matching unverified."
         }
       ],
-      "day_review_at": "2026-12-10T09:08:27Z",
+      "day_review_at": "2026-12-10T13:07:26Z",
       "day_review_decision": "KEEP",
       "day_review_reason": "KEEP as Pick. Fidendum remains declared at 165 lb after his claim, 14 lb above Lightning Flash. His recent second at Huntingdon over a similar trip and his ability to make the running keep the pace case intact on good to firm. Lightning Flash can still win if he leads without pressure and repeats his Market Rasen effort.",
       "day_review_active_rivals": [
@@ -194,27 +194,52 @@
       ],
       "day_review_non_runners": [],
       "day_review_field_size": 7,
-      "day_review_going": "GOOD TO FIRM, Good in places (GoingStick: 6.3)"
+      "day_review_going": "GOOD TO FIRM, Good in places (GoingStick: 6.3)",
+      "booked_at": "2026-12-10T13:08:09Z",
+      "booking_type": "PRE_OFF",
+      "advance_approved_at": "2026-12-09T16:30:53Z",
+      "advance_approval_text": "Ok add them all to the app please",
+      "price_approval_text": "Approve horses at recent prices and add to app please.",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 188.67924528301887,
+        "required_stake_decimal": "188.6792452830188679245283018868",
+        "displayed_stake_gbp": 188.67,
+        "potential_net_profit_gbp": 179.24528301886792,
+        "potential_net_profit_decimal": "179.2452830188679245283018867925",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 26.5
+      },
+      "unbooked_simulation_modes": [
+        "fixed",
+        "manual"
+      ]
     },
     {
       "race_date": "2026-12-10",
       "selected_at": "2026-12-09T16:28:34Z",
       "original_pre_race_review_at": "2026-12-09T16:28:34Z",
       "added_at": "2026-12-09T16:30:53Z",
-      "user_approved_at": "2026-12-09T16:30:53Z",
-      "user_approval_text": "Ok add them all to the app please",
-      "user_approval_time_note": "Recorded during the publication turn.",
+      "user_approved_at": "2026-12-10T13:06:38Z",
+      "user_approval_text": "Approve horses at recent prices and add to app please.",
+      "user_approval_time_note": "Recorded at the first clock check in the publication turn.",
       "methodology_version": "evidence_and_price_review_v4_2026-11-05",
-      "review_stage": "APPROVED_ADVANCE_FORM",
-      "price_review_stage": "DAY_REVIEW_AWAITING_EXACT_APPROVAL",
-      "price_approved_at": null,
-      "lay_odds": null,
+      "review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_approved_at": "2026-12-10T13:06:38Z",
+      "lay_odds": 3.95,
       "available_stake_gbp": 12.07,
       "price_observed_at": "2026-12-10T09:07:30.687237+00:00",
       "booked_profit_gbp": 0,
       "booked_profit_decimal": "0",
       "result_status": "PENDING",
-      "researchOnly": true,
+      "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
       "historical": false,
@@ -293,13 +318,13 @@
       "pre_publication_check": {
         "decision": "KEEP",
         "form_decision": "KEEP",
-        "checked_at": "2026-12-09T16:31:56Z",
+        "checked_at": "2026-12-10T13:07:26Z",
         "source": "Racing API Pro and Sporting Life",
-        "notes": "Selected horse and named rivals were listed in the refreshed declarations. Day review and price approval pending."
+        "notes": "Scheduled off remains ahead of publication. Main rivals are declared and the exact delayed quote is frozen for paper settlement."
       },
       "user_approved_text": "Add to app",
       "results_url": "https://www.sportinglife.com/racing/results/2026-12-10",
-      "results_link_type": "Sporting Life date results — exact result pending",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
       "date": "2026-12-10",
       "indicative_lay_odds": 3.95,
       "lay_price_provenance": {
@@ -326,7 +351,7 @@
         "provider": "Betfair Exchange",
         "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
         "verification_status": "VERIFIED_API_LAY",
-        "capture_type": "RACE_DAY_INDICATIVE_PRICE",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
         "race_day_capture": true,
         "quote_quality_note": "£12.07 displayed at 3.95 against £169.49 for £500 paper liability. Full-stake matching unverified."
       },
@@ -388,7 +413,7 @@
           "quote_quality_note": "£12.07 displayed at 3.95 against £169.49 for £500 paper liability. Full-stake matching unverified."
         }
       ],
-      "day_review_at": "2026-12-10T09:08:27Z",
+      "day_review_at": "2026-12-10T13:07:26Z",
       "day_review_decision": "KEEP",
       "day_review_reason": "KEEP as Pick. Solanna and Super Hit remain declared in stalls 1 and 2 on standard Polytrack. Solanna is a course-and-distance winner and has recent Class 5 form, with Super Hit providing a second course-and-distance route. Exotic Baby retains the upside of a lightly raced improver stepping up from his Wolverhampton win.",
       "day_review_active_rivals": [
@@ -405,7 +430,32 @@
       ],
       "day_review_non_runners": [],
       "day_review_field_size": 11,
-      "day_review_going": "POLYTRACK: STANDARD"
+      "day_review_going": "POLYTRACK: STANDARD",
+      "booked_at": "2026-12-10T13:08:09Z",
+      "booking_type": "PRE_OFF",
+      "advance_approved_at": "2026-12-09T16:30:53Z",
+      "advance_approval_text": "Ok add them all to the app please",
+      "price_approval_text": "Approve horses at recent prices and add to app please.",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 169.4915254237288,
+        "required_stake_decimal": "169.4915254237288135593220338983",
+        "displayed_stake_gbp": 169.49,
+        "potential_net_profit_gbp": 161.01694915254237,
+        "potential_net_profit_decimal": "161.0169491525423728813559322034",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 35.6
+      },
+      "unbooked_simulation_modes": [
+        "fixed",
+        "manual"
+      ]
     }
   ]
 }

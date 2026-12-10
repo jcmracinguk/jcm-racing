@@ -27939,7 +27939,7 @@
       "price_review_stage": "DAY_REVIEW_AWAITING_EXACT_APPROVAL",
       "price_approved_at": null,
       "lay_odds": null,
-      "available_stake_gbp": 10.48,
+      "available_stake_gbp": null,
       "price_observed_at": "2026-12-10T09:07:30.564713+00:00",
       "booked_profit_gbp": 0,
       "booked_profit_decimal": "0",
@@ -28047,7 +28047,7 @@
       "user_approved_text": "Add to app",
       "results_url": "https://www.sportinglife.com/racing/results/2026-12-10",
       "results_link_type": "Sporting Life date results — exact result pending",
-      "indicative_lay_odds": 4.4,
+      "indicative_lay_odds": null,
       "lay_price_provenance": {
         "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
         "snapshot_path": "data/delayed-quotes-latest.json",
@@ -28134,44 +28134,58 @@
           "quote_quality_note": "£10.48 displayed at 4.40 against £147.05 for £500 paper liability. Full-stake matching unverified."
         }
       ],
-      "day_review_at": "2026-12-10T09:08:27Z",
-      "day_review_decision": "KEEP",
-      "day_review_reason": "KEEP on the Watchlist. Getawhisky and Onefournine remain declared. Their Listed chase form gives them credible routes, with Onefournine stepping back up in trip at a 3 lb advantage. Miss Wood can win if her French hurdle class transfers. Her chasing and readiness after the layoff are unverified.",
+      "day_review_at": "2026-12-10T13:07:26Z",
+      "day_review_decision": "PASS",
+      "day_review_reason": "PASS before the off. Getawhisky and Mighty Fleur are non-runners. Onefournine leads the revised opposition after finishing half a length behind Getawhisky on chase debut, followed by Dream Shadow, who was second at Stratford, then Lau And Shaz and Sunset Marquesa. Onefournine can race forward, but neither of the top two has a verified chase win here and the two withdrawals weaken the pace and proven chase opposition. Miss Wood can use her Grade 3 hurdle class. The 09:07 quote predates the withdrawal check.",
       "day_review_active_rivals": [
         {
           "rank": 1,
-          "horse": "Getawhisky",
-          "horse_id": "hrs_45887688"
+          "horse": "Onefournine",
+          "horse_id": "hrs_40493908"
         },
         {
           "rank": 2,
-          "horse": "Onefournine",
-          "horse_id": "hrs_40493908"
+          "horse": "Dream Shadow",
+          "horse_id": "hrs_35243502"
+        },
+        {
+          "rank": 3,
+          "horse": "Lau And Shaz",
+          "horse_id": "hrs_40553835"
+        },
+        {
+          "rank": 4,
+          "horse": "Sunset Marquesa",
+          "horse_id": "hrs_37659034"
         }
       ],
-      "day_review_non_runners": [],
-      "day_review_field_size": 7,
-      "day_review_going": "GOOD TO SOFT, Good in places (GoingStick: 5.1)"
+      "day_review_non_runners": [
+        "Getawhisky",
+        "Mighty Fleur"
+      ],
+      "day_review_field_size": 5,
+      "day_review_going": "GOOD TO SOFT, Good in places (GoingStick: 5.1)",
+      "last_indicative_lay_odds": 4.4
     },
     {
       "race_date": "2026-12-10",
       "selected_at": "2026-12-09T16:28:34Z",
       "original_pre_race_review_at": "2026-12-09T16:28:34Z",
       "added_at": "2026-12-09T16:30:53Z",
-      "user_approved_at": "2026-12-09T16:30:53Z",
-      "user_approval_text": "Ok add them all to the app please",
-      "user_approval_time_note": "Recorded during the publication turn.",
+      "user_approved_at": "2026-12-10T13:06:38Z",
+      "user_approval_text": "Approve horses at recent prices and add to app please.",
+      "user_approval_time_note": "Recorded at the first clock check in the publication turn.",
       "methodology_version": "evidence_and_price_review_v4_2026-11-05",
-      "review_stage": "APPROVED_ADVANCE_FORM",
-      "price_review_stage": "DAY_REVIEW_AWAITING_EXACT_APPROVAL",
-      "price_approved_at": null,
-      "lay_odds": null,
+      "review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_approved_at": "2026-12-10T13:06:38Z",
+      "lay_odds": 5.5,
       "available_stake_gbp": 58.12,
       "price_observed_at": "2026-12-10T09:07:30.564713+00:00",
       "booked_profit_gbp": 0,
       "booked_profit_decimal": "0",
       "result_status": "PENDING",
-      "researchOnly": true,
+      "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
       "historical": false,
@@ -28250,9 +28264,9 @@
       "pre_publication_check": {
         "decision": "KEEP",
         "form_decision": "KEEP",
-        "checked_at": "2026-12-09T16:31:56Z",
+        "checked_at": "2026-12-10T13:07:26Z",
         "source": "Racing API Pro and Sporting Life",
-        "notes": "Selected horse and named rivals were listed in the refreshed declarations. Day review and price approval pending."
+        "notes": "Scheduled off remains ahead of publication. Main rivals are declared and the exact delayed quote is frozen for paper settlement."
       },
       "watchlist_test": "Always A Reason was second to Diamond Dealer in the Class 2 Kelso chase and has won over this Newcastle course and distance. He receives 16 lb and can close if Tanking Along takes on Diamond Dealer for the lead.",
       "watchlist_assessment": {
@@ -28273,7 +28287,7 @@
       },
       "user_approved_text": "Add to app",
       "results_url": "https://www.sportinglife.com/racing/results/2026-12-10",
-      "results_link_type": "Sporting Life date results — exact result pending",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
       "indicative_lay_odds": 5.5,
       "lay_price_provenance": {
         "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
@@ -28299,7 +28313,7 @@
         "provider": "Betfair Exchange",
         "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
         "verification_status": "VERIFIED_API_LAY",
-        "capture_type": "RACE_DAY_INDICATIVE_PRICE",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
         "race_day_capture": true,
         "quote_quality_note": "£58.12 displayed at 5.50 against £111.11 for £500 paper liability. Full-stake matching unverified."
       },
@@ -28361,7 +28375,7 @@
           "quote_quality_note": "£58.12 displayed at 5.50 against £111.11 for £500 paper liability. Full-stake matching unverified."
         }
       ],
-      "day_review_at": "2026-12-10T09:08:27Z",
+      "day_review_at": "2026-12-10T13:07:26Z",
       "day_review_decision": "KEEP",
       "day_review_reason": "KEEP on the Watchlist. Always A Reason and Tanking Along remain declared. A challenge for the lead gives the course-and-distance winner Always A Reason a route while receiving 16 lb. Diamond Dealer can use the shorter trip and control the race if Tanking Along cannot sustain the pressure.",
       "day_review_active_rivals": [
@@ -28378,27 +28392,48 @@
       ],
       "day_review_non_runners": [],
       "day_review_field_size": 10,
-      "day_review_going": "GOOD, Good to soft in places (GoingStick: 6.0)"
+      "day_review_going": "GOOD, Good to soft in places (GoingStick: 6.0)",
+      "booked_at": "2026-12-10T13:08:09Z",
+      "booking_type": "PRE_OFF",
+      "advance_approved_at": "2026-12-09T16:30:53Z",
+      "advance_approval_text": "Ok add them all to the app please",
+      "price_approval_text": "Approve horses at recent prices and add to app please.",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 111.11111111111111,
+        "required_stake_decimal": "111.1111111111111111111111111111",
+        "displayed_stake_gbp": 111.11,
+        "potential_net_profit_gbp": 105.55555555555556,
+        "potential_net_profit_decimal": "105.5555555555555555555555555556",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 261.54
+      }
     },
     {
       "race_date": "2026-12-10",
       "selected_at": "2026-12-09T16:28:34Z",
       "original_pre_race_review_at": "2026-12-09T16:28:34Z",
       "added_at": "2026-12-09T16:30:53Z",
-      "user_approved_at": "2026-12-09T16:30:53Z",
-      "user_approval_text": "Ok add them all to the app please",
-      "user_approval_time_note": "Recorded during the publication turn.",
+      "user_approved_at": "2026-12-10T13:06:38Z",
+      "user_approval_text": "Approve horses at recent prices and add to app please.",
+      "user_approval_time_note": "Recorded at the first clock check in the publication turn.",
       "methodology_version": "evidence_and_price_review_v4_2026-11-05",
-      "review_stage": "APPROVED_ADVANCE_FORM",
-      "price_review_stage": "DAY_REVIEW_AWAITING_EXACT_APPROVAL",
-      "price_approved_at": null,
-      "lay_odds": null,
+      "review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_approved_at": "2026-12-10T13:06:38Z",
+      "lay_odds": 3.3,
       "available_stake_gbp": 14.29,
       "price_observed_at": "2026-12-10T09:07:30.687237+00:00",
       "booked_profit_gbp": 0,
       "booked_profit_decimal": "0",
       "result_status": "PENDING",
-      "researchOnly": true,
+      "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
       "historical": false,
@@ -28477,9 +28512,9 @@
       "pre_publication_check": {
         "decision": "KEEP",
         "form_decision": "KEEP",
-        "checked_at": "2026-12-09T16:31:56Z",
+        "checked_at": "2026-12-10T13:07:26Z",
         "source": "Racing API Pro and Sporting Life",
-        "notes": "Selected horse and named rivals were listed in the refreshed declarations. Day review and price approval pending."
+        "notes": "Scheduled off remains ahead of publication. Main rivals are declared and the exact delayed quote is frozen for paper settlement."
       },
       "watchlist_test": "Cosi Bello is a Chelmsford winner and finished second in a Class 2 on Kempton Polytrack. He receives 8 lb and can close late if Advancing sets a strong pace.",
       "watchlist_assessment": {
@@ -28500,7 +28535,7 @@
       },
       "user_approved_text": "Add to app",
       "results_url": "https://www.sportinglife.com/racing/results/2026-12-10",
-      "results_link_type": "Sporting Life date results — exact result pending",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
       "indicative_lay_odds": 3.3,
       "lay_price_provenance": {
         "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
@@ -28526,7 +28561,7 @@
         "provider": "Betfair Exchange",
         "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
         "verification_status": "VERIFIED_API_LAY",
-        "capture_type": "RACE_DAY_INDICATIVE_PRICE",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
         "race_day_capture": true,
         "quote_quality_note": "£14.29 displayed at 3.30 against £217.39 for £500 paper liability. Full-stake matching unverified."
       },
@@ -28588,9 +28623,9 @@
           "quote_quality_note": "£14.29 displayed at 3.30 against £217.39 for £500 paper liability. Full-stake matching unverified."
         }
       ],
-      "day_review_at": "2026-12-10T09:08:27Z",
+      "day_review_at": "2026-12-10T13:07:26Z",
       "day_review_decision": "KEEP",
-      "day_review_reason": "KEEP on the Watchlist. Cosi Bello and Advancing remain declared. Cosi Bello receives 8 lb and is proven in this class on Polytrack, while Advancing can help set a strong pace. Asuka has already won at this level and can secure a handy position from stall 2.",
+      "day_review_reason": "KEEP on the Watchlist. Fantastic Fox is a non-runner. Advancing remains the main pace influence and Cosi Bello's receiving 8 lb and recent Class 2 Polytrack second still give him a route. Asuka retains the class and draw advantages.",
       "day_review_active_rivals": [
         {
           "rank": 1,
@@ -28603,9 +28638,32 @@
           "horse_id": "hrs_49821590"
         }
       ],
-      "day_review_non_runners": [],
-      "day_review_field_size": 8,
-      "day_review_going": "POLYTRACK: STANDARD"
+      "day_review_non_runners": [
+        "Fantastic Fox"
+      ],
+      "day_review_field_size": 7,
+      "day_review_going": "POLYTRACK: STANDARD",
+      "booked_at": "2026-12-10T13:08:09Z",
+      "booking_type": "PRE_OFF",
+      "advance_approved_at": "2026-12-09T16:30:53Z",
+      "advance_approval_text": "Ok add them all to the app please",
+      "price_approval_text": "Approve horses at recent prices and add to app please.",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 217.3913043478261,
+        "required_stake_decimal": "217.3913043478260869565217391304",
+        "displayed_stake_gbp": 217.39,
+        "potential_net_profit_gbp": 206.52173913043478,
+        "potential_net_profit_decimal": "206.5217391304347826086956521739",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 32.86
+      }
     }
   ]
 }
