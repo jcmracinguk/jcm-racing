@@ -27943,7 +27943,7 @@
       "price_observed_at": "2026-12-10T09:07:30.564713+00:00",
       "booked_profit_gbp": 0,
       "booked_profit_decimal": "0",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": true,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -28165,7 +28165,61 @@
       ],
       "day_review_field_size": 5,
       "day_review_going": "GOOD TO SOFT, Good in places (GoingStick: 5.1)",
-      "last_indicative_lay_odds": 4.4
+      "last_indicative_lay_odds": 4.4,
+      "position": "3",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-10",
+      "result_off_time_uk": "13:55",
+      "result_course": "Warwick",
+      "result_horse": "Miss Wood",
+      "result_off_dt": "2026-12-10T13:55:00+00:00",
+      "result_retrieved_at": "2026-12-10T14:09:19.884742Z",
+      "result_race_id": "rac_32307133326",
+      "result_horse_id": "hrs_41324717",
+      "result_website_race_id": "952674",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-10/warwick/952674/eventmasterscouk-lady-godiva-mares-novices-chase-listed-gbb-race",
+      "result_non_runners": [
+        "Getawhisky",
+        "Mighty Fleur"
+      ],
+      "result_website_horse_id": "1144904",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "10",
+      "selected_beaten_lengths": "13.75",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Dream Shadow",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Lau And Shaz",
+          "margin_from_previous": "10",
+          "cumulative_beaten_lengths": "10"
+        },
+        {
+          "position": "3",
+          "horse": "Miss Wood",
+          "margin_from_previous": "3 ¾",
+          "cumulative_beaten_lengths": "13.75"
+        },
+        {
+          "position": "4",
+          "horse": "Sunset Marquesa",
+          "margin_from_previous": "4",
+          "cumulative_beaten_lengths": "17.75"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-10/warwick/952674/eventmasterscouk-lady-godiva-mares-novices-chase-listed-gbb-race",
+      "margin_retrieved_at": "2026-12-10T14:09:19.884742Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "3rd",
+      "winner": "Dream Shadow"
     },
     {
       "race_date": "2026-12-10",
