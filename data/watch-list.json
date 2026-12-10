@@ -28608,9 +28608,9 @@
       "lay_odds": 3.3,
       "available_stake_gbp": 14.29,
       "price_observed_at": "2026-12-10T09:07:30.687237+00:00",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
-      "result_status": "PENDING",
+      "booked_profit_gbp": 206.52173913043478,
+      "booked_profit_decimal": "206.5217391304347826086956521",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -28836,12 +28836,83 @@
         "potential_net_profit_decimal": "206.5217391304347826086956521739",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": 206.52173913043478,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
         "displayed_liability_gbp": 32.86
-      }
+      },
+      "position": "5",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-10",
+      "result_off_time_uk": "20:00",
+      "result_course": "Chelmsford (AW)",
+      "result_horse": "Asuka",
+      "result_off_dt": "2026-12-10T20:00:00+00:00",
+      "result_retrieved_at": "2026-12-10T20:10:33.438620Z",
+      "result_race_id": "rac_32307100397",
+      "result_horse_id": "hrs_42912506",
+      "result_website_race_id": "952669",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-10/chelmsford-city/952669/awc-season-14-has-begun-handicap",
+      "result_non_runners": [
+        "Fantastic Fox"
+      ],
+      "result_website_horse_id": "1151015",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "½",
+      "selected_beaten_lengths": "7.75",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Elan D'or",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Hard Endeavor",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "0.5"
+        },
+        {
+          "position": "3",
+          "horse": "Cosi Bello",
+          "margin_from_previous": "5",
+          "cumulative_beaten_lengths": "5.5"
+        },
+        {
+          "position": "4",
+          "horse": "Advancing",
+          "margin_from_previous": "1",
+          "cumulative_beaten_lengths": "6.5"
+        },
+        {
+          "position": "5",
+          "horse": "Asuka",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "7.75"
+        },
+        {
+          "position": "6",
+          "horse": "Two Tempting",
+          "margin_from_previous": "nse",
+          "cumulative_beaten_lengths": "7.8"
+        },
+        {
+          "position": "7",
+          "horse": "Tarkhan",
+          "margin_from_previous": "4 ¼",
+          "cumulative_beaten_lengths": "12.05"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-10/chelmsford-city/952669/awc-season-14-has-begun-handicap",
+      "margin_retrieved_at": "2026-12-10T20:10:33.438620Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "5th",
+      "winner": "Elan D'or"
     }
   ]
 }
