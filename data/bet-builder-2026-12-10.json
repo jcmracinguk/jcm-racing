@@ -320,9 +320,9 @@
       "lay_odds": 3.95,
       "available_stake_gbp": 12.07,
       "price_observed_at": "2026-12-10T09:07:30.687237+00:00",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
-      "result_status": "PENDING",
+      "booked_profit_gbp": -500.0,
+      "booked_profit_decimal": "-500",
+      "result_status": "LOSS",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -529,7 +529,7 @@
         "potential_net_profit_decimal": "161.0169491525423728813559322034",
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": -500.0,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -538,7 +538,99 @@
       "unbooked_simulation_modes": [
         "fixed",
         "manual"
-      ]
+      ],
+      "position": "1",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-10",
+      "result_off_time_uk": "19:00",
+      "result_course": "Chelmsford (AW)",
+      "result_horse": "Exotic Baby",
+      "result_off_dt": "2026-12-10T19:00:00+00:00",
+      "result_retrieved_at": "2026-12-10T19:12:34.142394Z",
+      "result_race_id": "rac_32307096523",
+      "result_horse_id": "hrs_56219436",
+      "result_website_race_id": "952667",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-10/chelmsford-city/952667/make-the-move-to-midnite-handicap",
+      "result_non_runners": [],
+      "result_website_horse_id": "1197507",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "1 ¼",
+      "selected_beaten_lengths": null,
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Exotic Baby",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Train In Vain",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "1.25"
+        },
+        {
+          "position": "3",
+          "horse": "Show Biz Kid",
+          "margin_from_previous": "1",
+          "cumulative_beaten_lengths": "2.25"
+        },
+        {
+          "position": "4",
+          "horse": "Super Hit",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "3"
+        },
+        {
+          "position": "5",
+          "horse": "R P Mcmurphy",
+          "margin_from_previous": "3",
+          "cumulative_beaten_lengths": "6"
+        },
+        {
+          "position": "6",
+          "horse": "American State",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "6.5"
+        },
+        {
+          "position": "7",
+          "horse": "Solanna",
+          "margin_from_previous": "1 ½",
+          "cumulative_beaten_lengths": "8"
+        },
+        {
+          "position": "8",
+          "horse": "Now U Have It",
+          "margin_from_previous": "3",
+          "cumulative_beaten_lengths": "11"
+        },
+        {
+          "position": "9",
+          "horse": "La Mariposa",
+          "margin_from_previous": "2 ¼",
+          "cumulative_beaten_lengths": "13.25"
+        },
+        {
+          "position": "10",
+          "horse": "Forca Timao",
+          "margin_from_previous": "3",
+          "cumulative_beaten_lengths": "16.25"
+        },
+        {
+          "position": "11",
+          "horse": "Hexagonal",
+          "margin_from_previous": "8",
+          "cumulative_beaten_lengths": "24.25"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-10/chelmsford-city/952667/make-the-move-to-midnite-handicap",
+      "margin_retrieved_at": "2026-12-10T19:12:34.142394Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "1st"
     }
   ],
   "simulation_note": "Approved exact 09:07 GMT delayed Lay prices. Paper trial assumes full stake. Full-stake matching unverified.",
