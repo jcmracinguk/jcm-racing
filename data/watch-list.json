@@ -27935,16 +27935,16 @@
       "user_approval_text": "Ok add them all to the app please",
       "user_approval_time_note": "Recorded during the publication turn.",
       "methodology_version": "evidence_and_price_review_v4_2026-11-05",
-      "review_stage": "APPROVED_ADVANCE_FORM",
-      "price_review_stage": "DAY_REVIEW_AWAITING_EXACT_APPROVAL",
-      "price_approved_at": null,
-      "lay_odds": null,
-      "available_stake_gbp": null,
+      "review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_review_stage": "RETROSPECTIVE_PAPER_BOOKING",
+      "price_approved_at": "2026-12-10T14:24:32Z",
+      "lay_odds": 4.4,
+      "available_stake_gbp": 10.48,
       "price_observed_at": "2026-12-10T09:07:30.564713+00:00",
-      "booked_profit_gbp": 0,
-      "booked_profit_decimal": "0",
+      "booked_profit_gbp": 139.7058823529412,
+      "booked_profit_decimal": "139.7058823529411764705882353",
       "result_status": "WIN",
-      "researchOnly": true,
+      "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
       "historical": false,
@@ -28019,7 +28019,7 @@
         "book_retrieved_at": "2026-12-09T07:14:59.330359+00:00",
         "use": "MARKET_IDENTITY_ONLY"
       },
-      "source": "Advance form review. Race-day Lay price and stake approval pending.",
+      "source": "Retrospective paper booking at the pre-race 09:07 GMT delayed Lay of 4.40. Full-stake matching and personal bet details unverified.",
       "pre_publication_check": {
         "decision": "KEEP",
         "form_decision": "KEEP",
@@ -28045,8 +28045,8 @@
         ]
       },
       "user_approved_text": "Add to app",
-      "results_url": "https://www.sportinglife.com/racing/results/2026-12-10",
-      "results_link_type": "Sporting Life date results — exact result pending",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-10/warwick/952674/eventmasters-co-uk-lady-godiva-mares-novices-chase-listed-gbb-race",
+      "results_link_type": "EXACT_SPORTING_LIFE_RESULT",
       "indicative_lay_odds": null,
       "lay_price_provenance": {
         "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
@@ -28072,7 +28072,7 @@
         "provider": "Betfair Exchange",
         "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
         "verification_status": "VERIFIED_API_LAY",
-        "capture_type": "RACE_DAY_INDICATIVE_PRICE",
+        "capture_type": "PRE_RACE_QUOTE_RETROSPECTIVELY_BOOKED",
         "race_day_capture": true,
         "quote_quality_note": "£10.48 displayed at 4.40 against £147.05 for £500 paper liability. Full-stake matching unverified."
       },
@@ -28136,7 +28136,7 @@
       ],
       "day_review_at": "2026-12-10T13:07:26Z",
       "day_review_decision": "PASS",
-      "day_review_reason": "PASS before the off. Getawhisky and Mighty Fleur are non-runners. Onefournine leads the revised opposition after finishing half a length behind Getawhisky on chase debut, followed by Dream Shadow, who was second at Stratford, then Lau And Shaz and Sunset Marquesa. Onefournine can race forward, but neither of the top two has a verified chase win here and the two withdrawals weaken the pace and proven chase opposition. Miss Wood can use her Grade 3 hurdle class. The 09:07 quote predates the withdrawal check.",
+      "day_review_reason": "PASS before the off. Getawhisky and Mighty Fleur are non-runners. Onefournine leads the revised opposition after finishing half a length behind Getawhisky on chase debut, followed by Dream Shadow, who was second at Stratford, then Lau And Shaz and Sunset Marquesa. Onefournine can race forward, but neither of the top two has a verified chase win here and the two withdrawals weaken the pace and proven chase opposition. Miss Wood can use her Grade 3 hurdle class. The 09:07 quote predates the withdrawal check. Retrospective paper entry authorised after the result at the frozen 09:07 Lay of 4.40.",
       "day_review_active_rivals": [
         {
           "rank": 1,
@@ -28174,11 +28174,11 @@
       "result_course": "Warwick",
       "result_horse": "Miss Wood",
       "result_off_dt": "2026-12-10T13:55:00+00:00",
-      "result_retrieved_at": "2026-12-10T14:09:19.884742Z",
+      "result_retrieved_at": "2026-12-10T14:25:11.258648Z",
       "result_race_id": "rac_32307133326",
       "result_horse_id": "hrs_41324717",
       "result_website_race_id": "952674",
-      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-10/warwick/952674/eventmasterscouk-lady-godiva-mares-novices-chase-listed-gbb-race",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-10/warwick/952674/eventmasters-co-uk-lady-godiva-mares-novices-chase-listed-gbb-race",
       "result_non_runners": [
         "Getawhisky",
         "Mighty Fleur"
@@ -28214,12 +28214,55 @@
         }
       ],
       "margin_source": "SPORTING_LIFE",
-      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-10/warwick/952674/eventmasterscouk-lady-godiva-mares-novices-chase-listed-gbb-race",
-      "margin_retrieved_at": "2026-12-10T14:09:19.884742Z",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-10/warwick/952674/eventmasters-co-uk-lady-godiva-mares-novices-chase-listed-gbb-race",
+      "margin_retrieved_at": "2026-12-10T14:25:11.258648Z",
       "margin_stage": "WEIGHEDIN",
       "margin_verification_status": "WEBSITE_CONFIRMED",
       "placing": "3rd",
-      "winner": "Dream Shadow"
+      "winner": "Dream Shadow",
+      "actual_off_dt": "2026-12-10T13:55:53Z",
+      "original_day_review_reason": "PASS before the off. Getawhisky and Mighty Fleur are non-runners. Onefournine leads the revised opposition after finishing half a length behind Getawhisky on chase debut, followed by Dream Shadow, who was second at Stratford, then Lau And Shaz and Sunset Marquesa. Onefournine can race forward, but neither of the top two has a verified chase win here and the two withdrawals weaken the pace and proven chase opposition. Miss Wood can use her Grade 3 hurdle class. The 09:07 quote predates the withdrawal check.",
+      "price_approval_text": "Approve missed for today please. I bet on her n",
+      "booking_timing": "POST_RESULT_USER_APPROVED",
+      "booking_type": "RETROSPECTIVE",
+      "booked_at": "2026-12-10T14:26:02Z",
+      "prospective_price_approval": false,
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 147.05882352941177,
+        "required_stake_decimal": "147.0588235294117647058823529",
+        "displayed_stake_gbp": 147.05,
+        "potential_net_profit_gbp": 139.7058823529412,
+        "potential_net_profit_decimal": "139.7058823529411764705882353",
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 139.7058823529412,
+        "full_stake_match_verified": false,
+        "value_status": "UNPROVEN",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 35.63
+      },
+      "result_history": [
+        {
+          "recorded_at": "2026-12-10T14:26:02Z",
+          "original_result_observed_at": "2026-12-10T14:25:11.258648Z",
+          "result_status": "WIN",
+          "position": "3",
+          "winner": "Dream Shadow",
+          "stage": "WEIGHEDIN",
+          "source_url": "https://www.sportinglife.com/racing/results/2026-12-10/warwick/952674/eventmasters-co-uk-lady-godiva-mares-novices-chase-listed-gbb-race",
+          "booked_profit_gbp": 139.7058823529412,
+          "classification": "RETROSPECTIVE_PAPER_BOOKING"
+        }
+      ],
+      "result_audit": {
+        "ranked_rival_won": true,
+        "winner_original_rank": null,
+        "winner_post_withdrawal_rank": 2,
+        "first_ranked_post_withdrawal_finish": "PU",
+        "actual_pace_mechanism": "UNVERIFIED"
+      }
     },
     {
       "race_date": "2026-12-10",
