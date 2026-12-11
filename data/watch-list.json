@@ -30014,7 +30014,7 @@
       "price_approval_text": "OK, approve all and add to app please",
       "booked_at": "2026-12-11T08:06:43Z",
       "booking_type": "PRE_OFF",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -30088,7 +30088,7 @@
       "indicative_lay_odds": 3.2,
       "available_stake_gbp": 46.96,
       "price_observed_at": "2026-12-11T07:22:46.090908+00:00",
-      "booked_profit_gbp": 215.90909090909088,
+      "booked_profit_gbp": 215.9090909090909,
       "betfair_win_market_id": "1.266683593",
       "betfair_selection_id": 70043839,
       "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266683593",
@@ -30169,7 +30169,7 @@
         "potential_net_profit_gbp": 215.90909090909088,
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 215.90909090909088,
+        "booked_profit_gbp": 215.9090909090909,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -30178,7 +30178,71 @@
       "unbooked_simulation_modes": [
         "fixed",
         "manual"
-      ]
+      ],
+      "position": "6",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-11",
+      "result_off_time_uk": "13:50",
+      "result_course": "Cheltenham",
+      "result_horse": "Emid'io Pepe",
+      "result_off_dt": "2026-12-11T13:50:00+00:00",
+      "result_retrieved_at": "2026-12-11T14:06:24.589715Z",
+      "result_race_id": "rac_32307615639",
+      "result_horse_id": "hrs_50401876",
+      "result_website_race_id": "953361",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-11/cheltenham/953361/dpd-novices-limited-handicap-chase-gbb-race",
+      "result_non_runners": [],
+      "result_website_horse_id": "1147555",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "2 ¾",
+      "selected_beaten_lengths": "12.55",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Doctors Hill",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Helnwein",
+          "margin_from_previous": "2 ¾",
+          "cumulative_beaten_lengths": "2.75"
+        },
+        {
+          "position": "3",
+          "horse": "Larzac",
+          "margin_from_previous": "1 ½",
+          "cumulative_beaten_lengths": "4.25"
+        },
+        {
+          "position": "4",
+          "horse": "De Temps En Temps",
+          "margin_from_previous": "5 ½",
+          "cumulative_beaten_lengths": "9.75"
+        },
+        {
+          "position": "5",
+          "horse": "Kingston James",
+          "margin_from_previous": "2 ½",
+          "cumulative_beaten_lengths": "12.25"
+        },
+        {
+          "position": "6",
+          "horse": "Emid'io Pepe",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "12.55"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-11/cheltenham/953361/dpd-novices-limited-handicap-chase-gbb-race",
+      "margin_retrieved_at": "2026-12-11T14:06:24.589715Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "booked_profit_decimal": "215.9090909090909090909090909",
+      "placing": "6th",
+      "winner": "Doctors Hill"
     },
     {
       "date": "2026-12-11",
