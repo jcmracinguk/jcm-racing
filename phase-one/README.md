@@ -15,3 +15,9 @@ A successful Pick or Watchlist audit reports `needs_review`. Pass and reject are
 ## Synthetic replay
 
 Run `python3 phase-one/replay_offline.py fixture.json /path/to/offline.sqlite` to exercise the workflow with recorded synthetic inputs. Supply a JSON object with `synthetic: true`, a timezone-aware `as_of` timestamp, `snapshot`, `primary`, `independent`, `challenge`, `qa` and `max_price_age_seconds`. A `price` is needed for a Pick. A fixture may set `simulate_approval: true` to exercise approval checks with a labelled synthetic approval. The replay clock stays at `as_of`, so repeated runs of the same fixture produce the same proposal and audit entry. The command prints the proposal hash and audit findings. Exit codes 0, 1 and 2 represent a completed audit, a blocked audit and a fixture error respectively. The integration suite exercises the command with a generated fixture.
+
+## Import a private Betfair capture
+
+Use `betfair_capture.import_lay_quote` with the checker cache fetched at a full Git commit SHA, the race snapshot and a `VerifiedMapping` supplied by the caller. Verify the mapping against the Racing API racecard and the exchange market independently. It carries the Racing API race and horse IDs, horse name, venue, country, exchange market ID and numeric exchange selection ID. Pass a timezone-aware audit time and a positive freshness limit. The importer checks race and runner identity, pre-off market state and the market's own retrieval time. It returns the lowest displayed Lay price and the GBP amount at that exact level. Pass this result as `price` to `offline_workflow.prepare`.
+
+The returned price remains indicative. The import preserves the delayed flag and an immutable private capture reference. Keep captures and generated journals outside the public repository. The importer works on data supplied by the caller and makes no request to the exchange.
