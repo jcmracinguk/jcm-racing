@@ -21,3 +21,11 @@ Run `python3 phase-one/replay_offline.py fixture.json /path/to/offline.sqlite` t
 Use `betfair_capture.import_lay_quote` with the checker cache fetched at a full Git commit SHA, the race snapshot and a `VerifiedMapping` supplied by the caller. Verify the mapping against the Racing API racecard and the exchange market independently. It carries the Racing API race and horse IDs, horse name, venue, country, exchange market ID and numeric exchange selection ID. Pass a timezone-aware audit time and a positive freshness limit. The importer checks race and runner identity, pre-off market state and the market's own retrieval time. It returns the lowest displayed Lay price and the GBP amount at that exact level. Pass this result as `price` to `offline_workflow.prepare`.
 
 The returned price remains indicative. The import preserves the delayed flag and an immutable private capture reference. Keep captures and generated journals outside the public repository. The importer works on data supplied by the caller and makes no request to the exchange.
+
+## Run separate local research processes
+
+Run `python3 phase-one/process_research.py race.json commands.json /path/to/offline.sqlite`. The private race file contains `snapshot` and an optional `price`. A separate trusted commands file supplies `timeout_seconds` and a `roles` object with argument arrays for `primary`, `independent`, `challenger` and `decide`. Each array starts with an absolute executable path. Use absolute paths for scripts and other files required by a command.
+
+Each command reads one JSON object on standard input and writes one JSON object on standard output. The researcher commands receive the same snapshot in separate processes and temporary working directories. The challenger receives the snapshot and both sealed reports. The decision command receives the challenge, reports and any supplied price. The runner uses the actual UTC clock and stores a proposal only after all required role calls succeed. Audit and approval use the existing journal interface.
+
+Configure commands that you trust. Separate processes and temporary directories isolate ordinary working files and inputs. The runner does not sandbox local workers or prevent them from sharing external services or files. Tests use local synthetic commands. No model backend is configured by default.
