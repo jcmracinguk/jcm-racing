@@ -30275,7 +30275,7 @@
       "price_approval_text": "OK, approve all and add to app please",
       "booked_at": "2026-12-11T08:06:43Z",
       "booking_type": "PRE_OFF",
-      "result_status": "PENDING",
+      "result_status": "LOSS",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -30337,7 +30337,7 @@
       "indicative_lay_odds": 2.32,
       "available_stake_gbp": 12.73,
       "price_observed_at": "2026-12-11T07:22:46.475867+00:00",
-      "booked_profit_gbp": 359.8484848484849,
+      "booked_profit_gbp": -500.0,
       "betfair_win_market_id": "1.266683733",
       "betfair_selection_id": 95551700,
       "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266683733",
@@ -30420,7 +30420,7 @@
         "potential_net_profit_gbp": 359.8484848484849,
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 359.8484848484849,
+        "booked_profit_gbp": -500.0,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -30429,7 +30429,79 @@
       "unbooked_simulation_modes": [
         "fixed",
         "manual"
-      ]
+      ],
+      "position": "1",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-11",
+      "result_off_time_uk": "18:00",
+      "result_course": "Southwell (AW)",
+      "result_horse": "Super Crown",
+      "result_off_dt": "2026-12-11T18:00:00+00:00",
+      "result_retrieved_at": "2026-12-11T18:36:41.244725Z",
+      "result_race_id": "rac_32307239861",
+      "result_horse_id": "hrs_58316293",
+      "result_website_race_id": "952849",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-11/southwell/952849/make-the-move-to-midnite-maiden-stakes-gbbgbbplus-race",
+      "result_non_runners": [
+        "Kepler"
+      ],
+      "result_website_horse_id": "1204851",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "1 ¼",
+      "selected_beaten_lengths": null,
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Super Crown",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Sergei Breeze",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "1.25"
+        },
+        {
+          "position": "3",
+          "horse": "Marchmont",
+          "margin_from_previous": "sh",
+          "cumulative_beaten_lengths": "1.35"
+        },
+        {
+          "position": "4",
+          "horse": "Reset",
+          "margin_from_previous": "2 ¾",
+          "cumulative_beaten_lengths": "4.1"
+        },
+        {
+          "position": "5",
+          "horse": "Camesawconkered",
+          "margin_from_previous": "6",
+          "cumulative_beaten_lengths": "10.1"
+        },
+        {
+          "position": "6",
+          "horse": "Arjwan",
+          "margin_from_previous": "6",
+          "cumulative_beaten_lengths": "16.1"
+        },
+        {
+          "position": "7",
+          "horse": "Corcordium",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "16.6"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-11/southwell/952849/make-the-move-to-midnite-maiden-stakes-gbbgbbplus-race",
+      "margin_retrieved_at": "2026-12-11T18:36:41.244725Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "booked_profit_decimal": "-500",
+      "placing": "1st",
+      "winner": "Super Crown"
     },
     {
       "date": "2026-12-11",
