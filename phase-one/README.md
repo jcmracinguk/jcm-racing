@@ -1,0 +1,13 @@
+# Phase One offline workflow
+
+Run the integration and regression suite from the repository root.
+
+```sh
+python3 -m unittest discover -s phase-one -v
+```
+
+The offline entry point is `offline_workflow.prepare`. Pass a pre-race racecard and evidence snapshot, two independent researcher callbacks, a challenge callback, a QA decision callback and an explicit timezone-aware clock. A caller may supply a frozen exchange quote. The researchers and challenger receive no quote. The QA callback receives the sealed reports, challenge and supplied quote and returns a decision with reason codes. Callbacks run in the same Python process. Copies isolate their inputs from accidental mutation. Separate execution and model access would require separate adapters.
+
+Save the proposal with `OfflineJournal.save` using a local SQLite path outside the repository. For an audit, call `OfflineJournal.audit` with the saved proposal hash, approval record, current time and explicit quote freshness limit in seconds. Approval for a Pick or Watchlist includes `decision: "approve"`, `approved_at`, `record_sha256` and `proposal_sha256`. An audit records its findings and can be repeated after a restart. Repeating the exact event is idempotent. Use `OfflineJournal.history` to retrieve the original proposal and audit attempts in insertion order.
+
+A successful Pick or Watchlist audit reports `needs_review`. Pass and reject are recorded as their own outcomes. The offline prototype supplies no authenticated approvals, remote storage, provider connections or publication capability. Use synthetic evidence and approvals for testing. Hashes check consistency between stages and an approval record. They do not authenticate someone with write access to the journal. Source quality and the current canonical racing methodology require validation before a prospective paper trial.
