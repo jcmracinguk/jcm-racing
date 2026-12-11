@@ -42,6 +42,8 @@ def prepare(snapshot, primary, independent, challenger, decide, *, clock, price=
 
     research = run_research(snapshot, primary, independent, clock=clock)
     record = {**snapshot, "reports": research["reports"]}
+    for report in record["reports"]:
+        _validate_report_shape(report)
     findings = check(record)
     if not findings["structural_pass"]:
         raise ValueError(f"Invalid research: {', '.join(findings['errors'])}")
@@ -75,6 +77,26 @@ def prepare(snapshot, primary, independent, challenger, decide, *, clock, price=
         "proposal_sha256": digest({"record": record, "challenge": challenge}),
         "publication_authorized": False,
     }
+
+
+def _validate_report_shape(report):
+    role = report["role"]
+    for key in ("runners", "shortlist", "important_passes"):
+        if not isinstance(report.get(key), list):
+            raise ValueError(f"{role} research: {key} must be an array")
+    for key in ("shortlist", "important_passes"):
+        if any(not isinstance(item, str) for item in report[key]):
+            raise ValueError(f"{role} research: {key} entries must be strings")
+    for index, runner in enumerate(report["runners"], start=1):
+        if not isinstance(runner, dict):
+            raise ValueError(f"{role} research: runner {index} must be an object")
+        for key in ("horse_id", "assessment"):
+            if not isinstance(runner.get(key), str):
+                raise ValueError(f"{role} research: runner {index} needs a string {key}")
+        for key in ("evidence_ids", "material_gaps"):
+            items = runner.get(key)
+            if not isinstance(items, list) or any(not isinstance(item, str) for item in items):
+                raise ValueError(f"{role} research: runner {index} needs a string array for {key}")
 
 
 def _countercase(verdict):

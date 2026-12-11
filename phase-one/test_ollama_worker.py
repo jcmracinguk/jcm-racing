@@ -22,7 +22,9 @@ class OllamaWorkerTests(unittest.TestCase):
         body = json.loads(generate.args[3])
         self.assertEqual(body["model"], "synthetic:latest")
         self.assertFalse(body["stream"])
-        self.assertEqual(body["format"], "json")
+        self.assertEqual(body["format"]["required"], ["runners", "shortlist", "important_passes"])
+        self.assertIn("material_gaps", body["format"]["properties"]["runners"]["items"]["required"])
+        self.assertEqual(body["options"]["temperature"], 0)
         self.assertEqual(json.loads(body["messages"][1]["content"]), {"race_id": "synthetic"})
 
     @patch("ollama_worker._request")

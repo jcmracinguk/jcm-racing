@@ -44,6 +44,7 @@ class LocalRole:
             for key in ("PATH", "SYSTEMROOT", "WINDIR")
             if key in os.environ
         }
+        environment["PYTHONUTF8"] = "1"
         with TemporaryDirectory(prefix="jcm-role-") as directory:
             try:
                 completed = subprocess.run(

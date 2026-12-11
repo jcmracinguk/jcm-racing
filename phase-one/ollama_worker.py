@@ -5,6 +5,7 @@ import http.client
 import json
 import sys
 from contextlib import closing
+from pathlib import Path
 
 from agent_controller import canonical
 
@@ -33,6 +34,33 @@ Use a Watchlist only for a fully researched candidate with a stated reason
 it falls short of a Pick. These are proposed paper decisions only.""",
 }
 MAX_RESPONSE_BYTES = 2 * 1024 * 1024
+ENVELOPE_SCHEMA = Path(__file__).with_name("schemas") / "research-envelope.schema.json"
+
+
+def _response_schema(role):
+    envelope = json.loads(ENVELOPE_SCHEMA.read_text(encoding="utf-8"))["properties"]
+    if role in ("primary", "independent"):
+        report = envelope["reports"]["items"]
+        keys = ("runners", "shortlist", "important_passes")
+        properties = {key: report["properties"][key] for key in keys}
+    elif role == "challenger":
+        properties = {
+            **envelope["challenge"]["properties"],
+            "material_objection": {"type": "boolean"},
+            "reason": {"type": "string", "minLength": 1},
+        }
+        del properties["unresolved_material_objection"]
+        keys = ("material_objection", "reason")
+    else:
+        keys = ("decision", "reason_codes")
+        properties = {key: envelope["qa"]["properties"][key] for key in keys}
+    return {
+        "type": "object",
+        "properties": properties,
+        "required": list(keys),
+        "additionalProperties": False,
+    }
+
 
 
 def _request(connection, method, path, body=None):
@@ -62,7 +90,8 @@ def run_role(payload, *, role, model, port=11434):
         output = _request(connection, "POST", "/api/chat", canonical({
             "model": model,
             "stream": False,
-            "format": "json",
+            "format": _response_schema(role),
+            "options": {"temperature": 0},
             "messages": [
                 {"role": "system", "content": (
                     ROLE_INSTRUCTIONS[role] + "\nReturn a single JSON object. "

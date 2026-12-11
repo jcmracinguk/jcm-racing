@@ -104,6 +104,12 @@ class OfflineWorkflowTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Invalid snapshot field"):
             self.prepare(primary=lambda _: self.fail("Research was called"))
 
+    def test_incomplete_report_identifies_the_role_and_field(self):
+        incomplete = deepcopy(self.report)
+        del incomplete["runners"][0]["evidence_ids"]
+        with self.assertRaisesRegex(ValueError, "independent research: runner 1.*evidence_ids"):
+            self.prepare(independent=lambda _: incomplete)
+
     def test_missing_runner_stops_before_challenge(self):
         self.report["runners"].pop()
         with self.assertRaisesRegex(ValueError, "FIELD_COVERAGE"):
