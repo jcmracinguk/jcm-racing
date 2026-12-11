@@ -30534,7 +30534,7 @@
       "price_approval_text": "OK, approve all and add to app please",
       "booked_at": "2026-12-11T08:06:43Z",
       "booking_type": "PRE_OFF",
-      "result_status": "PENDING",
+      "result_status": "LOSS",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -30608,7 +30608,7 @@
       "indicative_lay_odds": 2.34,
       "available_stake_gbp": 10.08,
       "price_observed_at": "2026-12-11T07:22:46.475867+00:00",
-      "booked_profit_gbp": 354.4776119402986,
+      "booked_profit_gbp": -500.0,
       "betfair_win_market_id": "1.266683759",
       "betfair_selection_id": 83539443,
       "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266683759",
@@ -30689,7 +30689,7 @@
         "potential_net_profit_gbp": 354.4776119402986,
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 354.4776119402986,
+        "booked_profit_gbp": -500.0,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -30698,7 +30698,59 @@
       "unbooked_simulation_modes": [
         "fixed",
         "manual"
-      ]
+      ],
+      "position": "1",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-11",
+      "result_off_time_uk": "20:00",
+      "result_course": "Southwell (AW)",
+      "result_horse": "Head For Freedom",
+      "result_off_dt": "2026-12-11T20:00:00+00:00",
+      "result_retrieved_at": "2026-12-11T20:10:43.279047Z",
+      "result_race_id": "rac_32307247609",
+      "result_horse_id": "hrs_52710343",
+      "result_website_race_id": "952853",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-11/southwell/952853/aw-trials-day-lingfield-2nd-jan-2027-handicap",
+      "result_non_runners": [],
+      "result_website_horse_id": "1184686",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "3 ½",
+      "selected_beaten_lengths": null,
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Head For Freedom",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Arishka's Dream",
+          "margin_from_previous": "3 ½",
+          "cumulative_beaten_lengths": "3.5"
+        },
+        {
+          "position": "3",
+          "horse": "Come On Over",
+          "margin_from_previous": "3 ¾",
+          "cumulative_beaten_lengths": "7.25"
+        },
+        {
+          "position": "4",
+          "horse": "Tactical Blitz",
+          "margin_from_previous": "6 ½",
+          "cumulative_beaten_lengths": "13.75"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-11/southwell/952853/aw-trials-day-lingfield-2nd-jan-2027-handicap",
+      "margin_retrieved_at": "2026-12-11T20:10:43.279047Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "booked_profit_decimal": "-500",
+      "placing": "1st",
+      "winner": "Head For Freedom"
     }
   ]
 }
