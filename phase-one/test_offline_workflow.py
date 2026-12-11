@@ -1,3 +1,6 @@
+import json
+import subprocess
+import sys
 import unittest
 from copy import deepcopy
 from datetime import timedelta
@@ -158,3 +161,33 @@ class OfflineWorkflowTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "Proposal hash mismatch"):
                 journal.save(proposal)
             self.assertEqual(journal.history(proposal["proposal_sha256"]), [])
+
+    def test_replay_command_records_synthetic_approval_and_is_repeatable(self):
+        with TemporaryDirectory() as directory:
+            fixture_path = Path(directory) / "fixture.json"
+            journal_path = Path(directory) / "offline.sqlite"
+            fixture_path.write_text(json.dumps({
+                "synthetic": True,
+                "as_of": self.now.isoformat(),
+                "snapshot": self.snapshot,
+                "primary": self.report,
+                "independent": self.report,
+                "challenge": self.verdict,
+                "qa": self.decision,
+                "price": self.price,
+                "simulate_approval": True,
+                "max_price_age_seconds": 60,
+            }), encoding="utf-8")
+            command = [
+                sys.executable, str(Path(__file__).with_name("replay_offline.py")),
+                str(fixture_path), str(journal_path),
+            ]
+            first = subprocess.run(command, check=True, capture_output=True, text=True)
+            second = subprocess.run(command, check=True, capture_output=True, text=True)
+            self.assertEqual(first.stdout, second.stdout)
+            output = json.loads(first.stdout)
+            self.assertEqual(output["status"], "needs_review")
+            self.assertFalse(output["publication_authorized"])
+            history = OfflineJournal(journal_path).history(output["proposal_sha256"])
+            self.assertEqual(len(history), 2)
+            self.assertIs(history[1]["payload"]["approval"]["synthetic"], True)
