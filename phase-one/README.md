@@ -29,3 +29,15 @@ Run `python3 phase-one/process_research.py race.json commands.json /path/to/offl
 Each command reads one JSON object on standard input and writes one JSON object on standard output. The researcher commands receive the same snapshot in separate processes and temporary working directories. The challenger receives the snapshot and both sealed reports. The decision command receives the challenge, reports and any supplied price. The runner uses the actual UTC clock and stores a proposal only after all required role calls succeed. Audit and approval use the existing journal interface.
 
 Configure commands that you trust. Separate processes and temporary directories isolate ordinary working files and inputs. The runner does not sandbox local workers or prevent them from sharing external services or files. Tests use local synthetic commands. No model backend is configured by default.
+
+## Connect an installed local Ollama model
+
+Use a local Ollama instance with cloud features disabled and an already installed model. Start or configure the instance separately using the [Ollama local-only instructions](https://docs.ollama.com/faq#how-do-i-disable-ollamas-cloud-features). Select the exact installed model name and tag. No worker command installs or downloads models.
+
+For each role in the process runner's trusted commands file, use an argument array shaped like this, with absolute paths and the corresponding role name.
+
+```json
+["/path/to/python", "/path/to/phase-one/ollama_worker.py", "primary", "installed-model:tag"]
+```
+
+The worker checks the installed model list and calls the chat endpoint on 127.0.0.1. Use `--port` only if your local instance listens on a different port. Give the process runner a timeout appropriate for your hardware and the available pre-off window. The worker creates new chat input for every role. Verify research quality with a private paper trial before relying on any outputs. The test suite uses synthetic API replies.
