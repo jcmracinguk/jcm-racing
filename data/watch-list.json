@@ -28945,7 +28945,7 @@
       "price_approval_text": "OK, approve all and add to app please",
       "booked_at": "2026-12-11T08:06:43Z",
       "booking_type": "PRE_OFF",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -29019,7 +29019,7 @@
       "indicative_lay_odds": 3.5,
       "available_stake_gbp": 13.35,
       "price_observed_at": "2026-12-11T07:22:46.090908+00:00",
-      "booked_profit_gbp": 190,
+      "booked_profit_gbp": 190.0,
       "betfair_win_market_id": "1.266683644",
       "betfair_selection_id": 90021347,
       "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266683644",
@@ -29102,7 +29102,7 @@
         "potential_net_profit_gbp": 190,
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 190,
+        "booked_profit_gbp": 190.0,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -29111,7 +29111,80 @@
       "unbooked_simulation_modes": [
         "fixed",
         "manual"
-      ]
+      ],
+      "position": "6",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-11",
+      "result_off_time_uk": "11:40",
+      "result_course": "Doncaster",
+      "result_horse": "Darius Dark",
+      "result_off_dt": "2026-12-11T11:40:00+00:00",
+      "result_retrieved_at": "2026-12-11T11:52:14.223030Z",
+      "result_race_id": "rac_32307222428",
+      "result_horse_id": "hrs_57878023",
+      "result_website_race_id": "952840",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-11/doncaster/952840/download-the-at-the-races-app-juvenile-maiden-hurdle-gbb-race",
+      "result_non_runners": [
+        "Diligo",
+        "Pass The Buck"
+      ],
+      "result_website_horse_id": "1203247",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "3 ½",
+      "selected_beaten_lengths": "26.25",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Emberelle",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Kelly Burn",
+          "margin_from_previous": "3 ½",
+          "cumulative_beaten_lengths": "3.5"
+        },
+        {
+          "position": "3",
+          "horse": "Reveur",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "4.25"
+        },
+        {
+          "position": "4",
+          "horse": "James Choice",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "4.75"
+        },
+        {
+          "position": "5",
+          "horse": "Adel",
+          "margin_from_previous": "1 ½",
+          "cumulative_beaten_lengths": "6.25"
+        },
+        {
+          "position": "6",
+          "horse": "Darius Dark",
+          "margin_from_previous": "20",
+          "cumulative_beaten_lengths": "26.25"
+        },
+        {
+          "position": "7",
+          "horse": "Beau Chastang",
+          "margin_from_previous": "21",
+          "cumulative_beaten_lengths": "47.25"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-11/doncaster/952840/download-the-at-the-races-app-juvenile-maiden-hurdle-gbb-race",
+      "margin_retrieved_at": "2026-12-11T11:52:14.223030Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "booked_profit_decimal": "190.0",
+      "placing": "6th",
+      "winner": "Emberelle"
     },
     {
       "date": "2026-12-11",
