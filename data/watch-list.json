@@ -29753,7 +29753,7 @@
       "price_approval_text": "OK, approve all and add to app please",
       "booked_at": "2026-12-11T08:06:43Z",
       "booking_type": "PRE_OFF",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -29827,7 +29827,7 @@
       "indicative_lay_odds": 2.7,
       "available_stake_gbp": 12.72,
       "price_observed_at": "2026-12-11T07:22:46.090908+00:00",
-      "booked_profit_gbp": 279.4117647058823,
+      "booked_profit_gbp": 279.4117647058824,
       "betfair_win_market_id": "1.266683587",
       "betfair_selection_id": 90147063,
       "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266683587",
@@ -29908,7 +29908,7 @@
         "potential_net_profit_gbp": 279.4117647058823,
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 279.4117647058823,
+        "booked_profit_gbp": 279.4117647058824,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -29917,7 +29917,71 @@
       "unbooked_simulation_modes": [
         "fixed",
         "manual"
-      ]
+      ],
+      "position": "2",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-11",
+      "result_off_time_uk": "13:15",
+      "result_course": "Cheltenham",
+      "result_horse": "Made In Reugny",
+      "result_off_dt": "2026-12-11T13:15:00+00:00",
+      "result_retrieved_at": "2026-12-11T13:30:24.398366Z",
+      "result_race_id": "rac_32307216617",
+      "result_horse_id": "hrs_58099503",
+      "result_website_race_id": "952837",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-11/cheltenham/952837/catesby-estates-handicap-hurdle",
+      "result_non_runners": [],
+      "result_website_horse_id": "1203857",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "nk",
+      "selected_beaten_lengths": "0.3",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Lexington Wood",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Made In Reugny",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "0.3"
+        },
+        {
+          "position": "3",
+          "horse": "Continuance",
+          "margin_from_previous": "3 ¼",
+          "cumulative_beaten_lengths": "3.55"
+        },
+        {
+          "position": "4",
+          "horse": "Without Burlington",
+          "margin_from_previous": "1",
+          "cumulative_beaten_lengths": "4.55"
+        },
+        {
+          "position": "5",
+          "horse": "King's Scholar",
+          "margin_from_previous": "2",
+          "cumulative_beaten_lengths": "6.55"
+        },
+        {
+          "position": "6",
+          "horse": "Gibbs Island",
+          "margin_from_previous": "16",
+          "cumulative_beaten_lengths": "22.55"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-11/cheltenham/952837/catesby-estates-handicap-hurdle",
+      "margin_retrieved_at": "2026-12-11T13:30:24.398366Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "booked_profit_decimal": "279.4117647058823529411764706",
+      "placing": "2nd",
+      "winner": "Lexington Wood"
     },
     {
       "date": "2026-12-11",
