@@ -1,0 +1,464 @@
+{
+  "schema_version": 2,
+  "fictional_only": true,
+  "opening_balance_gbp": 0,
+  "commission_rate": 0.05,
+  "bank_trial": {
+    "start_date": "2026-10-23",
+    "accounting_model": "ZERO_START_UNLIMITED_SIMULATED_OVERDRAFT",
+    "initial_balance_gbp": 0,
+    "percentage_benchmark_gbp": 10000,
+    "automatic_deposits": false,
+    "deposits": [],
+    "withdrawals": [],
+    "results_publish_when": "ALL_DAILY_RACES_FINISHED_AND_RESULTS_VERIFIED",
+    "performance_formula": "cumulative net profit or loss / 10000 * 100",
+    "authorization": "User replaced funded banks and top-ups with zero-start unlimited simulated overdraft; simplified results to the single £500-per-race view."
+  },
+  "preserve_device_choices": true,
+  "date": "2026-12-11",
+  "introduced_at": "2026-12-11T08:06:43Z",
+  "rows": [
+    {
+      "date": "2026-12-11",
+      "race_date": "2026-12-11",
+      "horse": "Glancing Jack",
+      "horse_id": "hrs_48240094",
+      "race_id": "rac_32307220491",
+      "course": "Cheltenham",
+      "country": "United Kingdom",
+      "off_time_uk": "15:35",
+      "scheduled_off_dt": "2026-12-11T15:35:00+00:00",
+      "race_name": "Citipost Handicap Hurdle Race (GBB Race)",
+      "going": "Good",
+      "surface": "Turf",
+      "field_size": 11,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-11/cheltenham/racecard/952839/citipost-handicap-hurdle-gbb-race",
+      "sporting_life_race_id": "952839",
+      "racecard_verified_at": "2026-12-11T08:06:43Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-11",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-12-11T08:06:43Z",
+      "added_at": "2026-12-11T08:06:43Z",
+      "user_approved_at": "2026-12-11T08:06:43Z",
+      "user_approval_text": "OK, approve all and add to app please",
+      "user_approval_time_note": "First clock check in publication turn. Reasoning transcribed from the morning review.",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_approved_at": "2026-12-11T08:06:43Z",
+      "price_approval_text": "OK, approve all and add to app please",
+      "booked_at": "2026-12-11T08:06:43Z",
+      "booking_type": "PRE_OFF",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "selection",
+      "original_status": "Selection",
+      "display_status": "Selection",
+      "selection_status": "SELECTION",
+      "original_assessment": "Strong candidate",
+      "reason": "Steps up from 2m5f and Class 3 to nearly 3m in Class 2. Walden won at this trip in Class 2 and was a recent second at it. Sir Galahad has recent placed 3m Cheltenham form.",
+      "counterargument": "Lightly raced, third here on comeback and receives 10 lb from Walden. Could improve for the trip.",
+      "original_pre_race_assessment": "Steps up from 2m5f and Class 3 to nearly 3m in Class 2. Walden won at this trip in Class 2 and was a recent second at it. Sir Galahad has recent placed 3m Cheltenham form.",
+      "identified_challengers": [
+        "Walden",
+        "Sir Galahad"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Walden",
+          "horse_id": "hrs_40132799"
+        },
+        {
+          "rank": 2,
+          "horse": "Sir Galahad",
+          "horse_id": "hrs_37207975"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Steps up from 2m5f and Class 3 to nearly 3m in Class 2. Walden won at this trip in Class 2 and was a recent second at it. Sir Galahad has recent placed 3m Cheltenham form.",
+        "counterargument": "Lightly raced, third here on comeback and receives 10 lb from Walden. Could improve for the trip.",
+        "challengers": [
+          "Walden",
+          "Sir Galahad"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Walden",
+            "horse_id": "hrs_40132799"
+          },
+          {
+            "rank": 2,
+            "horse": "Sir Galahad",
+            "horse_id": "hrs_37207975"
+          }
+        ],
+        "checked_at": "2026-12-11T08:06:43Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": 3,
+      "estimated_win_probability_percent_range": [
+        22,
+        29
+      ],
+      "estimated_lay_edge_pp_range": [
+        3.4,
+        10.4
+      ],
+      "form_confidence": "Moderate",
+      "exchange_lay_rank": 1,
+      "odds_tag": "£",
+      "lay_odds": 2.98,
+      "indicative_lay_odds": 2.98,
+      "available_stake_gbp": 34.48,
+      "price_observed_at": "2026-12-11T07:22:46.223982+00:00",
+      "booked_profit_gbp": 239.8989898989899,
+      "betfair_win_market_id": "1.266683638",
+      "betfair_selection_id": 78060233,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266683638",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "4a8f9cd9899904af9f8bf32de89c2411232b73f7",
+        "snapshot_blob_sha": "f738f2792d14ed7c65b8cdbee794534be88711f9",
+        "started_at_utc": "2026-12-11T07:22:45.723286+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-11T07:22:46.879639+00:00",
+        "retrieved_at": "2026-12-11T07:22:46.223982+00:00",
+        "retrieved_at_utc": "2026-12-11T07:22:46.223982+00:00",
+        "market_id": "1.266683638",
+        "selection_id": 78060233,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "price": 2.98,
+        "displayed_amount_gbp": 34.48,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true,
+        "quote_quality_note": "£34.48 displayed at 2.98 against £252.52 for £500 paper liability. Full-stake matching unverified."
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "4a8f9cd9899904af9f8bf32de89c2411232b73f7",
+          "snapshot_blob_sha": "f738f2792d14ed7c65b8cdbee794534be88711f9",
+          "started_at_utc": "2026-12-11T07:22:45.723286+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-11T07:22:46.879639+00:00",
+          "retrieved_at": "2026-12-11T07:22:46.223982+00:00",
+          "retrieved_at_utc": "2026-12-11T07:22:46.223982+00:00",
+          "market_id": "1.266683638",
+          "selection_id": 78060233,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "price": 2.98,
+          "displayed_amount_gbp": 34.48,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true,
+          "quote_quality_note": "£34.48 displayed at 2.98 against £252.52 for £500 paper liability. Full-stake matching unverified."
+        }
+      ],
+      "source": "Approved morning form-first paper review.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "form_decision": "KEEP",
+        "checked_at": "2026-12-11T08:06:43Z",
+        "source": "Racing API Pro, Sporting Life and delayed Betfair capture",
+        "notes": "Active selection with scheduled off later than approval. T-10 and T-3 checks pending."
+      },
+      "day_review_decision": "KEEP",
+      "day_review_reason": "Steps up from 2m5f and Class 3 to nearly 3m in Class 2. Walden won at this trip in Class 2 and was a recent second at it. Sir Galahad has recent placed 3m Cheltenham form.",
+      "day_review_non_runners": [],
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 252.52525252525254,
+        "displayed_stake_gbp": 252.52,
+        "potential_net_profit_gbp": 239.8989898989899,
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 239.8989898989899,
+        "full_stake_match_verified": false,
+        "value_status": "SUPPORTED_FORM_ESTIMATE",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 68.27
+      },
+      "unbooked_simulation_modes": [
+        "fixed",
+        "manual"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "race_date": "2026-12-11",
+      "horse": "On The Inlet",
+      "horse_id": "hrs_53240824",
+      "race_id": "rac_32307245672",
+      "course": "Southwell (AW)",
+      "country": "United Kingdom",
+      "off_time_uk": "19:30",
+      "scheduled_off_dt": "2026-12-11T19:30:00+00:00",
+      "race_name": "AWC Season 14 Has Begun Handicap Stakes",
+      "going": "Standard",
+      "surface": "AW",
+      "field_size": 11,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-11/southwell/racecard/952852/awc-season-14-has-begun-handicap",
+      "sporting_life_race_id": "952852",
+      "racecard_verified_at": "2026-12-11T08:06:43Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-11",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-12-11T08:06:43Z",
+      "added_at": "2026-12-11T08:06:43Z",
+      "user_approved_at": "2026-12-11T08:06:43Z",
+      "user_approval_text": "OK, approve all and add to app please",
+      "user_approval_time_note": "First clock check in publication turn. Reasoning transcribed from the morning review.",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_approved_at": "2026-12-11T08:06:43Z",
+      "price_approval_text": "OK, approve all and add to app please",
+      "booked_at": "2026-12-11T08:06:43Z",
+      "booking_type": "PRE_OFF",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "selection",
+      "original_status": "Selection",
+      "display_status": "Selection",
+      "selection_status": "SELECTION",
+      "original_assessment": "Strong candidate",
+      "reason": "Returns after 67 days and his AW wins were in lower grades. Seoul Force won over course and distance 13 days ago. Pietro has solid Class 4 form.",
+      "counterargument": "Can revive back on Tapeta off 72. Has won here over a mile and at Wolverhampton over 7f and receives 6 lb from Seoul Force.",
+      "original_pre_race_assessment": "Returns after 67 days and his AW wins were in lower grades. Seoul Force won over course and distance 13 days ago. Pietro has solid Class 4 form.",
+      "identified_challengers": [
+        "Seoul Force",
+        "Pietro"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Seoul Force",
+          "horse_id": "hrs_52862537"
+        },
+        {
+          "rank": 2,
+          "horse": "Pietro",
+          "horse_id": "hrs_41189743"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Returns after 67 days and his AW wins were in lower grades. Seoul Force won over course and distance 13 days ago. Pietro has solid Class 4 form.",
+        "counterargument": "Can revive back on Tapeta off 72. Has won here over a mile and at Wolverhampton over 7f and receives 6 lb from Seoul Force.",
+        "challengers": [
+          "Seoul Force",
+          "Pietro"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Seoul Force",
+            "horse_id": "hrs_52862537"
+          },
+          {
+            "rank": 2,
+            "horse": "Pietro",
+            "horse_id": "hrs_41189743"
+          }
+        ],
+        "checked_at": "2026-12-11T08:06:43Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": 3,
+      "estimated_win_probability_percent_range": [
+        12,
+        17
+      ],
+      "estimated_lay_edge_pp_range": [
+        3,
+        8
+      ],
+      "form_confidence": "Moderate",
+      "exchange_lay_rank": 1,
+      "odds_tag": "££",
+      "lay_odds": 4.8,
+      "indicative_lay_odds": 4.8,
+      "available_stake_gbp": 11.33,
+      "price_observed_at": "2026-12-11T07:22:46.475867+00:00",
+      "booked_profit_gbp": 125.00000000000001,
+      "betfair_win_market_id": "1.266683754",
+      "betfair_selection_id": 84158913,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266683754",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "4a8f9cd9899904af9f8bf32de89c2411232b73f7",
+        "snapshot_blob_sha": "f738f2792d14ed7c65b8cdbee794534be88711f9",
+        "started_at_utc": "2026-12-11T07:22:45.723286+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-11T07:22:46.879639+00:00",
+        "retrieved_at": "2026-12-11T07:22:46.475867+00:00",
+        "retrieved_at_utc": "2026-12-11T07:22:46.475867+00:00",
+        "market_id": "1.266683754",
+        "selection_id": 84158913,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "price": 4.8,
+        "displayed_amount_gbp": 11.33,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true,
+        "quote_quality_note": "£11.33 displayed at 4.80 against £131.57 for £500 paper liability. Full-stake matching unverified."
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "4a8f9cd9899904af9f8bf32de89c2411232b73f7",
+          "snapshot_blob_sha": "f738f2792d14ed7c65b8cdbee794534be88711f9",
+          "started_at_utc": "2026-12-11T07:22:45.723286+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-11T07:22:46.879639+00:00",
+          "retrieved_at": "2026-12-11T07:22:46.475867+00:00",
+          "retrieved_at_utc": "2026-12-11T07:22:46.475867+00:00",
+          "market_id": "1.266683754",
+          "selection_id": 84158913,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "price": 4.8,
+          "displayed_amount_gbp": 11.33,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true,
+          "quote_quality_note": "£11.33 displayed at 4.80 against £131.57 for £500 paper liability. Full-stake matching unverified."
+        }
+      ],
+      "source": "Approved morning form-first paper review.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "form_decision": "KEEP",
+        "checked_at": "2026-12-11T08:06:43Z",
+        "source": "Racing API Pro, Sporting Life and delayed Betfair capture",
+        "notes": "Active selection with scheduled off later than approval. T-10 and T-3 checks pending."
+      },
+      "day_review_decision": "KEEP",
+      "day_review_reason": "Returns after 67 days and his AW wins were in lower grades. Seoul Force won over course and distance 13 days ago. Pietro has solid Class 4 form.",
+      "day_review_non_runners": [],
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 131.57894736842107,
+        "displayed_stake_gbp": 131.57,
+        "potential_net_profit_gbp": 125.00000000000001,
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 125.00000000000001,
+        "full_stake_match_verified": false,
+        "value_status": "SUPPORTED_FORM_ESTIMATE",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 43.05
+      },
+      "unbooked_simulation_modes": [
+        "fixed",
+        "manual"
+      ]
+    }
+  ],
+  "simulation_note": "Approved 07:22 GMT delayed Betfair Lay prices. £500 paper liability and 5% commission. Full-stake matching unverified.",
+  "published_simulations": {
+    "recorded_at": "2026-12-11T08:06:43Z",
+    "authorization": "OK, approve all and add to app please",
+    "race": {
+      "entries": [
+        {
+          "race_id": "rac_32307220491",
+          "horse_id": "hrs_48240094",
+          "odds": 2.98,
+          "liability_cents": 50000
+        },
+        {
+          "race_id": "rac_32307245672",
+          "horse_id": "hrs_53240824",
+          "odds": 4.8,
+          "liability_cents": 50000
+        }
+      ]
+    },
+    "fixed": {
+      "entries": []
+    },
+    "manual": {
+      "entries": []
+    }
+  },
+  "published_simulation_history": [
+    {
+      "recorded_at": "2026-12-11T08:06:43Z",
+      "authorization": "OK, approve all and add to app please",
+      "race": {
+        "entries": [
+          {
+            "race_id": "rac_32307220491",
+            "horse_id": "hrs_48240094",
+            "odds": 2.98,
+            "liability_cents": 50000
+          },
+          {
+            "race_id": "rac_32307245672",
+            "horse_id": "hrs_53240824",
+            "odds": 4.8,
+            "liability_cents": 50000
+          }
+        ]
+      },
+      "fixed": {
+        "entries": []
+      },
+      "manual": {
+        "entries": []
+      }
+    }
+  ],
+  "sync_published_default_entry_keys": [
+    "2026-12-11|15:35|Cheltenham|Glancing Jack",
+    "2026-12-11|19:30|Southwell (AW)|On The Inlet"
+  ]
+}
