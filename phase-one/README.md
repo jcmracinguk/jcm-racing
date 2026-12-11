@@ -41,3 +41,10 @@ For each role in the process runner's trusted commands file, use an argument arr
 ```
 
 The worker checks the installed model list and calls the chat endpoint on 127.0.0.1. Use `--port` only if your local instance listens on a different port. Give the process runner a timeout appropriate for your hardware and the available pre-off window. The worker creates new chat input for every role. Verify research quality with a private paper trial before relying on any outputs. The test suite uses synthetic API replies.
+
+To check a model on the machine running Ollama, run
+`python phase-one/smoke_local_model.py qwen2.5:0.5b` from the repository root
+with the exact installed tag. This runs all four local roles on an artificial
+race and audits the result using a temporary journal. Expected status is
+`pass`. The exercise checks integration and abstention on this fixture. It
+does not establish research quality on real racecards.
