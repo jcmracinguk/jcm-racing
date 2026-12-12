@@ -30766,7 +30766,7 @@
       "going": "Good",
       "surface": "Turf",
       "field_size": 7,
-      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-12/cheltenham/racecard/953045",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-12/cheltenham/racecard/953045/michael-eakins-senior-novices-limited-handicap-chase-gbb-race",
       "sporting_life_race_id": "953045",
       "racecard_verified_at": "2026-12-12T11:50:54Z",
       "results_url": "https://www.sportinglife.com/racing/results/2026-12-12",
@@ -30778,7 +30778,7 @@
       "methodology_version": "evidence_and_price_review_v4_2026-11-05",
       "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
       "price_review_stage": "INDICATIVE_WATCHLIST_QUOTE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": true,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -30921,7 +30921,70 @@
         "why_not_pick": [
           "His Festival third over this course and distance is directly comparable, so the win chance is hard to discount."
         ]
-      }
+      },
+      "position": "4",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-12",
+      "result_off_time_uk": "12:40",
+      "result_course": "Cheltenham",
+      "result_horse": "Quebecois",
+      "result_off_dt": "2026-12-12T12:40:00+00:00",
+      "result_retrieved_at": "2026-12-12T15:03:28.472921Z",
+      "result_race_id": "rac_32307365766",
+      "result_horse_id": "hrs_34457262",
+      "result_website_race_id": "953045",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-12/cheltenham/953045/michael-eakins-senior-novices-limited-handicap-chase-gbb-race",
+      "result_non_runners": [],
+      "result_website_horse_id": "1128814",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "3",
+      "selected_beaten_lengths": "13",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Tormund Giantsbane",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Champagne Chic",
+          "margin_from_previous": "3",
+          "cumulative_beaten_lengths": "3"
+        },
+        {
+          "position": "3",
+          "horse": "Call Me Legend",
+          "margin_from_previous": "1",
+          "cumulative_beaten_lengths": "4"
+        },
+        {
+          "position": "4",
+          "horse": "Quebecois",
+          "margin_from_previous": "9",
+          "cumulative_beaten_lengths": "13"
+        },
+        {
+          "position": "5",
+          "horse": "Etna Bianco",
+          "margin_from_previous": "6 ½",
+          "cumulative_beaten_lengths": "19.5"
+        },
+        {
+          "position": "6",
+          "horse": "Go To War",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "20"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-12/cheltenham/953045/michael-eakins-senior-novices-limited-handicap-chase-gbb-race",
+      "margin_retrieved_at": "2026-12-12T15:03:28.472921Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "4th",
+      "winner": "Tormund Giantsbane"
     },
     {
       "date": "2026-12-12",
@@ -30937,7 +31000,7 @@
       "going": "Good To Soft",
       "surface": "Turf",
       "field_size": 8,
-      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-12/lingfield/racecard/953091",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-12/lingfield/racecard/953091/tenerife-weather-forum-handicap-chase-gbb-race",
       "sporting_life_race_id": "953091",
       "racecard_verified_at": "2026-12-12T11:50:54Z",
       "results_url": "https://www.sportinglife.com/racing/results/2026-12-12",
@@ -30949,7 +31012,7 @@
       "methodology_version": "evidence_and_price_review_v4_2026-11-05",
       "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
       "price_review_stage": "INDICATIVE_WATCHLIST_QUOTE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": true,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -31080,7 +31143,76 @@
         "why_not_pick": [
           "His prior hurdles win shows ability and leaves the chance of improvement on his return."
         ]
-      }
+      },
+      "position": "3",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-12",
+      "result_off_time_uk": "13:57",
+      "result_course": "Lingfield",
+      "result_horse": "Modern Man",
+      "result_off_dt": "2026-12-12T13:57:00+00:00",
+      "result_retrieved_at": "2026-12-12T15:03:28.472921Z",
+      "result_race_id": "rac_32307396758",
+      "result_horse_id": "hrs_46233894",
+      "result_website_race_id": "953091",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-12/lingfield/953091/tenerife-weather-forum-handicap-chase-gbb-race",
+      "result_non_runners": [],
+      "result_website_horse_id": "1204641",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "¾",
+      "selected_beaten_lengths": "3.25",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Swindon Village",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Everyonesgame",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "0.75"
+        },
+        {
+          "position": "3",
+          "horse": "Modern Man",
+          "margin_from_previous": "2 ½",
+          "cumulative_beaten_lengths": "3.25"
+        },
+        {
+          "position": "4",
+          "horse": "Mon Champion",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "3.75"
+        },
+        {
+          "position": "5",
+          "horse": "Bobby's Nelson",
+          "margin_from_previous": "34",
+          "cumulative_beaten_lengths": "37.75"
+        },
+        {
+          "position": "6",
+          "horse": "Jeu D'opale",
+          "margin_from_previous": "2 ½",
+          "cumulative_beaten_lengths": "40.25"
+        },
+        {
+          "position": "7",
+          "horse": "Icare Grandchamp",
+          "margin_from_previous": "2 ¾",
+          "cumulative_beaten_lengths": "43"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-12/lingfield/953091/tenerife-weather-forum-handicap-chase-gbb-race",
+      "margin_retrieved_at": "2026-12-12T15:03:28.472921Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "3rd",
+      "winner": "Swindon Village"
     },
     {
       "date": "2026-12-12",
@@ -31096,7 +31228,7 @@
       "going": "Good",
       "surface": "Turf",
       "field_size": 5,
-      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-12/cheltenham/racecard/953051",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-12/cheltenham/racecard/953051/read-meg-nicholls-blog-at-betmgmcouk-handicap-chase-gbb-race",
       "sporting_life_race_id": "953051",
       "racecard_verified_at": "2026-12-12T11:50:54Z",
       "results_url": "https://www.sportinglife.com/racing/results/2026-12-12",
@@ -31108,7 +31240,7 @@
       "methodology_version": "evidence_and_price_review_v4_2026-11-05",
       "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
       "price_review_stage": "INDICATIVE_WATCHLIST_QUOTE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": true,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -31253,7 +31385,60 @@
         "why_not_pick": [
           "He remains open to improvement after only two chase starts."
         ]
-      }
+      },
+      "position": "3",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-12",
+      "result_off_time_uk": "14:25",
+      "result_course": "Cheltenham",
+      "result_horse": "We're Red And Blue",
+      "result_off_dt": "2026-12-12T14:25:00+00:00",
+      "result_retrieved_at": "2026-12-12T15:03:28.472921Z",
+      "result_race_id": "rac_32307369640",
+      "result_horse_id": "hrs_39808076",
+      "result_website_race_id": "953051",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-12/cheltenham/953051/read-meg-nicholls-blog-at-betmgmcouk-handicap-chase-gbb-race",
+      "result_non_runners": [
+        "Authoceltic"
+      ],
+      "result_website_horse_id": "1136224",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "13",
+      "selected_beaten_lengths": "13.5",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Sans Bruit",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Jet Of Dreams",
+          "margin_from_previous": "13",
+          "cumulative_beaten_lengths": "13"
+        },
+        {
+          "position": "3",
+          "horse": "We're Red And Blue",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "13.5"
+        },
+        {
+          "position": "4",
+          "horse": "Calico",
+          "margin_from_previous": "33",
+          "cumulative_beaten_lengths": "46.5"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-12/cheltenham/953051/read-meg-nicholls-blog-at-betmgmcouk-handicap-chase-gbb-race",
+      "margin_retrieved_at": "2026-12-12T15:03:28.472921Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "3rd",
+      "winner": "Sans Bruit"
     },
     {
       "date": "2026-12-12",
@@ -31269,8 +31454,8 @@
       "going": "Good To Soft",
       "surface": "Turf",
       "field_size": 8,
-      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-12",
-      "sporting_life_race_id": null,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-12/lingfield/racecard/953092/elevation-scaffold-group-handicap-hurdle",
+      "sporting_life_race_id": "953092",
       "racecard_verified_at": "2026-12-12T11:50:54Z",
       "results_url": "https://www.sportinglife.com/racing/results/2026-12-12",
       "results_link_type": "DATE_RESULTS_FALLBACK",
@@ -31281,7 +31466,7 @@
       "methodology_version": "evidence_and_price_review_v4_2026-11-05",
       "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
       "price_review_stage": "INDICATIVE_WATCHLIST_QUOTE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": true,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -31412,7 +31597,76 @@
         "why_not_pick": [
           "Kildinan Prince has won over 2m6f and ran encouragingly on handicap debut after a break."
         ]
-      }
+      },
+      "position": "2",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-12",
+      "result_off_time_uk": "14:32",
+      "result_course": "Lingfield",
+      "result_horse": "Kildinan Prince",
+      "result_off_dt": "2026-12-12T14:32:00+00:00",
+      "result_retrieved_at": "2026-12-12T15:03:28.472921Z",
+      "result_race_id": "rac_32307398695",
+      "result_horse_id": "hrs_52495625",
+      "result_website_race_id": "953092",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-12/lingfield/953092/elevation-scaffold-group-handicap-hurdle",
+      "result_non_runners": [],
+      "result_website_horse_id": "1184845",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "3 ¼",
+      "selected_beaten_lengths": "3.25",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Spike Jones",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Kildinan Prince",
+          "margin_from_previous": "3 ¼",
+          "cumulative_beaten_lengths": "3.25"
+        },
+        {
+          "position": "3",
+          "horse": "Happy And Fine",
+          "margin_from_previous": "sh",
+          "cumulative_beaten_lengths": "3.35"
+        },
+        {
+          "position": "4",
+          "horse": "Icaque de L'Isle",
+          "margin_from_previous": "6 ½",
+          "cumulative_beaten_lengths": "9.85"
+        },
+        {
+          "position": "5",
+          "horse": "No Cure",
+          "margin_from_previous": "9 ½",
+          "cumulative_beaten_lengths": "19.35"
+        },
+        {
+          "position": "6",
+          "horse": "Girl Of Gold",
+          "margin_from_previous": "sh",
+          "cumulative_beaten_lengths": "19.45"
+        },
+        {
+          "position": "7",
+          "horse": "Gold In The Rivers",
+          "margin_from_previous": "4",
+          "cumulative_beaten_lengths": "23.45"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-12/lingfield/953092/elevation-scaffold-group-handicap-hurdle",
+      "margin_retrieved_at": "2026-12-12T15:03:28.472921Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "2nd",
+      "winner": "Spike Jones"
     },
     {
       "date": "2026-12-12",
@@ -31428,7 +31682,7 @@
       "going": "Good",
       "surface": "Turf",
       "field_size": 7,
-      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-12/cheltenham/racecard/953053",
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-12/cheltenham/racecard/953053/albert-bartlett-novices-hurdle-registered-as-the-bristol-novices-hurdle-grade-2-gbb-race",
       "sporting_life_race_id": "953053",
       "racecard_verified_at": "2026-12-12T11:50:54Z",
       "results_url": "https://www.sportinglife.com/racing/results/2026-12-12",
@@ -31599,8 +31853,8 @@
       "going": "Standard",
       "surface": "AW",
       "field_size": 10,
-      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-12",
-      "sporting_life_race_id": null,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-12/wolverhampton/racecard/953071/awc-season-14-has-begun-handicap",
+      "sporting_life_race_id": "953071",
       "racecard_verified_at": "2026-12-12T11:50:54Z",
       "results_url": "https://www.sportinglife.com/racing/results/2026-12-12",
       "results_link_type": "DATE_RESULTS_FALLBACK",
@@ -31770,8 +32024,8 @@
       "going": "Standard",
       "surface": "AW",
       "field_size": 7,
-      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-12",
-      "sporting_life_race_id": null,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-12/wolverhampton/racecard/953072/aw-trials-day-lingfield-2nd-jan-2027-handicap",
+      "sporting_life_race_id": "953072",
       "racecard_verified_at": "2026-12-12T11:50:54Z",
       "results_url": "https://www.sportinglife.com/racing/results/2026-12-12",
       "results_link_type": "DATE_RESULTS_FALLBACK",
