@@ -32189,7 +32189,7 @@
       "methodology_version": "evidence_and_price_review_v4_2026-11-05",
       "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
       "price_review_stage": "INDICATIVE_WATCHLIST_QUOTE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": true,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -32332,7 +32332,76 @@
         "why_not_pick": [
           "He won last time off 2 lb lower and may still be improving."
         ]
-      }
+      },
+      "position": "3",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-12",
+      "result_off_time_uk": "18:00",
+      "result_course": "Wolverhampton (AW)",
+      "result_horse": "El Fox",
+      "result_off_dt": "2026-12-12T18:00:00+00:00",
+      "result_retrieved_at": "2026-12-12T18:11:50.446592Z",
+      "result_race_id": "rac_32307431624",
+      "result_horse_id": "hrs_42846776",
+      "result_website_race_id": "953072",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-12/wolverhampton/953072/aw-trials-day-lingfield-2nd-jan-2027-handicap",
+      "result_non_runners": [],
+      "result_website_horse_id": "1150739",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "1",
+      "selected_beaten_lengths": "4.5",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "San Juanito",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Tortola",
+          "margin_from_previous": "1",
+          "cumulative_beaten_lengths": "1"
+        },
+        {
+          "position": "3",
+          "horse": "El Fox",
+          "margin_from_previous": "3 ½",
+          "cumulative_beaten_lengths": "4.5"
+        },
+        {
+          "position": "4",
+          "horse": "Yehudi",
+          "margin_from_previous": "3 ¼",
+          "cumulative_beaten_lengths": "7.75"
+        },
+        {
+          "position": "5",
+          "horse": "Bajan Bandit",
+          "margin_from_previous": "2 ½",
+          "cumulative_beaten_lengths": "10.25"
+        },
+        {
+          "position": "6",
+          "horse": "Ziggy's Condor",
+          "margin_from_previous": "6",
+          "cumulative_beaten_lengths": "16.25"
+        },
+        {
+          "position": "7",
+          "horse": "Prince Ali",
+          "margin_from_previous": "8 ½",
+          "cumulative_beaten_lengths": "24.75"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-12/wolverhampton/953072/aw-trials-day-lingfield-2nd-jan-2027-handicap",
+      "margin_retrieved_at": "2026-12-12T18:11:50.446592Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "3rd",
+      "winner": "San Juanito"
     }
   ]
 }
