@@ -31931,7 +31931,7 @@
       "methodology_version": "evidence_and_price_review_v4_2026-11-05",
       "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
       "price_review_stage": "INDICATIVE_WATCHLIST_QUOTE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": true,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -32074,7 +32074,94 @@
         "why_not_pick": [
           "Recent Class 4 placing over 6f, a class drop and proven course-and-distance form keep his win chance credible."
         ]
-      }
+      },
+      "position": "3",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-12",
+      "result_off_time_uk": "17:30",
+      "result_course": "Wolverhampton (AW)",
+      "result_horse": "Intervention",
+      "result_off_dt": "2026-12-12T17:30:00+00:00",
+      "result_retrieved_at": "2026-12-12T17:41:50.440831Z",
+      "result_race_id": "rac_32307429687",
+      "result_horse_id": "hrs_20260646",
+      "result_website_race_id": "953071",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-12/wolverhampton/953071/awc-season-14-has-begun-handicap",
+      "result_non_runners": [],
+      "result_website_horse_id": "955258",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "½",
+      "selected_beaten_lengths": "1.25",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Bomb Squad",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Bad Habits",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "0.5"
+        },
+        {
+          "position": "3",
+          "horse": "Intervention",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "1.25"
+        },
+        {
+          "position": "4",
+          "horse": "Tactical Plan",
+          "margin_from_previous": "2 ½",
+          "cumulative_beaten_lengths": "3.75"
+        },
+        {
+          "position": "5",
+          "horse": "Wish This",
+          "margin_from_previous": "hd",
+          "cumulative_beaten_lengths": "3.95"
+        },
+        {
+          "position": "6",
+          "horse": "Lady Delila",
+          "margin_from_previous": "1 ½",
+          "cumulative_beaten_lengths": "5.45"
+        },
+        {
+          "position": "7",
+          "horse": "Cooramook",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "6.2"
+        },
+        {
+          "position": "8",
+          "horse": "Beauzon",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "6.7"
+        },
+        {
+          "position": "9",
+          "horse": "Edmond Halley",
+          "margin_from_previous": "1 ¾",
+          "cumulative_beaten_lengths": "8.45"
+        },
+        {
+          "position": "10",
+          "horse": "Kit Gabriel",
+          "margin_from_previous": "4 ¾",
+          "cumulative_beaten_lengths": "13.2"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-12/wolverhampton/953071/awc-season-14-has-begun-handicap",
+      "margin_retrieved_at": "2026-12-12T17:41:50.440831Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "3rd",
+      "winner": "Bomb Squad"
     },
     {
       "date": "2026-12-12",
