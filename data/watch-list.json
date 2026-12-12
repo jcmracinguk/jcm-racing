@@ -29019,7 +29019,7 @@
       "indicative_lay_odds": 3.5,
       "available_stake_gbp": 13.35,
       "price_observed_at": "2026-12-11T07:22:46.090908+00:00",
-      "booked_profit_gbp": 190.0,
+      "booked_profit_gbp": 190,
       "betfair_win_market_id": "1.266683644",
       "betfair_selection_id": 90021347,
       "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266683644",
@@ -29102,7 +29102,7 @@
         "potential_net_profit_gbp": 190,
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 190.0,
+        "booked_profit_gbp": 190,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -29291,7 +29291,7 @@
       "indicative_lay_odds": 2.16,
       "available_stake_gbp": 19.29,
       "price_observed_at": "2026-12-11T07:22:46.090908+00:00",
-      "booked_profit_gbp": -500.0,
+      "booked_profit_gbp": -500,
       "betfair_win_market_id": "1.266683577",
       "betfair_selection_id": 96312507,
       "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266683577",
@@ -29372,7 +29372,7 @@
         "potential_net_profit_gbp": 409.4827586206896,
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": -500.0,
+        "booked_profit_gbp": -500,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -29540,7 +29540,7 @@
       "indicative_lay_odds": 1.9,
       "available_stake_gbp": 10.51,
       "price_observed_at": "2026-12-11T07:22:46.090908+00:00",
-      "booked_profit_gbp": -500.0,
+      "booked_profit_gbp": -500,
       "betfair_win_market_id": "1.266683679",
       "betfair_selection_id": 104121039,
       "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266683679",
@@ -29621,7 +29621,7 @@
         "potential_net_profit_gbp": 527.7777777777778,
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": -500.0,
+        "booked_profit_gbp": -500,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -30337,7 +30337,7 @@
       "indicative_lay_odds": 2.32,
       "available_stake_gbp": 12.73,
       "price_observed_at": "2026-12-11T07:22:46.475867+00:00",
-      "booked_profit_gbp": -500.0,
+      "booked_profit_gbp": -500,
       "betfair_win_market_id": "1.266683733",
       "betfair_selection_id": 95551700,
       "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266683733",
@@ -30420,7 +30420,7 @@
         "potential_net_profit_gbp": 359.8484848484849,
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": -500.0,
+        "booked_profit_gbp": -500,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -30608,7 +30608,7 @@
       "indicative_lay_odds": 2.34,
       "available_stake_gbp": 10.08,
       "price_observed_at": "2026-12-11T07:22:46.475867+00:00",
-      "booked_profit_gbp": -500.0,
+      "booked_profit_gbp": -500,
       "betfair_win_market_id": "1.266683759",
       "betfair_selection_id": 83539443,
       "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266683759",
@@ -30689,7 +30689,7 @@
         "potential_net_profit_gbp": 354.4776119402986,
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": -500.0,
+        "booked_profit_gbp": -500,
         "full_stake_match_verified": false,
         "value_status": "UNPROVEN",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -30751,6 +30751,1181 @@
       "booked_profit_decimal": "-500",
       "placing": "1st",
       "winner": "Head For Freedom"
+    },
+    {
+      "date": "2026-12-12",
+      "race_date": "2026-12-12",
+      "horse": "Quebecois",
+      "horse_id": "hrs_34457262",
+      "race_id": "rac_32307365766",
+      "course": "Cheltenham",
+      "country": "United Kingdom",
+      "off_time_uk": "12:40",
+      "scheduled_off_dt": "2026-12-12T12:40:00+00:00",
+      "race_name": "Michael Eakins Senior Novices' Limited Handicap Steeple Chase (GBB Race)",
+      "going": "Good",
+      "surface": "Turf",
+      "field_size": 7,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-12/cheltenham/racecard/953045",
+      "sporting_life_race_id": "953045",
+      "racecard_verified_at": "2026-12-12T11:50:54Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-12",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-12-12T11:50:54Z",
+      "added_at": "2026-12-12T11:50:54Z",
+      "user_approved_at": "2026-12-12T11:50:54Z",
+      "user_approval_text": "Ok approve all and add to the app",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
+      "price_review_stage": "INDICATIVE_WATCHLIST_QUOTE",
+      "result_status": "PENDING",
+      "researchOnly": true,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "reason": "Top weight leaves Quebecois vulnerable to Tormund Giantsbane and Champagne Chic.",
+      "counterargument": "His Festival third over this course and distance is directly comparable, so the win chance is hard to discount.",
+      "original_pre_race_assessment": "Top weight leaves Quebecois vulnerable to Tormund Giantsbane and Champagne Chic.",
+      "identified_challengers": [
+        "Tormund Giantsbane",
+        "Champagne Chic"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Tormund Giantsbane",
+          "horse_id": "hrs_40647334"
+        },
+        {
+          "rank": 2,
+          "horse": "Champagne Chic",
+          "horse_id": "hrs_48700505"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Top weight leaves Quebecois vulnerable to Tormund Giantsbane and Champagne Chic.",
+        "counterargument": "His Festival third over this course and distance is directly comparable, so the win chance is hard to discount.",
+        "challengers": [
+          "Tormund Giantsbane",
+          "Champagne Chic"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Tormund Giantsbane",
+            "horse_id": "hrs_40647334"
+          },
+          {
+            "rank": 2,
+            "horse": "Champagne Chic",
+            "horse_id": "hrs_48700505"
+          }
+        ],
+        "checked_at": "2026-12-12T11:50:54Z",
+        "evidence_status": "RACING_API_PRO"
+      },
+      "competition_confidence_percent": null,
+      "exchange_lay_rank": 2,
+      "odds_tag": "££",
+      "lay_odds": 4.9,
+      "indicative_lay_odds": 4.9,
+      "available_stake_gbp": 18.89,
+      "price_observed_at": "2026-12-12T11:35:04.923408+00:00",
+      "betfair_win_market_id": "1.266716942",
+      "betfair_selection_id": 1152177,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266716942",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "f3337c57717cb32879436d5eca0c29bf054b9f13",
+        "snapshot_blob_sha": "2881b2f380fff1d26d906b4258e8223a7f2ee808",
+        "started_at_utc": "2026-12-12T11:35:04.607334+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-12T11:35:05.299084+00:00",
+        "retrieved_at_utc": "2026-12-12T11:35:04.923408+00:00",
+        "retrieved_at": "2026-12-12T11:35:04.923408+00:00",
+        "market_id": "1.266716942",
+        "selection_id": 1152177,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "price": 4.9,
+        "displayed_amount_gbp": 18.89,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "f3337c57717cb32879436d5eca0c29bf054b9f13",
+          "snapshot_blob_sha": "2881b2f380fff1d26d906b4258e8223a7f2ee808",
+          "started_at_utc": "2026-12-12T11:35:04.607334+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-12T11:35:05.299084+00:00",
+          "retrieved_at_utc": "2026-12-12T11:35:04.923408+00:00",
+          "retrieved_at": "2026-12-12T11:35:04.923408+00:00",
+          "market_id": "1.266716942",
+          "selection_id": 1152177,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "price": 4.9,
+          "displayed_amount_gbp": 18.89,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true
+        }
+      ],
+      "source": "Approved morning form-first paper review.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "form_decision": "KEEP",
+        "checked_at": "2026-12-12T11:50:54Z",
+        "source": "Racing API Pro and delayed Betfair capture",
+        "notes": "Active in the morning capture. Scheduled off ahead of approval. T-10 and T-3 checks pending."
+      },
+      "day_review_decision": "KEEP",
+      "day_review_reason": "Top weight leaves Quebecois vulnerable to Tormund Giantsbane and Champagne Chic.",
+      "day_review_non_runners": [],
+      "watchlist_test": "Top weight leaves Quebecois vulnerable to Tormund Giantsbane and Champagne Chic.",
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "Top weight leaves Quebecois vulnerable to Tormund Giantsbane and Champagne Chic."
+        ],
+        "plain_reasons": [
+          "Top weight leaves Quebecois vulnerable to Tormund Giantsbane and Champagne Chic."
+        ],
+        "counterarguments": [
+          "His Festival third over this course and distance is directly comparable, so the win chance is hard to discount."
+        ],
+        "why_not_pick": [
+          "His Festival third over this course and distance is directly comparable, so the win chance is hard to discount."
+        ]
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "race_date": "2026-12-12",
+      "horse": "Modern Man",
+      "horse_id": "hrs_46233894",
+      "race_id": "rac_32307396758",
+      "course": "Lingfield",
+      "country": "United Kingdom",
+      "off_time_uk": "13:57",
+      "scheduled_off_dt": "2026-12-12T13:57:00+00:00",
+      "race_name": "Tenerife Weather Forum Handicap Steeple Chase (GBB Race)",
+      "going": "Good To Soft",
+      "surface": "Turf",
+      "field_size": 8,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-12/lingfield/racecard/953091",
+      "sporting_life_race_id": "953091",
+      "racecard_verified_at": "2026-12-12T11:50:54Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-12",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-12-12T11:50:54Z",
+      "added_at": "2026-12-12T11:50:54Z",
+      "user_approved_at": "2026-12-12T11:50:54Z",
+      "user_approval_text": "Ok approve all and add to the app",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
+      "price_review_stage": "INDICATIVE_WATCHLIST_QUOTE",
+      "result_status": "PENDING",
+      "researchOnly": true,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "reason": "Returns after more than a year, and Swindon Village can force the pace.",
+      "counterargument": "His prior hurdles win shows ability and leaves the chance of improvement on his return.",
+      "original_pre_race_assessment": "Returns after more than a year, and Swindon Village can force the pace.",
+      "identified_challengers": [
+        "Swindon Village"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Swindon Village",
+          "horse_id": "hrs_39568298"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Returns after more than a year, and Swindon Village can force the pace.",
+        "counterargument": "His prior hurdles win shows ability and leaves the chance of improvement on his return.",
+        "challengers": [
+          "Swindon Village"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Swindon Village",
+            "horse_id": "hrs_39568298"
+          }
+        ],
+        "checked_at": "2026-12-12T11:50:54Z",
+        "evidence_status": "RACING_API_PRO"
+      },
+      "competition_confidence_percent": null,
+      "exchange_lay_rank": 3,
+      "odds_tag": "£££",
+      "lay_odds": 6.2,
+      "indicative_lay_odds": 6.2,
+      "available_stake_gbp": 28.49,
+      "price_observed_at": "2026-12-12T11:35:04.923408+00:00",
+      "betfair_win_market_id": "1.266717002",
+      "betfair_selection_id": 17050014,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266717002",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "f3337c57717cb32879436d5eca0c29bf054b9f13",
+        "snapshot_blob_sha": "2881b2f380fff1d26d906b4258e8223a7f2ee808",
+        "started_at_utc": "2026-12-12T11:35:04.607334+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-12T11:35:05.299084+00:00",
+        "retrieved_at_utc": "2026-12-12T11:35:04.923408+00:00",
+        "retrieved_at": "2026-12-12T11:35:04.923408+00:00",
+        "market_id": "1.266717002",
+        "selection_id": 17050014,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "price": 6.2,
+        "displayed_amount_gbp": 28.49,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "f3337c57717cb32879436d5eca0c29bf054b9f13",
+          "snapshot_blob_sha": "2881b2f380fff1d26d906b4258e8223a7f2ee808",
+          "started_at_utc": "2026-12-12T11:35:04.607334+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-12T11:35:05.299084+00:00",
+          "retrieved_at_utc": "2026-12-12T11:35:04.923408+00:00",
+          "retrieved_at": "2026-12-12T11:35:04.923408+00:00",
+          "market_id": "1.266717002",
+          "selection_id": 17050014,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "price": 6.2,
+          "displayed_amount_gbp": 28.49,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true
+        }
+      ],
+      "source": "Approved morning form-first paper review.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "form_decision": "KEEP",
+        "checked_at": "2026-12-12T11:50:54Z",
+        "source": "Racing API Pro and delayed Betfair capture",
+        "notes": "Active in the morning capture. Scheduled off ahead of approval. T-10 and T-3 checks pending."
+      },
+      "day_review_decision": "KEEP",
+      "day_review_reason": "Returns after more than a year, and Swindon Village can force the pace.",
+      "day_review_non_runners": [],
+      "watchlist_test": "Returns after more than a year, and Swindon Village can force the pace.",
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "Returns after more than a year, and Swindon Village can force the pace."
+        ],
+        "plain_reasons": [
+          "Returns after more than a year, and Swindon Village can force the pace."
+        ],
+        "counterarguments": [
+          "His prior hurdles win shows ability and leaves the chance of improvement on his return."
+        ],
+        "why_not_pick": [
+          "His prior hurdles win shows ability and leaves the chance of improvement on his return."
+        ]
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "race_date": "2026-12-12",
+      "horse": "We're Red And Blue",
+      "horse_id": "hrs_39808076",
+      "race_id": "rac_32307369640",
+      "course": "Cheltenham",
+      "country": "United Kingdom",
+      "off_time_uk": "14:25",
+      "scheduled_off_dt": "2026-12-12T14:25:00+00:00",
+      "race_name": "Read Meg Nicholls' Blog At betmgm.co.uk Handicap Steeple Chase (GBB Race)",
+      "going": "Good",
+      "surface": "Turf",
+      "field_size": 5,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-12/cheltenham/racecard/953051",
+      "sporting_life_race_id": "953051",
+      "racecard_verified_at": "2026-12-12T11:50:54Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-12",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-12-12T11:50:54Z",
+      "added_at": "2026-12-12T11:50:54Z",
+      "user_approved_at": "2026-12-12T11:50:54Z",
+      "user_approval_text": "Ok approve all and add to the app",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
+      "price_review_stage": "INDICATIVE_WATCHLIST_QUOTE",
+      "result_status": "PENDING",
+      "researchOnly": true,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "reason": "Sans Bruit can lead and carries 3 lb less after the claim. Authoceltic’s withdrawal changes the pace picture.",
+      "counterargument": "He remains open to improvement after only two chase starts.",
+      "original_pre_race_assessment": "Sans Bruit can lead and carries 3 lb less after the claim. Authoceltic’s withdrawal changes the pace picture.",
+      "identified_challengers": [
+        "Sans Bruit",
+        "Calico"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Sans Bruit",
+          "horse_id": "hrs_24263722"
+        },
+        {
+          "rank": 2,
+          "horse": "Calico",
+          "horse_id": "hrs_18952458"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Sans Bruit can lead and carries 3 lb less after the claim. Authoceltic’s withdrawal changes the pace picture.",
+        "counterargument": "He remains open to improvement after only two chase starts.",
+        "challengers": [
+          "Sans Bruit",
+          "Calico"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Sans Bruit",
+            "horse_id": "hrs_24263722"
+          },
+          {
+            "rank": 2,
+            "horse": "Calico",
+            "horse_id": "hrs_18952458"
+          }
+        ],
+        "checked_at": "2026-12-12T11:50:54Z",
+        "evidence_status": "RACING_API_PRO"
+      },
+      "competition_confidence_percent": null,
+      "exchange_lay_rank": 1,
+      "odds_tag": "£",
+      "lay_odds": 2.72,
+      "indicative_lay_odds": 2.72,
+      "available_stake_gbp": 94.77,
+      "price_observed_at": "2026-12-12T11:35:04.923408+00:00",
+      "betfair_win_market_id": "1.266716961",
+      "betfair_selection_id": 66378870,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266716961",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "f3337c57717cb32879436d5eca0c29bf054b9f13",
+        "snapshot_blob_sha": "2881b2f380fff1d26d906b4258e8223a7f2ee808",
+        "started_at_utc": "2026-12-12T11:35:04.607334+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-12T11:35:05.299084+00:00",
+        "retrieved_at_utc": "2026-12-12T11:35:04.923408+00:00",
+        "retrieved_at": "2026-12-12T11:35:04.923408+00:00",
+        "market_id": "1.266716961",
+        "selection_id": 66378870,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "price": 2.72,
+        "displayed_amount_gbp": 94.77,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "f3337c57717cb32879436d5eca0c29bf054b9f13",
+          "snapshot_blob_sha": "2881b2f380fff1d26d906b4258e8223a7f2ee808",
+          "started_at_utc": "2026-12-12T11:35:04.607334+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-12T11:35:05.299084+00:00",
+          "retrieved_at_utc": "2026-12-12T11:35:04.923408+00:00",
+          "retrieved_at": "2026-12-12T11:35:04.923408+00:00",
+          "market_id": "1.266716961",
+          "selection_id": 66378870,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "price": 2.72,
+          "displayed_amount_gbp": 94.77,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true
+        }
+      ],
+      "source": "Approved morning form-first paper review.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "form_decision": "KEEP",
+        "checked_at": "2026-12-12T11:50:54Z",
+        "source": "Racing API Pro and delayed Betfair capture",
+        "notes": "Active in the morning capture. Scheduled off ahead of approval. T-10 and T-3 checks pending."
+      },
+      "day_review_decision": "KEEP",
+      "day_review_reason": "Sans Bruit can lead and carries 3 lb less after the claim. Authoceltic’s withdrawal changes the pace picture.",
+      "day_review_non_runners": [
+        "Authoceltic"
+      ],
+      "watchlist_test": "Sans Bruit can lead and carries 3 lb less after the claim. Authoceltic’s withdrawal changes the pace picture.",
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "Sans Bruit can lead and carries 3 lb less after the claim. Authoceltic’s withdrawal changes the pace picture."
+        ],
+        "plain_reasons": [
+          "Sans Bruit can lead and carries 3 lb less after the claim. Authoceltic’s withdrawal changes the pace picture."
+        ],
+        "counterarguments": [
+          "He remains open to improvement after only two chase starts."
+        ],
+        "why_not_pick": [
+          "He remains open to improvement after only two chase starts."
+        ]
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "race_date": "2026-12-12",
+      "horse": "Kildinan Prince",
+      "horse_id": "hrs_52495625",
+      "race_id": "rac_32307398695",
+      "course": "Lingfield",
+      "country": "United Kingdom",
+      "off_time_uk": "14:32",
+      "scheduled_off_dt": "2026-12-12T14:32:00+00:00",
+      "race_name": "Elevation Scaffold Group Handicap Hurdle Race (Challenger Stayers Hurdle Series Qualifier)",
+      "going": "Good To Soft",
+      "surface": "Turf",
+      "field_size": 8,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-12",
+      "sporting_life_race_id": null,
+      "racecard_verified_at": "2026-12-12T11:50:54Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-12",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-12-12T11:50:54Z",
+      "added_at": "2026-12-12T11:50:54Z",
+      "user_approved_at": "2026-12-12T11:50:54Z",
+      "user_approval_text": "Ok approve all and add to the app",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
+      "price_review_stage": "INDICATIVE_WATCHLIST_QUOTE",
+      "result_status": "PENDING",
+      "researchOnly": true,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "reason": "Spike Jones has a close third over this course and distance.",
+      "counterargument": "Kildinan Prince has won over 2m6f and ran encouragingly on handicap debut after a break.",
+      "original_pre_race_assessment": "Spike Jones has a close third over this course and distance.",
+      "identified_challengers": [
+        "Spike Jones"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Spike Jones",
+          "horse_id": "hrs_26459993"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Spike Jones has a close third over this course and distance.",
+        "counterargument": "Kildinan Prince has won over 2m6f and ran encouragingly on handicap debut after a break.",
+        "challengers": [
+          "Spike Jones"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Spike Jones",
+            "horse_id": "hrs_26459993"
+          }
+        ],
+        "checked_at": "2026-12-12T11:50:54Z",
+        "evidence_status": "RACING_API_PRO"
+      },
+      "competition_confidence_percent": null,
+      "exchange_lay_rank": 1,
+      "odds_tag": "£",
+      "lay_odds": 2.1,
+      "indicative_lay_odds": 2.1,
+      "available_stake_gbp": 64.99,
+      "price_observed_at": "2026-12-12T11:35:04.923408+00:00",
+      "betfair_win_market_id": "1.266717009",
+      "betfair_selection_id": 83583890,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266717009",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "f3337c57717cb32879436d5eca0c29bf054b9f13",
+        "snapshot_blob_sha": "2881b2f380fff1d26d906b4258e8223a7f2ee808",
+        "started_at_utc": "2026-12-12T11:35:04.607334+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-12T11:35:05.299084+00:00",
+        "retrieved_at_utc": "2026-12-12T11:35:04.923408+00:00",
+        "retrieved_at": "2026-12-12T11:35:04.923408+00:00",
+        "market_id": "1.266717009",
+        "selection_id": 83583890,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "price": 2.1,
+        "displayed_amount_gbp": 64.99,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "f3337c57717cb32879436d5eca0c29bf054b9f13",
+          "snapshot_blob_sha": "2881b2f380fff1d26d906b4258e8223a7f2ee808",
+          "started_at_utc": "2026-12-12T11:35:04.607334+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-12T11:35:05.299084+00:00",
+          "retrieved_at_utc": "2026-12-12T11:35:04.923408+00:00",
+          "retrieved_at": "2026-12-12T11:35:04.923408+00:00",
+          "market_id": "1.266717009",
+          "selection_id": 83583890,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "price": 2.1,
+          "displayed_amount_gbp": 64.99,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true
+        }
+      ],
+      "source": "Approved morning form-first paper review.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "form_decision": "KEEP",
+        "checked_at": "2026-12-12T11:50:54Z",
+        "source": "Racing API Pro and delayed Betfair capture",
+        "notes": "Active in the morning capture. Scheduled off ahead of approval. T-10 and T-3 checks pending."
+      },
+      "day_review_decision": "KEEP",
+      "day_review_reason": "Spike Jones has a close third over this course and distance.",
+      "day_review_non_runners": [],
+      "watchlist_test": "Spike Jones has a close third over this course and distance.",
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "Spike Jones has a close third over this course and distance."
+        ],
+        "plain_reasons": [
+          "Spike Jones has a close third over this course and distance."
+        ],
+        "counterarguments": [
+          "Kildinan Prince has won over 2m6f and ran encouragingly on handicap debut after a break."
+        ],
+        "why_not_pick": [
+          "Kildinan Prince has won over 2m6f and ran encouragingly on handicap debut after a break."
+        ]
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "race_date": "2026-12-12",
+      "horse": "Hitintheheadlines",
+      "horse_id": "hrs_49577976",
+      "race_id": "rac_32307371577",
+      "course": "Cheltenham",
+      "country": "United Kingdom",
+      "off_time_uk": "15:00",
+      "scheduled_off_dt": "2026-12-12T15:00:00+00:00",
+      "race_name": "Albert Bartlett Novices' Hurdle Race (Registered As The Bristol Novices' Hurdle Race) (Grade 2) (GBB Race)",
+      "going": "Good",
+      "surface": "Turf",
+      "field_size": 7,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-12/cheltenham/racecard/953053",
+      "sporting_life_race_id": "953053",
+      "racecard_verified_at": "2026-12-12T11:50:54Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-12",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-12-12T11:50:54Z",
+      "added_at": "2026-12-12T11:50:54Z",
+      "user_approved_at": "2026-12-12T11:50:54Z",
+      "user_approval_text": "Ok approve all and add to the app",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
+      "price_review_stage": "INDICATIVE_WATCHLIST_QUOTE",
+      "result_status": "PENDING",
+      "researchOnly": true,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "reason": "Lock Stock beat him by a length at level weights. Woodstock Octo is a proven 3m course winner.",
+      "counterargument": "He receives 5 lb from Lock Stock today and remains open to improvement over this trip.",
+      "original_pre_race_assessment": "Lock Stock beat him by a length at level weights. Woodstock Octo is a proven 3m course winner.",
+      "identified_challengers": [
+        "Lock Stock",
+        "Woodstock Octo"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Lock Stock",
+          "horse_id": "hrs_41072703"
+        },
+        {
+          "rank": 2,
+          "horse": "Woodstock Octo",
+          "horse_id": "hrs_17394065843"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Lock Stock beat him by a length at level weights. Woodstock Octo is a proven 3m course winner.",
+        "counterargument": "He receives 5 lb from Lock Stock today and remains open to improvement over this trip.",
+        "challengers": [
+          "Lock Stock",
+          "Woodstock Octo"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Lock Stock",
+            "horse_id": "hrs_41072703"
+          },
+          {
+            "rank": 2,
+            "horse": "Woodstock Octo",
+            "horse_id": "hrs_17394065843"
+          }
+        ],
+        "checked_at": "2026-12-12T11:50:54Z",
+        "evidence_status": "RACING_API_PRO"
+      },
+      "competition_confidence_percent": null,
+      "exchange_lay_rank": 1,
+      "odds_tag": "£",
+      "lay_odds": 2.6,
+      "indicative_lay_odds": 2.6,
+      "available_stake_gbp": 162.01,
+      "price_observed_at": "2026-12-12T11:35:05.050476+00:00",
+      "betfair_win_market_id": "1.266716967",
+      "betfair_selection_id": 90579880,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266716967",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "f3337c57717cb32879436d5eca0c29bf054b9f13",
+        "snapshot_blob_sha": "2881b2f380fff1d26d906b4258e8223a7f2ee808",
+        "started_at_utc": "2026-12-12T11:35:04.607334+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-12T11:35:05.299084+00:00",
+        "retrieved_at_utc": "2026-12-12T11:35:05.050476+00:00",
+        "retrieved_at": "2026-12-12T11:35:05.050476+00:00",
+        "market_id": "1.266716967",
+        "selection_id": 90579880,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "price": 2.6,
+        "displayed_amount_gbp": 162.01,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "f3337c57717cb32879436d5eca0c29bf054b9f13",
+          "snapshot_blob_sha": "2881b2f380fff1d26d906b4258e8223a7f2ee808",
+          "started_at_utc": "2026-12-12T11:35:04.607334+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-12T11:35:05.299084+00:00",
+          "retrieved_at_utc": "2026-12-12T11:35:05.050476+00:00",
+          "retrieved_at": "2026-12-12T11:35:05.050476+00:00",
+          "market_id": "1.266716967",
+          "selection_id": 90579880,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "price": 2.6,
+          "displayed_amount_gbp": 162.01,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true
+        }
+      ],
+      "source": "Approved morning form-first paper review.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "form_decision": "KEEP",
+        "checked_at": "2026-12-12T11:50:54Z",
+        "source": "Racing API Pro and delayed Betfair capture",
+        "notes": "Active in the morning capture. Scheduled off ahead of approval. T-10 and T-3 checks pending."
+      },
+      "day_review_decision": "KEEP",
+      "day_review_reason": "Lock Stock beat him by a length at level weights. Woodstock Octo is a proven 3m course winner.",
+      "day_review_non_runners": [],
+      "watchlist_test": "Lock Stock beat him by a length at level weights. Woodstock Octo is a proven 3m course winner.",
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "Lock Stock beat him by a length at level weights. Woodstock Octo is a proven 3m course winner."
+        ],
+        "plain_reasons": [
+          "Lock Stock beat him by a length at level weights. Woodstock Octo is a proven 3m course winner."
+        ],
+        "counterarguments": [
+          "He receives 5 lb from Lock Stock today and remains open to improvement over this trip."
+        ],
+        "why_not_pick": [
+          "He receives 5 lb from Lock Stock today and remains open to improvement over this trip."
+        ]
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "race_date": "2026-12-12",
+      "horse": "Intervention",
+      "horse_id": "hrs_20260646",
+      "race_id": "rac_32307429687",
+      "course": "Wolverhampton (AW)",
+      "country": "United Kingdom",
+      "off_time_uk": "17:30",
+      "scheduled_off_dt": "2026-12-12T17:30:00+00:00",
+      "race_name": "AWC Season 14 Has Begun Handicap Stakes",
+      "going": "Standard",
+      "surface": "AW",
+      "field_size": 10,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-12",
+      "sporting_life_race_id": null,
+      "racecard_verified_at": "2026-12-12T11:50:54Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-12",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-12-12T11:50:54Z",
+      "added_at": "2026-12-12T11:50:54Z",
+      "user_approved_at": "2026-12-12T11:50:54Z",
+      "user_approval_text": "Ok approve all and add to the app",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
+      "price_review_stage": "INDICATIVE_WATCHLIST_QUOTE",
+      "result_status": "PENDING",
+      "researchOnly": true,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "reason": "Faded here over 7f when disputing the lead. Cooramook is a recent course-and-distance winner and Edmond Halley can press the pace.",
+      "counterargument": "Recent Class 4 placing over 6f, a class drop and proven course-and-distance form keep his win chance credible.",
+      "original_pre_race_assessment": "Faded here over 7f when disputing the lead. Cooramook is a recent course-and-distance winner and Edmond Halley can press the pace.",
+      "identified_challengers": [
+        "Cooramook",
+        "Edmond Halley"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Cooramook",
+          "horse_id": "hrs_44721740"
+        },
+        {
+          "rank": 2,
+          "horse": "Edmond Halley",
+          "horse_id": "hrs_41189694"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Faded here over 7f when disputing the lead. Cooramook is a recent course-and-distance winner and Edmond Halley can press the pace.",
+        "counterargument": "Recent Class 4 placing over 6f, a class drop and proven course-and-distance form keep his win chance credible.",
+        "challengers": [
+          "Cooramook",
+          "Edmond Halley"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Cooramook",
+            "horse_id": "hrs_44721740"
+          },
+          {
+            "rank": 2,
+            "horse": "Edmond Halley",
+            "horse_id": "hrs_41189694"
+          }
+        ],
+        "checked_at": "2026-12-12T11:50:54Z",
+        "evidence_status": "RACING_API_PRO"
+      },
+      "competition_confidence_percent": null,
+      "exchange_lay_rank": 1,
+      "odds_tag": "£",
+      "lay_odds": 2.62,
+      "indicative_lay_odds": 2.62,
+      "available_stake_gbp": 76.42,
+      "price_observed_at": "2026-12-12T11:35:05.050476+00:00",
+      "betfair_win_market_id": "1.266717247",
+      "betfair_selection_id": 27072331,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266717247",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "f3337c57717cb32879436d5eca0c29bf054b9f13",
+        "snapshot_blob_sha": "2881b2f380fff1d26d906b4258e8223a7f2ee808",
+        "started_at_utc": "2026-12-12T11:35:04.607334+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-12T11:35:05.299084+00:00",
+        "retrieved_at_utc": "2026-12-12T11:35:05.050476+00:00",
+        "retrieved_at": "2026-12-12T11:35:05.050476+00:00",
+        "market_id": "1.266717247",
+        "selection_id": 27072331,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "price": 2.62,
+        "displayed_amount_gbp": 76.42,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "f3337c57717cb32879436d5eca0c29bf054b9f13",
+          "snapshot_blob_sha": "2881b2f380fff1d26d906b4258e8223a7f2ee808",
+          "started_at_utc": "2026-12-12T11:35:04.607334+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-12T11:35:05.299084+00:00",
+          "retrieved_at_utc": "2026-12-12T11:35:05.050476+00:00",
+          "retrieved_at": "2026-12-12T11:35:05.050476+00:00",
+          "market_id": "1.266717247",
+          "selection_id": 27072331,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "price": 2.62,
+          "displayed_amount_gbp": 76.42,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true
+        }
+      ],
+      "source": "Approved morning form-first paper review.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "form_decision": "KEEP",
+        "checked_at": "2026-12-12T11:50:54Z",
+        "source": "Racing API Pro and delayed Betfair capture",
+        "notes": "Active in the morning capture. Scheduled off ahead of approval. T-10 and T-3 checks pending."
+      },
+      "day_review_decision": "KEEP",
+      "day_review_reason": "Faded here over 7f when disputing the lead. Cooramook is a recent course-and-distance winner and Edmond Halley can press the pace.",
+      "day_review_non_runners": [],
+      "watchlist_test": "Faded here over 7f when disputing the lead. Cooramook is a recent course-and-distance winner and Edmond Halley can press the pace.",
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "Faded here over 7f when disputing the lead. Cooramook is a recent course-and-distance winner and Edmond Halley can press the pace."
+        ],
+        "plain_reasons": [
+          "Faded here over 7f when disputing the lead. Cooramook is a recent course-and-distance winner and Edmond Halley can press the pace."
+        ],
+        "counterarguments": [
+          "Recent Class 4 placing over 6f, a class drop and proven course-and-distance form keep his win chance credible."
+        ],
+        "why_not_pick": [
+          "Recent Class 4 placing over 6f, a class drop and proven course-and-distance form keep his win chance credible."
+        ]
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "race_date": "2026-12-12",
+      "horse": "El Fox",
+      "horse_id": "hrs_42846776",
+      "race_id": "rac_32307431624",
+      "course": "Wolverhampton (AW)",
+      "country": "United Kingdom",
+      "off_time_uk": "18:00",
+      "scheduled_off_dt": "2026-12-12T18:00:00+00:00",
+      "race_name": "AW Trials Day - Lingfield 2nd Jan 2027 Handicap Stakes",
+      "going": "Standard",
+      "surface": "AW",
+      "field_size": 7,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-12",
+      "sporting_life_race_id": null,
+      "racecard_verified_at": "2026-12-12T11:50:54Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-12",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-12-12T11:50:54Z",
+      "added_at": "2026-12-12T11:50:54Z",
+      "user_approved_at": "2026-12-12T11:50:54Z",
+      "user_approval_text": "Ok approve all and add to the app",
+      "methodology_version": "evidence_and_price_review_v4_2026-11-05",
+      "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
+      "price_review_stage": "INDICATIVE_WATCHLIST_QUOTE",
+      "result_status": "PENDING",
+      "researchOnly": true,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "reason": "Changes track after three Southwell wins. Bajan Bandit and San Juanito have winning or close placed form over this course and distance.",
+      "counterargument": "He won last time off 2 lb lower and may still be improving.",
+      "original_pre_race_assessment": "Changes track after three Southwell wins. Bajan Bandit and San Juanito have winning or close placed form over this course and distance.",
+      "identified_challengers": [
+        "Bajan Bandit",
+        "San Juanito"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Bajan Bandit",
+          "horse_id": "hrs_30192414"
+        },
+        {
+          "rank": 2,
+          "horse": "San Juanito",
+          "horse_id": "hrs_47162094"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Changes track after three Southwell wins. Bajan Bandit and San Juanito have winning or close placed form over this course and distance.",
+        "counterargument": "He won last time off 2 lb lower and may still be improving.",
+        "challengers": [
+          "Bajan Bandit",
+          "San Juanito"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Bajan Bandit",
+            "horse_id": "hrs_30192414"
+          },
+          {
+            "rank": 2,
+            "horse": "San Juanito",
+            "horse_id": "hrs_47162094"
+          }
+        ],
+        "checked_at": "2026-12-12T11:50:54Z",
+        "evidence_status": "RACING_API_PRO"
+      },
+      "competition_confidence_percent": null,
+      "exchange_lay_rank": 1,
+      "odds_tag": "££",
+      "lay_odds": 4.1,
+      "indicative_lay_odds": 4.1,
+      "available_stake_gbp": 47.7,
+      "price_observed_at": "2026-12-12T11:35:05.178226+00:00",
+      "betfair_win_market_id": "1.266717253",
+      "betfair_selection_id": 71121083,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266717253",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "f3337c57717cb32879436d5eca0c29bf054b9f13",
+        "snapshot_blob_sha": "2881b2f380fff1d26d906b4258e8223a7f2ee808",
+        "started_at_utc": "2026-12-12T11:35:04.607334+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-12T11:35:05.299084+00:00",
+        "retrieved_at_utc": "2026-12-12T11:35:05.178226+00:00",
+        "retrieved_at": "2026-12-12T11:35:05.178226+00:00",
+        "market_id": "1.266717253",
+        "selection_id": 71121083,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "price": 4.1,
+        "displayed_amount_gbp": 47.7,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "f3337c57717cb32879436d5eca0c29bf054b9f13",
+          "snapshot_blob_sha": "2881b2f380fff1d26d906b4258e8223a7f2ee808",
+          "started_at_utc": "2026-12-12T11:35:04.607334+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-12T11:35:05.299084+00:00",
+          "retrieved_at_utc": "2026-12-12T11:35:05.178226+00:00",
+          "retrieved_at": "2026-12-12T11:35:05.178226+00:00",
+          "market_id": "1.266717253",
+          "selection_id": 71121083,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "price": 4.1,
+          "displayed_amount_gbp": 47.7,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true
+        }
+      ],
+      "source": "Approved morning form-first paper review.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "form_decision": "KEEP",
+        "checked_at": "2026-12-12T11:50:54Z",
+        "source": "Racing API Pro and delayed Betfair capture",
+        "notes": "Active in the morning capture. Scheduled off ahead of approval. T-10 and T-3 checks pending."
+      },
+      "day_review_decision": "KEEP",
+      "day_review_reason": "Changes track after three Southwell wins. Bajan Bandit and San Juanito have winning or close placed form over this course and distance.",
+      "day_review_non_runners": [],
+      "watchlist_test": "Changes track after three Southwell wins. Bajan Bandit and San Juanito have winning or close placed form over this course and distance.",
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "Changes track after three Southwell wins. Bajan Bandit and San Juanito have winning or close placed form over this course and distance."
+        ],
+        "plain_reasons": [
+          "Changes track after three Southwell wins. Bajan Bandit and San Juanito have winning or close placed form over this course and distance."
+        ],
+        "counterarguments": [
+          "He won last time off 2 lb lower and may still be improving."
+        ],
+        "why_not_pick": [
+          "He won last time off 2 lb lower and may still be improving."
+        ]
+      }
     }
   ]
 }
