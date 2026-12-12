@@ -386,7 +386,7 @@ const refreshPickMetrics=window.jcmRefreshPickMetrics=(function(){
  refresh();
  return refresh;
 })();
-</script><script src="scripts/watch-list.js?v=20261128-auto-results"></script><script>
+</script><script src="scripts/watch-list.js?v=20261212-watchlist-liability"></script><script>
 (function(){
 const date=document.getElementById('date'),panel=document.getElementById('jcm-official-panel');
 if(!date||!panel)return;
@@ -419,7 +419,6 @@ function displayedLayOdds(r){
 function detailFor(r){const matches=cardDetails.filter(m=>Boolean(m.watchList)===Boolean(r.watchList)&&m.date===r.race_date&&m.horse===r.horse&&m.course===r.course&&m.off_time_uk===r.off_time_uk);return matches.length===1?matches[0]:null;}
 function ordinal(v){const n=Number(v);if(!Number.isInteger(n)||n<1)return String(v||'Not supplied');const a=n%100;return n+(a>=11&&a<=13?'th':({1:'st',2:'nd',3:'rd'}[n%10]||'th'));}
 function margin(v){if(typeof v!=='string'||!v.trim())return 'Not supplied';return /^[0-9]*[.]?[0-9]+$/.test(v)&&Number.isFinite(Number(v))?Number(v)+' lengths':v;}
-const layLiabilityGbp=500;
 const gbp=new Intl.NumberFormat('en-GB',{style:'currency',currency:'GBP'});
 function betfairWinMarketUrl(row){
  const quote=row.lay_price_provenance;
@@ -427,7 +426,7 @@ function betfairWinMarketUrl(row){
   quote.verification_status==='VERIFIED_API_LAY'?quote.market_id:null);
  return /^1\.\d+$/.test(marketId??'')?'https://www.betfair.com/exchange/plus/horse-racing/market/'+marketId:null;
 }
-function layStakeForPrice(price){
+function layStakeForPrice(price,layLiabilityGbp){
  // Work in pence using the displayed decimal odds. Round down to stay within the cap.
  const oddsHundredths=Math.round(price*100);
  return oddsHundredths>100?Math.floor(layLiabilityGbp*10000/(oddsHundredths-100))/100:null;
@@ -599,7 +598,9 @@ window.jcmShowResearchCard=(r,m=null)=>{
  const odds=indicative?r.indicative_lay_odds:displayedLayOdds(r);
  const upcoming=activeView==='todays-bets'&&r.race_date===today()&&view.css==='pending'&&
   (!r.researchOnly||publishedWatchlist)&&r.result_status!=='NR'&&Date.parse(r.scheduled_off_dt)>Date.now();
- const stake=activeView==='todays-bets'&&!passed&&!expired&&odds!==null?layStakeForPrice(odds):null;
+ const layLiabilityGbp=r.watchList?250:500;
+ const liabilityLabel='£'+layLiabilityGbp+' liability';
+ const stake=activeView==='todays-bets'&&!passed&&!expired&&odds!==null?layStakeForPrice(odds,layLiabilityGbp):null;
  const advanceMarket=activeView==='todays-bets'&&r.review_stage==='APPROVED_ADVANCE_FORM'&&
   r.researchOnly&&r.result_status==='PENDING'&&Date.parse(r.scheduled_off_dt)>Date.now();
  const exchangeUrl=upcoming||advanceMarket?betfairWinMarketUrl(r):null;
@@ -609,8 +610,8 @@ window.jcmShowResearchCard=(r,m=null)=>{
   ' and choose the pink Lay price. Check the odds before using this stake.</small>'):'';
  const priceTile=tile('Lay',stat(indicative?'Indicative Lay odds':'Lay odds',odds===null?'Unavailable':odds.toFixed(2))+
   ((indicative||publishedWatchlist)&&Number.isFinite(r.available_stake_gbp)?stat('Displayed at this price',gbp.format(r.available_stake_gbp)):'')+
-  (activeView==='todays-bets'&&!passed&&!expired?stat(indicative?'Indicative stake for £500 liability':'Lay stake for £500 liability',stake===null?'Unavailable':gbp.format(stake)):'')+
-  (passed||expired?'':stat('Net if beaten (£500 liability)',odds===null?'—':gbp.format(layLiabilityGbp*.95/(odds-1))))+
+  (activeView==='todays-bets'&&!passed&&!expired?stat((indicative?'Indicative stake for ':'Lay stake for ')+liabilityLabel,stake===null?'Unavailable':gbp.format(stake)):'')+
+  (passed||expired?'':stat('Net if beaten ('+liabilityLabel+')',odds===null?'—':gbp.format(layLiabilityGbp*.95/(odds-1))))+
   exchangeLink);
  const raceAction=card?'<button type="button" class="jcm-race-action">'+safe(card.label??'Race information')+'</button>':'';
  overlay.querySelector('#jcm-detail-content').innerHTML='<article class="jcm-result-card"><div class="jcm-result-top"><span class="jcm-result-time">'+safe(r.off_time_uk)+'</span><div class="jcm-result-course"><strong class="jcm-race-off">'+raceFlag(r)+safe(r.course)+'</strong><small>'+safe(new Date(day+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'Europe/London'}))+' · UK time</small></div>'+confidenceBox(r,true)+'</div><div class="jcm-result-summary"><span class="jcm-result-outcome '+view.css+'">'+safe(view.label)+'</span><strong class="jcm-result-finish">'+safe(finish)+'</strong></div><div class="jcm-result-body">'+tile('Selected horse','<h2>'+safe(r.horse)+'</h2><p>'+safe(m?.race_name||'Race details not supplied')+'</p>')+tile('Race winner',winner)+dayReview+assessmentTiles+priceTile+raceAction+'</div></article>';
@@ -723,5 +724,5 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadDay();
 setInterval(()=>{if(!document.hidden)loadDay();},30000);
 loadDay();
 })();
-</script><script src="scripts/fresh-tracker.js?v=20261128-full-width"></script><link rel="stylesheet" href="scripts/bet-builder.css?v=results-refresh-20261024"><script src="scripts/bet-builder.js?v=20261130-latest-races"></script><link rel="stylesheet" href="scripts/roundup.css?v=1"><script src="scripts/roundup.js?v=1"></script><script src="scripts/sport-switch.js?v=20261129-calculator"></script></body></html>
+</script><script src="scripts/fresh-tracker.js?v=20261128-full-width"></script><link rel="stylesheet" href="scripts/bet-builder.css?v=results-refresh-20261024"><script src="scripts/bet-builder.js?v=20261212-watchlist-liability"></script><link rel="stylesheet" href="scripts/roundup.css?v=1"><script src="scripts/roundup.js?v=1"></script><script src="scripts/sport-switch.js?v=20261129-calculator"></script></body></html>
 

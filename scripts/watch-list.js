@@ -1,14 +1,16 @@
 (() => {
   let request;
-  const isSettled = row => !(row.researchOnly && row.review_stage === 'APPROVED_ADVANCE_FORM') && ['WIN', 'LOSS', 'NR'].includes(row.result_status) &&
+  const isReplaySettled = row => ['WIN', 'LOSS', 'NR'].includes(row.result_status) &&
     Date.parse(row.scheduled_off_dt) <= Date.now() &&
     (!row.researchOnly || window.jcmAcceptedResult(row));
+  const isSettled = row => !(row.researchOnly && row.review_stage === 'APPROVED_ADVANCE_FORM') &&
+    isReplaySettled(row);
 
   function netCents(ledger, row) {
-    if (row.researchOnly || row.result_status === 'NR') return 0;
+    if (row.result_status === 'NR') return 0;
     if (row.result_status === 'LOSS') return -ledger.liability_gbp * 100;
     if (row.result_status !== 'WIN') return 0;
-    if (!Number.isFinite(row.lay_odds) || row.lay_odds <= 1) return 15000;
+    if (!Number.isFinite(row.lay_odds) || row.lay_odds <= 1) return ledger.unpriced_win_profit_gbp * 100;
     return Math.round(ledger.liability_gbp * (1 - ledger.commission_rate) * 100 / (row.lay_odds - 1));
   }
 
@@ -27,6 +29,7 @@
   window.jcmWatchList = {
     read,
     isSettled,
+    isReplaySettled,
     netCents,
     dateLabel(value) {
       const [year, month, day] = value.split('-');

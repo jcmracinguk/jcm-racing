@@ -303,15 +303,14 @@ function profitEntry(e){
   shortDate(e.date)+' · '+safe(e.off_time_uk)+' · '+safe(e.course)+' · '+detail+'</small>'+amount+'</div>';
 }
 function renderHubProfit(node, summary, title, fallback){
-  node.innerHTML='<details><summary class="jcm-profit-total"><span>'+safe(title)+'</span><strong class="'+(summary.total>0?'positive':summary.total<0?'negative':'')+'">'+wholePounds.format(summary.total/100)+'</strong></summary><p class="jcm-profit-record">'+summary.wins+' '+(summary.wins===1?'win':'wins')+' / '+summary.losses+' '+(summary.losses===1?'loss':'losses')+' · £500 liability per race</p><div class="jcm-profit-weeks">'+(summary.weeks.length?summary.weeks.map((w,i)=>'<section class="jcm-profit-week"><button type="button" class="jcm-profit-week-head" data-profit-week="'+w.week+'" aria-expanded="false" aria-controls="'+node.id+'-week-'+i+'"><span>WC '+shortDate(w.week)+'</span><strong class="'+(w.profit>0?'positive':w.profit<0?'negative':'')+'">'+signedMoney(w.profit)+(w.estimated?'*':'')+'</strong><span class="jcm-week-chevron" aria-hidden="true">⌄</span></button><div id="'+node.id+'-week-'+i+'" class="jcm-profit-week-detail" hidden><div class="jcm-profit-daily-stats"><div class="jcm-profit-daily-stat"><span>Weekly profit / loss</span><strong>'+signedMoney(w.profit)+'</strong></div><div class="jcm-profit-daily-stat"><span>Days active</span><strong>'+w.activeDays+'</strong></div><div class="jcm-profit-daily-stat"><span>Profit / loss per day</span><strong>'+signedMoney(w.activeDays?Math.round(w.profit/w.activeDays):0)+'</strong></div></div>'+w.entries.map(profitEntry).join('')+(w.estimated?'<small class="builder-note">* Estimate: +£'+fallback+' for a lay win or −£500 for a lay loss where no odds were recorded.</small>':'')+'</div></section>').join(''):'<p>No settled £500 bets yet.</p>')+'</div><small>5% commission on winning lays</small></details>';
+  node.innerHTML='<details><summary class="jcm-profit-total"><span>'+safe(title)+'</span><strong class="'+(summary.total>0?'positive':summary.total<0?'negative':'')+'">'+wholePounds.format(summary.total/100)+'</strong></summary><p class="jcm-profit-record">'+summary.wins+' '+(summary.wins===1?'win':'wins')+' / '+summary.losses+' '+(summary.losses===1?'loss':'losses')+' · £'+(summary.liabilityGbp??500)+' liability per race</p><div class="jcm-profit-weeks">'+(summary.weeks.length?summary.weeks.map((w,i)=>'<section class="jcm-profit-week"><button type="button" class="jcm-profit-week-head" data-profit-week="'+w.week+'" aria-expanded="false" aria-controls="'+node.id+'-week-'+i+'"><span>WC '+shortDate(w.week)+'</span><strong class="'+(w.profit>0?'positive':w.profit<0?'negative':'')+'">'+signedMoney(w.profit)+(w.estimated?'*':'')+'</strong><span class="jcm-week-chevron" aria-hidden="true">⌄</span></button><div id="'+node.id+'-week-'+i+'" class="jcm-profit-week-detail" hidden><div class="jcm-profit-daily-stats"><div class="jcm-profit-daily-stat"><span>Weekly profit / loss</span><strong>'+signedMoney(w.profit)+'</strong></div><div class="jcm-profit-daily-stat"><span>Days active</span><strong>'+w.activeDays+'</strong></div><div class="jcm-profit-daily-stat"><span>Profit / loss per day</span><strong>'+signedMoney(w.activeDays?Math.round(w.profit/w.activeDays):0)+'</strong></div></div>'+w.entries.map(profitEntry).join('')+(w.estimated?'<small class="builder-note">* Estimate: +£'+fallback+' for a lay win or −£'+(summary.liabilityGbp??500)+' for a lay loss where no odds were recorded.</small>':'')+'</div></section>').join(''):'<p>No settled bets yet.</p>')+'</div><small>5% commission on winning lays'+(summary.liabilityGbp?' · historical paper simulation':'')+'</small></details>';
   node.querySelectorAll('[data-profit-week]').forEach(button=>button.addEventListener('click',()=>{const detail=node.querySelector('#'+button.getAttribute('aria-controls')),open=button.getAttribute('aria-expanded')==='true';button.setAttribute('aria-expanded',String(!open));detail.hidden=open;}));
 }
 async function watchProfitSummary(){
  const ledger=await window.jcmWatchList.read(), weeks=new Map();
- const settled=ledger.entries.filter(window.jcmWatchList.isSettled);
+ const settled=ledger.entries.filter(window.jcmWatchList.isReplaySettled);
  let total=0,wins=0,losses=0;
  for(const row of settled){
-  if(row.researchOnly)continue;
   const date=row.race_date, week=weekCommencing(date);
   if(!weeks.has(week))weeks.set(week,{week,profit:0,days:new Set(),estimated:0,entries:[]});
   const group=weeks.get(week);
@@ -323,12 +322,12 @@ async function watchProfitSummary(){
   if(estimated)group.estimated++;
   group.entries.push({date,off_time_uk:row.off_time_uk,course:row.course,horse:row.horse,status:row.result_status,odds,profit,estimated});
  }
- return {total,wins,losses,streakEnds:window.jcmWatchStreakHistory?.(settled).completed,weeks:[...weeks.values()].sort((a,b)=>b.week.localeCompare(a.week)).map(group=>({...group,activeDays:group.days.size,entries:group.entries.sort(historyOrder)}))};
+ return {total,wins,losses,liabilityGbp:ledger.liability_gbp,unpricedWinGbp:ledger.unpriced_win_profit_gbp,streakEnds:window.jcmWatchStreakHistory?.(settled).completed,weeks:[...weeks.values()].sort((a,b)=>b.week.localeCompare(a.week)).map(group=>({...group,activeDays:group.days.size,entries:group.entries.sort(historyOrder)}))};
 }
 async function updateHubProfit(){
  const tiles=[
   ['jcm-profit-summary','Picks Profit / Loss',100,async()=>raceProfitSummary(await read('data/bet-builder-days.json'))],
-  ['jcm-watch-profit-summary','Watchlist Profit / Loss',150,watchProfitSummary]
+  ['jcm-watch-profit-summary','Watchlist Profit / Loss',null,watchProfitSummary]
  ];
  await Promise.all(tiles.map(async ([id,title,fallback,load])=>{
   const node=document.getElementById(id);if(!node)return;
@@ -337,7 +336,7 @@ async function updateHubProfit(){
    addStreakEnds(summary.weeks,history?.completed??summary.streakEnds??[]);
    const open=node.querySelector('details')?.open;
    const weeks=new Set(Array.from(node.querySelectorAll('[data-profit-week][aria-expanded="true"]'),button=>button.dataset.profitWeek));
-   renderHubProfit(node,summary,title,fallback);
+   renderHubProfit(node,summary,title,summary.unpricedWinGbp??fallback);
    if(open)node.querySelector('details').open=true;
    node.querySelectorAll('[data-profit-week]').forEach(button=>{if(weeks.has(button.dataset.profitWeek))button.click();});
   }catch(_){node.innerHTML='<p>'+safe(title)+' unavailable.</p>';}

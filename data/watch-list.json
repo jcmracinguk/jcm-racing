@@ -1,6 +1,7 @@
 {
   "schema_version": 1,
-  "liability_gbp": 500,
+  "liability_gbp": 250,
+  "unpriced_win_profit_gbp": 75,
   "commission_rate": 0.05,
   "entries": [
     {
