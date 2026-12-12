@@ -845,14 +845,14 @@
       "country": "United Kingdom",
       "off_time_uk": "16:00",
       "scheduled_off_dt": "2026-12-12T16:00:00+00:00",
-      "race_name": "Midnite It's Actually Pretty Good Handicap Stakes (Div II)",
+      "race_name": "Midnite It's Actually Pretty Good Handicap (Div 2)",
       "going": "Standard",
       "surface": "AW",
-      "field_size": 8,
+      "field_size": 7,
       "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-12/wolverhampton/racecard/953068/midnite-its-actually-pretty-good-handicap-div-2",
       "sporting_life_race_id": "953068",
       "racecard_verified_at": "2026-12-12T11:50:54Z",
-      "results_url": "https://www.sportinglife.com/racing/results/2026-12-12",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-12/wolverhampton/953068/midnite-its-actually-pretty-good-handicap-div-2",
       "results_link_type": "DATE_RESULTS_FALLBACK",
       "selected_at": "2026-12-12T11:50:54Z",
       "added_at": "2026-12-12T11:50:54Z",
@@ -861,7 +861,7 @@
       "methodology_version": "evidence_and_price_review_v4_2026-11-05",
       "review_stage": "APPROVED_RACE_DAY_BASELINE",
       "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -993,7 +993,7 @@
       "price_approval_text": "Ok approve all and add to the app",
       "booked_at": "2026-12-12T11:50:54Z",
       "booking_type": "PRE_OFF",
-      "booked_profit_gbp": 279.4117647058823,
+      "booked_profit_gbp": 279.4117647058824,
       "form_rank": 1,
       "estimated_win_probability_percent_range": [
         28,
@@ -1012,7 +1012,7 @@
         "potential_net_profit_gbp": 279.4117647058823,
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 279.4117647058823,
+        "booked_profit_gbp": 279.4117647058824,
         "full_stake_match_verified": false,
         "value_status": "SUPPORTED_FORM_ESTIMATE",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -1021,7 +1021,79 @@
       "unbooked_simulation_modes": [
         "fixed",
         "manual"
-      ]
+      ],
+      "position": "6",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-12",
+      "result_off_time_uk": "16:00",
+      "result_course": "Wolverhampton (AW)",
+      "result_horse": "Under The Sun",
+      "result_off_dt": "2026-12-12T16:00:00+00:00",
+      "result_retrieved_at": "2026-12-12T16:11:00.466679Z",
+      "result_race_id": "rac_32307681497",
+      "result_horse_id": "hrs_35767599",
+      "result_website_race_id": "953068",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-12/wolverhampton/953068/midnite-its-actually-pretty-good-handicap-div-2",
+      "result_non_runners": [
+        "Vincenzo Bellini"
+      ],
+      "result_website_horse_id": "1105708",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "1",
+      "selected_beaten_lengths": "3.05",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Outrace",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Magic Runner",
+          "margin_from_previous": "1",
+          "cumulative_beaten_lengths": "1"
+        },
+        {
+          "position": "3",
+          "horse": "Urban Road",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "1.75"
+        },
+        {
+          "position": "4",
+          "horse": "Made All",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "2.25"
+        },
+        {
+          "position": "5",
+          "horse": "Blue Hill",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "2.55"
+        },
+        {
+          "position": "6",
+          "horse": "Under The Sun",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "3.05"
+        },
+        {
+          "position": "7",
+          "horse": "Port Noir",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "4.3"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-12/wolverhampton/953068/midnite-its-actually-pretty-good-handicap-div-2",
+      "margin_retrieved_at": "2026-12-12T16:11:00.466679Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "booked_profit_decimal": "279.4117647058823529411764706",
+      "placing": "6th",
+      "winner": "Outrace"
     },
     {
       "date": "2026-12-12",
