@@ -431,11 +431,14 @@ function layStakeForPrice(price,layLiabilityGbp){
  const oddsHundredths=Math.round(price*100);
  return oddsHundredths>100?Math.floor(layLiabilityGbp*10000/(oddsHundredths-100))/100:null;
 }
+function hasDisplayResult(row){
+ return row.watchList||row.retrospective_pick_at?window.jcmWatchList.isSettled(row):window.jcmIsSettledPick(row);
+}
 function raceInformationLink(metadata,row){
  const course=row.course.toLowerCase().replace(/\s*\(aw\)/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
  const courseSlugs=course==='chelmsford'||course==='chelmsford-city'?['chelmsford','chelmsford-city']:[course];
  const sportingLife='https://www.sportinglife.com';
- const settled=row.watchList?window.jcmWatchList.isSettled(row):window.jcmIsSettledPick(row);
+ const settled=hasDisplayResult(row);
  if(settled){
   for(const value of [row.official_result_url,row.result_source_url,metadata?.results_url,row.results_url]){
    let url;
@@ -478,7 +481,7 @@ function isPublishedWatchlist(r){
   Number.isFinite(r.lay_odds)&&r.lay_odds>1;
 }
 function resultView(r){
- const settled=r.watchList?window.jcmWatchList.isSettled(r):window.jcmIsSettledPick(r);
+ const settled=hasDisplayResult(r);
  const labels={WIN:['Horse lost','win'],LOSS:['Horse won','loss'],NR:['NR','nr']};
  const value=settled?labels[r.result_status]:null;
  if(r.researchOnly&&r.day_review_decision==='PASS')return {label:'Pass',css:'pending'};
@@ -531,7 +534,7 @@ function entriesHtml(rows){
   const status=resultView(r);
   return '<button type="button" class="jcm-row jcm-research-row jcm-rating-'+confidenceTier(r)+
    (r.watchList?' jcm-watch-row':'')+'" data-research-index="'+i+'">'+raceLocationHtml(r)+'<span class="jcm-horse">'+safe(r.horse)+
-   '<small class="jcm-entry-group">'+(r.researchOnly&&r.day_review_decision==='PASS'?'Advance Watchlist':(r.watchList?'Watchlist':'Pick')+watchlistStars(r))+'</small></span><span class="jcm-status '+status.css+'">'+
+   '<small class="jcm-entry-group">'+(r.researchOnly&&r.day_review_decision==='PASS'?'Advance Watchlist':(r.watchList?'Watchlist':r.retrospective_pick_at?'Retrospective Pick':'Pick')+watchlistStars(r))+'</small></span><span class="jcm-status '+status.css+'">'+
    safe(status.label)+'</span></button>';
  }).join('');
 }
@@ -600,7 +603,8 @@ window.jcmShowResearchCard=(r,m=null)=>{
   (!r.researchOnly||publishedWatchlist)&&r.result_status!=='NR'&&Date.parse(r.scheduled_off_dt)>Date.now();
  const layLiabilityGbp=r.watchList?250:500;
  const liabilityLabel='£'+layLiabilityGbp+' liability';
- const stake=activeView==='todays-bets'&&!passed&&!expired&&odds!==null?layStakeForPrice(odds,layLiabilityGbp):null;
+ const showStake=activeView==='todays-bets'&&!passed&&!expired&&!r.retrospective_pick_at;
+ const stake=showStake&&odds!==null?layStakeForPrice(odds,layLiabilityGbp):null;
  const advanceMarket=activeView==='todays-bets'&&r.review_stage==='APPROVED_ADVANCE_FORM'&&
   r.researchOnly&&r.result_status==='PENDING'&&Date.parse(r.scheduled_off_dt)>Date.now();
  const exchangeUrl=upcoming||advanceMarket?betfairWinMarketUrl(r):null;
@@ -610,8 +614,8 @@ window.jcmShowResearchCard=(r,m=null)=>{
   ' and choose the pink Lay price. Check the odds before using this stake.</small>'):'';
  const priceTile=tile('Lay',stat(indicative?'Indicative Lay odds':'Lay odds',odds===null?'Unavailable':odds.toFixed(2))+
   ((indicative||publishedWatchlist)&&Number.isFinite(r.available_stake_gbp)?stat('Displayed at this price',gbp.format(r.available_stake_gbp)):'')+
-  (activeView==='todays-bets'&&!passed&&!expired?stat((indicative?'Indicative stake for ':'Lay stake for ')+liabilityLabel,stake===null?'Unavailable':gbp.format(stake)):'')+
-  (passed||expired?'':stat('Net if beaten ('+liabilityLabel+')',odds===null?'—':gbp.format(layLiabilityGbp*.95/(odds-1))))+
+  (showStake?stat((indicative?'Indicative stake for ':'Lay stake for ')+liabilityLabel,stake===null?'Unavailable':gbp.format(stake)):'')+
+  (passed||expired?'':stat((r.retrospective_pick_at?'Hypothetical net':'Net if beaten')+' ('+liabilityLabel+')',odds===null?'—':gbp.format(layLiabilityGbp*.95/(odds-1))))+
   exchangeLink);
  const raceAction=card?'<button type="button" class="jcm-race-action">'+safe(card.label??'Race information')+'</button>':'';
  overlay.querySelector('#jcm-detail-content').innerHTML='<article class="jcm-result-card"><div class="jcm-result-top"><span class="jcm-result-time">'+safe(r.off_time_uk)+'</span><div class="jcm-result-course"><strong class="jcm-race-off">'+raceFlag(r)+safe(r.course)+'</strong><small>'+safe(new Date(day+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'Europe/London'}))+' · UK time</small></div>'+confidenceBox(r,true)+'</div><div class="jcm-result-summary"><span class="jcm-result-outcome '+view.css+'">'+safe(view.label)+'</span><strong class="jcm-result-finish">'+safe(finish)+'</strong></div><div class="jcm-result-body">'+tile('Selected horse','<h2>'+safe(r.horse)+'</h2><p>'+safe(m?.race_name||'Race details not supplied')+'</p>')+tile('Race winner',winner)+dayReview+assessmentTiles+priceTile+raceAction+'</div></article>';
@@ -638,7 +642,8 @@ const readManifest=()=>{
 };
 async function readPicks(date){
  const feed=await window.jcmReadRacingData('data/competition-research-'+date+'.json');
- const rows=feed.high_competition;
+ if(!Array.isArray(feed.high_competition)||!Array.isArray(feed.retrospective_picks??[]))throw Error('invalid rows');
+ const rows=[...feed.high_competition,...(feed.retrospective_picks??[])];
  if(feed.schema_version!==1||feed.mode!=='research_only_not_official_picks'||feed.date!==date||
     !Array.isArray(rows)||!Array.isArray(feed.competition_watchlist)||
     rows.some(r=>r.race_date!==date||typeof r.horse!=='string'||typeof r.course!=='string'||
@@ -700,14 +705,14 @@ async function loadDay(){
    !calculatorView&&showPicks&&(internationalDay||pickDates.includes(day))?window.jcmReadRacingData('data/result-card-details-'+day+'.json').catch(()=>null):null,
   ]);
   if(version!==loadVersion)return;
-  const watchRows=(ledger?.entries??[]).filter(r=>r.race_date===day).map(row=>({
+  const watchRows=(ledger?.entries??[]).filter(r=>r.race_date===day&&!r.retrospective_pick_at).map(row=>({
    ...row,watchList:true,
   }));
   if(view==='watchlist-results'){
    displayWatchMetrics(ledger);
   }
   researchRows=[...(internationalDay?.research??[])].sort(raceOrder);
-  detailRows=[...picks,...watchRows].sort(raceOrder);
+  detailRows=[...picks,...watchRows].filter(r=>!calculatorView||!r.retrospective_pick_at).sort(raceOrder);
   if(!calculatorView&&view!=='todays-bets')detailRows=detailRows.filter(r=>resultView(r).css!=='pending');
   const pickDetails=metadata?.schema_version===1&&metadata.date===day&&Array.isArray(metadata.details)?metadata.details:[];
   cardDetails=[...pickDetails,...watchRows.map(row=>({...row,date:row.race_date,results_url:row.result_source_url}))];

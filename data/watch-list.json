@@ -34527,7 +34527,8 @@
       "margin_stage": "WEIGHEDIN",
       "margin_verification_status": "WEBSITE_CONFIRMED",
       "placing": "2nd",
-      "winner": "Gata Ban"
+      "winner": "Gata Ban",
+      "retrospective_pick_at": "2026-12-13T14:56:51Z"
     }
   ]
 }
