@@ -32647,7 +32647,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
       "price_review_stage": "INDICATIVE_WATCHLIST_QUOTE",
-      "result_status": "PENDING",
+      "result_status": "LOSS",
       "researchOnly": true,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -32796,7 +32796,106 @@
         "why_not_pick": [
           "Rattlin Home won a Bangor Class 3 novice hurdle decisively and could repeat that level."
         ]
-      }
+      },
+      "position": "1",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-13",
+      "result_off_time_uk": "12:02",
+      "result_course": "Carlisle",
+      "result_horse": "Rattlin Home",
+      "result_off_dt": "2026-12-13T12:02:00+00:00",
+      "result_retrieved_at": "2026-12-13T12:17:28.535988Z",
+      "result_race_id": "rac_32307435498",
+      "result_horse_id": "hrs_57470119",
+      "result_website_race_id": "953073",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-13/carlisle/953073/pricedup-bet-novices-hurdle-gbb-race",
+      "result_non_runners": [],
+      "result_website_horse_id": "1215634",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "4 ¼",
+      "selected_beaten_lengths": null,
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Rattlin Home",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Majordomo",
+          "margin_from_previous": "4 ¼",
+          "cumulative_beaten_lengths": "4.25"
+        },
+        {
+          "position": "3",
+          "horse": "Wicklow Way",
+          "margin_from_previous": "12",
+          "cumulative_beaten_lengths": "16.25"
+        },
+        {
+          "position": "4",
+          "horse": "Onehellofalaugh",
+          "margin_from_previous": "3 ¾",
+          "cumulative_beaten_lengths": "20"
+        },
+        {
+          "position": "5",
+          "horse": "Noble Thistle",
+          "margin_from_previous": "4 ½",
+          "cumulative_beaten_lengths": "24.5"
+        },
+        {
+          "position": "6",
+          "horse": "Eroico",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "25.75"
+        },
+        {
+          "position": "7",
+          "horse": "Old Colony",
+          "margin_from_previous": "1 ½",
+          "cumulative_beaten_lengths": "27.25"
+        },
+        {
+          "position": "8",
+          "horse": "Pfingstberg",
+          "margin_from_previous": "1 ¾",
+          "cumulative_beaten_lengths": "29"
+        },
+        {
+          "position": "9",
+          "horse": "Black Aquila",
+          "margin_from_previous": "5",
+          "cumulative_beaten_lengths": "34"
+        },
+        {
+          "position": "10",
+          "horse": "Office Banter",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "35.25"
+        },
+        {
+          "position": "11",
+          "horse": "Abbey Farmer",
+          "margin_from_previous": "2",
+          "cumulative_beaten_lengths": "37.25"
+        },
+        {
+          "position": "12",
+          "horse": "Mymatemac",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "38"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-13/carlisle/953073/pricedup-bet-novices-hurdle-gbb-race",
+      "margin_retrieved_at": "2026-12-13T12:17:28.535988Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "1st",
+      "winner": "Rattlin Home"
     },
     {
       "date": "2026-12-13",
