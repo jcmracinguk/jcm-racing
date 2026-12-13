@@ -365,23 +365,23 @@
       "results_link_type": "DATE_RESULTS_FALLBACK",
       "selected_at": "2026-12-13T10:20:00Z",
       "added_at": "2026-12-13T10:20:00Z",
-      "user_approved_at": "2026-12-13T10:20:00Z",
-      "user_approval_text": "Approve and add to app please",
+      "user_approved_at": "2026-12-13T10:49:43Z",
+      "user_approval_text": "Update the app then please",
       "methodology_version": "challenged_form_first_2026-12-13",
-      "review_stage": "APPROVED_RACE_DAY_BASELINE",
-      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
+      "price_review_stage": "INDICATIVE_WATCHLIST_QUOTE",
       "result_status": "PENDING",
-      "researchOnly": false,
+      "researchOnly": true,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
       "historical": false,
-      "tier": "selection",
+      "tier": "watchlist",
       "original_status": "Selection",
-      "display_status": "Selection",
-      "selection_status": "SELECTION",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
       "original_assessment": "Selection",
-      "reason": "Her comparable staying chase placings were well held. Gata Ban has already won over the course and distance and fought back after being headed.",
-      "counterargument": "She stays around three miles, drops to 87 and receives 10 lb from Gata Ban. Her latest defeat was over hurdles.",
+      "reason": "Gata Ban is the strongest rival, with a recent course-and-distance win on good. In a six-runner field the case depends heavily on her, and the pace pressure is uncertain.",
+      "counterargument": "Seasmoke won a staying chase on good to soft off 91 and was second over this exact course, trip and going off 95. She now runs off 87. Gata Ban is 5 lb higher for her course win.",
       "original_pre_race_assessment": "Her comparable staying chase placings were well held. Gata Ban has already won over the course and distance and fought back after being headed.",
       "identified_challengers": [
         "Gata Ban",
@@ -400,8 +400,8 @@
         }
       ],
       "selection_reason": {
-        "summary": "Her comparable staying chase placings were well held. Gata Ban has already won over the course and distance and fought back after being headed.",
-        "counterargument": "She stays around three miles, drops to 87 and receives 10 lb from Gata Ban. Her latest defeat was over hurdles.",
+        "summary": "Gata Ban is the strongest rival, with a recent course-and-distance win on good. In a six-runner field the case depends heavily on her, and the pace pressure is uncertain.",
+        "counterargument": "Seasmoke won a staying chase on good to soft off 91 and was second over this exact course, trip and going off 95. She now runs off 87. Gata Ban is 5 lb higher for her course win.",
         "challengers": [
           "Gata Ban",
           "Voleur de Terres"
@@ -418,7 +418,7 @@
             "horse_id": "hrs_34961668"
           }
         ],
-        "checked_at": "2026-12-13T10:20:00Z",
+        "checked_at": "2026-12-13T10:49:43Z",
         "evidence_status": "RACING_API_PRO"
       },
       "competition_confidence_percent": null,
@@ -457,7 +457,7 @@
         "provider": "Betfair Exchange",
         "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
         "verification_status": "VERIFIED_API_LAY",
-        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "capture_type": "INDICATIVE_WATCHLIST_QUOTE",
         "race_day_capture": true
       },
       "price_observation_history": [
@@ -489,16 +489,16 @@
           "race_day_capture": true
         }
       ],
-      "source": "Approved morning challenged form-first paper review.",
+      "source": "Approved pre-off downgrade to Watchlist.",
       "pre_publication_check": {
-        "decision": "KEEP",
-        "form_decision": "KEEP",
-        "checked_at": "2026-12-13T10:22:47Z",
-        "source": "Racing API Pro, Sporting Life racecard and delayed Betfair Win capture",
-        "notes": "Active in the morning capture and refreshed declarations. T-10 and T-3 checks pending."
+        "decision": "DOWNGRADE",
+        "form_decision": "DOWNGRADE",
+        "checked_at": "2026-12-13T10:49:43Z",
+        "source": "Racing API Pro chase history and published 10:01 GMT delayed Betfair Win capture",
+        "notes": "The comparable chase form off higher marks leaves a credible winning route at 3.20. A win chance of 28.16% or lower is needed for a 2-point edge and the evidence cannot support that upper limit."
       },
-      "day_review_decision": "KEEP",
-      "day_review_reason": "Her comparable staying chase placings were well held. Gata Ban has already won over the course and distance and fought back after being headed.",
+      "day_review_decision": "DOWNGRADE",
+      "day_review_reason": "The comparable chase form off higher marks leaves a credible winning route at 3.20. A win chance of 28.16% or lower is needed for a 2-point edge and the evidence cannot support that upper limit.",
       "day_review_non_runners": [
         "Eastern Shores",
         "Lady Pacifico"
@@ -507,39 +507,37 @@
         "t_minus_10": "PENDING",
         "t_minus_3": "PENDING"
       },
-      "price_approved_at": "2026-12-13T10:20:00Z",
-      "price_approval_text": "Approve and add to app please",
-      "booked_at": "2026-12-13T10:20:00Z",
-      "booking_type": "PRE_OFF",
-      "booked_profit_gbp": 215.90909090909088,
-      "estimated_win_probability_percent_range": [
-        13,
-        24
-      ],
-      "estimated_lay_edge_pp_range": [
-        6.16,
-        17.16
-      ],
-      "form_confidence": "Moderate",
-      "reassessment_trigger": "Reassess if Gata Ban is withdrawn or the going changes materially.",
-      "simulation": {
-        "liability_gbp": 500,
-        "commission_rate": 0.05,
-        "required_stake_gbp": 227.27272727272725,
-        "displayed_stake_gbp": 227.27,
-        "potential_net_profit_gbp": 215.90909090909088,
-        "failure_gbp": -500,
-        "nr_gbp": 0,
-        "booked_profit_gbp": 215.90909090909088,
-        "full_stake_match_verified": false,
-        "value_status": "SUPPORTED_FORM_ESTIMATE",
-        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
-        "displayed_liability_gbp": 39.23
+      "watchlist_test": "Gata Ban is the strongest rival, with a recent course-and-distance win on good. In a six-runner field the case depends heavily on her, and the pace pressure is uncertain.",
+      "pre_off_revision": {
+        "horse": "Seasmoke",
+        "race_id": "rac_32307450994",
+        "horse_id": "hrs_29523333",
+        "recorded_at": "2026-12-13T10:49:43Z",
+        "user_approval_text": "Update the app then please",
+        "original_publication_commit": "4c2db91fe9fce7a0cd8c03eaaa3a2a537b835435",
+        "previous_verdict": "PICK",
+        "current_verdict": "WATCHLIST",
+        "paper_booking_status": "CANCELLED_PRE_OFF",
+        "original_paper_liability_gbp": 500,
+        "active_paper_liability_gbp": 0,
+        "lay_odds": 3.2,
+        "reason": "The comparable chase form off higher marks leaves a credible winning route at 3.20. A win chance of 28.16% or lower is needed for a 2-point edge and the evidence cannot support that upper limit."
       },
-      "unbooked_simulation_modes": [
-        "fixed",
-        "manual"
-      ]
+      "watchlist_assessment": {
+        "strength": 2,
+        "reasons": [
+          "Gata Ban is the strongest rival, with a recent course-and-distance win on good. In a six-runner field the case depends heavily on her, and the pace pressure is uncertain."
+        ],
+        "plain_reasons": [
+          "Gata Ban is the strongest rival, with a recent course-and-distance win on good. In a six-runner field the case depends heavily on her, and the pace pressure is uncertain."
+        ],
+        "counterarguments": [
+          "Seasmoke won a staying chase on good to soft off 91 and was second over this exact course, trip and going off 95. She now runs off 87. Gata Ban is 5 lb higher for her course win."
+        ],
+        "why_not_pick": [
+          "The comparable chase form off higher marks leaves a credible winning route at 3.20. A win chance of 28.16% or lower is needed for a 2-point edge and the evidence cannot support that upper limit."
+        ]
+      }
     },
     {
       "date": "2026-12-13",

@@ -22,203 +22,6 @@
     {
       "date": "2026-12-13",
       "race_date": "2026-12-13",
-      "horse": "Seasmoke",
-      "horse_id": "hrs_29523333",
-      "race_id": "rac_32307450994",
-      "course": "Southwell",
-      "country": "United Kingdom",
-      "off_time_uk": "12:25",
-      "scheduled_off_dt": "2026-12-13T12:25:00+00:00",
-      "race_name": "Festive Fixtures At Southwell Racecourse Mares' Handicap Steeple Chase",
-      "going": "Good To Soft",
-      "surface": "Turf",
-      "field_size": 6,
-      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-13/southwell/racecard/953081/festive-fixtures-at-southwell-racecourse-mares-handicap-chase",
-      "sporting_life_race_id": "953081",
-      "racecard_verified_at": "2026-12-13T10:22:47Z",
-      "results_url": "https://www.sportinglife.com/racing/results/2026-12-13",
-      "results_link_type": "DATE_RESULTS_FALLBACK",
-      "selected_at": "2026-12-13T10:20:00Z",
-      "added_at": "2026-12-13T10:20:00Z",
-      "user_approved_at": "2026-12-13T10:20:00Z",
-      "user_approval_text": "Approve and add to app please",
-      "methodology_version": "challenged_form_first_2026-12-13",
-      "review_stage": "APPROVED_RACE_DAY_BASELINE",
-      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
-      "result_status": "PENDING",
-      "researchOnly": false,
-      "group_membership_frozen": true,
-      "official_accuracy_eligible": false,
-      "historical": false,
-      "tier": "selection",
-      "original_status": "Selection",
-      "display_status": "Selection",
-      "selection_status": "SELECTION",
-      "original_assessment": "Selection",
-      "reason": "Her comparable staying chase placings were well held. Gata Ban has already won over the course and distance and fought back after being headed.",
-      "counterargument": "She stays around three miles, drops to 87 and receives 10 lb from Gata Ban. Her latest defeat was over hurdles.",
-      "original_pre_race_assessment": "Her comparable staying chase placings were well held. Gata Ban has already won over the course and distance and fought back after being headed.",
-      "identified_challengers": [
-        "Gata Ban",
-        "Voleur de Terres"
-      ],
-      "ranked_challengers": [
-        {
-          "rank": 1,
-          "horse": "Gata Ban",
-          "horse_id": "hrs_29621935"
-        },
-        {
-          "rank": 2,
-          "horse": "Voleur de Terres",
-          "horse_id": "hrs_34961668"
-        }
-      ],
-      "selection_reason": {
-        "summary": "Her comparable staying chase placings were well held. Gata Ban has already won over the course and distance and fought back after being headed.",
-        "counterargument": "She stays around three miles, drops to 87 and receives 10 lb from Gata Ban. Her latest defeat was over hurdles.",
-        "challengers": [
-          "Gata Ban",
-          "Voleur de Terres"
-        ],
-        "ranked_challengers": [
-          {
-            "rank": 1,
-            "horse": "Gata Ban",
-            "horse_id": "hrs_29621935"
-          },
-          {
-            "rank": 2,
-            "horse": "Voleur de Terres",
-            "horse_id": "hrs_34961668"
-          }
-        ],
-        "checked_at": "2026-12-13T10:20:00Z",
-        "evidence_status": "RACING_API_PRO"
-      },
-      "competition_confidence_percent": null,
-      "form_rank": 3,
-      "exchange_lay_rank": 1,
-      "odds_tag": "££",
-      "lay_odds": 3.2,
-      "indicative_lay_odds": 3.2,
-      "available_stake_gbp": 17.83,
-      "price_observed_at": "2026-12-13T10:01:04.077752+00:00",
-      "commission_adjusted_break_even_probability_percent": 30.16,
-      "betfair_win_market_id": "1.266752777",
-      "betfair_selection_id": 62700116,
-      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266752777",
-      "lay_price_provenance": {
-        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
-        "snapshot_path": "data/delayed-quotes-latest.json",
-        "snapshot_commit": "962ce64ff20c934c10d7aa089a8d2530af8aa2ee",
-        "snapshot_blob_sha": "2726d82ae82d245e66afc75d1d3aa2e41c9b3889",
-        "started_at_utc": "2026-12-13T10:01:03.763489+00:00",
-        "snapshot_retrieved_at_utc": "2026-12-13T10:01:04.475368+00:00",
-        "retrieved_at_utc": "2026-12-13T10:01:04.077752+00:00",
-        "retrieved_at": "2026-12-13T10:01:04.077752+00:00",
-        "market_id": "1.266752777",
-        "selection_id": 62700116,
-        "country_code": "GB",
-        "api_field": "ex.availableToLay",
-        "price_side": "LAY",
-        "currency": "GBP",
-        "price": 3.2,
-        "displayed_amount_gbp": 17.83,
-        "is_market_data_delayed": true,
-        "quote_timestamp": null,
-        "exact_delay_seconds": null,
-        "full_stake_match_verified": false,
-        "provider": "Betfair Exchange",
-        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
-        "verification_status": "VERIFIED_API_LAY",
-        "capture_type": "APPROVED_RACE_DAY_BASELINE",
-        "race_day_capture": true
-      },
-      "price_observation_history": [
-        {
-          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
-          "snapshot_path": "data/delayed-quotes-latest.json",
-          "snapshot_commit": "962ce64ff20c934c10d7aa089a8d2530af8aa2ee",
-          "snapshot_blob_sha": "2726d82ae82d245e66afc75d1d3aa2e41c9b3889",
-          "started_at_utc": "2026-12-13T10:01:03.763489+00:00",
-          "snapshot_retrieved_at_utc": "2026-12-13T10:01:04.475368+00:00",
-          "retrieved_at_utc": "2026-12-13T10:01:04.077752+00:00",
-          "retrieved_at": "2026-12-13T10:01:04.077752+00:00",
-          "market_id": "1.266752777",
-          "selection_id": 62700116,
-          "country_code": "GB",
-          "api_field": "ex.availableToLay",
-          "price_side": "LAY",
-          "currency": "GBP",
-          "price": 3.2,
-          "displayed_amount_gbp": 17.83,
-          "is_market_data_delayed": true,
-          "quote_timestamp": null,
-          "exact_delay_seconds": null,
-          "full_stake_match_verified": false,
-          "provider": "Betfair Exchange",
-          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
-          "verification_status": "VERIFIED_API_LAY",
-          "capture_type": "APPROVED_RACE_DAY_BASELINE",
-          "race_day_capture": true
-        }
-      ],
-      "source": "Approved morning challenged form-first paper review.",
-      "pre_publication_check": {
-        "decision": "KEEP",
-        "form_decision": "KEEP",
-        "checked_at": "2026-12-13T10:22:47Z",
-        "source": "Racing API Pro, Sporting Life racecard and delayed Betfair Win capture",
-        "notes": "Active in the morning capture and refreshed declarations. T-10 and T-3 checks pending."
-      },
-      "day_review_decision": "KEEP",
-      "day_review_reason": "Her comparable staying chase placings were well held. Gata Ban has already won over the course and distance and fought back after being headed.",
-      "day_review_non_runners": [
-        "Eastern Shores",
-        "Lady Pacifico"
-      ],
-      "pre_off_checkpoints": {
-        "t_minus_10": "PENDING",
-        "t_minus_3": "PENDING"
-      },
-      "price_approved_at": "2026-12-13T10:20:00Z",
-      "price_approval_text": "Approve and add to app please",
-      "booked_at": "2026-12-13T10:20:00Z",
-      "booking_type": "PRE_OFF",
-      "booked_profit_gbp": 215.90909090909088,
-      "estimated_win_probability_percent_range": [
-        13,
-        24
-      ],
-      "estimated_lay_edge_pp_range": [
-        6.16,
-        17.16
-      ],
-      "form_confidence": "Moderate",
-      "reassessment_trigger": "Reassess if Gata Ban is withdrawn or the going changes materially.",
-      "simulation": {
-        "liability_gbp": 500,
-        "commission_rate": 0.05,
-        "required_stake_gbp": 227.27272727272725,
-        "displayed_stake_gbp": 227.27,
-        "potential_net_profit_gbp": 215.90909090909088,
-        "failure_gbp": -500,
-        "nr_gbp": 0,
-        "booked_profit_gbp": 215.90909090909088,
-        "full_stake_match_verified": false,
-        "value_status": "SUPPORTED_FORM_ESTIMATE",
-        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
-        "displayed_liability_gbp": 39.23
-      },
-      "unbooked_simulation_modes": [
-        "fixed",
-        "manual"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "race_date": "2026-12-13",
       "horse": "Champagne Jury",
       "horse_id": "hrs_40096035",
       "race_id": "rac_32307530411",
@@ -621,16 +424,10 @@
   ],
   "simulation_note": "Approved £500-per-race paper simulations at the recorded delayed offers. Actual fills remain unverified.",
   "published_simulations": {
-    "recorded_at": "2026-12-13T10:20:00Z",
-    "authorization": "Approve and add to app please",
+    "recorded_at": "2026-12-13T10:49:43Z",
+    "authorization": "Update the app then please",
     "race": {
       "entries": [
-        {
-          "race_id": "rac_32307450994",
-          "horse_id": "hrs_29523333",
-          "odds": 3.2,
-          "liability_cents": 50000
-        },
         {
           "race_id": "rac_32307530411",
           "horse_id": "hrs_40096035",
@@ -684,11 +481,53 @@
       "manual": {
         "entries": []
       }
+    },
+    {
+      "recorded_at": "2026-12-13T10:49:43Z",
+      "authorization": "Update the app then please",
+      "race": {
+        "entries": [
+          {
+            "race_id": "rac_32307530411",
+            "horse_id": "hrs_40096035",
+            "odds": 3.55,
+            "liability_cents": 50000
+          },
+          {
+            "race_id": "rac_32307472301",
+            "horse_id": "hrs_46265506",
+            "odds": 3.05,
+            "liability_cents": 50000
+          }
+        ]
+      },
+      "fixed": {
+        "entries": []
+      },
+      "manual": {
+        "entries": []
+      }
     }
   ],
   "sync_published_default_entry_keys": [
-    "2026-12-13|12:25|Southwell|Seasmoke",
     "2026-12-13|13:42|Navan|Champagne Jury",
     "2026-12-13|14:26|Wincanton|Secret Sniper"
+  ],
+  "pre_off_revisions": [
+    {
+      "horse": "Seasmoke",
+      "race_id": "rac_32307450994",
+      "horse_id": "hrs_29523333",
+      "recorded_at": "2026-12-13T10:49:43Z",
+      "user_approval_text": "Update the app then please",
+      "original_publication_commit": "4c2db91fe9fce7a0cd8c03eaaa3a2a537b835435",
+      "previous_verdict": "PICK",
+      "current_verdict": "WATCHLIST",
+      "paper_booking_status": "CANCELLED_PRE_OFF",
+      "original_paper_liability_gbp": 500,
+      "active_paper_liability_gbp": 0,
+      "lay_odds": 3.2,
+      "reason": "The comparable chase form off higher marks leaves a credible winning route at 3.20. A win chance of 28.16% or lower is needed for a 2-point edge and the evidence cannot support that upper limit."
+    }
   ]
 }
