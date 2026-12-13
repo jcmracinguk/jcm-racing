@@ -33989,7 +33989,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
       "price_review_stage": "INDICATIVE_WATCHLIST_QUOTE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": true,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -34156,7 +34156,67 @@
         "why_not_pick": [
           "The comparable chase form off higher marks leaves a credible winning route at 3.20. A win chance of 28.16% or lower is needed for a 2-point edge and the evidence cannot support that upper limit."
         ]
-      }
+      },
+      "position": "2",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-13",
+      "result_off_time_uk": "12:25",
+      "result_course": "Southwell",
+      "result_horse": "Seasmoke",
+      "result_off_dt": "2026-12-13T12:25:00+00:00",
+      "result_retrieved_at": "2026-12-13T12:41:02.903692Z",
+      "result_race_id": "rac_32307450994",
+      "result_horse_id": "hrs_29523333",
+      "result_website_race_id": "953081",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-13/southwell/953081/festive-fixtures-at-southwell-racecourse-mares-handicap-chase",
+      "result_non_runners": [
+        "Eastern Shores",
+        "Lady Pacifico"
+      ],
+      "result_website_horse_id": "1124648",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "3 ¾",
+      "selected_beaten_lengths": "3.75",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Gata Ban",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Seasmoke",
+          "margin_from_previous": "3 ¾",
+          "cumulative_beaten_lengths": "3.75"
+        },
+        {
+          "position": "3",
+          "horse": "Walkingtheline",
+          "margin_from_previous": "1",
+          "cumulative_beaten_lengths": "4.75"
+        },
+        {
+          "position": "4",
+          "horse": "Voleur De Terres",
+          "margin_from_previous": "16",
+          "cumulative_beaten_lengths": "20.75"
+        },
+        {
+          "position": "5",
+          "horse": "Ballygelly",
+          "margin_from_previous": "18",
+          "cumulative_beaten_lengths": "38.75"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-13/southwell/953081/festive-fixtures-at-southwell-racecourse-mares-handicap-chase",
+      "margin_retrieved_at": "2026-12-13T12:41:02.903692Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "2nd",
+      "winner": "Gata Ban"
     }
   ]
 }
