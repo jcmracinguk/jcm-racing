@@ -34121,7 +34121,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
       "price_review_stage": "INDICATIVE_WATCHLIST_QUOTE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": true,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -34272,7 +34272,60 @@
         "why_not_pick": [
           "He has placed here twice and carries 7 lb less after the claim. A tactical five-runner race could ease the stamina test."
         ]
-      }
+      },
+      "position": "4",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-13",
+      "result_off_time_uk": "15:36",
+      "result_course": "Wincanton",
+      "result_horse": "Victory Shout",
+      "result_off_dt": "2026-12-13T15:36:00+00:00",
+      "result_retrieved_at": "2026-12-13T16:31:30.541182Z",
+      "result_race_id": "rac_32307462616",
+      "result_horse_id": "hrs_35767627",
+      "result_website_race_id": "953037",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-13/wincanton/953037/pricedup-now-with-best-odds-guaranteed-handicap-hurdle",
+      "result_non_runners": [
+        "Pooroldmackley"
+      ],
+      "result_website_horse_id": "1105710",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "¾",
+      "selected_beaten_lengths": "58.75",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Dublinofficecallin",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Colonial Empire",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "0.75"
+        },
+        {
+          "position": "3",
+          "horse": "Watchoutitscookie",
+          "margin_from_previous": "7",
+          "cumulative_beaten_lengths": "7.75"
+        },
+        {
+          "position": "4",
+          "horse": "Victory Shout",
+          "margin_from_previous": "51",
+          "cumulative_beaten_lengths": "58.75"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-13/wincanton/953037/pricedup-now-with-best-odds-guaranteed-handicap-hurdle",
+      "margin_retrieved_at": "2026-12-13T16:31:30.541182Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "4th",
+      "winner": "Dublinofficecallin"
     },
     {
       "date": "2026-12-13",

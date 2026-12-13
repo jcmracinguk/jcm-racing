@@ -566,7 +566,7 @@
   "competition_watchlist": [],
   "prospective_comparison": {
     "date": "2026-12-13",
-    "status": "PENDING",
+    "status": "SETTLED",
     "liability_gbp": 500,
     "commission_rate": 0.05,
     "race_count_screened": 27,
@@ -589,7 +589,12 @@
         "identified_challengers": [
           "It's A Breeze"
         ],
-        "result_status": "PENDING"
+        "result_status": "WIN",
+        "position": "2",
+        "winner": "The Folkes Tiara",
+        "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-13/southwell/953080/merry-christmas-from-southwell-racecourse-handicap-chase-gbb-race",
+        "identified_challenger_finishes": [],
+        "race_review": "The Folkes Tiara won by four lengths from Park Annonciade. The identified rival It’s A Breeze did not supply the winning route."
       },
       {
         "horse": "Rattlin Home",
@@ -605,7 +610,21 @@
           "Majordomo",
           "Wicklow Way"
         ],
-        "result_status": "PENDING"
+        "result_status": "LOSS",
+        "position": "1",
+        "winner": "Rattlin Home",
+        "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-13/carlisle/953073/pricedup-bet-novices-hurdle-gbb-race",
+        "identified_challenger_finishes": [
+          {
+            "horse": "Majordomo",
+            "position": "2"
+          },
+          {
+            "horse": "Wicklow Way",
+            "position": "3"
+          }
+        ],
+        "race_review": "Won. Named rivals Majordomo and Wicklow Way finished second and third."
       },
       {
         "horse": "Seasmoke",
@@ -621,7 +640,21 @@
           "Gata Ban",
           "Voleur de Terres"
         ],
-        "result_status": "PENDING"
+        "result_status": "WIN",
+        "position": "2",
+        "winner": "Gata Ban",
+        "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-13/southwell/953081/festive-fixtures-at-southwell-racecourse-mares-handicap-chase",
+        "identified_challenger_finishes": [
+          {
+            "horse": "Gata Ban",
+            "position": "1"
+          },
+          {
+            "horse": "Voleur De Terres",
+            "position": "4"
+          }
+        ],
+        "race_review": "Voleur de Terres led until three out, when Gata Ban took over and Seasmoke moved second. Gata Ban beat Seasmoke by 3¾ lengths. The named rival won and Seasmoke was competitive."
       },
       {
         "horse": "Kings Champion",
@@ -637,7 +670,21 @@
           "Walking On A Dream",
           "Sean Og"
         ],
-        "result_status": "PENDING"
+        "result_status": "WIN",
+        "position": "2",
+        "winner": "Gamesters Guy",
+        "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-13/carlisle/953074/pricedup-now-with-best-odds-guaranteed-handicap-chase-gbb-race",
+        "identified_challenger_finishes": [
+          {
+            "horse": "Sean Og",
+            "position": "3"
+          },
+          {
+            "horse": "Walking On A Dream",
+            "position": "4"
+          }
+        ],
+        "race_review": "Gamesters Guy won by 1¾ lengths from Kings Champion. Named rivals Sean Og and Walking On A Dream were third and fourth."
       },
       {
         "horse": "Posh Chick",
@@ -653,7 +700,21 @@
           "Handmedownastar",
           "Premiere Ligne"
         ],
-        "result_status": "PENDING"
+        "result_status": "WIN",
+        "position": "4",
+        "winner": "Skeeter Rock",
+        "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-13/wincanton/953038/high-sheriff-novices-hurdle-gbb-race",
+        "identified_challenger_finishes": [
+          {
+            "horse": "Premiere Ligne",
+            "position": "2"
+          },
+          {
+            "horse": "Handmedownastar",
+            "position": "3"
+          }
+        ],
+        "race_review": "Skeeter Rock won. Posh Chick was fourth, 36½ lengths behind. Named rivals Premiere Ligne and Handmedownastar finished second and third."
       },
       {
         "horse": "Sapphos Word",
@@ -669,7 +730,21 @@
           "Blue Skies Ahead",
           "It Takes Two"
         ],
-        "result_status": "PENDING"
+        "result_status": "LOSS",
+        "position": "1",
+        "winner": "Sapphos Word",
+        "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-13/southwell/953083/new-years-family-race-day-mares-maiden-hurdle-gbb-race",
+        "identified_challenger_finishes": [
+          {
+            "horse": "Blue Skies Ahead",
+            "position": "PU"
+          },
+          {
+            "horse": "It Takes Two",
+            "position": "PU"
+          }
+        ],
+        "race_review": "Won by 9½ lengths. Blue Skies Ahead and It Takes Two pulled up. The challengers did not provide a sustained winning threat. The finish alone does not establish the lead or pace."
       },
       {
         "horse": "Champagne Jury",
@@ -685,7 +760,21 @@
           "Park That",
           "Oh Janey"
         ],
-        "result_status": "PENDING"
+        "result_status": "WIN",
+        "position": "4",
+        "winner": "Park That",
+        "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-13/navan/953212/irish-stallion-farms-ebf-handicap-chase",
+        "identified_challenger_finishes": [
+          {
+            "horse": "Park That",
+            "position": "1"
+          },
+          {
+            "horse": "Oh Janey",
+            "position": "8"
+          }
+        ],
+        "race_review": "Park That won and Champagne Jury finished fourth, 15 lengths back. The named rival won on comparable chase form. The finishing order alone does not establish the jumping mechanism."
       },
       {
         "horse": "Kilnew Supreme",
@@ -701,7 +790,21 @@
           "Ellerton",
           "Modern Style"
         ],
-        "result_status": "PENDING"
+        "result_status": "WIN",
+        "position": "2",
+        "winner": "Modern Style",
+        "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-13/wincanton/953041/thatchers-gold-handicap-hurdle",
+        "identified_challenger_finishes": [
+          {
+            "horse": "Modern Style",
+            "position": "1"
+          },
+          {
+            "horse": "Ellerton",
+            "position": "3"
+          }
+        ],
+        "race_review": "Modern Style won by two lengths from Kilnew Supreme and Ellerton finished third. Both were named as pace threats. The finishing order confirms the opposition but does not establish who controlled the pace."
       },
       {
         "horse": "Secret Sniper",
@@ -718,7 +821,25 @@
           "Son of Hypnos",
           "Non Stop"
         ],
-        "result_status": "PENDING"
+        "result_status": "WIN",
+        "position": "5",
+        "winner": "Courageous Strike",
+        "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-13/wincanton/953042/south-west-tyres-bruton-cup-handicap-hurdle",
+        "identified_challenger_finishes": [
+          {
+            "horse": "Courageous Strike",
+            "position": "1"
+          },
+          {
+            "horse": "Non Stop",
+            "position": "2"
+          },
+          {
+            "horse": "Son Of Hypnos",
+            "position": "4"
+          }
+        ],
+        "race_review": "Courageous Strike won, Non Stop was second and Son Of Hypnos fourth. Secret Sniper finished fifth, beaten 16¾ lengths. The named opposition delivered. Pace was not independently verified."
       },
       {
         "horse": "I Love You Sivola",
@@ -734,7 +855,21 @@
           "Ballela Blaze",
           "Smart Bucks"
         ],
-        "result_status": "PENDING"
+        "result_status": "WIN",
+        "position": "2",
+        "winner": "Moorhead",
+        "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-13/southwell/953085/southwell-racecourse-hospitality-and-sponsorship-novices-limited-handicap-hurdle",
+        "identified_challenger_finishes": [
+          {
+            "horse": "Ballela Blaze",
+            "position": "3"
+          },
+          {
+            "horse": "Smart Bucks",
+            "position": "4"
+          }
+        ],
+        "race_review": "Moorhead won by 12 lengths from I Love You Sivola. Ballela Blaze and Smart Bucks finished third and fourth. The key winning route came from outside the original top three."
       },
       {
         "horse": "Victory Shout",
@@ -750,7 +885,21 @@
           "Dublinofficecallin",
           "Colonial Empire"
         ],
-        "result_status": "PENDING"
+        "result_status": "WIN",
+        "position": "4",
+        "winner": "Dublinofficecallin",
+        "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-13/wincanton/953037/pricedup-now-with-best-odds-guaranteed-handicap-hurdle",
+        "identified_challenger_finishes": [
+          {
+            "horse": "Dublinofficecallin",
+            "position": "1"
+          },
+          {
+            "horse": "Colonial Empire",
+            "position": "2"
+          }
+        ],
+        "race_review": "Dublinofficecallin won and Colonial Empire finished second. Both were named rivals. Victory Shout was fourth, beaten 58¾ lengths."
       }
     ],
     "current_challenged_pick_count": 2,
@@ -770,7 +919,53 @@
         "lay_odds": 3.2,
         "reason": "The comparable chase form off higher marks leaves a credible winning route at 3.20. A win chance of 28.16% or lower is needed for a 2-point edge and the evidence cannot support that upper limit."
       }
-    ]
+    ],
+    "settled_at": "2026-12-13T16:33:15Z",
+    "established_results": {
+      "count": 6,
+      "lay_wins": 5,
+      "lay_losses": 1,
+      "voids": 0,
+      "net_profit_gbp": 713.25,
+      "settled_non_void_liability_gbp": 3000.0
+    },
+    "challenged_results": {
+      "count": 3,
+      "lay_wins": 3,
+      "lay_losses": 0,
+      "voids": 0,
+      "net_profit_gbp": 633.89,
+      "settled_non_void_liability_gbp": 1500.0
+    },
+    "approved_booking_results": {
+      "count": 2,
+      "lay_wins": 2,
+      "lay_losses": 0,
+      "voids": 0,
+      "net_profit_gbp": 417.98,
+      "settled_non_void_liability_gbp": 1000.0
+    },
+    "pre_off_watchlist_replay": {
+      "count": 9,
+      "lay_wins": 7,
+      "lay_losses": 2,
+      "voids": 0,
+      "net_profit_gbp": 309.98,
+      "settled_non_void_liability_gbp": 2250.0
+    },
+    "current_watchlist_rows_replay": {
+      "count": 8,
+      "lay_wins": 6,
+      "lay_losses": 2,
+      "voids": 0,
+      "net_profit_gbp": 202.03,
+      "settled_non_void_liability_gbp": 2000.0
+    },
+    "weekly_booked_paper_profit_gbp": -76.69,
+    "weekly_paper_benchmark_gbp": 1000,
+    "match_records": "UNVERIFIED",
+    "t_minus_10_capture": "UNVERIFIED",
+    "t_minus_3_capture": "UNVERIFIED"
   },
   "pre_off_revisions": [
     {
