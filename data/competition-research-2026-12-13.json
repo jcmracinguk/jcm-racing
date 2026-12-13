@@ -34,7 +34,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "APPROVED_RACE_DAY_BASELINE",
       "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -202,7 +202,90 @@
       "unbooked_simulation_modes": [
         "fixed",
         "manual"
-      ]
+      ],
+      "position": "4",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-13",
+      "result_off_time_uk": "13:42",
+      "result_course": "Navan",
+      "result_horse": "Champagne Jury",
+      "result_off_dt": "2026-12-13T13:42:00+00:00",
+      "result_retrieved_at": "2026-12-13T13:53:02.617044Z",
+      "result_race_id": "rac_32307530411",
+      "result_horse_id": "hrs_40096035",
+      "result_website_race_id": "953212",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-13/navan/953212/irish-stallion-farms-ebf-handicap-chase",
+      "result_non_runners": [
+        "Stoneyford Lady"
+      ],
+      "result_website_horse_id": "1173071",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "6",
+      "selected_beaten_lengths": "15",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Park That",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Kotkito Bello",
+          "margin_from_previous": "6",
+          "cumulative_beaten_lengths": "6"
+        },
+        {
+          "position": "3",
+          "horse": "Gimme A Buzz",
+          "margin_from_previous": "5 ½",
+          "cumulative_beaten_lengths": "11.5"
+        },
+        {
+          "position": "4",
+          "horse": "Champagne Jury",
+          "margin_from_previous": "3 ½",
+          "cumulative_beaten_lengths": "15"
+        },
+        {
+          "position": "5",
+          "horse": "Saveforarainyday",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "15.75"
+        },
+        {
+          "position": "6",
+          "horse": "Piccolo Player",
+          "margin_from_previous": "6",
+          "cumulative_beaten_lengths": "21.75"
+        },
+        {
+          "position": "7",
+          "horse": "Mount Frisco",
+          "margin_from_previous": "8",
+          "cumulative_beaten_lengths": "29.75"
+        },
+        {
+          "position": "8",
+          "horse": "Oh Janey",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "30.05"
+        },
+        {
+          "position": "9",
+          "horse": "Workinonadream",
+          "margin_from_previous": "24",
+          "cumulative_beaten_lengths": "54.05"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-13/navan/953212/irish-stallion-farms-ebf-handicap-chase",
+      "margin_retrieved_at": "2026-12-13T13:53:02.617044Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "booked_profit_decimal": "186.2745098039215686274509804",
+      "placing": "4th"
     },
     {
       "date": "2026-12-13",
