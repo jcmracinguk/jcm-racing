@@ -313,7 +313,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "APPROVED_RACE_DAY_BASELINE",
       "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -491,7 +491,76 @@
       "unbooked_simulation_modes": [
         "fixed",
         "manual"
-      ]
+      ],
+      "position": "5",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-13",
+      "result_off_time_uk": "14:26",
+      "result_course": "Wincanton",
+      "result_horse": "Secret Sniper",
+      "result_off_dt": "2026-12-13T14:26:00+00:00",
+      "result_retrieved_at": "2026-12-13T14:39:02.776545Z",
+      "result_race_id": "rac_32307472301",
+      "result_horse_id": "hrs_46265506",
+      "result_website_race_id": "953042",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-13/wincanton/953042/south-west-tyres-bruton-cup-handicap-hurdle",
+      "result_non_runners": [],
+      "result_website_horse_id": "1163277",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "5",
+      "selected_beaten_lengths": "16.75",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Courageous Strike",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Non Stop",
+          "margin_from_previous": "5",
+          "cumulative_beaten_lengths": "5"
+        },
+        {
+          "position": "3",
+          "horse": "Poet Laureate",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "5.5"
+        },
+        {
+          "position": "4",
+          "horse": "Son Of Hypnos",
+          "margin_from_previous": "9 ½",
+          "cumulative_beaten_lengths": "15"
+        },
+        {
+          "position": "5",
+          "horse": "Secret Sniper",
+          "margin_from_previous": "1 ¾",
+          "cumulative_beaten_lengths": "16.75"
+        },
+        {
+          "position": "6",
+          "horse": "Saucats",
+          "margin_from_previous": "4",
+          "cumulative_beaten_lengths": "20.75"
+        },
+        {
+          "position": "7",
+          "horse": "Knight Templar",
+          "margin_from_previous": "11",
+          "cumulative_beaten_lengths": "31.75"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-13/wincanton/953042/south-west-tyres-bruton-cup-handicap-hurdle",
+      "margin_retrieved_at": "2026-12-13T14:39:02.776545Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "booked_profit_decimal": "231.7073170731707317073170732",
+      "placing": "5th"
     }
   ],
   "competition_watchlist": [],
