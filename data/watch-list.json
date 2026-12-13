@@ -33173,7 +33173,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
       "price_review_stage": "INDICATIVE_WATCHLIST_QUOTE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": true,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -33322,7 +33322,58 @@
         "why_not_pick": [
           "Her bumper ability and the quicker ground leave room for improvement in a six-runner field."
         ]
-      }
+      },
+      "position": "4",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-13",
+      "result_off_time_uk": "12:48",
+      "result_course": "Wincanton",
+      "result_horse": "Posh Chick",
+      "result_off_dt": "2026-12-13T12:48:00+00:00",
+      "result_retrieved_at": "2026-12-13T13:03:02.257052Z",
+      "result_race_id": "rac_32307464553",
+      "result_horse_id": "hrs_50188306",
+      "result_website_race_id": "953038",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-13/wincanton/953038/high-sheriff-novices-hurdle-gbb-race",
+      "result_non_runners": [],
+      "result_website_horse_id": "1217824",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "7 ½",
+      "selected_beaten_lengths": "36.5",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Skeeter Rock",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Premiere Ligne",
+          "margin_from_previous": "7 ½",
+          "cumulative_beaten_lengths": "7.5"
+        },
+        {
+          "position": "3",
+          "horse": "Handmedownastar",
+          "margin_from_previous": "5",
+          "cumulative_beaten_lengths": "12.5"
+        },
+        {
+          "position": "4",
+          "horse": "Posh Chick",
+          "margin_from_previous": "24",
+          "cumulative_beaten_lengths": "36.5"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-13/wincanton/953038/high-sheriff-novices-hurdle-gbb-race",
+      "margin_retrieved_at": "2026-12-13T13:03:02.257052Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "4th",
+      "winner": "Skeeter Rock"
     },
     {
       "date": "2026-12-13",
