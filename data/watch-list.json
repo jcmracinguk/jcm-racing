@@ -33401,7 +33401,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
       "price_review_stage": "INDICATIVE_WATCHLIST_QUOTE",
-      "result_status": "PENDING",
+      "result_status": "LOSS",
       "researchOnly": true,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -33550,7 +33550,70 @@
         "why_not_pick": [
           "Blue Skies Ahead can press her but faded badly over a similar trip. Sapphos Word can win if she gets a clear lead and settles."
         ]
-      }
+      },
+      "position": "1",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-13",
+      "result_off_time_uk": "13:25",
+      "result_course": "Southwell",
+      "result_horse": "Sapphos Word",
+      "result_off_dt": "2026-12-13T13:25:00+00:00",
+      "result_retrieved_at": "2026-12-13T13:39:02.712702Z",
+      "result_race_id": "rac_32307454868",
+      "result_horse_id": "hrs_50667085",
+      "result_website_race_id": "953083",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-13/southwell/953083/new-years-family-race-day-mares-maiden-hurdle-gbb-race",
+      "result_non_runners": [],
+      "result_website_horse_id": "1203061",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "9 ½",
+      "selected_beaten_lengths": null,
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Sapphos Word",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Music Maker",
+          "margin_from_previous": "9 ½",
+          "cumulative_beaten_lengths": "9.5"
+        },
+        {
+          "position": "3",
+          "horse": "Milly Ocean",
+          "margin_from_previous": "10",
+          "cumulative_beaten_lengths": "19.5"
+        },
+        {
+          "position": "4",
+          "horse": "Golden Bouquet",
+          "margin_from_previous": "22",
+          "cumulative_beaten_lengths": "41.5"
+        },
+        {
+          "position": "5",
+          "horse": "The Dancing Blue",
+          "margin_from_previous": "6 ½",
+          "cumulative_beaten_lengths": "48"
+        },
+        {
+          "position": "6",
+          "horse": "Ms Des Fois",
+          "margin_from_previous": "4 ¾",
+          "cumulative_beaten_lengths": "52.75"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-13/southwell/953083/new-years-family-race-day-mares-maiden-hurdle-gbb-race",
+      "margin_retrieved_at": "2026-12-13T13:39:02.712702Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "1st",
+      "winner": "Sapphos Word"
     },
     {
       "date": "2026-12-13",
