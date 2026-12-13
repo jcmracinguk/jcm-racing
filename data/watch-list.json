@@ -33641,7 +33641,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
       "price_review_stage": "INDICATIVE_WATCHLIST_QUOTE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": true,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -33790,7 +33790,70 @@
         "why_not_pick": [
           "The shorter trip could help him finish, especially if he gets a clear lead."
         ]
-      }
+      },
+      "position": "2",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-13",
+      "result_off_time_uk": "13:51",
+      "result_course": "Wincanton",
+      "result_horse": "Kilnew Supreme",
+      "result_off_dt": "2026-12-13T13:51:00+00:00",
+      "result_retrieved_at": "2026-12-13T14:09:02.634530Z",
+      "result_race_id": "rac_32307470364",
+      "result_horse_id": "hrs_51558087",
+      "result_website_race_id": "953041",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-13/wincanton/953041/thatchers-gold-handicap-hurdle",
+      "result_non_runners": [],
+      "result_website_horse_id": "1205561",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "2",
+      "selected_beaten_lengths": "2",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Modern Style",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Kilnew Supreme",
+          "margin_from_previous": "2",
+          "cumulative_beaten_lengths": "2"
+        },
+        {
+          "position": "3",
+          "horse": "Ellerton",
+          "margin_from_previous": "13",
+          "cumulative_beaten_lengths": "15"
+        },
+        {
+          "position": "4",
+          "horse": "Oakley's Way",
+          "margin_from_previous": "2 ¾",
+          "cumulative_beaten_lengths": "17.75"
+        },
+        {
+          "position": "5",
+          "horse": "Taritino",
+          "margin_from_previous": "2 ¾",
+          "cumulative_beaten_lengths": "20.5"
+        },
+        {
+          "position": "6",
+          "horse": "Romany Brown",
+          "margin_from_previous": "8 ½",
+          "cumulative_beaten_lengths": "29"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-13/wincanton/953041/thatchers-gold-handicap-hurdle",
+      "margin_retrieved_at": "2026-12-13T14:09:02.634530Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "2nd",
+      "winner": "Modern Style"
     },
     {
       "date": "2026-12-13",
