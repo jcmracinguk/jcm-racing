@@ -1,0 +1,430 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "details": [
+    {
+      "date": "2026-12-14",
+      "race_date": "2026-12-14",
+      "horse": "Killarney",
+      "horse_id": "hrs_17394598816",
+      "race_id": "rac_32307543970",
+      "course": "Plumpton",
+      "country": "Great Britain",
+      "off_time_uk": "14:00",
+      "scheduled_off_dt": "2026-12-14T14:00:00+00:00",
+      "race_name": "Lisdowney Brickwork R Venn Memorial Handicap Steeple Chase",
+      "going": "Good",
+      "surface": "Turf",
+      "field_size": 8,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-14/plumpton/racecard/953235/lisdowney-brickwork-r-venn-memorial-handicap-chase",
+      "sporting_life_race_id": "953235",
+      "racecard_verified_at": "2026-12-14T08:39:08Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-14",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-12-14T08:39:08Z",
+      "added_at": "2026-12-14T08:39:08Z",
+      "user_approved_at": "2026-12-14T08:39:08Z",
+      "user_approval_text": "Approve and add to the app please. I will review from there.",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "selection",
+      "original_status": "Selection",
+      "display_status": "Selection",
+      "selection_status": "SELECTION",
+      "original_assessment": "Selection",
+      "reason": "Sea Thrift was second over this course and distance off 98 and can make Killarney jump under pressure. Hard Stare gives a second staying route if Sea Thrift underperforms, and Helios Allen has a recent win around 2m4f.",
+      "counterargument": "Killarney won a Class 4 chase at Fontwell on his chase debut off today’s 94 and may improve. He jumped untidily there and carries 163 lb today, level with Sea Thrift after her claim.",
+      "original_pre_race_assessment": "Sea Thrift was second over this course and distance off 98 and can make Killarney jump under pressure. Hard Stare gives a second staying route if Sea Thrift underperforms, and Helios Allen has a recent win around 2m4f.",
+      "identified_challengers": [
+        "Sea Thrift",
+        "Hard Stare",
+        "Helios Allen"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Sea Thrift",
+          "horse_id": "hrs_41052375"
+        },
+        {
+          "rank": 2,
+          "horse": "Hard Stare",
+          "horse_id": "hrs_48853868"
+        },
+        {
+          "rank": 3,
+          "horse": "Helios Allen",
+          "horse_id": "hrs_23240721"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Sea Thrift was second over this course and distance off 98 and can make Killarney jump under pressure. Hard Stare gives a second staying route if Sea Thrift underperforms, and Helios Allen has a recent win around 2m4f.",
+        "counterargument": "Killarney won a Class 4 chase at Fontwell on his chase debut off today’s 94 and may improve. He jumped untidily there and carries 163 lb today, level with Sea Thrift after her claim.",
+        "challengers": [
+          "Sea Thrift",
+          "Hard Stare",
+          "Helios Allen"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Sea Thrift",
+            "horse_id": "hrs_41052375"
+          },
+          {
+            "rank": 2,
+            "horse": "Hard Stare",
+            "horse_id": "hrs_48853868"
+          },
+          {
+            "rank": 3,
+            "horse": "Helios Allen",
+            "horse_id": "hrs_23240721"
+          }
+        ],
+        "checked_at": "2026-12-14T08:39:08Z",
+        "evidence_status": "RACING_API_PRO"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": 2,
+      "exchange_lay_rank": 1,
+      "odds_tag": "£",
+      "lay_odds": 2.74,
+      "indicative_lay_odds": 2.74,
+      "available_stake_gbp": 15.05,
+      "price_observed_at": "2026-12-14T07:34:13.274964+00:00",
+      "commission_adjusted_break_even_probability_percent": 35.32,
+      "betfair_win_market_id": "1.266836309",
+      "betfair_selection_id": 11236,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266836309",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "0c939c075aac3a083e1289f60bc2cc8694d1d0d1",
+        "snapshot_blob_sha": "c156d5d60124933011c57dc679acbf3bf32cbfbd",
+        "started_at_utc": "2026-12-14T07:34:12.835467+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-14T07:34:13.439538+00:00",
+        "retrieved_at_utc": "2026-12-14T07:34:13.274964+00:00",
+        "retrieved_at": "2026-12-14T07:34:13.274964+00:00",
+        "market_id": "1.266836309",
+        "selection_id": 11236,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "price": 2.74,
+        "displayed_amount_gbp": 15.05,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "0c939c075aac3a083e1289f60bc2cc8694d1d0d1",
+          "snapshot_blob_sha": "c156d5d60124933011c57dc679acbf3bf32cbfbd",
+          "started_at_utc": "2026-12-14T07:34:12.835467+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-14T07:34:13.439538+00:00",
+          "retrieved_at_utc": "2026-12-14T07:34:13.274964+00:00",
+          "retrieved_at": "2026-12-14T07:34:13.274964+00:00",
+          "market_id": "1.266836309",
+          "selection_id": 11236,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "price": 2.74,
+          "displayed_amount_gbp": 15.05,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true
+        }
+      ],
+      "source": "Approved Monday morning form-first paper review.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "form_decision": "KEEP",
+        "checked_at": "2026-12-14T08:39:08Z",
+        "source": "Racing API Pro declarations, Sporting Life racecard and same-day delayed Betfair Win book",
+        "notes": "Active in the approved morning capture and checked against refreshed declarations. T-10 and T-3 pending."
+      },
+      "day_review_decision": "KEEP",
+      "day_review_reason": "Sea Thrift was second over this course and distance off 98 and can make Killarney jump under pressure. Hard Stare gives a second staying route if Sea Thrift underperforms, and Helios Allen has a recent win around 2m4f.",
+      "day_review_non_runners": [],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "price_approved_at": "2026-12-14T08:39:08Z",
+      "price_approval_text": "Approve and add to the app please. I will review from there.",
+      "booked_at": "2026-12-14T08:39:08Z",
+      "booking_type": "PRE_OFF",
+      "booked_profit_gbp": 0,
+      "estimated_win_probability_percent_range": [
+        22,
+        32
+      ],
+      "estimated_lay_edge_pp_range": [
+        3.32,
+        13.32
+      ],
+      "form_confidence": "Moderate",
+      "reassessment_trigger": "Recheck the pace after withdrawals and the exact Lay price. A quiet lead or a clean-jumping improvement can weaken the lay.",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 287.3563218390804,
+        "displayed_stake_gbp": 287.35,
+        "potential_net_profit_gbp": 272.9885057471264,
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "SUPPORTED_FORM_ESTIMATE",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 26.19
+      },
+      "unbooked_simulation_modes": [
+        "fixed",
+        "manual"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "race_date": "2026-12-14",
+      "horse": "Freddie's Star",
+      "horse_id": "hrs_56370664",
+      "race_id": "rac_32307557529",
+      "course": "Wolverhampton (AW)",
+      "country": "Great Britain",
+      "off_time_uk": "18:30",
+      "scheduled_off_dt": "2026-12-14T18:30:00+00:00",
+      "race_name": "Midnite Ain't Your Grandad's Bookie Handicap Stakes",
+      "going": "Standard",
+      "surface": "AW",
+      "field_size": 8,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-14/wolverhampton/racecard/953227/midnite-ain-t-your-grandad-s-bookie-handicap",
+      "sporting_life_race_id": "953227",
+      "racecard_verified_at": "2026-12-14T08:39:08Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-14",
+      "results_link_type": "DATE_RESULTS_FALLBACK",
+      "selected_at": "2026-12-14T08:39:08Z",
+      "added_at": "2026-12-14T08:39:08Z",
+      "user_approved_at": "2026-12-14T08:39:08Z",
+      "user_approval_text": "Approve and add to the app please. I will review from there.",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "selection",
+      "original_status": "Selection",
+      "display_status": "Selection",
+      "selection_status": "SELECTION",
+      "original_assessment": "Selection",
+      "reason": "Freddie’s Star was fifth without threatening at Chelmsford. Azure Zain has course form and can sit behind Addarella. Aberama Gold and King of Chaos offer proven C&D alternatives if Azure Zain underperforms.",
+      "counterargument": "He won decisively over 6f at Kempton from a handy position and can get a similar trip from stall 3. Today’s mark of 67 is 5 lb above that winning mark.",
+      "original_pre_race_assessment": "Freddie’s Star was fifth without threatening at Chelmsford. Azure Zain has course form and can sit behind Addarella. Aberama Gold and King of Chaos offer proven C&D alternatives if Azure Zain underperforms.",
+      "identified_challengers": [
+        "Azure Zain",
+        "Aberama Gold",
+        "King of Chaos",
+        "Addarella"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Azure Zain",
+          "horse_id": "hrs_52418205"
+        },
+        {
+          "rank": 2,
+          "horse": "Aberama Gold",
+          "horse_id": "hrs_18518801"
+        },
+        {
+          "rank": 3,
+          "horse": "King of Chaos",
+          "horse_id": "hrs_53081448"
+        },
+        {
+          "rank": 4,
+          "horse": "Addarella",
+          "horse_id": "hrs_43418081"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Freddie’s Star was fifth without threatening at Chelmsford. Azure Zain has course form and can sit behind Addarella. Aberama Gold and King of Chaos offer proven C&D alternatives if Azure Zain underperforms.",
+        "counterargument": "He won decisively over 6f at Kempton from a handy position and can get a similar trip from stall 3. Today’s mark of 67 is 5 lb above that winning mark.",
+        "challengers": [
+          "Azure Zain",
+          "Aberama Gold",
+          "King of Chaos",
+          "Addarella"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Azure Zain",
+            "horse_id": "hrs_52418205"
+          },
+          {
+            "rank": 2,
+            "horse": "Aberama Gold",
+            "horse_id": "hrs_18518801"
+          },
+          {
+            "rank": 3,
+            "horse": "King of Chaos",
+            "horse_id": "hrs_53081448"
+          },
+          {
+            "rank": 4,
+            "horse": "Addarella",
+            "horse_id": "hrs_43418081"
+          }
+        ],
+        "checked_at": "2026-12-14T08:39:08Z",
+        "evidence_status": "RACING_API_PRO"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": 3,
+      "exchange_lay_rank": 1,
+      "odds_tag": "££",
+      "lay_odds": 3.35,
+      "indicative_lay_odds": 3.35,
+      "available_stake_gbp": 13.74,
+      "price_observed_at": "2026-12-14T07:34:13.428631+00:00",
+      "commission_adjusted_break_even_probability_percent": 28.79,
+      "betfair_win_market_id": "1.266836366",
+      "betfair_selection_id": 87964084,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266836366",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "0c939c075aac3a083e1289f60bc2cc8694d1d0d1",
+        "snapshot_blob_sha": "c156d5d60124933011c57dc679acbf3bf32cbfbd",
+        "started_at_utc": "2026-12-14T07:34:12.835467+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-14T07:34:13.439538+00:00",
+        "retrieved_at_utc": "2026-12-14T07:34:13.428631+00:00",
+        "retrieved_at": "2026-12-14T07:34:13.428631+00:00",
+        "market_id": "1.266836366",
+        "selection_id": 87964084,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "price": 3.35,
+        "displayed_amount_gbp": 13.74,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "0c939c075aac3a083e1289f60bc2cc8694d1d0d1",
+          "snapshot_blob_sha": "c156d5d60124933011c57dc679acbf3bf32cbfbd",
+          "started_at_utc": "2026-12-14T07:34:12.835467+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-14T07:34:13.439538+00:00",
+          "retrieved_at_utc": "2026-12-14T07:34:13.428631+00:00",
+          "retrieved_at": "2026-12-14T07:34:13.428631+00:00",
+          "market_id": "1.266836366",
+          "selection_id": 87964084,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "price": 3.35,
+          "displayed_amount_gbp": 13.74,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true
+        }
+      ],
+      "source": "Approved Monday morning form-first paper review.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "form_decision": "KEEP",
+        "checked_at": "2026-12-14T08:39:08Z",
+        "source": "Racing API Pro declarations, Sporting Life racecard and same-day delayed Betfair Win book",
+        "notes": "Active in the approved morning capture and checked against refreshed declarations. T-10 and T-3 pending."
+      },
+      "day_review_decision": "KEEP",
+      "day_review_reason": "Freddie’s Star was fifth without threatening at Chelmsford. Azure Zain has course form and can sit behind Addarella. Aberama Gold and King of Chaos offer proven C&D alternatives if Azure Zain underperforms.",
+      "day_review_non_runners": [],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "price_approved_at": "2026-12-14T08:39:08Z",
+      "price_approval_text": "Approve and add to the app please. I will review from there.",
+      "booked_at": "2026-12-14T08:39:08Z",
+      "booking_type": "PRE_OFF",
+      "booked_profit_gbp": 0,
+      "estimated_win_probability_percent_range": [
+        17,
+        26
+      ],
+      "estimated_lay_edge_pp_range": [
+        2.79,
+        11.79
+      ],
+      "form_confidence": "Moderate",
+      "reassessment_trigger": "Recheck Addarella and the C&D rivals are still in the field. Maximum qualifying tick 3.40 on the current range.",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 212.7659574468085,
+        "displayed_stake_gbp": 212.76,
+        "potential_net_profit_gbp": 202.12765957446805,
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "SUPPORTED_FORM_ESTIMATE",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 32.29
+      },
+      "unbooked_simulation_modes": [
+        "fixed",
+        "manual"
+      ]
+    }
+  ]
+}
