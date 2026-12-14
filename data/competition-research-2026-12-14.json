@@ -303,7 +303,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "APPROVED_RACE_DAY_BASELINE",
       "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
-      "result_status": "PENDING",
+      "result_status": "LOSS",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -465,7 +465,7 @@
       "price_approval_text": "Approve and add to the app please. I will review from there.",
       "booked_at": "2026-12-14T08:39:08Z",
       "booking_type": "PRE_OFF",
-      "booked_profit_gbp": 0,
+      "booked_profit_gbp": -500.0,
       "estimated_win_probability_percent_range": [
         17,
         26
@@ -484,7 +484,7 @@
         "potential_net_profit_gbp": 202.12765957446805,
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": 0,
+        "booked_profit_gbp": -500.0,
         "full_stake_match_verified": false,
         "value_status": "SUPPORTED_FORM_ESTIMATE",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -493,7 +493,82 @@
       "unbooked_simulation_modes": [
         "fixed",
         "manual"
-      ]
+      ],
+      "position": "1",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-14",
+      "result_off_time_uk": "18:30",
+      "result_course": "Wolverhampton (AW)",
+      "result_horse": "Freddie's Star",
+      "result_off_dt": "2026-12-14T18:30:00+00:00",
+      "result_retrieved_at": "2026-12-14T18:41:34.374456Z",
+      "result_race_id": "rac_32307557529",
+      "result_horse_id": "hrs_56370664",
+      "result_website_race_id": "953227",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-14/wolverhampton/953227/midnite-aint-your-grandads-bookie-handicap",
+      "result_non_runners": [],
+      "result_website_horse_id": "1197947",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "3 ¼",
+      "selected_beaten_lengths": null,
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Freddie's Star",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Azure Zain",
+          "margin_from_previous": "3 ¼",
+          "cumulative_beaten_lengths": "3.25"
+        },
+        {
+          "position": "3",
+          "horse": "Aberama Gold",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "4"
+        },
+        {
+          "position": "4",
+          "horse": "Landlordtothestars",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "5.25"
+        },
+        {
+          "position": "5",
+          "horse": "Here I Bow",
+          "margin_from_previous": "hd",
+          "cumulative_beaten_lengths": "5.45"
+        },
+        {
+          "position": "6",
+          "horse": "Bear Rock",
+          "margin_from_previous": "3 ¼",
+          "cumulative_beaten_lengths": "8.7"
+        },
+        {
+          "position": "7",
+          "horse": "Addarella",
+          "margin_from_previous": "1 ¾",
+          "cumulative_beaten_lengths": "10.45"
+        },
+        {
+          "position": "8",
+          "horse": "King Of Chaos",
+          "margin_from_previous": "3",
+          "cumulative_beaten_lengths": "13.45"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-14/wolverhampton/953227/midnite-aint-your-grandads-bookie-handicap",
+      "margin_retrieved_at": "2026-12-14T18:41:34.374456Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "booked_profit_decimal": "-500",
+      "placing": "1st"
     }
   ],
   "competition_watchlist": [],
