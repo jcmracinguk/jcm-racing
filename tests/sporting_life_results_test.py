@@ -97,7 +97,7 @@ class Results(unittest.TestCase):
         self.row.update(lay_odds=13, simulation=dict(liability_gbp=500, commission_rate=.05, booked_profit_gbp=0))
         ride = self.page['race']['rides'][3]
         ride.update(finish_position=0, finish_distance=None)
-        for reason, code in [('PulledUp','PU'), ('Fell','F'), ('UnseatedRider','UR')]:
+        for reason, code in [('PulledUp','PU'), ('Fell','F'), ('UnseatedRider','UR'), ('RanOut','RO')]:
             ride['casualty'] = {'reason': reason}
             update = self.parse()
             self.assertEqual(update['position'], code)

@@ -34609,7 +34609,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
       "price_review_stage": "APPROVED_WATCHLIST_PUBLICATION",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": true,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -34783,7 +34783,130 @@
         "current_verdict": "KEEP_WATCHLIST",
         "paper_booking_status": "UNBOOKED",
         "reason": "The case rests on the shorter trip, the switch to fences and named rivals with proven chase form. Land Of Punt’s latest improvement and an uncontested lead still leave enough uncertainty to keep this below Pick standard."
-      }
+      },
+      "position": "RO",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-14",
+      "result_off_time_uk": "12:20",
+      "result_course": "Naas",
+      "result_horse": "Land Of Punt",
+      "result_off_dt": "2026-12-14T12:20:00+00:00",
+      "result_retrieved_at": "2026-12-14T14:44:02.416129Z",
+      "result_race_id": "rac_32307621450",
+      "result_horse_id": "hrs_50622390",
+      "result_website_race_id": "953381",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-14/naas/953381/race-displays-handicap-chase-0-100",
+      "result_non_runners": [],
+      "result_website_horse_id": "1179093",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "8",
+      "selected_beaten_lengths": null,
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Arkhill",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Stily",
+          "margin_from_previous": "8",
+          "cumulative_beaten_lengths": "8"
+        },
+        {
+          "position": "3",
+          "horse": "Struck Oil",
+          "margin_from_previous": "3 ½",
+          "cumulative_beaten_lengths": "11.5"
+        },
+        {
+          "position": "4",
+          "horse": "Get It Right",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "12.25"
+        },
+        {
+          "position": "5",
+          "horse": "Barton Sky",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "12.75"
+        },
+        {
+          "position": "6",
+          "horse": "Charlie's Gift",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "13.5"
+        },
+        {
+          "position": "7",
+          "horse": "Bruno From Mars",
+          "margin_from_previous": "1 ½",
+          "cumulative_beaten_lengths": "15"
+        },
+        {
+          "position": "8",
+          "horse": "Wildhorserider",
+          "margin_from_previous": "1 ¾",
+          "cumulative_beaten_lengths": "16.75"
+        },
+        {
+          "position": "9",
+          "horse": "Vallon Du Plessis",
+          "margin_from_previous": "2 ¼",
+          "cumulative_beaten_lengths": "19"
+        },
+        {
+          "position": "10",
+          "horse": "Following Orders",
+          "margin_from_previous": "3 ¾",
+          "cumulative_beaten_lengths": "22.75"
+        },
+        {
+          "position": "11",
+          "horse": "Mags Nelson",
+          "margin_from_previous": "2 ¼",
+          "cumulative_beaten_lengths": "25"
+        },
+        {
+          "position": "12",
+          "horse": "Annie Questions",
+          "margin_from_previous": "6",
+          "cumulative_beaten_lengths": "31"
+        },
+        {
+          "position": "13",
+          "horse": "Amron Diamond",
+          "margin_from_previous": "9 ½",
+          "cumulative_beaten_lengths": "40.5"
+        },
+        {
+          "position": "14",
+          "horse": "Hickeys Hill",
+          "margin_from_previous": "22",
+          "cumulative_beaten_lengths": "62.5"
+        },
+        {
+          "position": "15",
+          "horse": "Jumble Light",
+          "margin_from_previous": "15",
+          "cumulative_beaten_lengths": "77.5"
+        },
+        {
+          "position": "RO",
+          "horse": "Land Of Punt",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": null
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-14/naas/953381/race-displays-handicap-chase-0-100",
+      "margin_retrieved_at": "2026-12-14T14:44:02.416129Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "RO",
+      "winner": "Arkhill"
     },
     {
       "date": "2026-12-14",

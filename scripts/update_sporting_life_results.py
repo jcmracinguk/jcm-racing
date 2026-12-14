@@ -14,6 +14,7 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parents[1]
 HOST = 'https://www.sportinglife.com'
 RESULT_CHECK_DELAY = timedelta(minutes=10)
+NON_COMPLETION_CODES = {'PulledUp': 'PU', 'Fell': 'F', 'UnseatedRider': 'UR', 'RanOut': 'RO'}
 SHORT_DISTANCES = {
     'nse': Decimal('0.05'), 'nose': Decimal('0.05'),
     'sh': Decimal('0.1'), 'short head': Decimal('0.1'),
@@ -232,7 +233,7 @@ def result(row, page, url, now):
         position = str(official_position(ride) or '')
         if not position.isdigit() or int(position) < 1:
             # Only explicit provider casualty evidence supports a non-completion.
-            position = {'PulledUp': 'PU', 'Fell': 'F', 'UnseatedRider': 'UR'}.get(
+            position = NON_COMPLETION_CODES.get(
                 (ride.get('casualty') or {}).get('reason'))
             if not position:
                 raise ValueError('Non-numeric finish needs manual review; left pending')
@@ -242,7 +243,7 @@ def result(row, page, url, now):
         raise ValueError('Winner not explicit')
     stamp = now.isoformat().replace('+00:00', 'Z')
     winning_margin, selected_beaten, finish_margins = margins(rides, ride, winners)
-    if position in ('PU', 'F', 'UR'):
+    if position in NON_COMPLETION_CODES.values():
         finish_margins.append(dict(position=position, horse=ride['horse']['name'],
                                    margin_from_previous=None, cumulative_beaten_lengths=None))
     margin_data = dict(
