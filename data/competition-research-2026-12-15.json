@@ -865,5 +865,94 @@
   },
   "pre_off_revisions": [],
   "superseded_picks": [],
-  "retrospective_picks": []
+  "retrospective_picks": [],
+  "watchlist_pre_off_review": {
+    "recorded_at": "2026-12-15T16:26:39Z",
+    "previous_publication_commit": "3d38007962ff941418057b3bca3aa6d23280edb3",
+    "previous_count": 6,
+    "retained_count": 2,
+    "removed_count": 4,
+    "approval_text": "Update to the correct picks and watchlist now please. Publish straight to app.",
+    "reason": "Tighten the public Watchlist after review. Morning records and frozen method verdicts are retained. No new verified capture was available for repricing.",
+    "entries": [
+      {
+        "horse": "Knowledge",
+        "horse_id": "hrs_60752741",
+        "race_id": "rac_32307635009",
+        "off_time_uk": "16:30",
+        "previous_verdict": "WATCHLIST",
+        "current_verdict": "REMOVE_FROM_VISIBLE_WATCHLIST",
+        "paper_booking_status": "UNBOOKED",
+        "lay_odds": 4.7,
+        "scheduled_off_dt": "2026-12-15T16:30:00+00:00",
+        "recorded_before_scheduled_off": true,
+        "reason": "The 21% upper estimate exceeds both current break-even and the two-point qualification threshold. The case depends on a much clearer pace or shorter price."
+      },
+      {
+        "horse": "Crown Knott",
+        "horse_id": "hrs_63551243",
+        "race_id": "rac_32307636946",
+        "off_time_uk": "17:00",
+        "previous_verdict": "WATCHLIST",
+        "current_verdict": "REMOVE_FROM_VISIBLE_WATCHLIST",
+        "paper_booking_status": "UNBOOKED",
+        "lay_odds": 3.9,
+        "scheduled_off_dt": "2026-12-15T17:00:00+00:00",
+        "recorded_before_scheduled_off": true,
+        "reason": "There is a plausible wide-draw concern but only a 0.68-point edge on the morning assessment, with three unraced runners leaving the opposition uncertain."
+      },
+      {
+        "horse": "Mashooga",
+        "horse_id": "hrs_66432282",
+        "race_id": "rac_32307638883",
+        "off_time_uk": "17:30",
+        "previous_verdict": "WATCHLIST",
+        "current_verdict": "REMOVE_FROM_VISIBLE_WATCHLIST",
+        "paper_booking_status": "UNBOOKED",
+        "lay_odds": 2.54,
+        "scheduled_off_dt": "2026-12-15T17:30:00+00:00",
+        "recorded_before_scheduled_off": true,
+        "reason": "Her demonstrated late finish can translate from stall 2. The upper estimate exceeds break-even by 2.85 points."
+      },
+      {
+        "horse": "Ribble Emperor",
+        "horse_id": "hrs_53390190",
+        "race_id": "rac_32307640820",
+        "off_time_uk": "18:00",
+        "previous_verdict": "WATCHLIST",
+        "current_verdict": "KEEP_WATCHLIST",
+        "paper_booking_status": "UNBOOKED",
+        "lay_odds": 4.2,
+        "scheduled_off_dt": "2026-12-15T18:00:00+00:00",
+        "recorded_before_scheduled_off": true,
+        "reason": "Credible named opposition and a specific failed Pick gate after the cross-method second look."
+      },
+      {
+        "horse": "Tam Lin",
+        "horse_id": "hrs_44786490",
+        "race_id": "rac_32307972047",
+        "off_time_uk": "18:30",
+        "previous_verdict": "WATCHLIST",
+        "current_verdict": "KEEP_WATCHLIST",
+        "paper_booking_status": "UNBOOKED",
+        "lay_odds": 3.5,
+        "scheduled_off_dt": "2026-12-15T18:30:00+00:00",
+        "recorded_before_scheduled_off": true,
+        "reason": "Credible named opposition and a specific failed Pick gate after the cross-method second look."
+      },
+      {
+        "horse": "Cavalry Call",
+        "horse_id": "hrs_34471794",
+        "race_id": "rac_32307648568",
+        "off_time_uk": "20:30",
+        "previous_verdict": "WATCHLIST",
+        "current_verdict": "REMOVE_FROM_VISIBLE_WATCHLIST",
+        "paper_booking_status": "UNBOOKED",
+        "lay_odds": 2.82,
+        "scheduled_off_dt": "2026-12-15T20:30:00+00:00",
+        "recorded_before_scheduled_off": true,
+        "reason": "The handy or leading route is well supported and the win ceiling exceeds break-even by 2.70 points."
+      }
+    ]
+  }
 }
