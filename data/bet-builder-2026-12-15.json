@@ -45,7 +45,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "APPROVED_RACE_DAY_BASELINE",
       "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -207,7 +207,7 @@
       "price_approval_text": "Approve all and add to app",
       "booked_at": "2026-12-15T08:31:15Z",
       "booking_type": "PRE_OFF",
-      "booked_profit_gbp": null,
+      "booked_profit_gbp": 308.4415584415584,
       "simulation": {
         "liability_gbp": 500,
         "commission_rate": 0.05,
@@ -216,7 +216,7 @@
         "potential_net_profit_gbp": 308.4415584415584,
         "failure_gbp": -500,
         "nr_gbp": 0,
-        "booked_profit_gbp": null,
+        "booked_profit_gbp": 308.4415584415584,
         "full_stake_match_verified": false,
         "value_status": "SUPPORTED_FORM_ESTIMATE",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
@@ -225,7 +225,97 @@
       "unbooked_simulation_modes": [
         "fixed",
         "manual"
-      ]
+      ],
+      "position": "4",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-15",
+      "result_off_time_uk": "19:30",
+      "result_course": "Wolverhampton (AW)",
+      "result_horse": "Zoulu Warrior",
+      "result_off_dt": "2026-12-15T19:30:00+00:00",
+      "result_retrieved_at": "2026-12-15T19:43:28.225957Z",
+      "result_race_id": "rac_32307644694",
+      "result_horse_id": "hrs_412693288",
+      "result_website_race_id": "953401",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-15/wolverhampton/953401/midnite-built-for-2026-not-2006-handicap",
+      "result_non_runners": [
+        "Em Jay Kay",
+        "Penny's Spirit"
+      ],
+      "result_website_horse_id": "1144257",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "¾",
+      "selected_beaten_lengths": "1.7",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Masai Angel",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Luna Beaux",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "0.75"
+        },
+        {
+          "position": "3",
+          "horse": "Due Date",
+          "margin_from_previous": "hd",
+          "cumulative_beaten_lengths": "0.95"
+        },
+        {
+          "position": "4",
+          "horse": "Zoulu Warrior",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "1.7"
+        },
+        {
+          "position": "5",
+          "horse": "Mister Moet",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "2.95"
+        },
+        {
+          "position": "6",
+          "horse": "The Bear Of Saints",
+          "margin_from_previous": "sh",
+          "cumulative_beaten_lengths": "3.05"
+        },
+        {
+          "position": "7",
+          "horse": "Warrnambool",
+          "margin_from_previous": "1 ¾",
+          "cumulative_beaten_lengths": "4.8"
+        },
+        {
+          "position": "8",
+          "horse": "Basholo",
+          "margin_from_previous": "5 ½",
+          "cumulative_beaten_lengths": "10.3"
+        },
+        {
+          "position": "9",
+          "horse": "Pop Dancer",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "11.05"
+        },
+        {
+          "position": "10",
+          "horse": "Just Dreaming",
+          "margin_from_previous": "4 ½",
+          "cumulative_beaten_lengths": "15.55"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-15/wolverhampton/953401/midnite-built-for-2026-not-2006-handicap",
+      "margin_retrieved_at": "2026-12-15T19:43:28.225957Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "booked_profit_decimal": "308.4415584415584415584415585",
+      "placing": "4th"
     }
   ],
   "simulation_note": "Approved £500 paper liability at the delayed Lay quote. Full stake matching unverified.",
