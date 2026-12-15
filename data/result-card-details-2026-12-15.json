@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-15",
+  "details": [
+    {
+      "date": "2026-12-15",
+      "race_date": "2026-12-15",
+      "horse": "Zoulu Warrior",
+      "horse_id": "hrs_412693288",
+      "race_id": "rac_32307644694",
+      "course": "Wolverhampton (AW)",
+      "country": "Great Britain",
+      "off_time_uk": "19:30",
+      "scheduled_off_dt": "2026-12-15T19:30:00+00:00",
+      "race_name": "Midnite: Built For 2026 Not 2006 Handicap Stakes",
+      "going": "Standard",
+      "surface": "AW",
+      "field_size": 11,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-15/wolverhampton/racecard/953401/midnite-built-for-2026-not-2006-handicap",
+      "sporting_life_race_id": "953401",
+      "racecard_verified_at": "2026-12-15T08:31:15Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-15",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2026-12-15T08:24:14Z",
+      "added_at": "2026-12-15T08:31:15Z",
+      "user_approved_at": "2026-12-15T08:31:15Z",
+      "user_approval_text": "Approve all and add to app",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "selection",
+      "original_status": "Selection",
+      "display_status": "Selection",
+      "selection_status": "SELECTION",
+      "original_assessment": "Selection",
+      "reason": "Zoulu Warrior's later 6f form is weaker and he returns after 49 days. Luna Beaux was beaten 0.2 lengths here last week and is 6 lb better off against Mister Moet on the recorded weights. Mister Moet can get first run.",
+      "counterargument": "He won this C&D off 65 and was fourth here off 69. Off 55 today he can race handy from stall 5 or finish strongly from cover. Penny's Spirit's withdrawal makes a softer pace more plausible.",
+      "original_pre_race_assessment": "Zoulu Warrior's later 6f form is weaker and he returns after 49 days. Luna Beaux was beaten 0.2 lengths here last week and is 6 lb better off against Mister Moet on the recorded weights. Mister Moet can get first run. He won this C&D off 65 and was fourth here off 69. Off 55 today he can race handy from stall 5 or finish strongly from cover. Penny's Spirit's withdrawal makes a softer pace more plausible.",
+      "identified_challengers": [
+        "Luna Beaux",
+        "Mister Moet",
+        "Due Date"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Luna Beaux",
+          "horse_id": "hrs_51273173"
+        },
+        {
+          "rank": 2,
+          "horse": "Mister Moet",
+          "horse_id": "hrs_52117359"
+        },
+        {
+          "rank": 3,
+          "horse": "Due Date",
+          "horse_id": "hrs_28535101"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Zoulu Warrior's later 6f form is weaker and he returns after 49 days. Luna Beaux was beaten 0.2 lengths here last week and is 6 lb better off against Mister Moet on the recorded weights. Mister Moet can get first run.",
+        "counterargument": "He won this C&D off 65 and was fourth here off 69. Off 55 today he can race handy from stall 5 or finish strongly from cover. Penny's Spirit's withdrawal makes a softer pace more plausible.",
+        "challengers": [
+          "Luna Beaux",
+          "Mister Moet",
+          "Due Date"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Luna Beaux",
+            "horse_id": "hrs_51273173"
+          },
+          {
+            "rank": 2,
+            "horse": "Mister Moet",
+            "horse_id": "hrs_52117359"
+          },
+          {
+            "rank": 3,
+            "horse": "Due Date",
+            "horse_id": "hrs_28535101"
+          }
+        ],
+        "checked_at": "2026-12-15T08:24:14Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": null,
+      "exchange_lay_rank": 1,
+      "odds_tag": "£",
+      "lay_odds": 2.54,
+      "indicative_lay_odds": 2.54,
+      "available_stake_gbp": 12.89,
+      "commission_adjusted_break_even_probability_percent": 38.15,
+      "betfair_win_market_id": "1.266878998",
+      "betfair_selection_id": 69684806,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266878998",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "658febcc934a839592c11b7ed54affffa5408a3e",
+        "snapshot_blob_sha": "1fc6e570f09833c9b6244e8ea06eb0e2755662b4",
+        "started_at_utc": "2026-12-15T07:21:39.410323+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-15T07:21:40.526201+00:00",
+        "retrieved_at_utc": "2026-12-15T07:21:40.110192+00:00",
+        "retrieved_at": "2026-12-15T07:21:40.110192+00:00",
+        "market_id": "1.266878998",
+        "selection_id": 69684806,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "price": 2.54,
+        "displayed_amount_gbp": 12.89,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "658febcc934a839592c11b7ed54affffa5408a3e",
+          "snapshot_blob_sha": "1fc6e570f09833c9b6244e8ea06eb0e2755662b4",
+          "started_at_utc": "2026-12-15T07:21:39.410323+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-15T07:21:40.526201+00:00",
+          "retrieved_at_utc": "2026-12-15T07:21:40.110192+00:00",
+          "retrieved_at": "2026-12-15T07:21:40.110192+00:00",
+          "market_id": "1.266878998",
+          "selection_id": 69684806,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "price": 2.54,
+          "displayed_amount_gbp": 12.89,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true
+        }
+      ],
+      "source": "Approved 15 December morning form-first paper review.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "form_decision": "KEEP",
+        "checked_at": "2026-12-15T08:31:15Z",
+        "source": "Racing API Pro declarations, Sporting Life and delayed Betfair Win",
+        "notes": "Active in the captured market and refreshed declarations. T-10 and T-3 pending."
+      },
+      "day_review_decision": "KEEP",
+      "day_review_reason": "24–34% win range against 38.15% break-even. Edge +4.15 points at the upper end. Recheck any drift, further pace changes or the withdrawal of Luna Beaux.",
+      "day_review_non_runners": [
+        "Penny's Spirit",
+        "Em Jay Kay"
+      ],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "estimated_win_probability_percent_range": [
+        24,
+        34
+      ],
+      "estimated_lay_edge_pp_range": [
+        4.15,
+        14.15
+      ],
+      "form_confidence": "Moderate",
+      "reassessment_trigger": "24–34% win range against 38.15% break-even. Edge +4.15 points at the upper end. Recheck any drift, further pace changes or the withdrawal of Luna Beaux.",
+      "price_approved_at": "2026-12-15T08:31:15Z",
+      "price_approval_text": "Approve all and add to app",
+      "booked_at": "2026-12-15T08:31:15Z",
+      "booking_type": "PRE_OFF",
+      "booked_profit_gbp": null,
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 324.67532467532465,
+        "displayed_stake_gbp": 324.67,
+        "potential_net_profit_gbp": 308.4415584415584,
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "booked_profit_gbp": null,
+        "full_stake_match_verified": false,
+        "value_status": "SUPPORTED_FORM_ESTIMATE",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 19.85
+      },
+      "unbooked_simulation_modes": [
+        "fixed",
+        "manual"
+      ]
+    }
+  ]
+}
