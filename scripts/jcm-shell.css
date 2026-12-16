@@ -157,7 +157,8 @@ main>.day,main>.section,main>#picks,main>#jcm-watchlist,main>#market-monitor,mai
 .jcm-racing-hub .jcm-results-subtitle{margin:0 0 14px}
 .jcm-racing-hub :is(.jcm-results-link,.jcm-calculator-link) strong>span{font-size:.86em}
 .jcm-racing-hub .jcm-today-link{border-color:var(--gold)}
-.jcm-racing-hub :is(.jcm-calculator-link,.jcm-bank-tile){margin-top:clamp(12px,3vw,18px);min-height:clamp(78px,11dvh,112px)}
+.jcm-racing-hub .jcm-hub-primary{display:grid;grid-template-columns:minmax(0,1fr);grid-auto-rows:1fr;gap:clamp(8px,2dvh,14px)}
+.jcm-racing-hub .jcm-hub-primary>.jcm-hub-tile{min-height:clamp(70px,10dvh,96px);padding-block:10px}
 .jcm-racing-hub .jcm-bank-tile{box-sizing:border-box;cursor:default}
 .jcm-racing-hub .jcm-bank-tile .jcm-bank-amount{font-size:clamp(20px,5.5vw,30px);font-weight:850;white-space:nowrap}
 .jcm-hub-results{margin-top:clamp(24px,6vw,36px)}
@@ -376,4 +377,17 @@ body[data-sport="international"]{--jcm-watch-accent:#edbd57}
 @media(min-width:680px){
  .jcm-calculator-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
  .jcm-calculator-stake{grid-column:auto}
+}
+
+@media(max-height:850px){
+ #jcm-hub.jcm-racing-hub{padding-bottom:max(12px,env(safe-area-inset-bottom,0px))}
+ .jcm-racing-hub .jcm-hub-top{margin-bottom:12px}
+ .jcm-racing-hub .jcm-hub-mark{width:clamp(56px,10dvh,80px)}
+ .jcm-racing-hub .jcm-tile-copy{gap:3px}
+ .jcm-racing-hub .jcm-hub-results{margin-top:16px}
+ .jcm-racing-hub .jcm-hub-results h2{margin-bottom:3px}
+ .jcm-racing-hub .jcm-results-subtitle{margin-bottom:8px}
+ .jcm-racing-hub .jcm-hub-grid{gap:8px}
+ .jcm-racing-hub .jcm-results-link{min-height:74px;padding-block:8px}
+ #jcm-hub .jcm-results-link .jcm-streak{font-size:clamp(15px,4vw,19px);margin-top:2px}
 }
