@@ -1,0 +1,274 @@
+{
+  "schema_version": 2,
+  "bank_trial": {
+    "start_date": "2026-10-23",
+    "accounting_model": "ZERO_START_UNLIMITED_SIMULATED_OVERDRAFT",
+    "initial_balance_gbp": 0,
+    "percentage_benchmark_gbp": 10000,
+    "automatic_deposits": false,
+    "deposits": [],
+    "withdrawals": [],
+    "results_publish_when": "ALL_DAILY_RACES_FINISHED_AND_RESULTS_VERIFIED",
+    "performance_formula": "cumulative net profit or loss / 10000 * 100",
+    "authorization": "User replaced funded banks and top-ups with zero-start unlimited simulated overdraft; simplified results to the single £500-per-race view."
+  },
+  "preserve_device_choices": true,
+  "fictional_only": true,
+  "opening_balance_gbp": 0,
+  "commission_rate": 0.05,
+  "date": "2026-12-16",
+  "introduced_at": "2026-12-16T11:21:54Z",
+  "rows": [
+    {
+      "date": "2026-12-16",
+      "race_date": "2026-12-16",
+      "horse": "Drink Free",
+      "horse_id": "hrs_17396178961",
+      "race_id": "rac_32307714426",
+      "course": "Kempton (AW)",
+      "country": "Great Britain",
+      "off_time_uk": "16:45",
+      "scheduled_off_dt": "2026-12-16T16:45:00+00:00",
+      "race_name": "Unibet/EBF Fillies' Novice Stakes (GBB Race)",
+      "going": "Standard To Slow",
+      "surface": "AW",
+      "field_size": 10,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-16/kempton/racecard/953595/unibetebf-fillies-novice-stakes-gbb-race",
+      "sporting_life_race_id": "953595",
+      "racecard_verified_at": "2026-12-16T11:21:54Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-16",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2026-12-16T11:12:44Z",
+      "added_at": "2026-12-16T11:21:54Z",
+      "user_approved_at": "2026-12-16T11:21:54Z",
+      "user_approval_text": "Ok approve all and add to app",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "selection",
+      "original_status": "Selection",
+      "display_status": "Selection",
+      "selection_status": "SELECTION",
+      "original_assessment": "Selection",
+      "reason": "Drink Free could not match the winner's acceleration on debut over 7f at Kempton. Today she drops to 6f and needs to respond sooner. Lucky For Baileys already went close over 6f and can race handily from stall 3. Zo Zaal gives the race a credible late threat.",
+      "counterargument": "Drink Free finished second in stronger company here, 3 lengths ahead of Zo Zaal. She can improve on her second start and use stall 2 for a clean handy trip or an easy lead.",
+      "original_pre_race_assessment": "Drink Free could not match the winner's acceleration on debut over 7f at Kempton. Today she drops to 6f and needs to respond sooner. Lucky For Baileys already went close over 6f and can race handily from stall 3. Zo Zaal gives the race a credible late threat. Drink Free finished second in stronger company here, 3 lengths ahead of Zo Zaal. She can improve on her second start and use stall 2 for a clean handy trip or an easy lead.",
+      "identified_challengers": [
+        "Lucky For Baileys",
+        "Zo Zaal",
+        "Bint Shaqwar"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Lucky For Baileys",
+          "horse_id": "hrs_17395451990"
+        },
+        {
+          "rank": 2,
+          "horse": "Zo Zaal",
+          "horse_id": "hrs_17395873362"
+        },
+        {
+          "rank": 3,
+          "horse": "Bint Shaqwar",
+          "horse_id": "hrs_17393261690"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Drink Free could not match the winner's acceleration on debut over 7f at Kempton. Today she drops to 6f and needs to respond sooner. Lucky For Baileys already went close over 6f and can race handily from stall 3. Zo Zaal gives the race a credible late threat.",
+        "counterargument": "Drink Free finished second in stronger company here, 3 lengths ahead of Zo Zaal. She can improve on her second start and use stall 2 for a clean handy trip or an easy lead.",
+        "challengers": [
+          "Lucky For Baileys",
+          "Zo Zaal",
+          "Bint Shaqwar"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Lucky For Baileys",
+            "horse_id": "hrs_17395451990"
+          },
+          {
+            "rank": 2,
+            "horse": "Zo Zaal",
+            "horse_id": "hrs_17395873362"
+          },
+          {
+            "rank": 3,
+            "horse": "Bint Shaqwar",
+            "horse_id": "hrs_17393261690"
+          }
+        ],
+        "checked_at": "2026-12-16T11:12:44Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": 2,
+      "exchange_lay_rank": 1,
+      "odds_tag": "£",
+      "lay_odds": 1.98,
+      "indicative_lay_odds": 1.98,
+      "available_stake_gbp": 147.91,
+      "price_observed_at": "2026-12-16T09:57:05.008488+00:00",
+      "commission_adjusted_break_even_probability_percent": 49.22,
+      "betfair_win_market_id": "1.266882545",
+      "betfair_selection_id": 105648180,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266882545",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "60a5c24396c5c37181684f0c5817ce80d788e786",
+        "snapshot_blob_sha": "e38e8e1dd48aec3a1095f3402632e363874dd294",
+        "started_at_utc": "2026-12-16T09:57:04.192899+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-16T09:57:05.583905+00:00",
+        "retrieved_at_utc": "2026-12-16T09:57:05.008488+00:00",
+        "retrieved_at": "2026-12-16T09:57:05.008488+00:00",
+        "market_id": "1.266882545",
+        "selection_id": 105648180,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "price": 1.98,
+        "displayed_amount_gbp": 147.91,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "60a5c24396c5c37181684f0c5817ce80d788e786",
+          "snapshot_blob_sha": "e38e8e1dd48aec3a1095f3402632e363874dd294",
+          "started_at_utc": "2026-12-16T09:57:04.192899+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-16T09:57:05.583905+00:00",
+          "retrieved_at_utc": "2026-12-16T09:57:05.008488+00:00",
+          "retrieved_at": "2026-12-16T09:57:05.008488+00:00",
+          "market_id": "1.266882545",
+          "selection_id": 105648180,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "price": 1.98,
+          "displayed_amount_gbp": 147.91,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true
+        }
+      ],
+      "source": "Approved independent 16 December form-first paper review.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "form_decision": "KEEP",
+        "checked_at": "2026-12-16T11:21:54Z",
+        "source": "Racing API Pro declarations, Sporting Life and delayed Betfair Win",
+        "notes": "Active in refreshed declarations. Closing exchange checks pending."
+      },
+      "day_review_decision": "KEEP",
+      "day_review_reason": "The 46% upper estimate is 3.22 points below the 49.22% break-even. Recheck at 16:35 and 16:42 GMT, including Lucky For Baileys' status and the refreshed Lay price.",
+      "day_review_non_runners": [],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "estimated_win_probability_percent_range": [
+        37,
+        46
+      ],
+      "estimated_lay_edge_pp_range": [
+        3.22,
+        12.22
+      ],
+      "form_confidence": "Moderate",
+      "reassessment_trigger": "The 46% upper estimate is 3.22 points below the 49.22% break-even. Recheck at 16:35 and 16:42 GMT, including Lucky For Baileys' status and the refreshed Lay price.",
+      "price_approved_at": "2026-12-16T11:21:54Z",
+      "price_approval_text": "Ok approve all and add to app",
+      "booked_at": "2026-12-16T11:21:54Z",
+      "booking_type": "PRE_OFF",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 510.2040816326531,
+        "displayed_stake_gbp": 510.2,
+        "potential_net_profit_gbp": 484.6938775510204,
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "SUPPORTED_FORM_ESTIMATE",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 144.95
+      },
+      "unbooked_simulation_modes": [
+        "fixed",
+        "manual"
+      ]
+    }
+  ],
+  "simulation_note": "James approved Drink Free as the pre-off £500-liability fictional simulation at the 09:57 GMT indicative Betfair Lay quote. T-10 and T-3 checks pending.",
+  "published_simulations": {
+    "recorded_at": "2026-12-16T11:21:54Z",
+    "authorization": "Ok approve all and add to app",
+    "race": {
+      "entries": [
+        {
+          "race_id": "rac_32307714426",
+          "horse_id": "hrs_17396178961",
+          "odds": 1.98,
+          "liability_cents": 50000
+        }
+      ]
+    },
+    "fixed": {
+      "entries": []
+    },
+    "manual": {
+      "entries": []
+    }
+  },
+  "published_simulation_history": [
+    {
+      "recorded_at": "2026-12-16T11:21:54Z",
+      "authorization": "Ok approve all and add to app",
+      "race": {
+        "entries": [
+          {
+            "race_id": "rac_32307714426",
+            "horse_id": "hrs_17396178961",
+            "odds": 1.98,
+            "liability_cents": 50000
+          }
+        ]
+      },
+      "fixed": {
+        "entries": []
+      },
+      "manual": {
+        "entries": []
+      }
+    }
+  ],
+  "sync_published_default_entry_keys": [
+    "16:45|Kempton (AW)|Drink Free"
+  ],
+  "pre_off_revisions": []
+}

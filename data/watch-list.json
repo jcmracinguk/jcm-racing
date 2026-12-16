@@ -35758,6 +35758,607 @@
       "margin_verification_status": "WEBSITE_CONFIRMED",
       "placing": "4th",
       "winner": "Based"
+    },
+    {
+      "date": "2026-12-16",
+      "race_date": "2026-12-16",
+      "horse": "Asian Journey",
+      "horse_id": "hrs_54525618",
+      "race_id": "rac_32307735733",
+      "course": "Southwell (AW)",
+      "country": "Great Britain",
+      "off_time_uk": "15:40",
+      "scheduled_off_dt": "2026-12-16T15:40:00+00:00",
+      "race_name": "AWC Finals Day At Newcastle 26th March Handicap Stakes",
+      "going": "Standard",
+      "surface": "AW",
+      "field_size": 7,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-16/southwell/racecard/953606/awc-finals-day-at-newcastle-26th-march-handicap",
+      "sporting_life_race_id": "953606",
+      "racecard_verified_at": "2026-12-16T11:21:54Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-16",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2026-12-16T11:12:44Z",
+      "added_at": "2026-12-16T11:21:54Z",
+      "user_approved_at": "2026-12-16T11:21:54Z",
+      "user_approval_text": "Ok approve all and add to app",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
+      "price_review_stage": "APPROVED_WATCHLIST_PUBLICATION",
+      "result_status": "PENDING",
+      "researchOnly": true,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "reason": "Asian Journey was beaten twice over this course and distance from lower marks. Oxford Circus has won over this course and distance and arrives after a recent win at Wolverhampton.",
+      "counterargument": "He won by four lengths at Newcastle off the same mark four days ago and carries 10 lb less than for that success. Danehill Star's withdrawal makes a softer pace possible.",
+      "original_pre_race_assessment": "Asian Journey was beaten twice over this course and distance from lower marks. Oxford Circus has won over this course and distance and arrives after a recent win at Wolverhampton. He won by four lengths at Newcastle off the same mark four days ago and carries 10 lb less than for that success. Danehill Star's withdrawal makes a softer pace possible.",
+      "identified_challengers": [
+        "Oxford Circus",
+        "Boubyan",
+        "Yaajooz"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Oxford Circus",
+          "horse_id": "hrs_46078032"
+        },
+        {
+          "rank": 2,
+          "horse": "Boubyan",
+          "horse_id": "hrs_43667057"
+        },
+        {
+          "rank": 3,
+          "horse": "Yaajooz",
+          "horse_id": "hrs_34472004"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Asian Journey was beaten twice over this course and distance from lower marks. Oxford Circus has won over this course and distance and arrives after a recent win at Wolverhampton.",
+        "counterargument": "He won by four lengths at Newcastle off the same mark four days ago and carries 10 lb less than for that success. Danehill Star's withdrawal makes a softer pace possible.",
+        "challengers": [
+          "Oxford Circus",
+          "Boubyan",
+          "Yaajooz"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Oxford Circus",
+            "horse_id": "hrs_46078032"
+          },
+          {
+            "rank": 2,
+            "horse": "Boubyan",
+            "horse_id": "hrs_43667057"
+          },
+          {
+            "rank": 3,
+            "horse": "Yaajooz",
+            "horse_id": "hrs_34472004"
+          }
+        ],
+        "checked_at": "2026-12-16T11:12:44Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": 1,
+      "exchange_lay_rank": 1,
+      "odds_tag": "£",
+      "lay_odds": 1.98,
+      "indicative_lay_odds": 1.98,
+      "available_stake_gbp": 14,
+      "price_observed_at": "2026-12-16T09:57:05.008488+00:00",
+      "commission_adjusted_break_even_probability_percent": 49.22,
+      "betfair_win_market_id": "1.266882623",
+      "betfair_selection_id": 85725311,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266882623",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "60a5c24396c5c37181684f0c5817ce80d788e786",
+        "snapshot_blob_sha": "e38e8e1dd48aec3a1095f3402632e363874dd294",
+        "started_at_utc": "2026-12-16T09:57:04.192899+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-16T09:57:05.583905+00:00",
+        "retrieved_at_utc": "2026-12-16T09:57:05.008488+00:00",
+        "retrieved_at": "2026-12-16T09:57:05.008488+00:00",
+        "market_id": "1.266882623",
+        "selection_id": 85725311,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "price": 1.98,
+        "displayed_amount_gbp": 14,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_WATCHLIST_PUBLICATION",
+        "race_day_capture": true
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "60a5c24396c5c37181684f0c5817ce80d788e786",
+          "snapshot_blob_sha": "e38e8e1dd48aec3a1095f3402632e363874dd294",
+          "started_at_utc": "2026-12-16T09:57:04.192899+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-16T09:57:05.583905+00:00",
+          "retrieved_at_utc": "2026-12-16T09:57:05.008488+00:00",
+          "retrieved_at": "2026-12-16T09:57:05.008488+00:00",
+          "market_id": "1.266882623",
+          "selection_id": 85725311,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "price": 1.98,
+          "displayed_amount_gbp": 14,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_WATCHLIST_PUBLICATION",
+          "race_day_capture": true
+        }
+      ],
+      "source": "Approved independent 16 December form-first paper review.",
+      "pre_publication_check": {
+        "decision": "WATCHLIST",
+        "form_decision": "WATCHLIST",
+        "checked_at": "2026-12-16T11:21:54Z",
+        "source": "Racing API Pro declarations, Sporting Life and delayed Betfair Win",
+        "notes": "Active in refreshed declarations. Closing exchange checks pending."
+      },
+      "day_review_decision": "WATCHLIST",
+      "day_review_reason": "The 51% upper estimate is 1.78 points above break-even. Reopen at 1.86 or shorter if the opposition and pace case hold.",
+      "day_review_non_runners": [
+        "Danehill Star"
+      ],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "estimated_win_probability_percent_range": [
+        42,
+        51
+      ],
+      "estimated_lay_edge_pp_range": [
+        -1.78,
+        7.22
+      ],
+      "form_confidence": "Provisional",
+      "reassessment_trigger": "The 51% upper estimate is 1.78 points above break-even. Reopen at 1.86 or shorter if the opposition and pace case hold.",
+      "watchlist_test": "Asian Journey was beaten twice over this course and distance from lower marks. Oxford Circus has won over this course and distance and arrives after a recent win at Wolverhampton.",
+      "watchlist_assessment": {
+        "reasons": [
+          "Asian Journey was beaten twice over this course and distance from lower marks. Oxford Circus has won over this course and distance and arrives after a recent win at Wolverhampton."
+        ],
+        "plain_reasons": [
+          "Asian Journey was beaten twice over this course and distance from lower marks. Oxford Circus has won over this course and distance and arrives after a recent win at Wolverhampton."
+        ],
+        "counterarguments": [
+          "He won by four lengths at Newcastle off the same mark four days ago and carries 10 lb less than for that success. Danehill Star's withdrawal makes a softer pace possible."
+        ],
+        "why_not_pick": [
+          "The 51% upper estimate is 1.78 points above break-even. Reopen at 1.86 or shorter if the opposition and pace case hold."
+        ]
+      },
+      "paper_booking_status": "UNBOOKED"
+    },
+    {
+      "date": "2026-12-16",
+      "race_date": "2026-12-16",
+      "horse": "Dashing Donkey",
+      "horse_id": "hrs_39940719",
+      "race_id": "rac_32307712489",
+      "course": "Kempton (AW)",
+      "country": "Great Britain",
+      "off_time_uk": "16:15",
+      "scheduled_off_dt": "2026-12-16T16:15:00+00:00",
+      "race_name": "Set Your Limits With Unibet Handicap Stakes",
+      "going": "Standard To Slow",
+      "surface": "AW",
+      "field_size": 12,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-16/kempton/racecard/954144/set-your-limits-with-unibet-handicap",
+      "sporting_life_race_id": "954144",
+      "racecard_verified_at": "2026-12-16T11:21:54Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-16",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2026-12-16T11:12:44Z",
+      "added_at": "2026-12-16T11:21:54Z",
+      "user_approved_at": "2026-12-16T11:21:54Z",
+      "user_approval_text": "Ok approve all and add to app",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
+      "price_review_stage": "APPROVED_WATCHLIST_PUBLICATION",
+      "result_status": "PENDING",
+      "researchOnly": true,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "reason": "Dashing Donkey is 7 lb higher in the ratings after Chelmsford and starts from stall 10. Lazzar was within 1¾ lengths here over 6f off a higher mark.",
+      "counterargument": "He made all by 2¾ lengths last time and can win again if he crosses from stall 10 cheaply. His close Lingfield placing also gives him a handy-trip option.",
+      "original_pre_race_assessment": "Dashing Donkey is 7 lb higher in the ratings after Chelmsford and starts from stall 10. Lazzar was within 1¾ lengths here over 6f off a higher mark. He made all by 2¾ lengths last time and can win again if he crosses from stall 10 cheaply. His close Lingfield placing also gives him a handy-trip option.",
+      "identified_challengers": [
+        "Lazzar",
+        "Balon d'Or",
+        "The Coffee Pod"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Lazzar",
+          "horse_id": "hrs_44816562"
+        },
+        {
+          "rank": 2,
+          "horse": "Balon d'Or",
+          "horse_id": "hrs_34932730"
+        },
+        {
+          "rank": 3,
+          "horse": "The Coffee Pod",
+          "horse_id": "hrs_36515787"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Dashing Donkey is 7 lb higher in the ratings after Chelmsford and starts from stall 10. Lazzar was within 1¾ lengths here over 6f off a higher mark.",
+        "counterargument": "He made all by 2¾ lengths last time and can win again if he crosses from stall 10 cheaply. His close Lingfield placing also gives him a handy-trip option.",
+        "challengers": [
+          "Lazzar",
+          "Balon d'Or",
+          "The Coffee Pod"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Lazzar",
+            "horse_id": "hrs_44816562"
+          },
+          {
+            "rank": 2,
+            "horse": "Balon d'Or",
+            "horse_id": "hrs_34932730"
+          },
+          {
+            "rank": 3,
+            "horse": "The Coffee Pod",
+            "horse_id": "hrs_36515787"
+          }
+        ],
+        "checked_at": "2026-12-16T11:12:44Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": 1,
+      "exchange_lay_rank": 1,
+      "odds_tag": "££",
+      "lay_odds": 3.6,
+      "indicative_lay_odds": 3.6,
+      "available_stake_gbp": 11,
+      "price_observed_at": "2026-12-16T09:57:05.008488+00:00",
+      "commission_adjusted_break_even_probability_percent": 26.76,
+      "betfair_win_market_id": "1.266882538",
+      "betfair_selection_id": 60037742,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266882538",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "60a5c24396c5c37181684f0c5817ce80d788e786",
+        "snapshot_blob_sha": "e38e8e1dd48aec3a1095f3402632e363874dd294",
+        "started_at_utc": "2026-12-16T09:57:04.192899+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-16T09:57:05.583905+00:00",
+        "retrieved_at_utc": "2026-12-16T09:57:05.008488+00:00",
+        "retrieved_at": "2026-12-16T09:57:05.008488+00:00",
+        "market_id": "1.266882538",
+        "selection_id": 60037742,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "price": 3.6,
+        "displayed_amount_gbp": 11,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_WATCHLIST_PUBLICATION",
+        "race_day_capture": true
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "60a5c24396c5c37181684f0c5817ce80d788e786",
+          "snapshot_blob_sha": "e38e8e1dd48aec3a1095f3402632e363874dd294",
+          "started_at_utc": "2026-12-16T09:57:04.192899+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-16T09:57:05.583905+00:00",
+          "retrieved_at_utc": "2026-12-16T09:57:05.008488+00:00",
+          "retrieved_at": "2026-12-16T09:57:05.008488+00:00",
+          "market_id": "1.266882538",
+          "selection_id": 60037742,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "price": 3.6,
+          "displayed_amount_gbp": 11,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_WATCHLIST_PUBLICATION",
+          "race_day_capture": true
+        }
+      ],
+      "source": "Approved independent 16 December form-first paper review.",
+      "pre_publication_check": {
+        "decision": "WATCHLIST",
+        "form_decision": "WATCHLIST",
+        "checked_at": "2026-12-16T11:21:54Z",
+        "source": "Racing API Pro declarations, Sporting Life and delayed Betfair Win",
+        "notes": "Active in refreshed declarations. Closing exchange checks pending."
+      },
+      "day_review_decision": "WATCHLIST",
+      "day_review_reason": "A 28% upper estimate misses the 24.76% Pick ceiling. Reopen at 3.20 or shorter if the field and pace case hold.",
+      "day_review_non_runners": [],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "estimated_win_probability_percent_range": [
+        20,
+        28
+      ],
+      "estimated_lay_edge_pp_range": [
+        -1.24,
+        6.76
+      ],
+      "form_confidence": "Provisional",
+      "reassessment_trigger": "A 28% upper estimate misses the 24.76% Pick ceiling. Reopen at 3.20 or shorter if the field and pace case hold.",
+      "watchlist_test": "Dashing Donkey is 7 lb higher in the ratings after Chelmsford and starts from stall 10. Lazzar was within 1¾ lengths here over 6f off a higher mark.",
+      "watchlist_assessment": {
+        "reasons": [
+          "Dashing Donkey is 7 lb higher in the ratings after Chelmsford and starts from stall 10. Lazzar was within 1¾ lengths here over 6f off a higher mark."
+        ],
+        "plain_reasons": [
+          "Dashing Donkey is 7 lb higher in the ratings after Chelmsford and starts from stall 10. Lazzar was within 1¾ lengths here over 6f off a higher mark."
+        ],
+        "counterarguments": [
+          "He made all by 2¾ lengths last time and can win again if he crosses from stall 10 cheaply. His close Lingfield placing also gives him a handy-trip option."
+        ],
+        "why_not_pick": [
+          "A 28% upper estimate misses the 24.76% Pick ceiling. Reopen at 3.20 or shorter if the field and pace case hold."
+        ]
+      },
+      "paper_booking_status": "UNBOOKED"
+    },
+    {
+      "date": "2026-12-16",
+      "race_date": "2026-12-16",
+      "horse": "Buzz Box",
+      "horse_id": "hrs_36416485",
+      "race_id": "rac_32307741544",
+      "course": "Southwell (AW)",
+      "country": "Great Britain",
+      "off_time_uk": "17:40",
+      "scheduled_off_dt": "2026-12-16T17:40:00+00:00",
+      "race_name": "Midnite It's Actually Pretty Good Handicap Stakes",
+      "going": "Standard",
+      "surface": "AW",
+      "field_size": 9,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-16/southwell/racecard/953610/midnite-its-actually-pretty-good-handicap",
+      "sporting_life_race_id": "953610",
+      "racecard_verified_at": "2026-12-16T11:21:54Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-16",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2026-12-16T11:12:44Z",
+      "added_at": "2026-12-16T11:21:54Z",
+      "user_approved_at": "2026-12-16T11:21:54Z",
+      "user_approval_text": "Ok approve all and add to app",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
+      "price_review_stage": "APPROVED_WATCHLIST_PUBLICATION",
+      "result_status": "PENDING",
+      "researchOnly": true,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "reason": "Buzz Box is 9 lb higher in the ratings after his course-and-distance win. Persian Spirit recovered from a slow break to win a 6f race at Kempton, and Massimo Blue offers a separate late route.",
+      "counterargument": "Buzz Box carries only 2 lb more than for his win and can track the speed from stall 2. Angel Gabriel's withdrawal reduces the likely pace pressure.",
+      "original_pre_race_assessment": "Buzz Box is 9 lb higher in the ratings after his course-and-distance win. Persian Spirit recovered from a slow break to win a 6f race at Kempton, and Massimo Blue offers a separate late route. Buzz Box carries only 2 lb more than for his win and can track the speed from stall 2. Angel Gabriel's withdrawal reduces the likely pace pressure.",
+      "identified_challengers": [
+        "Persian Spirit",
+        "Massimo Blue",
+        "Mr Juggles"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Persian Spirit",
+          "horse_id": "hrs_44786686"
+        },
+        {
+          "rank": 2,
+          "horse": "Massimo Blue",
+          "horse_id": "hrs_47162024"
+        },
+        {
+          "rank": 3,
+          "horse": "Mr Juggles",
+          "horse_id": "hrs_58900387"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Buzz Box is 9 lb higher in the ratings after his course-and-distance win. Persian Spirit recovered from a slow break to win a 6f race at Kempton, and Massimo Blue offers a separate late route.",
+        "counterargument": "Buzz Box carries only 2 lb more than for his win and can track the speed from stall 2. Angel Gabriel's withdrawal reduces the likely pace pressure.",
+        "challengers": [
+          "Persian Spirit",
+          "Massimo Blue",
+          "Mr Juggles"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Persian Spirit",
+            "horse_id": "hrs_44786686"
+          },
+          {
+            "rank": 2,
+            "horse": "Massimo Blue",
+            "horse_id": "hrs_47162024"
+          },
+          {
+            "rank": 3,
+            "horse": "Mr Juggles",
+            "horse_id": "hrs_58900387"
+          }
+        ],
+        "checked_at": "2026-12-16T11:12:44Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": 1,
+      "exchange_lay_rank": 2,
+      "odds_tag": "££",
+      "lay_odds": 4.3,
+      "indicative_lay_odds": 4.3,
+      "available_stake_gbp": 33.24,
+      "price_observed_at": "2026-12-16T09:57:05.198201+00:00",
+      "commission_adjusted_break_even_probability_percent": 22.35,
+      "betfair_win_market_id": "1.266882651",
+      "betfair_selection_id": 58579323,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266882651",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "60a5c24396c5c37181684f0c5817ce80d788e786",
+        "snapshot_blob_sha": "e38e8e1dd48aec3a1095f3402632e363874dd294",
+        "started_at_utc": "2026-12-16T09:57:04.192899+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-16T09:57:05.583905+00:00",
+        "retrieved_at_utc": "2026-12-16T09:57:05.198201+00:00",
+        "retrieved_at": "2026-12-16T09:57:05.198201+00:00",
+        "market_id": "1.266882651",
+        "selection_id": 58579323,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "price": 4.3,
+        "displayed_amount_gbp": 33.24,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_WATCHLIST_PUBLICATION",
+        "race_day_capture": true
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "60a5c24396c5c37181684f0c5817ce80d788e786",
+          "snapshot_blob_sha": "e38e8e1dd48aec3a1095f3402632e363874dd294",
+          "started_at_utc": "2026-12-16T09:57:04.192899+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-16T09:57:05.583905+00:00",
+          "retrieved_at_utc": "2026-12-16T09:57:05.198201+00:00",
+          "retrieved_at": "2026-12-16T09:57:05.198201+00:00",
+          "market_id": "1.266882651",
+          "selection_id": 58579323,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "price": 4.3,
+          "displayed_amount_gbp": 33.24,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_WATCHLIST_PUBLICATION",
+          "race_day_capture": true
+        }
+      ],
+      "source": "Approved independent 16 December form-first paper review.",
+      "pre_publication_check": {
+        "decision": "WATCHLIST",
+        "form_decision": "WATCHLIST",
+        "checked_at": "2026-12-16T11:21:54Z",
+        "source": "Racing API Pro declarations, Sporting Life and delayed Betfair Win",
+        "notes": "Active in refreshed declarations. Closing exchange checks pending."
+      },
+      "day_review_decision": "WATCHLIST",
+      "day_review_reason": "The 25% upper estimate exceeds the 20.35% Pick ceiling at 4.30. Reopen at 3.55 or shorter, or on verified stronger pace pressure.",
+      "day_review_non_runners": [
+        "Angel Gabriel"
+      ],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "estimated_win_probability_percent_range": [
+        17,
+        25
+      ],
+      "estimated_lay_edge_pp_range": [
+        -2.65,
+        5.35
+      ],
+      "form_confidence": "Provisional",
+      "reassessment_trigger": "The 25% upper estimate exceeds the 20.35% Pick ceiling at 4.30. Reopen at 3.55 or shorter, or on verified stronger pace pressure.",
+      "watchlist_test": "Buzz Box is 9 lb higher in the ratings after his course-and-distance win. Persian Spirit recovered from a slow break to win a 6f race at Kempton, and Massimo Blue offers a separate late route.",
+      "watchlist_assessment": {
+        "reasons": [
+          "Buzz Box is 9 lb higher in the ratings after his course-and-distance win. Persian Spirit recovered from a slow break to win a 6f race at Kempton, and Massimo Blue offers a separate late route."
+        ],
+        "plain_reasons": [
+          "Buzz Box is 9 lb higher in the ratings after his course-and-distance win. Persian Spirit recovered from a slow break to win a 6f race at Kempton, and Massimo Blue offers a separate late route."
+        ],
+        "counterarguments": [
+          "Buzz Box carries only 2 lb more than for his win and can track the speed from stall 2. Angel Gabriel's withdrawal reduces the likely pace pressure."
+        ],
+        "why_not_pick": [
+          "The 25% upper estimate exceeds the 20.35% Pick ceiling at 4.30. Reopen at 3.55 or shorter, or on verified stronger pace pressure."
+        ]
+      },
+      "paper_booking_status": "UNBOOKED"
     }
   ]
 }
