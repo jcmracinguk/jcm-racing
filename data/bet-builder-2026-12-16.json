@@ -45,7 +45,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "APPROVED_RACE_DAY_BASELINE",
       "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -216,12 +216,101 @@
         "full_stake_match_verified": false,
         "value_status": "SUPPORTED_FORM_ESTIMATE",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
-        "displayed_liability_gbp": 144.95
+        "displayed_liability_gbp": 144.95,
+        "booked_profit_gbp": 484.6938775510204
       },
       "unbooked_simulation_modes": [
         "fixed",
         "manual"
-      ]
+      ],
+      "position": "2",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-16",
+      "result_off_time_uk": "16:45",
+      "result_course": "Kempton (AW)",
+      "result_horse": "Drink Free",
+      "result_off_dt": "2026-12-16T16:45:00+00:00",
+      "result_retrieved_at": "2026-12-16T16:56:08.622851Z",
+      "result_race_id": "rac_32307714426",
+      "result_horse_id": "hrs_17396178961",
+      "result_website_race_id": "953595",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-16/kempton/953595/unibetebf-fillies-novice-stakes-gbb-race",
+      "result_non_runners": [],
+      "result_website_horse_id": "1246934",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "1",
+      "selected_beaten_lengths": "1",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Lucky For Baileys",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Drink Free",
+          "margin_from_previous": "1",
+          "cumulative_beaten_lengths": "1"
+        },
+        {
+          "position": "3",
+          "horse": "Swipe Left",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "1.5"
+        },
+        {
+          "position": "4",
+          "horse": "Bint Shaqwar",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "2.25"
+        },
+        {
+          "position": "5",
+          "horse": "Rhythm Runner",
+          "margin_from_previous": "1",
+          "cumulative_beaten_lengths": "3.25"
+        },
+        {
+          "position": "6",
+          "horse": "Perfect Supernova",
+          "margin_from_previous": "3 ¾",
+          "cumulative_beaten_lengths": "7"
+        },
+        {
+          "position": "7",
+          "horse": "Letter To Hermione",
+          "margin_from_previous": "hd",
+          "cumulative_beaten_lengths": "7.2"
+        },
+        {
+          "position": "8",
+          "horse": "Coconut Stall",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "7.95"
+        },
+        {
+          "position": "9",
+          "horse": "Zo Zaal",
+          "margin_from_previous": "1",
+          "cumulative_beaten_lengths": "8.95"
+        },
+        {
+          "position": "10",
+          "horse": "Deja Vu Diva",
+          "margin_from_previous": "6",
+          "cumulative_beaten_lengths": "14.95"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-16/kempton/953595/unibetebf-fillies-novice-stakes-gbb-race",
+      "margin_retrieved_at": "2026-12-16T16:56:08.622851Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "booked_profit_gbp": 484.6938775510204,
+      "booked_profit_decimal": "484.6938775510204081632653061",
+      "placing": "2nd"
     }
   ],
   "simulation_note": "James approved Drink Free as the pre-off £500-liability fictional simulation at the 09:57 GMT indicative Betfair Lay quote. T-10 and T-3 checks pending.",
