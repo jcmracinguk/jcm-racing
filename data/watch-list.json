@@ -36345,7 +36345,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
       "price_review_stage": "APPROVED_WATCHLIST_PUBLICATION",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": true,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -36518,7 +36518,90 @@
           "The 25% upper estimate exceeds the 20.35% Pick ceiling at 4.30. Reopen at 3.55 or shorter, or on verified stronger pace pressure."
         ]
       },
-      "paper_booking_status": "UNBOOKED"
+      "paper_booking_status": "UNBOOKED",
+      "position": "4",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-16",
+      "result_off_time_uk": "17:40",
+      "result_course": "Southwell (AW)",
+      "result_horse": "Buzz Box",
+      "result_off_dt": "2026-12-16T17:40:00+00:00",
+      "result_retrieved_at": "2026-12-16T17:51:28.657658Z",
+      "result_race_id": "rac_32307741544",
+      "result_horse_id": "hrs_36416485",
+      "result_website_race_id": "953610",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-16/southwell/953610/midnite-its-actually-pretty-good-handicap",
+      "result_non_runners": [
+        "Angel Gabriel"
+      ],
+      "result_website_horse_id": "1111777",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "1",
+      "selected_beaten_lengths": "2.8",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Kodi Lion",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Weffaag",
+          "margin_from_previous": "1",
+          "cumulative_beaten_lengths": "1"
+        },
+        {
+          "position": "3",
+          "horse": "Irish Nectar",
+          "margin_from_previous": "1 ½",
+          "cumulative_beaten_lengths": "2.5"
+        },
+        {
+          "position": "4",
+          "horse": "Buzz Box",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "2.8"
+        },
+        {
+          "position": "5",
+          "horse": "Persian Spirit",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "3.55"
+        },
+        {
+          "position": "6",
+          "horse": "Evening Blues",
+          "margin_from_previous": "sh",
+          "cumulative_beaten_lengths": "3.65"
+        },
+        {
+          "position": "7",
+          "horse": "Mr Juggles",
+          "margin_from_previous": "4 ¾",
+          "cumulative_beaten_lengths": "8.4"
+        },
+        {
+          "position": "8",
+          "horse": "Fenlander",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "8.7"
+        },
+        {
+          "position": "9",
+          "horse": "Massimo Blue",
+          "margin_from_previous": "9",
+          "cumulative_beaten_lengths": "17.7"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-16/southwell/953610/midnite-its-actually-pretty-good-handicap",
+      "margin_retrieved_at": "2026-12-16T17:51:28.657658Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "4th",
+      "winner": "Kodi Lion"
     }
   ]
 }
