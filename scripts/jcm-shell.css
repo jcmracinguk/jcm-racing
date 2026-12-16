@@ -379,7 +379,7 @@ body[data-sport="international"]{--jcm-watch-accent:#edbd57}
  .jcm-calculator-stake{grid-column:auto}
 }
 
-@media(max-height:850px){
+@media(max-height:1000px){
  #jcm-hub.jcm-racing-hub{padding-bottom:max(12px,env(safe-area-inset-bottom,0px))}
  .jcm-racing-hub .jcm-hub-top{margin-bottom:12px}
  .jcm-racing-hub .jcm-hub-mark{width:clamp(56px,10dvh,80px)}
