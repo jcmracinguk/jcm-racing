@@ -149,15 +149,17 @@ main>.day,main>.section,main>#picks,main>#jcm-watchlist,main>#market-monitor,mai
 .jcm-racing-hub .jcm-hub-eyebrow{font-size:10px;letter-spacing:.1em}
 .jcm-racing-hub .jcm-hub-title{font-size:clamp(18px,4vw,32px);margin:4px 0 0}
 .jcm-racing-hub .jcm-hub-inner{max-width:840px}
-.jcm-racing-hub :is(.jcm-today-link,.jcm-results-link,.jcm-calculator-link){width:100%;min-height:clamp(110px,16dvh,172px);display:flex;flex-direction:row;align-items:center;justify-content:space-between;padding:clamp(18px,5vw,30px)}
-.jcm-racing-hub :is(.jcm-today-link,.jcm-results-link,.jcm-calculator-link) strong{font-size:clamp(22px,6vw,34px);color:var(--jcm-tile-accent,var(--gold))}
+.jcm-racing-hub :is(.jcm-today-link,.jcm-results-link,.jcm-calculator-link,.jcm-bank-tile){width:100%;min-height:clamp(110px,16dvh,172px);display:flex;flex-direction:row;align-items:center;justify-content:space-between;padding:clamp(18px,5vw,30px)}
+.jcm-racing-hub :is(.jcm-today-link,.jcm-results-link,.jcm-calculator-link,.jcm-bank-tile) strong{font-size:clamp(22px,6vw,34px);color:var(--jcm-tile-accent,var(--gold))}
 .jcm-racing-hub .jcm-tile-arrow{font-size:28px;color:var(--jcm-tile-accent,var(--gold));line-height:1}
 .jcm-racing-hub .jcm-tile-copy{display:grid;gap:6px}
 .jcm-racing-hub .jcm-tile-subtitle,.jcm-racing-hub .jcm-results-subtitle{font-size:clamp(13px,3.5vw,16px);line-height:1.35;color:#d4ddeb}
 .jcm-racing-hub .jcm-results-subtitle{margin:0 0 14px}
 .jcm-racing-hub :is(.jcm-results-link,.jcm-calculator-link) strong>span{font-size:.86em}
 .jcm-racing-hub .jcm-today-link{border-color:var(--gold)}
-.jcm-racing-hub .jcm-calculator-link{margin-top:clamp(12px,3vw,18px);min-height:clamp(78px,11dvh,112px)}
+.jcm-racing-hub :is(.jcm-calculator-link,.jcm-bank-tile){margin-top:clamp(12px,3vw,18px);min-height:clamp(78px,11dvh,112px)}
+.jcm-racing-hub .jcm-bank-tile{box-sizing:border-box;cursor:default}
+.jcm-racing-hub .jcm-bank-tile .jcm-bank-amount{font-size:clamp(20px,5.5vw,30px);font-weight:850;white-space:nowrap}
 .jcm-hub-results{margin-top:clamp(24px,6vw,36px)}
 .jcm-hub-results h2{font-size:clamp(22px,5vw,28px);margin:0 0 5px}
 .jcm-racing-hub .jcm-hub-grid{gap:clamp(10px,2.8vw,16px)}
