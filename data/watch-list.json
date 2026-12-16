@@ -35785,7 +35785,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
       "price_review_stage": "APPROVED_WATCHLIST_PUBLICATION",
-      "result_status": "PENDING",
+      "result_status": "LOSS",
       "researchOnly": true,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -35958,7 +35958,72 @@
           "The 51% upper estimate is 1.78 points above break-even. Reopen at 1.86 or shorter if the opposition and pace case hold."
         ]
       },
-      "paper_booking_status": "UNBOOKED"
+      "paper_booking_status": "UNBOOKED",
+      "position": "1",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-16",
+      "result_off_time_uk": "15:40",
+      "result_course": "Southwell (AW)",
+      "result_horse": "Asian Journey",
+      "result_off_dt": "2026-12-16T15:40:00+00:00",
+      "result_retrieved_at": "2026-12-16T15:52:09.248688Z",
+      "result_race_id": "rac_32307735733",
+      "result_horse_id": "hrs_54525618",
+      "result_website_race_id": "953606",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-16/southwell/953606/awc-finals-day-at-newcastle-26th-march-handicap",
+      "result_non_runners": [
+        "Danehill Star"
+      ],
+      "result_website_horse_id": "1191482",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "nk",
+      "selected_beaten_lengths": null,
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Asian Journey",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Captain Parma",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "0.3"
+        },
+        {
+          "position": "3",
+          "horse": "Oxford Circus",
+          "margin_from_previous": "1 ½",
+          "cumulative_beaten_lengths": "1.8"
+        },
+        {
+          "position": "4",
+          "horse": "Yaajooz",
+          "margin_from_previous": "2",
+          "cumulative_beaten_lengths": "3.8"
+        },
+        {
+          "position": "5",
+          "horse": "Patricia R",
+          "margin_from_previous": "hd",
+          "cumulative_beaten_lengths": "4"
+        },
+        {
+          "position": "6",
+          "horse": "Boubyan",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "4.3"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-16/southwell/953606/awc-finals-day-at-newcastle-26th-march-handicap",
+      "margin_retrieved_at": "2026-12-16T15:52:09.248688Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "1st",
+      "winner": "Asian Journey"
     },
     {
       "date": "2026-12-16",
