@@ -36629,7 +36629,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
       "price_review_stage": "APPROVED_WATCHLIST_PUBLICATION",
-      "result_status": "PENDING",
+      "result_status": "LOSS",
       "researchOnly": true,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -36814,7 +36814,76 @@
         "commission_rate": 0.05,
         "displayed_stake_gbp": 113.63,
         "potential_net_profit_gbp": 107.95454545454544
-      }
+      },
+      "position": "1",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-17",
+      "result_off_time_uk": "14:40",
+      "result_course": "Lingfield (AW)",
+      "result_horse": "Veil of Clouds",
+      "result_off_dt": "2026-12-17T14:40:00+00:00",
+      "result_retrieved_at": "2026-12-17T14:52:16.403448Z",
+      "result_race_id": "rac_32307840331",
+      "result_horse_id": "hrs_65225195",
+      "result_website_race_id": "953829",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-17/lingfield/953829/midnite-aint-your-grandads-bookie-handicap",
+      "result_non_runners": [],
+      "result_website_horse_id": "1226080",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "hd",
+      "selected_beaten_lengths": null,
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Veil Of Clouds",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Atticum",
+          "margin_from_previous": "hd",
+          "cumulative_beaten_lengths": "0.2"
+        },
+        {
+          "position": "3",
+          "horse": "Seven Questions",
+          "margin_from_previous": "sh",
+          "cumulative_beaten_lengths": "0.3"
+        },
+        {
+          "position": "4",
+          "horse": "Combustion",
+          "margin_from_previous": "sh",
+          "cumulative_beaten_lengths": "0.4"
+        },
+        {
+          "position": "5",
+          "horse": "Star Chorus",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "1.65"
+        },
+        {
+          "position": "6",
+          "horse": "Romeo Montague",
+          "margin_from_previous": "sh",
+          "cumulative_beaten_lengths": "1.75"
+        },
+        {
+          "position": "7",
+          "horse": "Tenbob Tommy",
+          "margin_from_previous": "2 ¼",
+          "cumulative_beaten_lengths": "4"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-17/lingfield/953829/midnite-aint-your-grandads-bookie-handicap",
+      "margin_retrieved_at": "2026-12-17T14:52:16.403448Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "1st",
+      "winner": "Veil Of Clouds"
     }
   ]
 }
