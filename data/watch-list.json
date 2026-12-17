@@ -36602,6 +36602,219 @@
       "margin_verification_status": "WEBSITE_CONFIRMED",
       "placing": "4th",
       "winner": "Kodi Lion"
+    },
+    {
+      "date": "2026-12-17",
+      "race_date": "2026-12-17",
+      "horse": "Veil of Clouds",
+      "horse_id": "hrs_65225195",
+      "race_id": "rac_32307840331",
+      "course": "Lingfield (AW)",
+      "country": "Great Britain",
+      "off_time_uk": "14:40",
+      "scheduled_off_dt": "2026-12-17T14:40:00+00:00",
+      "race_name": "Midnite Ain't Your Grandad's Bookie Handicap Stakes",
+      "going": "Standard",
+      "surface": "AW",
+      "field_size": 7,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-17/lingfield/racecard/953829/midnite-ain-t-your-grandad-s-bookie-handicap",
+      "sporting_life_race_id": "953829",
+      "racecard_verified_at": "2026-12-17T09:38:33Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-17",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2026-12-17T09:33:43Z",
+      "added_at": "2026-12-17T09:38:33Z",
+      "user_approved_at": "2026-12-17T09:38:33Z",
+      "user_approval_text": "Approved, add to the app please",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
+      "price_review_stage": "APPROVED_WATCHLIST_PUBLICATION",
+      "result_status": "PENDING",
+      "researchOnly": true,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "reason": "Veil of Clouds is 7 lb higher in the ratings and carries 4 lb more than for her Kempton win. In two comparable 6f runs she could not reel in the leader at Southwell and lost second late at Wolverhampton. Seven Questions nearly made all over this course and distance and can make her work early. Atticum and Romeo Montague can close.",
+      "counterargument": "She has won at 6f both from the front and from a handy position. A clean start or a clear run tracking Seven Questions keeps her in contention.",
+      "original_pre_race_assessment": "Veil of Clouds is 7 lb higher in the ratings and carries 4 lb more than for her Kempton win. In two comparable 6f runs she could not reel in the leader at Southwell and lost second late at Wolverhampton. Seven Questions nearly made all over this course and distance and can make her work early. Atticum and Romeo Montague can close. She has won at 6f both from the front and from a handy position. A clean start or a clear run tracking Seven Questions keeps her in contention.",
+      "identified_challengers": [
+        "Seven Questions",
+        "Atticum",
+        "Romeo Montague"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Seven Questions",
+          "horse_id": "hrs_35336917"
+        },
+        {
+          "rank": 2,
+          "horse": "Atticum",
+          "horse_id": "hrs_56525413"
+        },
+        {
+          "rank": 3,
+          "horse": "Romeo Montague",
+          "horse_id": "hrs_49142688"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Veil of Clouds is 7 lb higher in the ratings and carries 4 lb more than for her Kempton win. In two comparable 6f runs she could not reel in the leader at Southwell and lost second late at Wolverhampton. Seven Questions nearly made all over this course and distance and can make her work early. Atticum and Romeo Montague can close.",
+        "counterargument": "She has won at 6f both from the front and from a handy position. A clean start or a clear run tracking Seven Questions keeps her in contention.",
+        "challengers": [
+          "Seven Questions",
+          "Atticum",
+          "Romeo Montague"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Seven Questions",
+            "horse_id": "hrs_35336917"
+          },
+          {
+            "rank": 2,
+            "horse": "Atticum",
+            "horse_id": "hrs_56525413"
+          },
+          {
+            "rank": 3,
+            "horse": "Romeo Montague",
+            "horse_id": "hrs_49142688"
+          }
+        ],
+        "checked_at": "2026-12-17T09:33:43Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": 2,
+      "exchange_lay_rank": 1,
+      "odds_tag": "££",
+      "lay_odds": 3.2,
+      "indicative_lay_odds": 3.2,
+      "available_stake_gbp": 21.71,
+      "price_observed_at": "2026-12-17T08:44:48.927294+00:00",
+      "commission_adjusted_break_even_probability_percent": 30.16,
+      "betfair_win_market_id": "1.266926892",
+      "betfair_selection_id": 99181606,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266926892",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "fe92e873eb7a08875ab84782f925c4f394a76db3",
+        "snapshot_blob_sha": "c024dba99082da720fdfacf1ed90193c6b7c24a9",
+        "started_at_utc": "2026-12-17T08:44:48.246080+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-17T08:44:49.626903+00:00",
+        "retrieved_at_utc": "2026-12-17T08:44:48.927294+00:00",
+        "retrieved_at": "2026-12-17T08:44:48.927294+00:00",
+        "market_id": "1.266926892",
+        "selection_id": 99181606,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "price": 3.2,
+        "displayed_amount_gbp": 21.71,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_WATCHLIST_PUBLICATION",
+        "race_day_capture": true
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "fe92e873eb7a08875ab84782f925c4f394a76db3",
+          "snapshot_blob_sha": "c024dba99082da720fdfacf1ed90193c6b7c24a9",
+          "started_at_utc": "2026-12-17T08:44:48.246080+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-17T08:44:49.626903+00:00",
+          "retrieved_at_utc": "2026-12-17T08:44:48.927294+00:00",
+          "retrieved_at": "2026-12-17T08:44:48.927294+00:00",
+          "market_id": "1.266926892",
+          "selection_id": 99181606,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "price": 3.2,
+          "displayed_amount_gbp": 21.71,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_WATCHLIST_PUBLICATION",
+          "race_day_capture": true
+        }
+      ],
+      "source": "Approved independent 17 December form-first paper review.",
+      "pre_publication_check": {
+        "decision": "WATCHLIST",
+        "form_decision": "WATCHLIST",
+        "checked_at": "2026-12-17T09:38:33Z",
+        "source": "Racing API Pro declarations, Sporting Life and delayed Betfair Win",
+        "notes": "Active in refreshed declarations. The 08:44 GMT delayed capture remains the latest verified quote. Closing checkpoints are pending."
+      },
+      "day_review_decision": "WATCHLIST",
+      "day_review_reason": "The +0.16-point edge at 3.20 falls short of the 2-point Pick gate. Reopen at 3.00 or shorter with Seven Questions and the opposition intact. That gives a +2.20-point edge at the same 30% upper estimate. Recheck at 14:30 and 14:37 GMT.",
+      "day_review_non_runners": [],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "pre_off_checkpoint_times_gmt": {
+        "t_minus_10": "14:30",
+        "t_minus_3": "14:37"
+      },
+      "estimated_win_probability_percent_range": [
+        24,
+        30
+      ],
+      "estimated_lay_edge_pp_range": [
+        0.16,
+        6.16
+      ],
+      "form_confidence": "Provisional",
+      "reassessment_trigger": "The +0.16-point edge at 3.20 falls short of the 2-point Pick gate. Reopen at 3.00 or shorter with Seven Questions and the opposition intact. That gives a +2.20-point edge at the same 30% upper estimate. Recheck at 14:30 and 14:37 GMT.",
+      "watchlist_test": "Veil of Clouds is 7 lb higher in the ratings and carries 4 lb more than for her Kempton win. In two comparable 6f runs she could not reel in the leader at Southwell and lost second late at Wolverhampton. Seven Questions nearly made all over this course and distance and can make her work early. Atticum and Romeo Montague can close.",
+      "watchlist_assessment": {
+        "reasons": [
+          "She is 7 lb higher in the ratings and carries 4 lb more than for her Kempton win.",
+          "Seven Questions nearly made all over this course and distance and can contest the lead.",
+          "Atticum and Romeo Montague give the race two credible closing routes."
+        ],
+        "plain_reasons": [
+          "She is 7 lb higher in the ratings and carries 4 lb more than for her Kempton win.",
+          "Seven Questions nearly made all over this course and distance and can contest the lead.",
+          "Atticum and Romeo Montague give the race two credible closing routes."
+        ],
+        "counterarguments": [
+          "She has won at 6f both from the front and from a handy position. A clean start or a clear run tracking Seven Questions keeps her in contention."
+        ],
+        "why_not_pick": [
+          "The +0.16-point edge at 3.20 falls short of the 2-point Pick gate. Reopen at 3.00 or shorter with Seven Questions and the opposition intact. That gives a +2.20-point edge at the same 30% upper estimate. Recheck at 14:30 and 14:37 GMT."
+        ]
+      },
+      "paper_booking_status": "UNBOOKED",
+      "paper_replay": {
+        "liability_gbp": 250,
+        "commission_rate": 0.05,
+        "displayed_stake_gbp": 113.63,
+        "potential_net_profit_gbp": 107.95454545454544
+      }
     }
   ]
 }

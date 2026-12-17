@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-17",
+  "details": [
+    {
+      "date": "2026-12-17",
+      "race_date": "2026-12-17",
+      "horse": "Poets Pearl",
+      "horse_id": "hrs_17392897683",
+      "race_id": "rac_32307793843",
+      "course": "Catterick",
+      "country": "Great Britain",
+      "off_time_uk": "14:04",
+      "scheduled_off_dt": "2026-12-17T14:04:00+00:00",
+      "race_name": "racingtv.com Mares' Handicap Hurdle Race",
+      "going": "Good",
+      "surface": "Turf",
+      "field_size": 8,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-17/catterick/racecard/953805/racingtvcom-mares-handicap-hurdle",
+      "sporting_life_race_id": "953805",
+      "racecard_verified_at": "2026-12-17T09:38:33Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-17",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2026-12-17T09:33:43Z",
+      "added_at": "2026-12-17T09:38:33Z",
+      "user_approved_at": "2026-12-17T09:38:33Z",
+      "user_approval_text": "Approved, add to the app please",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "selection",
+      "original_status": "Selection",
+      "display_status": "Selection",
+      "selection_status": "SELECTION",
+      "original_assessment": "Selection",
+      "reason": "Poets Pearl has been beaten at least 17¼ lengths in four hurdles starts and blundered three out in a comparable Class 5 handicap on good. Lone Star has won twice at nearly this trip, and Milady du Breuil can stay on from behind the pace.",
+      "counterargument": "She is 2 lb lower in the ratings and carries 13 lb less than at Lingfield. A clean round at the longer trip gives her a route into the race from a handy position, with 16 lb received from Lone Star.",
+      "original_pre_race_assessment": "Poets Pearl has been beaten at least 17¼ lengths in four hurdles starts and blundered three out in a comparable Class 5 handicap on good. Lone Star has won twice at nearly this trip, and Milady du Breuil can stay on from behind the pace. She is 2 lb lower in the ratings and carries 13 lb less than at Lingfield. A clean round at the longer trip gives her a route into the race from a handy position, with 16 lb received from Lone Star.",
+      "identified_challengers": [
+        "Lone Star",
+        "Milady du Breuil",
+        "Riviera Walk"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Lone Star",
+          "horse_id": "hrs_28592487"
+        },
+        {
+          "rank": 2,
+          "horse": "Milady du Breuil",
+          "horse_id": "hrs_58196607"
+        },
+        {
+          "rank": 3,
+          "horse": "Riviera Walk",
+          "horse_id": "hrs_40553849"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Poets Pearl has been beaten at least 17¼ lengths in four hurdles starts and blundered three out in a comparable Class 5 handicap on good. Lone Star has won twice at nearly this trip, and Milady du Breuil can stay on from behind the pace.",
+        "counterargument": "She is 2 lb lower in the ratings and carries 13 lb less than at Lingfield. A clean round at the longer trip gives her a route into the race from a handy position, with 16 lb received from Lone Star.",
+        "challengers": [
+          "Lone Star",
+          "Milady du Breuil",
+          "Riviera Walk"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Lone Star",
+            "horse_id": "hrs_28592487"
+          },
+          {
+            "rank": 2,
+            "horse": "Milady du Breuil",
+            "horse_id": "hrs_58196607"
+          },
+          {
+            "rank": 3,
+            "horse": "Riviera Walk",
+            "horse_id": "hrs_40553849"
+          }
+        ],
+        "checked_at": "2026-12-17T09:33:43Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": null,
+      "exchange_lay_rank": 1,
+      "odds_tag": "££",
+      "lay_odds": 3.9,
+      "indicative_lay_odds": 3.9,
+      "available_stake_gbp": 30.83,
+      "price_observed_at": "2026-12-17T08:44:48.927294+00:00",
+      "commission_adjusted_break_even_probability_percent": 24.68,
+      "betfair_win_market_id": "1.266926790",
+      "betfair_selection_id": 103170284,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266926790",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "fe92e873eb7a08875ab84782f925c4f394a76db3",
+        "snapshot_blob_sha": "c024dba99082da720fdfacf1ed90193c6b7c24a9",
+        "started_at_utc": "2026-12-17T08:44:48.246080+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-17T08:44:49.626903+00:00",
+        "retrieved_at_utc": "2026-12-17T08:44:48.927294+00:00",
+        "retrieved_at": "2026-12-17T08:44:48.927294+00:00",
+        "market_id": "1.266926790",
+        "selection_id": 103170284,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "price": 3.9,
+        "displayed_amount_gbp": 30.83,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "fe92e873eb7a08875ab84782f925c4f394a76db3",
+          "snapshot_blob_sha": "c024dba99082da720fdfacf1ed90193c6b7c24a9",
+          "started_at_utc": "2026-12-17T08:44:48.246080+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-17T08:44:49.626903+00:00",
+          "retrieved_at_utc": "2026-12-17T08:44:48.927294+00:00",
+          "retrieved_at": "2026-12-17T08:44:48.927294+00:00",
+          "market_id": "1.266926790",
+          "selection_id": 103170284,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "price": 3.9,
+          "displayed_amount_gbp": 30.83,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true
+        }
+      ],
+      "source": "Approved independent 17 December form-first paper review.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "form_decision": "KEEP",
+        "checked_at": "2026-12-17T09:38:33Z",
+        "source": "Racing API Pro declarations, Sporting Life and delayed Betfair Win",
+        "notes": "Active in refreshed declarations. The 08:44 GMT delayed capture remains the latest verified quote. Closing checkpoints are pending."
+      },
+      "day_review_decision": "KEEP",
+      "day_review_reason": "The 21% upper estimate is 3.68 points below break-even at 3.90. Reassess the price and Lone Star's status at 13:54 and 14:01 GMT.",
+      "day_review_non_runners": [],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "pre_off_checkpoint_times_gmt": {
+        "t_minus_10": "13:54",
+        "t_minus_3": "14:01"
+      },
+      "estimated_win_probability_percent_range": [
+        14,
+        21
+      ],
+      "estimated_lay_edge_pp_range": [
+        3.68,
+        10.68
+      ],
+      "form_confidence": "Moderate",
+      "reassessment_trigger": "The 21% upper estimate is 3.68 points below break-even at 3.90. Reassess the price and Lone Star's status at 13:54 and 14:01 GMT.",
+      "price_approved_at": "2026-12-17T09:38:33Z",
+      "price_approval_text": "Approved, add to the app please",
+      "booked_at": "2026-12-17T09:38:33Z",
+      "booking_type": "PRE_OFF",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 172.41379310344828,
+        "displayed_stake_gbp": 172.41,
+        "potential_net_profit_gbp": 163.79310344827587,
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "SUPPORTED_FORM_ESTIMATE",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 89.41,
+        "booked_profit_gbp": 163.79310344827587
+      },
+      "unbooked_simulation_modes": [
+        "fixed",
+        "manual"
+      ]
+    }
+  ]
+}
