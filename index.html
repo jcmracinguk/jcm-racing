@@ -152,7 +152,7 @@ const jcmEscapeHtml=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&l
        <th scope="row"><time datetime="${entry.date}">${bankDateLabel.format(new Date(entry.date))}</time><small>${entry.label}</small></th>
        <td>${pounds.format(entry.pence/100)}</td>
        <td>${index===0?'—':signedPounds.format((entry.pence-bankHistory[index-1].pence)/100)}</td>
-      </tr>`).join('')}</tbody>
+      </tr>`).reverse().join('')}</tbody>
      </table>
      <div class="jcm-calculator-input jcm-bank-change"><strong>Change from start</strong><span>${signedPounds.format(bankChange/100)} <small>(${bankPercent})</small></span></div>
     </div>
