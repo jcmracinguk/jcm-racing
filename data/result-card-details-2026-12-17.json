@@ -12,14 +12,14 @@
       "country": "Great Britain",
       "off_time_uk": "14:04",
       "scheduled_off_dt": "2026-12-17T14:04:00+00:00",
-      "race_name": "racingtv.com Mares' Handicap Hurdle Race",
+      "race_name": "racingtv.com Mares' Handicap Hurdle",
       "going": "Good",
       "surface": "Turf",
       "field_size": 8,
       "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-17/catterick/racecard/953805/racingtvcom-mares-handicap-hurdle",
       "sporting_life_race_id": "953805",
       "racecard_verified_at": "2026-12-17T09:38:33Z",
-      "results_url": "https://www.sportinglife.com/racing/results/2026-12-17",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-17/catterick/953805/racingtvcom-mares-handicap-hurdle",
       "results_link_type": "DATE_FALLBACK",
       "selected_at": "2026-12-17T09:33:43Z",
       "added_at": "2026-12-17T09:38:33Z",
@@ -28,7 +28,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "APPROVED_RACE_DAY_BASELINE",
       "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -209,7 +209,72 @@
       "unbooked_simulation_modes": [
         "fixed",
         "manual"
-      ]
+      ],
+      "position": "4",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-17",
+      "result_off_time_uk": "14:04",
+      "result_course": "Catterick",
+      "result_horse": "Poets Pearl",
+      "result_off_dt": "2026-12-17T14:04:00+00:00",
+      "result_retrieved_at": "2026-12-17T14:16:16.705215Z",
+      "result_race_id": "rac_32307793843",
+      "result_horse_id": "hrs_17392897683",
+      "result_website_race_id": "953805",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-17/catterick/953805/racingtvcom-mares-handicap-hurdle",
+      "result_non_runners": [],
+      "result_website_horse_id": "1240167",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "10",
+      "selected_beaten_lengths": "24.5",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Milady Du Breuil",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "No No Fizz",
+          "margin_from_previous": "10",
+          "cumulative_beaten_lengths": "10"
+        },
+        {
+          "position": "3",
+          "horse": "Riviera Walk",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "10.5"
+        },
+        {
+          "position": "4",
+          "horse": "Poets Pearl",
+          "margin_from_previous": "14",
+          "cumulative_beaten_lengths": "24.5"
+        },
+        {
+          "position": "5",
+          "horse": "Lone Star",
+          "margin_from_previous": "8",
+          "cumulative_beaten_lengths": "32.5"
+        },
+        {
+          "position": "6",
+          "horse": "Kenny's Jewel",
+          "margin_from_previous": "14",
+          "cumulative_beaten_lengths": "46.5"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-17/catterick/953805/racingtvcom-mares-handicap-hurdle",
+      "margin_retrieved_at": "2026-12-17T14:16:16.705215Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "booked_profit_gbp": 163.79310344827587,
+      "booked_profit_decimal": "163.7931034482758620689655172",
+      "placing": "4th",
+      "winner": "Milady Du Breuil"
     }
   ]
 }
