@@ -6,7 +6,7 @@ if (new URLSearchParams(location.search).get('region') === 'international') {
  document.documentElement.dataset.region = 'international';
  document.querySelector('meta[name="theme-color"]').content = '#0d3032';
 }
-</script><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="JCM Racing"><link rel="stylesheet" href="scripts/jcm-shell.css?v=20261216-fit-hub"><link rel="stylesheet" href="scripts/sport-switch.css?v=20261116-weekly-profit-switch-fix">
+</script><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="JCM Racing"><link rel="stylesheet" href="scripts/jcm-shell.css?v=20261217-bank-history"><link rel="stylesheet" href="scripts/sport-switch.css?v=20261116-weekly-profit-switch-fix">
 <style>#jcm-official-panel .jcm-research-row.jcm-competition-watchlist{border-color:#edbd57}.jcm-competition-watchlist .jcm-confidence.low{background:#70521b;border-color:#edbd57}</style>
 <style>
 #jcm-field-test{max-width:900px;margin:18px auto;padding:0 16px}#jcm-field-test[hidden]{display:none!important}.jcm-ft-wrap{border:1px solid #77623a;background:#202b3e;border-radius:14px;padding:16px}.jcm-ft-wrap h2{margin:0 0 7px;color:#ffd700;font-size:18px}.jcm-ft-note{font-size:12px;line-height:1.6;color:#d4dce9}.jcm-ft-card{background:#182336;border:1px solid #42516b;border-radius:10px;margin:9px 0;padding:12px;display:flex;align-items:center;justify-content:space-between;gap:10px}.jcm-ft-name{font-weight:800}.jcm-ft-where{color:#d0d9e6;font-size:12px;margin-top:4px}.jcm-ft-rating{white-space:nowrap;color:#fff;background:#42506a;padding:7px;border-radius:7px;font-size:12px;font-weight:800}.jcm-ft-hub{border:1px solid #77623a!important}
@@ -112,6 +112,17 @@ const jcmEscapeHtml=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&l
 /* Home screen and navigation are local-only: no unbuilt feed is presented as live. */
 (function(){
  const logo=document.querySelector('.identity img');
+ const pounds=new Intl.NumberFormat('en-GB',{style:'currency',currency:'GBP'});
+ const signedPounds=new Intl.NumberFormat('en-GB',{style:'currency',currency:'GBP',signDisplay:'exceptZero'});
+ const bankDateLabel=new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',timeZone:'UTC'});
+ const bankHistory=[
+  {date:'2026-12-01',label:'Starting bank',pence:100000},
+  {date:'2026-12-16',label:'Earlier update',pence:122100},
+  {date:'2026-12-16',label:'Later update',pence:156100},
+  {date:'2026-12-17',label:'Latest update',pence:163755},
+ ];
+ const bankChange=bankHistory.at(-1).pence-bankHistory[0].pence;
+ const bankPercent=new Intl.NumberFormat('en-GB',{style:'percent',minimumFractionDigits:2,maximumFractionDigits:2}).format(bankChange/bankHistory[0].pence);
  const hub=document.createElement('div');hub.id='jcm-hub';hub.setAttribute('aria-label','JCM Racing Hub');
  hub.classList.add('jcm-racing-hub');
  hub.innerHTML=`<div class="jcm-hub-inner">
@@ -128,10 +139,24 @@ const jcmEscapeHtml=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&l
     <strong><span aria-hidden="true">🧮</span> Liability Calculator</strong>
     <span class="jcm-tile-arrow" aria-hidden="true">›</span>
    </button>
-   <div class="jcm-hub-tile jcm-bank-tile">
-    <strong>Betfair Bank</strong>
-    <span class="jcm-bank-amount">£1,561</span>
-   </div>
+   <details class="jcm-bank-history">
+    <summary class="jcm-hub-tile jcm-bank-tile">
+     <strong>Betfair Bank</strong>
+     <span class="jcm-bank-value"><span class="jcm-bank-amount">${pounds.format(bankHistory.at(-1).pence/100)}</span><span class="jcm-bank-chevron" aria-hidden="true"></span></span>
+    </summary>
+    <div class="jcm-bank-panel">
+     <table>
+      <caption>Balance history</caption>
+      <thead><tr><th scope="col">Date</th><th scope="col">Balance</th><th scope="col">Change</th></tr></thead>
+      <tbody>${bankHistory.map((entry,index)=>`<tr>
+       <th scope="row"><time datetime="${entry.date}">${bankDateLabel.format(new Date(entry.date))}</time><small>${entry.label}</small></th>
+       <td>${pounds.format(entry.pence/100)}</td>
+       <td>${index===0?'—':signedPounds.format((entry.pence-bankHistory[index-1].pence)/100)}</td>
+      </tr>`).join('')}</tbody>
+     </table>
+     <div class="jcm-calculator-input jcm-bank-change"><strong>Change from start</strong><span>${signedPounds.format(bankChange/100)} <small>(${bankPercent})</small></span></div>
+    </div>
+   </details>
   </div>
   <section class="jcm-hub-results" aria-labelledby="jcm-hub-results-heading">
    <h2 id="jcm-hub-results-heading"><span aria-hidden="true">📊</span> Results</h2>
@@ -176,7 +201,6 @@ const jcmEscapeHtml=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&l
  const stakeOutput=calculator.querySelector('#jcm-lay-stake');
  const runnerList=calculator.querySelector('#jcm-calculator-runners');
  const selection=calculator.querySelector('.jcm-calculator-selection');
- const pounds=new Intl.NumberFormat('en-GB',{style:'currency',currency:'GBP'});
  const netRate=0.95;
  let enteredAmount=liability;
  let runners=[],renderedRoster,rosterDay;
