@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-18",
+  "details": [
+    {
+      "date": "2026-12-18",
+      "race_date": "2026-12-18",
+      "horse": "Cyberspace",
+      "horse_id": "hrs_17391718050",
+      "race_id": "rac_32307925559",
+      "course": "Southwell (AW)",
+      "country": "Great Britain",
+      "off_time_uk": "13:28",
+      "scheduled_off_dt": "2026-12-18T13:28:00+00:00",
+      "race_name": "AWC Finals Day At Newcastle 26th March Restricted Novice Stakes (GBB Race)",
+      "going": "Standard",
+      "surface": "AW",
+      "field_size": 6,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-18/southwell/racecard/954505/awc-finals-day-at-newcastle-26th-march-restricted-novice-stakes-gbb-race",
+      "sporting_life_race_id": "954505",
+      "racecard_verified_at": "2026-12-18T10:08:10Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-18",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2026-12-18T09:47:56Z",
+      "added_at": "2026-12-18T10:08:10Z",
+      "user_approved_at": "2026-12-18T10:08:10Z",
+      "user_approval_text": "Approve and publish",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "selection",
+      "original_status": "Selection",
+      "display_status": "Selection",
+      "selection_status": "SELECTION",
+      "original_assessment": "Selection",
+      "reason": "Cyberspace led at Newcastle over 5f on 4 December and was headed late. Madeleine finished a short head ahead and meets him at equal effective weight again. Miss Roxie Hart took over early and was only caught near the line over 6f at Wolverhampton, giving a second route to beat him over this shorter trip.",
+      "counterargument": "Stall 2, a drop from Class 4 to Class 5 and 125 lb after the 5 lb claim give him a credible winning route if he gets an uncontested lead. He has also placed when tracking the pace.",
+      "original_pre_race_assessment": "Cyberspace led at Newcastle over 5f on 4 December and was headed late. Madeleine finished a short head ahead and meets him at equal effective weight again. Miss Roxie Hart took over early and was only caught near the line over 6f at Wolverhampton, giving a second route to beat him over this shorter trip. Stall 2, a drop from Class 4 to Class 5 and 125 lb after the 5 lb claim give him a credible winning route if he gets an uncontested lead. He has also placed when tracking the pace.",
+      "identified_challengers": [
+        "Madeleine",
+        "Miss Roxie Hart"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Madeleine",
+          "horse_id": "hrs_60820697"
+        },
+        {
+          "rank": 2,
+          "horse": "Miss Roxie Hart",
+          "horse_id": "hrs_17395545860"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Cyberspace led at Newcastle over 5f on 4 December and was headed late. Madeleine finished a short head ahead and meets him at equal effective weight again. Miss Roxie Hart took over early and was only caught near the line over 6f at Wolverhampton, giving a second route to beat him over this shorter trip.",
+        "counterargument": "Stall 2, a drop from Class 4 to Class 5 and 125 lb after the 5 lb claim give him a credible winning route if he gets an uncontested lead. He has also placed when tracking the pace.",
+        "challengers": [
+          "Madeleine",
+          "Miss Roxie Hart"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Madeleine",
+            "horse_id": "hrs_60820697"
+          },
+          {
+            "rank": 2,
+            "horse": "Miss Roxie Hart",
+            "horse_id": "hrs_17395545860"
+          }
+        ],
+        "checked_at": "2026-12-18T09:47:56Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": 2,
+      "exchange_lay_rank": 1,
+      "odds_tag": "£",
+      "lay_odds": 1.89,
+      "indicative_lay_odds": 1.89,
+      "available_stake_gbp": 15.66,
+      "price_observed_at": "2026-12-18T08:55:02.453482+00:00",
+      "commission_adjusted_break_even_probability_percent": 51.63,
+      "betfair_win_market_id": "1.266983574",
+      "betfair_selection_id": 15538186,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.266983574",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "5afe1781b7dc3e54e060df61dc1a27a04ca7ba82",
+        "snapshot_blob_sha": "fcf9d2391b6101731923f23401a9272ccf6c9a7b",
+        "started_at_utc": "2026-12-18T08:55:01.927126+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-18T08:55:03.460745+00:00",
+        "retrieved_at_utc": "2026-12-18T08:55:02.453482+00:00",
+        "retrieved_at": "2026-12-18T08:55:02.453482+00:00",
+        "market_id": "1.266983574",
+        "selection_id": 15538186,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "price": 1.89,
+        "displayed_amount_gbp": 15.66,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "5afe1781b7dc3e54e060df61dc1a27a04ca7ba82",
+          "snapshot_blob_sha": "fcf9d2391b6101731923f23401a9272ccf6c9a7b",
+          "started_at_utc": "2026-12-18T08:55:01.927126+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-18T08:55:03.460745+00:00",
+          "retrieved_at_utc": "2026-12-18T08:55:02.453482+00:00",
+          "retrieved_at": "2026-12-18T08:55:02.453482+00:00",
+          "market_id": "1.266983574",
+          "selection_id": 15538186,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "price": 1.89,
+          "displayed_amount_gbp": 15.66,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true
+        }
+      ],
+      "source": "Approved independent 18 December form-first paper review.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "form_decision": "KEEP",
+        "checked_at": "2026-12-18T10:08:10Z",
+        "source": "Sporting Life racecard and verified 08:55 GMT delayed Betfair Win capture",
+        "notes": "Six declared, including both named rivals. Closing checkpoints pending."
+      },
+      "day_review_decision": "KEEP",
+      "day_review_reason": "The 48% upper estimate is 3.63 percentage points below break-even at 1.89. Recheck the price, displayed size and the two named rivals at 13:18 and 13:25 GMT.",
+      "day_review_non_runners": [],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "pre_off_checkpoint_times_gmt": {
+        "t_minus_10": "13:18",
+        "t_minus_3": "13:25"
+      },
+      "estimated_win_probability_percent_range": [
+        37,
+        48
+      ],
+      "estimated_lay_edge_pp_range": [
+        3.63,
+        14.63
+      ],
+      "form_confidence": "Moderate",
+      "reassessment_trigger": "The 48% upper estimate is 3.63 percentage points below break-even at 1.89. Recheck the price, displayed size and the two named rivals at 13:18 and 13:25 GMT.",
+      "price_approved_at": "2026-12-18T10:08:10Z",
+      "price_approval_text": "Approve and publish",
+      "booked_at": "2026-12-18T10:08:10Z",
+      "booking_type": "PRE_OFF",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 561.7977528089888,
+        "displayed_stake_gbp": 561.79,
+        "potential_net_profit_gbp": 533.7078651685393,
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "SUPPORTED_FORM_ESTIMATE",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 13.94,
+        "booked_profit_gbp": 533.7078651685393
+      },
+      "unbooked_simulation_modes": [
+        "fixed",
+        "manual"
+      ]
+    }
+  ]
+}
