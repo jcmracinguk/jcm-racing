@@ -45,7 +45,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "APPROVED_RACE_DAY_BASELINE",
       "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -214,7 +214,71 @@
       "unbooked_simulation_modes": [
         "fixed",
         "manual"
-      ]
+      ],
+      "position": "2",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-18",
+      "result_off_time_uk": "13:28",
+      "result_course": "Southwell (AW)",
+      "result_horse": "Cyberspace",
+      "result_off_dt": "2026-12-18T13:28:00+00:00",
+      "result_retrieved_at": "2026-12-18T13:42:04.287294Z",
+      "result_race_id": "rac_32307925559",
+      "result_horse_id": "hrs_17391718050",
+      "result_website_race_id": "954505",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-18/southwell/954505/awc-finals-day-at-newcastle-26th-march-restricted-novice-stakes-gbb-race",
+      "result_non_runners": [],
+      "result_website_horse_id": "1237321",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "nk",
+      "selected_beaten_lengths": "0.3",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Madeleine",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Cyberspace",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "0.3"
+        },
+        {
+          "position": "3",
+          "horse": "Wafflebomb",
+          "margin_from_previous": "1",
+          "cumulative_beaten_lengths": "1.3"
+        },
+        {
+          "position": "4",
+          "horse": "Miss Roxie Hart",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "1.6"
+        },
+        {
+          "position": "5",
+          "horse": "On Top Secret",
+          "margin_from_previous": "2 ¼",
+          "cumulative_beaten_lengths": "3.85"
+        },
+        {
+          "position": "6",
+          "horse": "Scenic Blue",
+          "margin_from_previous": "8",
+          "cumulative_beaten_lengths": "11.85"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-18/southwell/954505/awc-finals-day-at-newcastle-26th-march-restricted-novice-stakes-gbb-race",
+      "margin_retrieved_at": "2026-12-18T13:42:04.287294Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "booked_profit_gbp": 533.7078651685393,
+      "booked_profit_decimal": "533.7078651685393258426966292",
+      "placing": "2nd"
     }
   ],
   "simulation_note": "James approved Cyberspace as a pre-off £500-liability fictional simulation at the 08:55 GMT indicative Betfair Lay quote. T‑10 and T‑3 checks pending.",
