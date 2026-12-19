@@ -1,0 +1,508 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-19",
+  "mode": "research_only_not_official_picks",
+  "methodology_version": "challenged_form_first_2026-12-13",
+  "review_stage": "APPROVED_RACE_DAY_BASELINE",
+  "approval_recorded_at": "2026-12-19T09:38:54Z",
+  "last_price_approval_recorded_at": "2026-12-19T09:38:54Z",
+  "price_capture_note": "07:21 GMT delayed Betfair Win capture. Published one approved £500 paper Pick and one unbooked Watchlist case.",
+  "high_competition": [
+    {
+      "date": "2026-12-19",
+      "race_date": "2026-12-19",
+      "horse": "Wistmans Prince",
+      "horse_id": "hrs_40942090",
+      "race_id": "rac_32308059212",
+      "course": "Hereford",
+      "country": "Great Britain",
+      "off_time_uk": "13:00",
+      "scheduled_off_dt": "2026-12-19T13:00:00+00:00",
+      "race_name": "7One7 Novices' Handicap Hurdle Race",
+      "going": "Good To Soft",
+      "surface": "Turf",
+      "field_size": 8,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-19/hereford/racecard/954232/7one7-novices-handicap-hurdle",
+      "sporting_life_race_id": "954232",
+      "racecard_verified_at": "2026-12-19T09:41:48Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-19",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2026-12-19T09:33:46Z",
+      "added_at": "2026-12-19T09:41:48Z",
+      "user_approved_at": "2026-12-19T09:38:54Z",
+      "user_approval_text": "Approve and add all to app",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "selection",
+      "original_status": "Selection",
+      "display_status": "Selection",
+      "selection_status": "SELECTION",
+      "original_assessment": "Selection",
+      "reason": "Wistmans Prince briefly led before the last over 19.5f here off the same mark and tired into fifth. He was already adrift before a mistake over 23.5f at Uttoxeter. Of Corse I Can has won at 25f from a forward position and Doctor Midas drops from a Class 4 fourth over 24.5f.",
+      "counterargument": "He carries 149 lb, 4 lb below his last local run. A tidy late move or a handy trip could help him last longer. He was clear when brought down on the shorter Hereford trip when rated 76.",
+      "original_pre_race_assessment": "Wistmans Prince briefly led before the last over 19.5f here off the same mark and tired into fifth. He was already adrift before a mistake over 23.5f at Uttoxeter. Of Corse I Can has won at 25f from a forward position and Doctor Midas drops from a Class 4 fourth over 24.5f. He carries 149 lb, 4 lb below his last local run. A tidy late move or a handy trip could help him last longer. He was clear when brought down on the shorter Hereford trip when rated 76.",
+      "identified_challengers": [
+        "Of Corse I Can",
+        "Doctor Midas"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Of Corse I Can",
+          "horse_id": "hrs_27040510"
+        },
+        {
+          "rank": 2,
+          "horse": "Doctor Midas",
+          "horse_id": "hrs_40805576"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Wistmans Prince briefly led before the last over 19.5f here off the same mark and tired into fifth. He was already adrift before a mistake over 23.5f at Uttoxeter. Of Corse I Can has won at 25f from a forward position and Doctor Midas drops from a Class 4 fourth over 24.5f.",
+        "counterargument": "He carries 149 lb, 4 lb below his last local run. A tidy late move or a handy trip could help him last longer. He was clear when brought down on the shorter Hereford trip when rated 76.",
+        "challengers": [
+          "Of Corse I Can",
+          "Doctor Midas"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Of Corse I Can",
+            "horse_id": "hrs_27040510"
+          },
+          {
+            "rank": 2,
+            "horse": "Doctor Midas",
+            "horse_id": "hrs_40805576"
+          }
+        ],
+        "checked_at": "2026-12-19T09:33:46Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": null,
+      "exchange_lay_rank": 1,
+      "odds_tag": "££",
+      "lay_odds": 3.8,
+      "indicative_lay_odds": 3.8,
+      "available_stake_gbp": 24.41,
+      "price_observed_at": "2026-12-19T07:21:46.211962+00:00",
+      "commission_adjusted_break_even_probability_percent": 25.33,
+      "betfair_win_market_id": "1.267008322",
+      "betfair_selection_id": 68579625,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.267008322",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "6b7c99817c82b2888d5b14867774e6cff4e2f530",
+        "snapshot_blob_sha": "f152cdc00cb15802a4d71c3567ea020ea5416a78",
+        "started_at_utc": "2026-12-19T07:21:45.619721+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-19T07:21:46.764534+00:00",
+        "retrieved_at_utc": "2026-12-19T07:21:46.211962+00:00",
+        "retrieved_at": "2026-12-19T07:21:46.211962+00:00",
+        "market_id": "1.267008322",
+        "selection_id": 68579625,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "price": 3.8,
+        "displayed_amount_gbp": 24.41,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "6b7c99817c82b2888d5b14867774e6cff4e2f530",
+          "snapshot_blob_sha": "f152cdc00cb15802a4d71c3567ea020ea5416a78",
+          "started_at_utc": "2026-12-19T07:21:45.619721+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-19T07:21:46.764534+00:00",
+          "retrieved_at_utc": "2026-12-19T07:21:46.211962+00:00",
+          "retrieved_at": "2026-12-19T07:21:46.211962+00:00",
+          "market_id": "1.267008322",
+          "selection_id": 68579625,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "price": 3.8,
+          "displayed_amount_gbp": 24.41,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true
+        }
+      ],
+      "source": "Approved independent 19 December form-first paper review.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "form_decision": "KEEP",
+        "checked_at": "2026-12-19T09:41:48Z",
+        "source": "Racing API Pro declarations, Sporting Life racecard and verified delayed Betfair Win capture",
+        "notes": "The target and named rivals remain active. Latest verified capture 07:21 GMT. Closing checks pending."
+      },
+      "day_review_decision": "KEEP",
+      "day_review_reason": "Keep at a verified 4.00 or shorter if the staying and pace case survives. Recheck at 12:50 and 12:57 GMT.",
+      "day_review_non_runners": [],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "pre_off_checkpoint_times_gmt": {
+        "t_minus_10": "12:50",
+        "t_minus_3": "12:57"
+      },
+      "estimated_win_probability_percent_range": [
+        16,
+        22
+      ],
+      "estimated_lay_edge_pp_range": [
+        3.33,
+        9.33
+      ],
+      "form_confidence": "Provisional",
+      "reassessment_trigger": "Keep at a verified 4.00 or shorter if the staying and pace case survives. Recheck at 12:50 and 12:57 GMT.",
+      "price_approved_at": "2026-12-19T09:38:54Z",
+      "price_approval_text": "Approve and add all to app",
+      "booked_at": "2026-12-19T09:41:48Z",
+      "booking_type": "PRE_OFF",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.05,
+        "required_stake_gbp": 178.57142857142858,
+        "displayed_stake_gbp": 178.57,
+        "potential_net_profit_gbp": 169.64285714285714,
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "SUPPORTED_FORM_ESTIMATE",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 68.35
+      },
+      "unbooked_simulation_modes": [
+        "fixed",
+        "manual"
+      ]
+    }
+  ],
+  "competition_watchlist": [
+    {
+      "date": "2026-12-19",
+      "race_date": "2026-12-19",
+      "horse": "Little Roy",
+      "horse_id": "hrs_64072988",
+      "race_id": "rac_32308078582",
+      "course": "Newcastle (AW)",
+      "country": "Great Britain",
+      "off_time_uk": "17:45",
+      "scheduled_off_dt": "2026-12-19T17:45:00+00:00",
+      "race_name": "All-Weather Championship Season 14 Has Begun Handicap Stakes",
+      "going": "Standard",
+      "surface": "AW",
+      "field_size": 10,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-19/newcastle/racecard/954220/all-weather-championship-season-14-has-begun-handicap",
+      "sporting_life_race_id": "954220",
+      "racecard_verified_at": "2026-12-19T09:41:48Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-19",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2026-12-19T09:33:46Z",
+      "added_at": "2026-12-19T09:41:48Z",
+      "user_approved_at": "2026-12-19T09:38:54Z",
+      "user_approval_text": "Approve and add all to app",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
+      "price_review_stage": "APPROVED_WATCHLIST_PUBLICATION",
+      "result_status": "PENDING",
+      "researchOnly": true,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "reason": "Little Roy kept on without threatening over 7f at Southwell off 44. Liquid Cooled has already finished strongly to win over this course and distance. Chapman's Peak can make an earlier move from handy.",
+      "counterargument": "He carries 121 lb, has closed late to place over 5f on turf and can use the pace from cover. A strong gallop can help his finish.",
+      "original_pre_race_assessment": "Little Roy kept on without threatening over 7f at Southwell off 44. Liquid Cooled has already finished strongly to win over this course and distance. Chapman's Peak can make an earlier move from handy. He carries 121 lb, has closed late to place over 5f on turf and can use the pace from cover. A strong gallop can help his finish.",
+      "identified_challengers": [
+        "Liquid Cooled",
+        "Chapman's Peak"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Liquid Cooled",
+          "horse_id": "hrs_58469243"
+        },
+        {
+          "rank": 2,
+          "horse": "Chapman's Peak",
+          "horse_id": "hrs_55978566"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Little Roy kept on without threatening over 7f at Southwell off 44. Liquid Cooled has already finished strongly to win over this course and distance. Chapman's Peak can make an earlier move from handy.",
+        "counterargument": "He carries 121 lb, has closed late to place over 5f on turf and can use the pace from cover. A strong gallop can help his finish.",
+        "challengers": [
+          "Liquid Cooled",
+          "Chapman's Peak"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Liquid Cooled",
+            "horse_id": "hrs_58469243"
+          },
+          {
+            "rank": 2,
+            "horse": "Chapman's Peak",
+            "horse_id": "hrs_55978566"
+          }
+        ],
+        "checked_at": "2026-12-19T09:33:46Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": null,
+      "exchange_lay_rank": 1,
+      "odds_tag": "££",
+      "lay_odds": 4.3,
+      "indicative_lay_odds": 4.3,
+      "available_stake_gbp": 10,
+      "price_observed_at": "2026-12-19T07:21:46.615913+00:00",
+      "commission_adjusted_break_even_probability_percent": 22.35,
+      "betfair_win_market_id": "1.267008431",
+      "betfair_selection_id": 51511262,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.267008431",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "6b7c99817c82b2888d5b14867774e6cff4e2f530",
+        "snapshot_blob_sha": "f152cdc00cb15802a4d71c3567ea020ea5416a78",
+        "started_at_utc": "2026-12-19T07:21:45.619721+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-19T07:21:46.764534+00:00",
+        "retrieved_at_utc": "2026-12-19T07:21:46.615913+00:00",
+        "retrieved_at": "2026-12-19T07:21:46.615913+00:00",
+        "market_id": "1.267008431",
+        "selection_id": 51511262,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "price": 4.3,
+        "displayed_amount_gbp": 10,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_WATCHLIST_PUBLICATION",
+        "race_day_capture": true
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "6b7c99817c82b2888d5b14867774e6cff4e2f530",
+          "snapshot_blob_sha": "f152cdc00cb15802a4d71c3567ea020ea5416a78",
+          "started_at_utc": "2026-12-19T07:21:45.619721+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-19T07:21:46.764534+00:00",
+          "retrieved_at_utc": "2026-12-19T07:21:46.615913+00:00",
+          "retrieved_at": "2026-12-19T07:21:46.615913+00:00",
+          "market_id": "1.267008431",
+          "selection_id": 51511262,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "price": 4.3,
+          "displayed_amount_gbp": 10,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_WATCHLIST_PUBLICATION",
+          "race_day_capture": true
+        }
+      ],
+      "source": "Approved independent 19 December form-first paper review.",
+      "pre_publication_check": {
+        "decision": "WATCHLIST",
+        "form_decision": "WATCHLIST",
+        "checked_at": "2026-12-19T09:41:48Z",
+        "source": "Racing API Pro declarations, Sporting Life racecard and verified delayed Betfair Win capture",
+        "notes": "The target and named rivals remain active. Latest verified capture 07:21 GMT. Closing checks pending."
+      },
+      "day_review_decision": "WATCHLIST",
+      "day_review_reason": "The +1.35 pp edge meets the Watchlist floor and falls short of the 2 pp Pick gate. Reassess at 4.10 or shorter if the field and pace hold, or on a material field change. Recheck at 17:35 and 17:42 GMT.",
+      "day_review_non_runners": [],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "pre_off_checkpoint_times_gmt": {
+        "t_minus_10": "17:35",
+        "t_minus_3": "17:42"
+      },
+      "estimated_win_probability_percent_range": [
+        16,
+        21
+      ],
+      "estimated_lay_edge_pp_range": [
+        1.35,
+        6.35
+      ],
+      "form_confidence": "Provisional",
+      "reassessment_trigger": "Reassess at 4.10 or shorter if the field and pace hold, or on a material field change. Recheck at 17:35 and 17:42 GMT.",
+      "watchlist_test": "Little Roy kept on without threatening over 7f at Southwell off 44. Liquid Cooled has already finished strongly to win over this course and distance. Chapman's Peak can make an earlier move from handy.",
+      "watchlist_assessment": {
+        "reasons": [
+          "Little Roy kept on without threatening over 7f at Southwell off 44. Liquid Cooled has already finished strongly to win over this course and distance. Chapman's Peak can make an earlier move from handy."
+        ],
+        "plain_reasons": [
+          "Little Roy kept on without threatening over 7f at Southwell off 44. Liquid Cooled has already finished strongly to win over this course and distance. Chapman's Peak can make an earlier move from handy."
+        ],
+        "counterarguments": [
+          "He carries 121 lb, has closed late to place over 5f on turf and can use the pace from cover. A strong gallop can help his finish."
+        ],
+        "why_not_pick": [
+          "The +1.35 pp edge meets the Watchlist floor and falls short of the 2 pp Pick gate.",
+          "Reassess at 4.10 or shorter if the field and pace hold, or on a material field change. Recheck at 17:35 and 17:42 GMT."
+        ]
+      },
+      "paper_booking_status": "UNBOOKED",
+      "paper_replay": {
+        "liability_gbp": 250,
+        "commission_rate": 0.05,
+        "displayed_stake_gbp": 75.75,
+        "potential_net_profit_gbp": 71.96969696969697
+      }
+    }
+  ],
+  "prospective_comparison": {
+    "date": "2026-12-19",
+    "status": "PENDING",
+    "liability_gbp": 500,
+    "commission_rate": 0.05,
+    "race_count_screened": 46,
+    "form_ranked_slots": 138,
+    "in_ceiling_quotes": 118,
+    "established_pick_count": 2,
+    "challenged_pick_count": 1,
+    "challenged_is_published_method": true,
+    "entries": [
+      {
+        "horse": "Wistmans Prince",
+        "race_id": "rac_32308059212",
+        "horse_id": "hrs_40942090",
+        "off_time_uk": "13:00",
+        "form_rank": null,
+        "exchange_lay_rank": 1,
+        "lay_odds": 3.8,
+        "available_stake_gbp": 24.41,
+        "established_verdict": "PICK",
+        "challenged_verdict": "PICK",
+        "established_win_probability_percent_range": [
+          13,
+          19
+        ],
+        "challenged_win_probability_percent_range": [
+          16,
+          22
+        ],
+        "reason": "Keep at a verified 4.00 or shorter if the staying and pace case survives. Recheck at 12:50 and 12:57 GMT.",
+        "winning_case": "He carries 149 lb, 4 lb below his last local run. A tidy late move or a handy trip could help him last longer. He was clear when brought down on the shorter Hereford trip when rated 76.",
+        "identified_challengers": [
+          "Of Corse I Can",
+          "Doctor Midas"
+        ],
+        "result_status": "PENDING"
+      },
+      {
+        "horse": "Little Roy",
+        "race_id": "rac_32308078582",
+        "horse_id": "hrs_64072988",
+        "off_time_uk": "17:45",
+        "form_rank": null,
+        "exchange_lay_rank": 1,
+        "lay_odds": 4.3,
+        "available_stake_gbp": 10,
+        "established_verdict": "PICK",
+        "challenged_verdict": "WATCHLIST",
+        "established_win_probability_percent_range": [
+          13,
+          18
+        ],
+        "challenged_win_probability_percent_range": [
+          16,
+          21
+        ],
+        "reason": "The +1.35 pp edge meets the Watchlist floor and falls short of the 2 pp Pick gate. Reassess at 4.10 or shorter if the field and pace hold, or on a material field change. Recheck at 17:35 and 17:42 GMT.",
+        "winning_case": "He carries 121 lb, has closed late to place over 5f on turf and can use the pace from cover. A strong gallop can help his finish.",
+        "identified_challengers": [
+          "Liquid Cooled",
+          "Chapman's Peak"
+        ],
+        "result_status": "PENDING"
+      }
+    ],
+    "privacy_note": "Comparison rows shown for the published roster. The full independent comparison and the original pre-off decisions are retained in the private price review."
+  },
+  "pre_off_revisions": [
+    {
+      "recorded_at": "2026-12-19T09:41:48Z",
+      "horse": "Palinca",
+      "horse_id": "hrs_17394403775",
+      "race_id": "rac_32308183180",
+      "course": "Thurles",
+      "off_time_uk": "12:42",
+      "from": "WATCHLIST",
+      "to": "PASS",
+      "change": "MATERIAL_WITHDRAWAL",
+      "non_runner": "She Was The One",
+      "active_field_size": 5,
+      "estimate_before_percent_range": [
+        39,
+        47.5
+      ],
+      "estimate_after_percent_range": [
+        42,
+        51.5
+      ],
+      "previous_lay_odds": 1.99,
+      "displayed_stake_gbp": 25.99,
+      "revised_edge_pp": -2.53,
+      "watchlist_trigger_max_lay": 1.85,
+      "pick_trigger_max_lay": 1.82,
+      "reason": "She Was The One has been withdrawn. Palinca has a better chance of dictating in five runners. Coole Cafe remains a pace rival and Mahollia can still finish strongly, but the upper estimate rises to 51.5%. The frozen 1.99 misses Watchlist and Pick thresholds."
+    }
+  ],
+  "superseded_picks": [],
+  "retrospective_picks": []
+}
