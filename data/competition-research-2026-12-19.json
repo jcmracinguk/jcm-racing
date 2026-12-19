@@ -34,7 +34,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "APPROVED_RACE_DAY_BASELINE",
       "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -197,12 +197,71 @@
         "full_stake_match_verified": false,
         "value_status": "SUPPORTED_FORM_ESTIMATE",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
-        "displayed_liability_gbp": 68.35
+        "displayed_liability_gbp": 68.35,
+        "booked_profit_gbp": 169.64285714285714
       },
       "unbooked_simulation_modes": [
         "fixed",
         "manual"
-      ]
+      ],
+      "position": "2",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-19",
+      "result_off_time_uk": "13:00",
+      "result_course": "Hereford",
+      "result_horse": "Wistmans Prince",
+      "result_off_dt": "2026-12-19T13:00:00+00:00",
+      "result_retrieved_at": "2026-12-19T13:15:34.656267Z",
+      "result_race_id": "rac_32308059212",
+      "result_horse_id": "hrs_40942090",
+      "result_website_race_id": "954232",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-19/hereford/954232/7one7-novices-handicap-hurdle",
+      "result_non_runners": [],
+      "result_website_horse_id": "1142213",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "nk",
+      "selected_beaten_lengths": "0.3",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Of Corse I Can",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Wistmans Prince",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "0.3"
+        },
+        {
+          "position": "3",
+          "horse": "Doctor Midas",
+          "margin_from_previous": "20",
+          "cumulative_beaten_lengths": "20.3"
+        },
+        {
+          "position": "4",
+          "horse": "Ocean Walz",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "21.05"
+        },
+        {
+          "position": "5",
+          "horse": "After Midnight",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "22.3"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-19/hereford/954232/7one7-novices-handicap-hurdle",
+      "margin_retrieved_at": "2026-12-19T13:15:34.656267Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "booked_profit_gbp": 169.64285714285714,
+      "booked_profit_decimal": "169.6428571428571428571428572",
+      "placing": "2nd"
     }
   ],
   "competition_watchlist": [
