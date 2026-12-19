@@ -121,7 +121,7 @@ const jcmEscapeHtml=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&l
   {date:'2026-12-16',label:'Later update',pence:156100},
   {date:'2026-12-17',label:'Bank update',pence:163755},
   {date:'2026-12-19',label:'Earlier update',pence:198625},
-  {date:'2026-12-19',label:'Latest update',pence:100000},
+  {date:'2026-12-19',label:'Latest update',pence:200000},
  ];
  const bankChange=bankHistory.at(-1).pence-bankHistory[0].pence;
  const bankPercent=new Intl.NumberFormat('en-GB',{style:'percent',minimumFractionDigits:2,maximumFractionDigits:2}).format(bankChange/bankHistory[0].pence);
