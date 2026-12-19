@@ -1,6 +1,12 @@
 /* Fictional device-local strategies. Amounts are liability, never real orders. */
 (function(){
 'use strict';
+const commissionFor = c => window.jcmLayCommissionRate ?? c.commission_rate;
+const commissionLabel = rate => new Intl.NumberFormat('en-GB',{style:'percent'}).format(rate);
+const unpricedWinCents = c => Math.round(10000 * (1 - commissionFor(c)) / .95);
+function successfulLayCents(c, liabilityCents, odds){
+ return odds===null?unpricedWinCents(c):Math.round(liabilityCents/(odds-1)*(1-commissionFor(c)));
+}
 const names={fixed:'£1000 a day',race:'£500 a race',manual:'Manual betting',results:'Results'};
 const policy='daily-defaults-20261014';
 const bankTrial={start:'2026-11-06',initial:0,benchmark:1000000};
@@ -25,7 +31,7 @@ window.jcmAddAccountSwitch=function(node){
  node.querySelector('.builder-select-all')?.remove();
 };
 function validateConfig(c,d){
- if(c.schema_version!==2||c.fictional_only!==true||c.date!==d||![0,5000,10000].includes(c.opening_balance_gbp)||c.commission_rate!==.05||!Number.isFinite(Date.parse(c.introduced_at))||!Array.isArray(c.rows)||!c.rows.length)throw Error('Invalid card');
+ if(c.schema_version!==2||c.fictional_only!==true||c.date!==d||![0,5000,10000].includes(c.opening_balance_gbp)||![.05,.06].includes(c.commission_rate)||!Number.isFinite(Date.parse(c.introduced_at))||!Array.isArray(c.rows)||!c.rows.length)throw Error('Invalid card');
  if(new Set(c.rows.map(key)).size!==c.rows.length||new Set(c.rows.map(r=>r.race_id)).size!==c.rows.length)throw Error('Duplicate race');
  for(const r of c.rows)if(r.race_date!==d||!r.race_id||!r.horse_id||!r.horse||!r.course||!/^\d\d:\d\d$/.test(r.off_time_uk)||!Number.isFinite(off(r))||(!window.jcmInternational&&!r.scheduled_off_dt.startsWith(d+'T'+r.off_time_uk+':'))||r.lay_odds!==null&&price(r.lay_odds)!==r.lay_odds)throw Error('Invalid identity');
  return c;
@@ -135,9 +141,9 @@ function totals(c,rows,s){
  for(const r of rows){const v=s.entries[key(r)];if(!v?.included)continue;selected++;const st=status(r);
   if(st==='NR')continue;
   staked+=v.liability_cents;
-  if(st==='PENDING'){reserved+=v.liability_cents;unresolved++;outstandingProfit+=v.odds===null?10000:Math.round(v.liability_cents/(v.odds-1)*(1-c.commission_rate));continue;}
+  if(st==='PENDING'){reserved+=v.liability_cents;unresolved++;outstandingProfit+=successfulLayCents(c,v.liability_cents,v.odds);continue;}
   settledRisk+=v.liability_cents;
-  movement+=st==='LOSS'?-v.liability_cents:v.odds===null?10000:Math.round(v.liability_cents/(v.odds-1)*(1-c.commission_rate));
+  movement+=st==='LOSS'?-v.liability_cents:successfulLayCents(c,v.liability_cents,v.odds);
  }
  reserved+=c.carried_reserved_cents||0;
  let balance=(c.account_opening_cents??Math.round(c.opening_balance_gbp*100))+movement;
@@ -180,11 +186,11 @@ async function open(next='race'){
    const t=totals(c,rows,s),amountLocked=s.published||Date.now()>=first,hasEstimate=rows.some(r=>selected(s,r)&&s.entries[key(r)]?.odds===null);
    node.innerHTML='<h2>Bet Builder · '+names[next]+'</h2><label class="builder-date">Racing day <select id="builder-day">'+(window.jcmInternational?Array.from(document.getElementById('date').options,option=>option.value):days.days).map(v=>'<option value="'+v+'" '+(v===d?'selected':'')+'>'+labelDate(v)+'</option>').join('')+'</select></label>'+
     (c.research_summary?'<p class="builder-note" data-research-coverage>'+safe(c.research_summary)+'</p>':'')+
-    '<section class="builder-tile builder-potential"><h3>'+(t.unresolved?'Profit / Loss Calculator':'Profit / Loss')+'</h3><strong data-builder-potential>'+ (t.potential===null?'Unavailable':signedMoney(t.potential)+(hasEstimate?'*':''))+'</strong><p class="builder-note">'+(t.unresolved?'Simulation · after 5% commission · assumes remaining horses are beaten.':'Settled total · after 5% commission.')+(hasEstimate?'<br>* Estimate: +£100 for a lay win or −£500 for a lay loss where no odds were recorded.':'')+'</p></section>'+
+    '<section class="builder-tile builder-potential"><h3>'+(t.unresolved?'Profit / Loss Calculator':'Profit / Loss')+'</h3><strong data-builder-potential>'+ (t.potential===null?'Unavailable':signedMoney(t.potential)+(hasEstimate?'*':''))+'</strong><p class="builder-note">'+(t.unresolved?'Simulation · after '+commissionLabel(commissionFor(c))+' commission · assumes remaining horses are beaten.':'Settled total · after '+commissionLabel(commissionFor(c))+' commission.')+(hasEstimate?'<br>* Estimate: '+signedMoney(unpricedWinCents(c))+' for a lay win or −£500 for a lay loss where no odds were recorded.':'')+'</p></section>'+
     '<p id="builder-message" role="status">'+safe(message)+'</p><p class="builder-note">'+(s.published?'Simulation booked · published record retained across devices.':'Simulation · liability at risk · saved on this device.')+'</p>'+
     '<h3>'+labelDate(d)+' · '+rows.length+' races</h3>'+rows.map((r,i)=>{
      const v=s.entries[key(r)]||{included:false,liability_cents:0,odds:r.lay_odds??null},locked=s.published||Date.now()>=off(r),st=status(r),checkboxLocked=withdrawn(r)||(next==='fixed'?amountLocked:locked);
-     const estimate=v.included&&v.odds===null&&['WIN','LOSS'].includes(st),settledAmount=st==='LOSS'?-v.liability_cents:st==='WIN'?(estimate?10000:Math.round(v.liability_cents/(v.odds-1)*.95)):null;
+     const estimate=v.included&&v.odds===null&&['WIN','LOSS'].includes(st),settledAmount=st==='LOSS'?-v.liability_cents:st==='WIN'?successfulLayCents(c,v.liability_cents,v.odds):null;
      return '<section class="jcm-manual-row builder-row" data-builder-row="'+i+'"><strong>'+safe(r.horse)+'</strong><p>'+safe(r.off_time_uk)+' · '+safe(r.course)+' · '+(locked?'Locked':'Editable')+'</p><label><input data-builder-include="'+i+'" type="checkbox" '+(selected(s,r)?'checked ':'')+(checkboxLocked?'disabled':'')+'> Include race</label>'+
       (next==='manual'?'<label for="builder-liability-'+i+'">Liability (£)</label><input id="builder-liability-'+i+'" data-builder-liability="'+i+'" type="number" min="0.01" step="0.01" value="'+(v.liability_cents?v.liability_cents/100:'')+'" '+(locked||withdrawn(r)?'disabled':'')+'>':'')+
       (r.simulation_price_basis?'<p class="builder-note">Betfair Exchange · assumed lay price '+safe(r.simulation_price_basis.assumed_lay_odds)+' · unverified, not live. Available money unknown.</p>':'')+'<label for="builder-odds-'+i+'">'+(r.simulation_price_basis?'Simulation lay odds':'Lay odds')+'</label><input id="builder-odds-'+i+'" data-builder-odds="'+i+'" type="number" min="1.01" max="1000" step="0.01" value="'+(v.odds??'')+'" '+(locked||withdrawn(r)?'disabled':'')+'><button data-builder-confirm-row="'+i+'" '+(locked||withdrawn(r)?'disabled':'')+'>'+ (next==='manual'?'Confirm race':'Save odds')+'</button><p>Liability: <strong data-builder-liability-value>'+money(v.included?v.liability_cents:0)+'</strong><br>Result: '+safe(st==='WIN'?'Horse lost':st==='LOSS'?'Horse won':st==='NR'?'Non-runner'+(withdrawn(r)?' (Betfair screenshot)':''):'Pending')+'<br>'+(settledAmount!==null?'Profit / loss: '+signedMoney(settledAmount)+(estimate?'*':''):(v.included&&v.odds!==null?'Potential net profit: '+money(Math.round(v.liability_cents/(v.odds-1)*.95)):'Estimated profit if horse loses: +£100.00*'))+'<br>Displayed liquidity: '+(r.available_stake_gbp!==null?money(Math.round(r.available_stake_gbp*100)):'Unavailable')+(v.included&&v.odds!==null&&Number.isFinite(r.available_stake_gbp)&&r.available_stake_gbp<v.liability_cents/100/(v.odds-1)?' · Insufficient liquidity':'')+'</p>'+ (v.included&&v.odds===null?'<p class="builder-note">* Estimate used because no pre-race lay odds were recorded.</p>':'')+'</section>';
@@ -260,7 +266,7 @@ async function raceProfitSummary(days){
    const st=status(row);
    if(st==='PENDING'){pending++;continue;}
    if(st==='NR')continue;
-   const estimate=!entry,movement=st==='LOSS'?-50000:estimate?10000:Math.round(50000/(entry.odds-1)*(1-c.commission_rate));
+   const estimate=!entry,movement=st==='LOSS'?-50000:successfulLayCents(c,50000,entry?.odds??null);
    if(st==='WIN')wins++;else losses++;
    if(estimate)estimated++;
    total+=movement;const week=weekCommencing(d),current=weeks.get(week)||{profit:0,estimated:0,entries:[]};
@@ -303,7 +309,7 @@ function profitEntry(e){
   shortDate(e.date)+' · '+safe(e.off_time_uk)+' · '+safe(e.course)+' · '+detail+'</small>'+amount+'</div>';
 }
 function renderHubProfit(node, summary, title, fallback){
-  node.innerHTML='<details><summary class="jcm-profit-total"><span>'+safe(title)+'</span><strong class="'+(summary.total>0?'positive':summary.total<0?'negative':'')+'">'+wholePounds.format(summary.total/100)+'</strong></summary><p class="jcm-profit-record">'+summary.wins+' '+(summary.wins===1?'win':'wins')+' / '+summary.losses+' '+(summary.losses===1?'loss':'losses')+' · £'+(summary.liabilityGbp??500)+' liability per race</p><div class="jcm-profit-weeks">'+(summary.weeks.length?summary.weeks.map((w,i)=>'<section class="jcm-profit-week"><button type="button" class="jcm-profit-week-head" data-profit-week="'+w.week+'" aria-expanded="false" aria-controls="'+node.id+'-week-'+i+'"><span>WC '+shortDate(w.week)+'</span><strong class="'+(w.profit>0?'positive':w.profit<0?'negative':'')+'">'+signedMoney(w.profit)+(w.estimated?'*':'')+'</strong><span class="jcm-week-chevron" aria-hidden="true">⌄</span></button><div id="'+node.id+'-week-'+i+'" class="jcm-profit-week-detail" hidden><div class="jcm-profit-daily-stats"><div class="jcm-profit-daily-stat"><span>Weekly profit / loss</span><strong>'+signedMoney(w.profit)+'</strong></div><div class="jcm-profit-daily-stat"><span>Days active</span><strong>'+w.activeDays+'</strong></div><div class="jcm-profit-daily-stat"><span>Profit / loss per day</span><strong>'+signedMoney(w.activeDays?Math.round(w.profit/w.activeDays):0)+'</strong></div></div>'+w.entries.map(profitEntry).join('')+(w.estimated?'<small class="builder-note">* Estimate: +£'+fallback+' for a lay win or −£'+(summary.liabilityGbp??500)+' for a lay loss where no odds were recorded.</small>':'')+'</div></section>').join(''):'<p>No settled bets yet.</p>')+'</div><small>5% commission on winning lays'+(summary.liabilityGbp?' · historical paper simulation':'')+'</small></details>';
+  node.innerHTML='<details><summary class="jcm-profit-total"><span>'+safe(title)+'</span><strong class="'+(summary.total>0?'positive':summary.total<0?'negative':'')+'">'+wholePounds.format(summary.total/100)+'</strong></summary><p class="jcm-profit-record">'+summary.wins+' '+(summary.wins===1?'win':'wins')+' / '+summary.losses+' '+(summary.losses===1?'loss':'losses')+' · £'+(summary.liabilityGbp??500)+' liability per race</p><div class="jcm-profit-weeks">'+(summary.weeks.length?summary.weeks.map((w,i)=>'<section class="jcm-profit-week"><button type="button" class="jcm-profit-week-head" data-profit-week="'+w.week+'" aria-expanded="false" aria-controls="'+node.id+'-week-'+i+'"><span>WC '+shortDate(w.week)+'</span><strong class="'+(w.profit>0?'positive':w.profit<0?'negative':'')+'">'+signedMoney(w.profit)+(w.estimated?'*':'')+'</strong><span class="jcm-week-chevron" aria-hidden="true">⌄</span></button><div id="'+node.id+'-week-'+i+'" class="jcm-profit-week-detail" hidden><div class="jcm-profit-daily-stats"><div class="jcm-profit-daily-stat"><span>Weekly profit / loss</span><strong>'+signedMoney(w.profit)+'</strong></div><div class="jcm-profit-daily-stat"><span>Days active</span><strong>'+w.activeDays+'</strong></div><div class="jcm-profit-daily-stat"><span>Profit / loss per day</span><strong>'+signedMoney(w.activeDays?Math.round(w.profit/w.activeDays):0)+'</strong></div></div>'+w.entries.map(profitEntry).join('')+(w.estimated?'<small class="builder-note">* Estimate: +£'+fallback+' for a lay win or −£'+(summary.liabilityGbp??500)+' for a lay loss where no odds were recorded.</small>':'')+'</div></section>').join(''):'<p>No settled bets yet.</p>')+'</div><small>'+commissionLabel(window.jcmLayCommissionRate??.05)+' commission on winning lays'+(summary.liabilityGbp?' · historical paper simulation':'')+'</small></details>';
   node.querySelectorAll('[data-profit-week]').forEach(button=>button.addEventListener('click',()=>{const detail=node.querySelector('#'+button.getAttribute('aria-controls')),open=button.getAttribute('aria-expanded')==='true';button.setAttribute('aria-expanded',String(!open));detail.hidden=open;}));
 }
 async function watchProfitSummary(){
@@ -322,11 +328,11 @@ async function watchProfitSummary(){
   if(estimated)group.estimated++;
   group.entries.push({date,off_time_uk:row.off_time_uk,course:row.course,horse:row.horse,status:row.result_status,odds,profit,estimated});
  }
- return {total,wins,losses,liabilityGbp:ledger.liability_gbp,unpricedWinGbp:ledger.unpriced_win_profit_gbp,streakEnds:window.jcmWatchStreakHistory?.(settled).completed,weeks:[...weeks.values()].sort((a,b)=>b.week.localeCompare(a.week)).map(group=>({...group,activeDays:group.days.size,entries:group.entries.sort(historyOrder)}))};
+ return {total,wins,losses,liabilityGbp:ledger.liability_gbp,unpricedWinGbp:window.jcmWatchList.unpricedWinCents(ledger)/100,streakEnds:window.jcmWatchStreakHistory?.(settled).completed,weeks:[...weeks.values()].sort((a,b)=>b.week.localeCompare(a.week)).map(group=>({...group,activeDays:group.days.size,entries:group.entries.sort(historyOrder)}))};
 }
 async function updateHubProfit(){
  const tiles=[
-  ['jcm-profit-summary','Picks Profit / Loss',100,async()=>raceProfitSummary(await read('data/bet-builder-days.json'))],
+  ['jcm-profit-summary','Picks Profit / Loss',unpricedWinCents({commission_rate:.05})/100,async()=>raceProfitSummary(await read('data/bet-builder-days.json'))],
   ['jcm-watch-profit-summary','Watchlist Profit / Loss',null,watchProfitSummary]
  ];
  await Promise.all(tiles.map(async ([id,title,fallback,load])=>{

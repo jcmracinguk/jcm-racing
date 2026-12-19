@@ -5,6 +5,7 @@
  const londonDate = new Intl.DateTimeFormat('en-GB', {year: 'numeric', month: '2-digit', day: '2-digit', timeZone: 'Europe/London'});
  let request, fetchedAt = 0;
 
+ window.jcmLayCommissionRate = .06;
  window.jcmInternational = international;
  if (international) {
   document.body.dataset.sport = 'international';
