@@ -12,14 +12,14 @@
       "country": "Great Britain",
       "off_time_uk": "12:03",
       "scheduled_off_dt": "2026-12-20T12:03:00+00:00",
-      "race_name": "Midnite: Built For 2026 Not 2006 Handicap Stakes (Div II)",
+      "race_name": "Midnite: Built For 2026 Not 2006 Handicap (Div 2)",
       "going": "Standard",
       "surface": "AW",
       "field_size": 9,
       "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-20/lingfield/racecard/954245/midnite-built-for-2026-not-2006-handicap-div-2",
       "sporting_life_race_id": "954245",
       "racecard_verified_at": "2026-12-20T09:28:40Z",
-      "results_url": "https://www.sportinglife.com/racing/results/2026-12-20",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-20/lingfield/954245/midnite-built-for-2026-not-2006-handicap-div-2",
       "results_link_type": "DATE_FALLBACK",
       "selected_at": "2026-12-20T09:24:16Z",
       "added_at": "2026-12-20T09:28:40Z",
@@ -28,7 +28,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "APPROVED_RACE_DAY_BASELINE",
       "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -203,12 +203,96 @@
         "full_stake_match_verified": false,
         "value_status": "SUPPORTED_FORM_ESTIMATE",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
-        "displayed_liability_gbp": 64
+        "displayed_liability_gbp": 64,
+        "booked_profit_gbp": 117.5
       },
       "unbooked_simulation_modes": [
         "fixed",
         "manual"
-      ]
+      ],
+      "position": "2",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-20",
+      "result_off_time_uk": "12:03",
+      "result_course": "Lingfield (AW)",
+      "result_horse": "Telling Time",
+      "result_off_dt": "2026-12-20T12:03:00+00:00",
+      "result_retrieved_at": "2026-12-20T16:54:47.138253Z",
+      "result_race_id": "rac_32308113448",
+      "result_horse_id": "hrs_49142121",
+      "result_website_race_id": "954245",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-20/lingfield/954245/midnite-built-for-2026-not-2006-handicap-div-2",
+      "result_non_runners": [],
+      "result_website_horse_id": "1181753",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "nk",
+      "selected_beaten_lengths": "0.3",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Dr Ali",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Telling Time",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "0.3"
+        },
+        {
+          "position": "3",
+          "horse": "Em Jay Kay",
+          "margin_from_previous": "1",
+          "cumulative_beaten_lengths": "1.3"
+        },
+        {
+          "position": "4",
+          "horse": "Coolagh Magic",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "2.55"
+        },
+        {
+          "position": "5",
+          "horse": "Conquest Of Power",
+          "margin_from_previous": "2 ¼",
+          "cumulative_beaten_lengths": "4.8"
+        },
+        {
+          "position": "6",
+          "horse": "Petes Diamond",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "5.3"
+        },
+        {
+          "position": "7",
+          "horse": "Bluesy Moon",
+          "margin_from_previous": "1",
+          "cumulative_beaten_lengths": "6.3"
+        },
+        {
+          "position": "8",
+          "horse": "Fancy Dancer",
+          "margin_from_previous": "hd",
+          "cumulative_beaten_lengths": "6.5"
+        },
+        {
+          "position": "9",
+          "horse": "Manhattan Chute",
+          "margin_from_previous": "3 ¾",
+          "cumulative_beaten_lengths": "10.25"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-20/lingfield/954245/midnite-built-for-2026-not-2006-handicap-div-2",
+      "margin_retrieved_at": "2026-12-20T16:54:47.138253Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "booked_profit_gbp": 117.5,
+      "booked_profit_decimal": "117.50",
+      "placing": "2nd",
+      "winner": "Dr Ali"
     }
   ]
 }
