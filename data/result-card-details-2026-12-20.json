@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-20",
+  "details": [
+    {
+      "date": "2026-12-20",
+      "race_date": "2026-12-20",
+      "horse": "Telling Time",
+      "horse_id": "hrs_49142121",
+      "race_id": "rac_32308113448",
+      "course": "Lingfield (AW)",
+      "country": "Great Britain",
+      "off_time_uk": "12:03",
+      "scheduled_off_dt": "2026-12-20T12:03:00+00:00",
+      "race_name": "Midnite: Built For 2026 Not 2006 Handicap Stakes (Div II)",
+      "going": "Standard",
+      "surface": "AW",
+      "field_size": 9,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-20/lingfield/racecard/954245/midnite-built-for-2026-not-2006-handicap-div-2",
+      "sporting_life_race_id": "954245",
+      "racecard_verified_at": "2026-12-20T09:28:40Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-20",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2026-12-20T09:24:16Z",
+      "added_at": "2026-12-20T09:28:40Z",
+      "user_approved_at": "2026-12-20T09:26:07Z",
+      "user_approval_text": "Approve and publish to app",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "selection",
+      "original_status": "Selection",
+      "display_status": "Selection",
+      "selection_status": "SELECTION",
+      "original_assessment": "Selection",
+      "reason": "Telling Time made little impression from a prominent position at Kempton. Dr Ali can track him from stall 4 and was beaten only half a length over this course and distance off today's mark. Fancy Dancer can use her proven early speed and Coolagh Magic can close if they go hard.",
+      "counterargument": "Stall 1 and Billy Loughnane give Telling Time a covered route to reproduce his close Wolverhampton 6f second off 52. He runs off 45 today.",
+      "original_pre_race_assessment": "Telling Time made little impression from a prominent position at Kempton. Dr Ali can track him from stall 4 and was beaten only half a length over this course and distance off today's mark. Fancy Dancer can use her proven early speed and Coolagh Magic can close if they go hard. Stall 1 and Billy Loughnane give Telling Time a covered route to reproduce his close Wolverhampton 6f second off 52. He runs off 45 today.",
+      "identified_challengers": [
+        "Dr Ali",
+        "Fancy Dancer",
+        "Coolagh Magic"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Dr Ali",
+          "horse_id": "hrs_40942020"
+        },
+        {
+          "rank": 2,
+          "horse": "Fancy Dancer",
+          "horse_id": "hrs_41090854"
+        },
+        {
+          "rank": 3,
+          "horse": "Coolagh Magic",
+          "horse_id": "hrs_13961500"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Telling Time made little impression from a prominent position at Kempton. Dr Ali can track him from stall 4 and was beaten only half a length over this course and distance off today's mark. Fancy Dancer can use her proven early speed and Coolagh Magic can close if they go hard.",
+        "counterargument": "Stall 1 and Billy Loughnane give Telling Time a covered route to reproduce his close Wolverhampton 6f second off 52. He runs off 45 today.",
+        "challengers": [
+          "Dr Ali",
+          "Fancy Dancer",
+          "Coolagh Magic"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Dr Ali",
+            "horse_id": "hrs_40942020"
+          },
+          {
+            "rank": 2,
+            "horse": "Fancy Dancer",
+            "horse_id": "hrs_41090854"
+          },
+          {
+            "rank": 3,
+            "horse": "Coolagh Magic",
+            "horse_id": "hrs_13961500"
+          }
+        ],
+        "checked_at": "2026-12-20T09:24:16Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": null,
+      "exchange_lay_rank": 2,
+      "odds_tag": "££",
+      "lay_odds": 5,
+      "indicative_lay_odds": 5,
+      "available_stake_gbp": 16,
+      "price_observed_at": "2026-12-20T09:04:32.705600+00:00",
+      "commission_adjusted_break_even_probability_percent": 19.03,
+      "betfair_win_market_id": "1.267042646",
+      "betfair_selection_id": 83654050,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.267042646",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "fe9627e35dd759eec738e5f4b7fc337c1c99e894",
+        "snapshot_blob_sha": "497a4ff5f5d776c8018c2754504005200aa634f8",
+        "started_at_utc": "2026-12-20T09:04:32.370949+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-20T09:04:33.075793+00:00",
+        "retrieved_at_utc": "2026-12-20T09:04:32.705600+00:00",
+        "retrieved_at": "2026-12-20T09:04:32.705600+00:00",
+        "market_id": "1.267042646",
+        "selection_id": 83654050,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "price": 5,
+        "displayed_amount_gbp": 16,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "fe9627e35dd759eec738e5f4b7fc337c1c99e894",
+          "snapshot_blob_sha": "497a4ff5f5d776c8018c2754504005200aa634f8",
+          "started_at_utc": "2026-12-20T09:04:32.370949+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-20T09:04:33.075793+00:00",
+          "retrieved_at_utc": "2026-12-20T09:04:32.705600+00:00",
+          "retrieved_at": "2026-12-20T09:04:32.705600+00:00",
+          "market_id": "1.267042646",
+          "selection_id": 83654050,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "price": 5,
+          "displayed_amount_gbp": 16,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true
+        }
+      ],
+      "source": "Approved 20 December form-first paper review.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "form_decision": "KEEP",
+        "checked_at": "2026-12-20T09:28:40Z",
+        "source": "Racing API Pro declarations, Sporting Life racecard and verified delayed Betfair Win capture",
+        "notes": "The target and named rivals remain active. Delayed 09:04 GMT quote. Closing checks pending."
+      },
+      "day_review_decision": "KEEP",
+      "day_review_reason": "Keep at a verified 5.00 or shorter with unchanged opposition and form evidence. At 5.10 the edge falls below 2 pp. Recheck at 11:53 and 12:00 GMT.",
+      "day_review_non_runners": [],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "pre_off_checkpoint_times_gmt": {
+        "t_minus_10": "11:53",
+        "t_minus_3": "12:00"
+      },
+      "estimated_win_probability_percent_range": [
+        11,
+        17
+      ],
+      "estimated_lay_edge_pp_range": [
+        2.03,
+        8.03
+      ],
+      "form_confidence": "Provisional",
+      "reassessment_trigger": "Keep at a verified 5.00 or shorter with unchanged opposition and form evidence. At 5.10 the edge falls below 2 pp. Recheck at 11:53 and 12:00 GMT.",
+      "price_approved_at": "2026-12-20T09:26:07Z",
+      "price_approval_text": "Approve and publish to app",
+      "booked_at": "2026-12-20T09:28:40Z",
+      "booking_type": "PRE_OFF",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.06,
+        "required_stake_gbp": 125,
+        "displayed_stake_gbp": 125,
+        "potential_net_profit_gbp": 117.5,
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "SUPPORTED_FORM_ESTIMATE",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 64
+      },
+      "unbooked_simulation_modes": [
+        "fixed",
+        "manual"
+      ]
+    }
+  ]
+}
