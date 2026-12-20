@@ -400,13 +400,25 @@ def main():
     pending = []
     issues = []
     links_by_day = {}
+    identity_keys = ('horse', 'race_id', 'horse_id', 'race_date', 'course', 'off_time_uk', 'scheduled_off_dt')
+    watch_path = ROOT / 'data' / 'watch-list.json'
+    watch_identities = {
+        tuple(row.get(key) for key in identity_keys)
+        for row in json.loads(watch_path.read_text())['entries']
+    } if watch_path.exists() else set()
     for path in sorted((ROOT / 'data').glob('competition-research-*.json')):
         day = path.stem.removeprefix('competition-research-')
         earliest = '2026-10-21' if args.reconcile else str(today - timedelta(days=3))
         if day < earliest or day > str(today):
             continue
         research = json.loads(path.read_text())
-        if not research['high_competition'] and not research['competition_watchlist']:
+        # Current Watchlist entries are settled through their own public ledger.
+        # Older research-only records can still have daily companions.
+        daily_rows = research['high_competition'] + [
+            row for row in research['competition_watchlist']
+            if tuple(row.get(key) for key in identity_keys) not in watch_identities
+        ]
+        if not daily_rows:
             continue
         details_path = ROOT / 'data' / f'result-card-details-{day}.json'
         builder_path = ROOT / 'data' / f'bet-builder-{day}.json'
@@ -416,7 +428,7 @@ def main():
         details = json.loads(details_path.read_text())
         builder = json.loads(builder_path.read_text())
         dirty = False
-        for row in research['high_competition'] + research['competition_watchlist']:
+        for row in daily_rows:
             off = datetime.fromisoformat(row['scheduled_off_dt'])
             if now < off + RESULT_CHECK_DELAY or (not args.reconcile and row.get('result_status') != 'PENDING'):
                 continue
@@ -426,7 +438,7 @@ def main():
                 continue
             try:
                 companions = [x for x in details['details'] if x['horse'] == row['horse'] and x['race_id'] == row['race_id'] and x['horse_id'] == row['horse_id'] and x['off_time_uk'] == row['off_time_uk'] and x['course'] == row['course']]
-                booked = [x for x in builder['rows'] if all(x.get(k) == row.get(k) for k in ('horse', 'race_id', 'horse_id', 'race_date', 'course', 'off_time_uk', 'scheduled_off_dt'))]
+                booked = [x for x in builder['rows'] if all(x.get(k) == row.get(k) for k in identity_keys)]
                 if len(companions) != 1 or len(booked) != 1:
                     raise ValueError('Companion identity mismatch')
                 url = find_full_result(day, companions[0].get('racecard_url'), links_by_day)

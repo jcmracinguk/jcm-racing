@@ -1,8 +1,11 @@
 import copy
 import importlib.util
+import json
+import tempfile
 import unittest
 from datetime import datetime, timezone
 from pathlib import Path
+from unittest.mock import patch
 spec = importlib.util.spec_from_file_location('updater', Path(__file__).parents[1] / 'scripts/update_sporting_life_results.py')
 m = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(m)
@@ -36,6 +39,31 @@ class Results(unittest.TestCase):
         self.page = {'race': {'race_summary': dict(date='2026-10-27', time='14:31', course_name='Newcastle', race_stage='WEIGHEDIN', race_summary_reference={'id':945555}, ride_count=4, name='Test'), 'rides': [dict(horse={'name':'Winner', 'horse_reference':{'id':1}},finish_position=1,ride_status='RUNNER'),dict(horse={'name':'Second', 'horse_reference':{'id':3}},finish_position=2,finish_distance='sh',ride_status='RUNNER'),dict(horse={'name':'Third', 'horse_reference':{'id':4}},finish_position=3,finish_distance='1 ¼',ride_status='RUNNER'),dict(horse={'name':'Silver Hill', 'horse_reference':{'id':2}},finish_position=4,finish_distance='nk',ride_status='RUNNER')]}}
     def parse(self):
         return m.result(self.row,self.page,self.url,datetime.now(timezone.utc))[0]
+    def test_public_watchlist_settles_without_daily_companions(self):
+        day = self.row['race_date']
+        watch = dict(self.row, result_status='PENDING', paper_booking_status='UNBOOKED')
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            data = root / 'data'
+            data.mkdir()
+            (data / f'competition-research-{day}.json').write_text(json.dumps({
+                'high_competition': [], 'competition_watchlist': [watch],
+            }))
+            ledger_path = data / 'watch-list.json'
+            ledger_path.write_text(json.dumps({'entries': [watch]}))
+            clock = datetime.fromisoformat('2026-10-27T15:00:00Z')
+            with (patch.object(m, 'ROOT', root), patch.object(m, 'datetime', wraps=datetime) as dt,
+                  patch.object(m, 'find_full_result', return_value=self.url),
+                  patch.object(m, 'fetch', return_value=(self.page, '')),
+                  patch('sys.argv', ['updater', '--write'])):
+                dt.now.return_value = clock
+                m.main()
+            entry, = json.loads(ledger_path.read_text())['entries']
+            self.assertEqual(entry['result_status'], 'WIN')
+            self.assertEqual(entry['paper_booking_status'], 'UNBOOKED')
+            self.assertNotIn('booked_profit_gbp', entry)
+            self.assertFalse((data / f'bet-builder-{day}.json').exists())
+
     def test_uses_actual_start_for_delayed_race(self):
         summary = self.page['race']['race_summary']
         summary.update(off_time='14:32:00', winning_time='6m 12.25s')
