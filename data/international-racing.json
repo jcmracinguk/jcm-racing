@@ -1233,7 +1233,7 @@
           "price_observed_at": null,
           "booked_profit_gbp": 0,
           "booked_profit_decimal": "0",
-          "result_status": "PENDING",
+          "result_status": "WIN",
           "researchOnly": true,
           "group_membership_frozen": true,
           "official_accuracy_eligible": false,
@@ -1288,7 +1288,84 @@
           "is_market_data_delayed": true,
           "day_review_decision": "KEEP_FORM_ONLY",
           "quoted_lay_size_gbp": 0,
-          "booked_gbp": 0
+          "booked_gbp": 0,
+          "actual_off_time_uk": "13:26",
+          "position": "6",
+          "winner": "Victory Valley",
+          "placing": "6th",
+          "result_source": "SPORTING_LIFE",
+          "verification_status": "WEBSITE_CONFIRMED",
+          "result_date": "2026-12-06",
+          "result_off_time_uk": "13:15",
+          "result_actual_off_time_uk": "13:26",
+          "result_course": "Auteuil",
+          "result_horse": "Johnny Roque",
+          "result_off_dt": "2026-12-06T13:15:00+00:00",
+          "result_actual_off_dt": "2026-12-06T13:26:00+00:00",
+          "result_retrieved_at": "2026-12-20T17:07:00Z",
+          "result_race_id": "rac_32307152696",
+          "result_horse_id": "hrs_34652800",
+          "result_website_race_id": "952717",
+          "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-06/auteuil/952717/prix-georges-courtois-chase-grade-2",
+          "result_non_runners": [],
+          "result_stage": "WEIGHEDIN",
+          "winning_margin_lengths": "1 ¾",
+          "selected_beaten_lengths": "24.75",
+          "finish_margins": [
+            {
+              "position": "1",
+              "horse": "Victory Valley",
+              "margin_from_previous": null,
+              "cumulative_beaten_lengths": "0"
+            },
+            {
+              "position": "2",
+              "horse": "Giacosa",
+              "margin_from_previous": "1 ¾",
+              "cumulative_beaten_lengths": "1.75"
+            },
+            {
+              "position": "3",
+              "horse": "Lagon Bleu",
+              "margin_from_previous": "3 ½",
+              "cumulative_beaten_lengths": "5.25"
+            },
+            {
+              "position": "4",
+              "horse": "Gold Tweet",
+              "margin_from_previous": "14",
+              "cumulative_beaten_lengths": "19.25"
+            },
+            {
+              "position": "5",
+              "horse": "Le Petit Cheval",
+              "margin_from_previous": "2 ½",
+              "cumulative_beaten_lengths": "21.75"
+            },
+            {
+              "position": "6",
+              "horse": "Johnny Roque",
+              "margin_from_previous": "3",
+              "cumulative_beaten_lengths": "24.75"
+            },
+            {
+              "position": "7",
+              "horse": "It's Win O'Clock",
+              "margin_from_previous": "3 ½",
+              "cumulative_beaten_lengths": "28.25"
+            },
+            {
+              "position": "8",
+              "horse": "Ginja Des Taillons",
+              "margin_from_previous": "hd",
+              "cumulative_beaten_lengths": "28.45"
+            }
+          ],
+          "margin_source": "SPORTING_LIFE",
+          "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-06/auteuil/952717/prix-georges-courtois-chase-grade-2",
+          "margin_retrieved_at": "2026-12-20T17:07:00Z",
+          "margin_stage": "WEIGHEDIN",
+          "margin_verification_status": "WEBSITE_CONFIRMED"
         }
       ]
     }
