@@ -645,10 +645,11 @@ window.jcmShowResearchCard=(r,m=null)=>{
   '" target="_blank" rel="noopener noreferrer">'+(advanceMarket?'Betfair Win market':'Open Betfair Exchange')+
   '</a>'+(advanceMarket?'':'<small>Find '+safe(r.horse)+
   ' and choose the pink Lay price. Check the odds before using this stake.</small>'):'';
- const priceTile=tile('Lay',stat(indicative?'Indicative Lay odds':'Lay odds',odds===null?'Unavailable':odds.toFixed(2))+
-  ((indicative||publishedWatchlist)&&Number.isFinite(r.available_stake_gbp)?stat('Displayed at this price',gbp.format(r.available_stake_gbp)):'')+
+ const delayedPick=!r.researchOnly&&view.css==='pending'&&r.lay_price_provenance?.is_market_data_delayed===true;
+ const priceTile=tile('Lay',stat(indicative||delayedPick?'Indicative Lay odds':'Lay odds',odds===null?'Unavailable':odds.toFixed(2))+
+  ((indicative||publishedWatchlist||delayedPick)&&Number.isFinite(r.available_stake_gbp)?stat('Displayed at this price',gbp.format(r.available_stake_gbp)):'')+
   (showStake?stat((indicative?'Indicative stake for ':'Lay stake for ')+liabilityLabel,stake===null?'Unavailable':gbp.format(stake)):'')+
-  (passed||expired?'':stat((r.retrospective_pick_at?'Hypothetical net':'Net if beaten')+' ('+liabilityLabel+')',odds===null?'—':gbp.format(layLiabilityGbp*.95/(odds-1))))+
+  (passed||expired?'':stat((r.retrospective_pick_at?'Hypothetical net':'Net if beaten')+' ('+liabilityLabel+')',odds===null?'—':gbp.format(layLiabilityGbp*(1-window.jcmLayCommissionRate)/(odds-1))))+
   exchangeLink);
  const raceAction=card?'<button type="button" class="jcm-race-action">'+safe(card.label??'Race information')+'</button>':'';
  overlay.querySelector('#jcm-detail-content').innerHTML='<article class="jcm-result-card"><div class="jcm-result-top"><span class="jcm-result-time">'+safe(r.off_time_uk)+'</span><div class="jcm-result-course"><strong class="jcm-race-off">'+raceFlag(r)+safe(r.course)+'</strong><small>'+safe(new Date(day+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'Europe/London'}))+' · UK time</small></div>'+confidenceBox(r,true)+'</div><div class="jcm-result-summary"><span class="jcm-result-outcome '+view.css+'">'+safe(view.label)+'</span><strong class="jcm-result-finish">'+safe(finish)+'</strong></div><div class="jcm-result-body">'+tile('Selected horse','<h2>'+safe(r.horse)+'</h2><p>'+safe(m?.race_name||'Race details not supplied')+'</p>')+tile('Race winner',winner)+dayReview+assessmentTiles+priceTile+raceAction+'</div></article>';
