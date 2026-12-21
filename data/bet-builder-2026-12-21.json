@@ -1,0 +1,279 @@
+{
+  "schema_version": 2,
+  "bank_trial": {
+    "start_date": "2026-10-23",
+    "accounting_model": "ZERO_START_UNLIMITED_SIMULATED_OVERDRAFT",
+    "initial_balance_gbp": 0,
+    "percentage_benchmark_gbp": 10000,
+    "automatic_deposits": false,
+    "deposits": [],
+    "withdrawals": [],
+    "results_publish_when": "ALL_DAILY_RACES_FINISHED_AND_RESULTS_VERIFIED",
+    "performance_formula": "cumulative net profit or loss / 10000 * 100",
+    "authorization": "User replaced funded banks and top-ups with zero-start unlimited simulated overdraft; simplified results to the single £500-per-race view."
+  },
+  "preserve_device_choices": true,
+  "fictional_only": true,
+  "opening_balance_gbp": 0,
+  "commission_rate": 0.06,
+  "date": "2026-12-21",
+  "introduced_at": "2026-12-21T06:31:31Z",
+  "rows": [
+    {
+      "date": "2026-12-21",
+      "race_date": "2026-12-21",
+      "horse": "Cotton Socks",
+      "horse_id": "hrs_58931166",
+      "race_id": "rac_32308200613",
+      "course": "Huntingdon",
+      "country": "Great Britain",
+      "off_time_uk": "14:20",
+      "scheduled_off_dt": "2026-12-21T14:20:00+00:00",
+      "race_name": "CopyBet For Darts Profit Boosts Handicap Hurdle",
+      "going": "Good",
+      "surface": "Turf",
+      "field_size": 7,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-21/huntingdon/racecard/954391/copybet-for-darts-profit-boosts-handicap-hurdle",
+      "sporting_life_race_id": "954391",
+      "racecard_verified_at": "2026-12-21T06:31:31Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-21",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2026-12-21T06:19:18Z",
+      "added_at": "2026-12-21T06:31:31Z",
+      "user_approved_at": "2026-12-21T06:28:51Z",
+      "user_approval_text": "That’s great. All approved and happy to publish to the app.",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "selection",
+      "original_status": "Selection",
+      "display_status": "Selection",
+      "selection_status": "SELECTION",
+      "original_assessment": "Selection",
+      "reason": "At Uttoxeter on Good he moved into second, then faded to sixth. Cayman Dancer has a faster comparable late move on Good, and Rose Warrior has twice gone on before the last to win on Good. Both have a route to beat him even if Provision sets the pace for a closer.",
+      "counterargument": "Cotton Socks carries 150 lb and can come through from cover. He won on Good at Fakenham with a late move and ran on again for second at Doncaster.",
+      "original_pre_race_assessment": "At Uttoxeter on Good he moved into second, then faded to sixth. Cayman Dancer has a faster comparable late move on Good, and Rose Warrior has twice gone on before the last to win on Good. Both have a route to beat him even if Provision sets the pace for a closer. Cotton Socks carries 150 lb and can come through from cover. He won on Good at Fakenham with a late move and ran on again for second at Doncaster.",
+      "identified_challengers": [
+        "Cayman Dancer",
+        "Rose Warrior",
+        "Provision"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Cayman Dancer",
+          "horse_id": "hrs_50065575"
+        },
+        {
+          "rank": 2,
+          "horse": "Rose Warrior",
+          "horse_id": "hrs_51491454"
+        },
+        {
+          "rank": 3,
+          "horse": "Provision",
+          "horse_id": "hrs_55392876"
+        }
+      ],
+      "selection_reason": {
+        "summary": "At Uttoxeter on Good he moved into second, then faded to sixth. Cayman Dancer has a faster comparable late move on Good, and Rose Warrior has twice gone on before the last to win on Good. Both have a route to beat him even if Provision sets the pace for a closer.",
+        "counterargument": "Cotton Socks carries 150 lb and can come through from cover. He won on Good at Fakenham with a late move and ran on again for second at Doncaster.",
+        "challengers": [
+          "Cayman Dancer",
+          "Rose Warrior",
+          "Provision"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Cayman Dancer",
+            "horse_id": "hrs_50065575"
+          },
+          {
+            "rank": 2,
+            "horse": "Rose Warrior",
+            "horse_id": "hrs_51491454"
+          },
+          {
+            "rank": 3,
+            "horse": "Provision",
+            "horse_id": "hrs_55392876"
+          }
+        ],
+        "checked_at": "2026-12-21T06:19:18Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": null,
+      "exchange_lay_rank": 1,
+      "odds_tag": "££",
+      "lay_odds": 3.5,
+      "indicative_lay_odds": 3.5,
+      "available_stake_gbp": 37.14,
+      "displayed_stake_coverage_percent": 18.57,
+      "price_observed_at": "2026-12-21T05:50:41.092182+00:00",
+      "commission_adjusted_break_even_probability_percent": 27.33,
+      "betfair_win_market_id": "1.267080603",
+      "betfair_selection_id": 20066637,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.267080603",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "683ba0e8f0a3e6a787e65f8117b898ea6424f8dc",
+        "snapshot_blob_sha": "e83057b627df8bbb10ae4db65920f711963de2eb",
+        "started_at_utc": "2026-12-21T05:50:40.708669+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-21T05:50:42.269873+00:00",
+        "retrieved_at_utc": "2026-12-21T05:50:41.092182+00:00",
+        "retrieved_at": "2026-12-21T05:50:41.092182+00:00",
+        "market_id": "1.267080603",
+        "selection_id": 20066637,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "price": 3.5,
+        "displayed_amount_gbp": 37.14,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "683ba0e8f0a3e6a787e65f8117b898ea6424f8dc",
+          "snapshot_blob_sha": "e83057b627df8bbb10ae4db65920f711963de2eb",
+          "started_at_utc": "2026-12-21T05:50:40.708669+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-21T05:50:42.269873+00:00",
+          "retrieved_at_utc": "2026-12-21T05:50:41.092182+00:00",
+          "retrieved_at": "2026-12-21T05:50:41.092182+00:00",
+          "market_id": "1.267080603",
+          "selection_id": 20066637,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "price": 3.5,
+          "displayed_amount_gbp": 37.14,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true
+        }
+      ],
+      "source": "Approved 21 December 2026 form-first paper review.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "form_decision": "KEEP",
+        "checked_at": "2026-12-21T06:31:31Z",
+        "source": "Racing API Pro declarations, Sporting Life racecard and verified delayed Betfair Win capture",
+        "notes": "Target and named opposition were active in the refreshed declaration. Closing checks pending."
+      },
+      "day_review_decision": "KEEP",
+      "day_review_reason": "Keep at a verified 3.70 or shorter if both named principal rivals are active and the pace case holds. Recheck at 14:10 and 14:17 GMT.",
+      "day_review_non_runners": [],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "pre_off_checkpoint_times_gmt": {
+        "t_minus_10": "14:10",
+        "t_minus_3": "14:17"
+      },
+      "estimated_win_probability_percent_range": [
+        17,
+        23.5
+      ],
+      "estimated_lay_edge_pp_range": [
+        3.83,
+        10.33
+      ],
+      "form_confidence": "Provisional",
+      "reassessment_trigger": "Keep at a verified 3.70 or shorter if both named principal rivals are active and the pace case holds. Recheck at 14:10 and 14:17 GMT.",
+      "price_approved_at": "2026-12-21T06:28:51Z",
+      "price_approval_text": "That’s great. All approved and happy to publish to the app.",
+      "booked_at": "2026-12-21T06:31:31Z",
+      "booking_type": "PRE_OFF",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.06,
+        "required_stake_gbp": 200,
+        "displayed_stake_gbp": 200,
+        "potential_net_profit_gbp": 188,
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "SUPPORTED_FORM_ESTIMATE",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 92.85
+      },
+      "unbooked_simulation_modes": [
+        "fixed",
+        "manual"
+      ]
+    }
+  ],
+  "simulation_note": "One approved £500 paper Pick at the frozen delayed price. Fixed and manual modes await separate entries.",
+  "published_simulations": {
+    "recorded_at": "2026-12-21T06:31:31Z",
+    "authorization": "That’s great. All approved and happy to publish to the app.",
+    "race": {
+      "entries": [
+        {
+          "race_id": "rac_32308200613",
+          "horse_id": "hrs_58931166",
+          "odds": 3.5,
+          "liability_cents": 50000
+        }
+      ]
+    },
+    "fixed": {
+      "entries": []
+    },
+    "manual": {
+      "entries": []
+    }
+  },
+  "published_simulation_history": [
+    {
+      "recorded_at": "2026-12-21T06:31:31Z",
+      "authorization": "That’s great. All approved and happy to publish to the app.",
+      "race": {
+        "entries": [
+          {
+            "race_id": "rac_32308200613",
+            "horse_id": "hrs_58931166",
+            "odds": 3.5,
+            "liability_cents": 50000
+          }
+        ]
+      },
+      "fixed": {
+        "entries": []
+      },
+      "manual": {
+        "entries": []
+      }
+    }
+  ],
+  "sync_published_default_entry_keys": [
+    "14:20|Huntingdon|Cotton Socks"
+  ],
+  "pre_off_revisions": []
+}
