@@ -37505,7 +37505,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
       "price_review_stage": "APPROVED_WATCHLIST_PUBLICATION",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": true,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -37676,7 +37676,70 @@
         "commission_rate": 0.06,
         "displayed_stake_gbp": 52.08,
         "potential_net_profit_gbp": 48.958333333333336
-      }
+      },
+      "position": "3",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-21",
+      "result_off_time_uk": "13:50",
+      "result_course": "Huntingdon",
+      "result_horse": "Kalhandrion",
+      "result_off_dt": "2026-12-21T13:50:00+00:00",
+      "result_retrieved_at": "2026-12-21T14:06:36.573822Z",
+      "result_race_id": "rac_32308198676",
+      "result_horse_id": "hrs_40766698",
+      "result_website_race_id": "954390",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-21/huntingdon/954390/copybet-supporting-uk-horse-racing-handicap-chase-gbb-race",
+      "result_non_runners": [],
+      "result_website_horse_id": "1140925",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "½",
+      "selected_beaten_lengths": "1.5",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Midweek Voices",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Law Of Supply",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "0.5"
+        },
+        {
+          "position": "3",
+          "horse": "Kalhandrion",
+          "margin_from_previous": "1",
+          "cumulative_beaten_lengths": "1.5"
+        },
+        {
+          "position": "4",
+          "horse": "Rip Wheeler",
+          "margin_from_previous": "12",
+          "cumulative_beaten_lengths": "13.5"
+        },
+        {
+          "position": "5",
+          "horse": "Mixedwave",
+          "margin_from_previous": "2 ¾",
+          "cumulative_beaten_lengths": "16.25"
+        },
+        {
+          "position": "6",
+          "horse": "Hot To Go",
+          "margin_from_previous": "2 ¾",
+          "cumulative_beaten_lengths": "19"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-21/huntingdon/954390/copybet-supporting-uk-horse-racing-handicap-chase-gbb-race",
+      "margin_retrieved_at": "2026-12-21T14:06:36.573822Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "3rd",
+      "winner": "Midweek Voices"
     },
     {
       "date": "2026-12-21",
