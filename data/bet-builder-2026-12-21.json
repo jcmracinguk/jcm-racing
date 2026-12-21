@@ -45,7 +45,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "APPROVED_RACE_DAY_BASELINE",
       "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -221,12 +221,83 @@
         "full_stake_match_verified": false,
         "value_status": "SUPPORTED_FORM_ESTIMATE",
         "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
-        "displayed_liability_gbp": 92.85
+        "displayed_liability_gbp": 92.85,
+        "booked_profit_gbp": 188.0
       },
       "unbooked_simulation_modes": [
         "fixed",
         "manual"
-      ]
+      ],
+      "position": "2",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-21",
+      "result_off_time_uk": "14:20",
+      "result_course": "Huntingdon",
+      "result_horse": "Cotton Socks",
+      "result_off_dt": "2026-12-21T14:20:00+00:00",
+      "result_retrieved_at": "2026-12-21T14:34:36.682787Z",
+      "result_race_id": "rac_32308200613",
+      "result_horse_id": "hrs_58931166",
+      "result_website_race_id": "954391",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-21/huntingdon/954391/copybet-for-darts-profit-boosts-handicap-hurdle",
+      "result_non_runners": [],
+      "result_website_horse_id": "1206950",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "9",
+      "selected_beaten_lengths": "9",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Sears Crossing",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Cotton Socks",
+          "margin_from_previous": "9",
+          "cumulative_beaten_lengths": "9"
+        },
+        {
+          "position": "3",
+          "horse": "Rose Warrior",
+          "margin_from_previous": "10",
+          "cumulative_beaten_lengths": "19"
+        },
+        {
+          "position": "4",
+          "horse": "Provision",
+          "margin_from_previous": "8 ½",
+          "cumulative_beaten_lengths": "27.5"
+        },
+        {
+          "position": "5",
+          "horse": "Premier Tenor",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "28"
+        },
+        {
+          "position": "6",
+          "horse": "Cayman Dancer",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "28.3"
+        },
+        {
+          "position": "7",
+          "horse": "Dark Tide Rising",
+          "margin_from_previous": "24",
+          "cumulative_beaten_lengths": "52.3"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-21/huntingdon/954391/copybet-for-darts-profit-boosts-handicap-hurdle",
+      "margin_retrieved_at": "2026-12-21T14:34:36.682787Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "booked_profit_gbp": 188.0,
+      "booked_profit_decimal": "188.0",
+      "placing": "2nd"
     }
   ],
   "simulation_note": "One approved £500 paper Pick at the frozen delayed price. Fixed and manual modes await separate entries.",
