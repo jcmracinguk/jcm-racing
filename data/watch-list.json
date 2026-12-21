@@ -37767,7 +37767,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
       "price_review_stage": "APPROVED_WATCHLIST_PUBLICATION",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": true,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -37950,7 +37950,82 @@
         "commission_rate": 0.06,
         "displayed_stake_gbp": 90.9,
         "potential_net_profit_gbp": 85.45454545454545
-      }
+      },
+      "position": "3",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-21",
+      "result_off_time_uk": "17:00",
+      "result_course": "Wolverhampton (AW)",
+      "result_horse": "Mooncoin",
+      "result_off_dt": "2026-12-21T17:00:00+00:00",
+      "result_retrieved_at": "2026-12-21T17:12:10.414593Z",
+      "result_race_id": "rac_32308219983",
+      "result_horse_id": "hrs_62360858",
+      "result_website_race_id": "954394",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-21/wolverhampton/954394/midnite-aint-your-grandads-bookie-handicap",
+      "result_non_runners": [],
+      "result_website_horse_id": "1217140",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "1 ¾",
+      "selected_beaten_lengths": "1.95",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Galileo Island",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Goomah",
+          "margin_from_previous": "1 ¾",
+          "cumulative_beaten_lengths": "1.75"
+        },
+        {
+          "position": "3",
+          "horse": "Mooncoin",
+          "margin_from_previous": "hd",
+          "cumulative_beaten_lengths": "1.95"
+        },
+        {
+          "position": "4",
+          "horse": "Rogue Exile",
+          "margin_from_previous": "2",
+          "cumulative_beaten_lengths": "3.95"
+        },
+        {
+          "position": "5",
+          "horse": "Jamie Sommers",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "5.2"
+        },
+        {
+          "position": "6",
+          "horse": "Decem Starr",
+          "margin_from_previous": "hd",
+          "cumulative_beaten_lengths": "5.4"
+        },
+        {
+          "position": "7",
+          "horse": "Palliser",
+          "margin_from_previous": "sh",
+          "cumulative_beaten_lengths": "5.5"
+        },
+        {
+          "position": "8",
+          "horse": "Lovers Leap",
+          "margin_from_previous": "6 ½",
+          "cumulative_beaten_lengths": "12"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-21/wolverhampton/954394/midnite-aint-your-grandads-bookie-handicap",
+      "margin_retrieved_at": "2026-12-21T17:12:10.414593Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "3rd",
+      "winner": "Galileo Island"
     },
     {
       "date": "2026-12-21",
