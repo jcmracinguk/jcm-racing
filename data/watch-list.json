@@ -38053,7 +38053,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
       "price_review_stage": "APPROVED_WATCHLIST_PUBLICATION",
-      "result_status": "PENDING",
+      "result_status": "LOSS",
       "researchOnly": true,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -38224,7 +38224,76 @@
         "commission_rate": 0.06,
         "displayed_stake_gbp": 64.1,
         "potential_net_profit_gbp": 60.256410256410255
-      }
+      },
+      "position": "1",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-21",
+      "result_off_time_uk": "17:30",
+      "result_course": "Wolverhampton (AW)",
+      "result_horse": "Calef",
+      "result_off_dt": "2026-12-21T17:30:00+00:00",
+      "result_retrieved_at": "2026-12-21T17:42:10.425997Z",
+      "result_race_id": "rac_32308221920",
+      "result_horse_id": "hrs_64780492",
+      "result_website_race_id": "954395",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-21/wolverhampton/954395/all-weather-championship-nursery",
+      "result_non_runners": [],
+      "result_website_horse_id": "1224435",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "3",
+      "selected_beaten_lengths": null,
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Calef",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Cosmocrat",
+          "margin_from_previous": "3",
+          "cumulative_beaten_lengths": "3"
+        },
+        {
+          "position": "3",
+          "horse": "Black Cuillin",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "3.3"
+        },
+        {
+          "position": "4",
+          "horse": "Independent Roze",
+          "margin_from_previous": "2 ¾",
+          "cumulative_beaten_lengths": "6.05"
+        },
+        {
+          "position": "5",
+          "horse": "Dancingonthestars",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "7.3"
+        },
+        {
+          "position": "6",
+          "horse": "Donna Rumma",
+          "margin_from_previous": "2 ¼",
+          "cumulative_beaten_lengths": "9.55"
+        },
+        {
+          "position": "7",
+          "horse": "Mystic Unicorn",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "10.05"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-21/wolverhampton/954395/all-weather-championship-nursery",
+      "margin_retrieved_at": "2026-12-21T17:42:10.425997Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "1st",
+      "winner": "Calef"
     },
     {
       "date": "2026-12-21",
