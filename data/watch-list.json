@@ -38601,7 +38601,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
       "price_review_stage": "APPROVED_WATCHLIST_PUBLICATION",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": true,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -38785,7 +38785,88 @@
         "commission_rate": 0.06,
         "displayed_stake_gbp": 59.52,
         "potential_net_profit_gbp": 55.95238095238094
-      }
+      },
+      "position": "3",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-22",
+      "result_off_time_uk": "17:00",
+      "result_course": "Wolverhampton (AW)",
+      "result_horse": "Brasil Power",
+      "result_off_dt": "2026-12-22T17:00:00+00:00",
+      "result_retrieved_at": "2026-12-22T17:11:21.997341Z",
+      "result_race_id": "rac_32308320707",
+      "result_horse_id": "hrs_25795280",
+      "result_website_race_id": "954514",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-22/wolverhampton/954514/midnite-its-actually-pretty-good-handicap-gbbplus-race",
+      "result_non_runners": [],
+      "result_website_horse_id": "1029056",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "nk",
+      "selected_beaten_lengths": "1.8",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Duc De Kent",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Rajapour",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "0.3"
+        },
+        {
+          "position": "3",
+          "horse": "Brasil Power",
+          "margin_from_previous": "1 ½",
+          "cumulative_beaten_lengths": "1.8"
+        },
+        {
+          "position": "4",
+          "horse": "Liam Mera Kai",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "2.1"
+        },
+        {
+          "position": "5",
+          "horse": "Barachiel",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "2.4"
+        },
+        {
+          "position": "6",
+          "horse": "Way Of Life",
+          "margin_from_previous": "1",
+          "cumulative_beaten_lengths": "3.4"
+        },
+        {
+          "position": "7",
+          "horse": "The Resdev Tyke",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "3.7"
+        },
+        {
+          "position": "8",
+          "horse": "The Dark Baron",
+          "margin_from_previous": "2 ¼",
+          "cumulative_beaten_lengths": "5.95"
+        },
+        {
+          "position": "9",
+          "horse": "Charlie's Choice",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "6.7"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-22/wolverhampton/954514/midnite-its-actually-pretty-good-handicap-gbbplus-race",
+      "margin_retrieved_at": "2026-12-22T17:11:21.997341Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "3rd",
+      "winner": "Duc De Kent"
     }
   ]
 }
