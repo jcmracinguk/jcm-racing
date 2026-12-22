@@ -38574,6 +38574,218 @@
       "margin_verification_status": "WEBSITE_CONFIRMED",
       "placing": "4th",
       "winner": "Book Of Life"
+    },
+    {
+      "date": "2026-12-22",
+      "race_date": "2026-12-22",
+      "horse": "Brasil Power",
+      "horse_id": "hrs_25795280",
+      "race_id": "rac_32308320707",
+      "course": "Wolverhampton (AW)",
+      "country": "Great Britain",
+      "off_time_uk": "17:00",
+      "scheduled_off_dt": "2026-12-22T17:00:00+00:00",
+      "race_name": "Midnite It's Actually Pretty Good Handicap Stakes (GBBPlus Race)",
+      "going": "Standard",
+      "surface": "AW",
+      "field_size": 9,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-22/wolverhampton/racecard/954514/midnite-it-s-actually-pretty-good-handicap-gbbplus-race",
+      "sporting_life_race_id": "954514",
+      "racecard_verified_at": "2026-12-22T06:27:06Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-22",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2026-12-22T06:08:51Z",
+      "added_at": "2026-12-22T06:27:06Z",
+      "user_approved_at": "2026-12-22T06:26:06Z",
+      "user_approval_text": "Approve and add to app please",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
+      "price_review_stage": "APPROVED_WATCHLIST_PUBLICATION",
+      "result_status": "PENDING",
+      "researchOnly": true,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "reason": "Brasil Power was beaten 12 lengths from off the pace over 1m4f on Tapeta at Southwell. Barachiel has won over this course and distance from both the front and second. The Dark Baron has won here from handy, and The Resdev Tyke has made a winning first move from the pack on Tapeta.",
+      "counterargument": "The drop from Class 2 and stall two could let him return to the handy ride that won here over 1m6f off 93. He runs off 87 today.",
+      "original_pre_race_assessment": "Brasil Power was beaten 12 lengths from off the pace over 1m4f on Tapeta at Southwell. Barachiel has won over this course and distance from both the front and second. The Dark Baron has won here from handy, and The Resdev Tyke has made a winning first move from the pack on Tapeta. The drop from Class 2 and stall two could let him return to the handy ride that won here over 1m6f off 93. He runs off 87 today.",
+      "identified_challengers": [
+        "Barachiel",
+        "The Dark Baron",
+        "The Resdev Tyke"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Barachiel",
+          "horse_id": "hrs_49695086"
+        },
+        {
+          "rank": 2,
+          "horse": "The Dark Baron",
+          "horse_id": "hrs_42615769"
+        },
+        {
+          "rank": 3,
+          "horse": "The Resdev Tyke",
+          "horse_id": "hrs_48499318"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Brasil Power was beaten 12 lengths from off the pace over 1m4f on Tapeta at Southwell. Barachiel has won over this course and distance from both the front and second. The Dark Baron has won here from handy, and The Resdev Tyke has made a winning first move from the pack on Tapeta.",
+        "counterargument": "The drop from Class 2 and stall two could let him return to the handy ride that won here over 1m6f off 93. He runs off 87 today.",
+        "challengers": [
+          "Barachiel",
+          "The Dark Baron",
+          "The Resdev Tyke"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Barachiel",
+            "horse_id": "hrs_49695086"
+          },
+          {
+            "rank": 2,
+            "horse": "The Dark Baron",
+            "horse_id": "hrs_42615769"
+          },
+          {
+            "rank": 3,
+            "horse": "The Resdev Tyke",
+            "horse_id": "hrs_48499318"
+          }
+        ],
+        "checked_at": "2026-12-22T06:08:51Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": null,
+      "exchange_lay_rank": 2,
+      "odds_tag": "£££",
+      "lay_odds": 5.2,
+      "indicative_lay_odds": 5.2,
+      "available_stake_gbp": 15.72,
+      "displayed_stake_coverage_percent": 26.41,
+      "price_observed_at": "2026-12-22T05:54:45.889860+00:00",
+      "commission_adjusted_break_even_probability_percent": 18.29,
+      "betfair_win_market_id": "1.267123476",
+      "betfair_selection_id": 40262597,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.267123476",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "2c9ddacac13968c1118297007510a94cc6c4efc2",
+        "snapshot_blob_sha": "ff005ff06f64ce6c13ddadc33395d4996441d296",
+        "started_at_utc": "2026-12-22T05:54:45.032024+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-22T05:54:45.893475+00:00",
+        "retrieved_at_utc": "2026-12-22T05:54:45.889860+00:00",
+        "retrieved_at": "2026-12-22T05:54:45.889860+00:00",
+        "market_id": "1.267123476",
+        "selection_id": 40262597,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "price": 5.2,
+        "displayed_amount_gbp": 15.72,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_WATCHLIST_PUBLICATION",
+        "race_day_capture": true
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "2c9ddacac13968c1118297007510a94cc6c4efc2",
+          "snapshot_blob_sha": "ff005ff06f64ce6c13ddadc33395d4996441d296",
+          "started_at_utc": "2026-12-22T05:54:45.032024+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-22T05:54:45.893475+00:00",
+          "retrieved_at_utc": "2026-12-22T05:54:45.889860+00:00",
+          "retrieved_at": "2026-12-22T05:54:45.889860+00:00",
+          "market_id": "1.267123476",
+          "selection_id": 40262597,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "price": 5.2,
+          "displayed_amount_gbp": 15.72,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_WATCHLIST_PUBLICATION",
+          "race_day_capture": true
+        }
+      ],
+      "source": "Approved 22 December 2026 form-first paper review.",
+      "pre_publication_check": {
+        "decision": "WATCHLIST",
+        "form_decision": "WATCHLIST",
+        "checked_at": "2026-12-22T06:27:06Z",
+        "source": "Racing API Pro declarations, Sporting Life racecard and verified delayed Betfair Win capture",
+        "notes": "Target and named challengers were active. The late price checks are pending."
+      },
+      "day_review_decision": "WATCHLIST",
+      "day_review_reason": "Reassess for Picks at a verified 5.00 or shorter if the named opposition and pace hold. Recheck if Barachiel is withdrawn or the pace gives Brasil Power an uncontested handy ride. Check at 16:50 and 16:57 GMT.",
+      "day_review_non_runners": [],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "pre_off_checkpoint_times_gmt": {
+        "t_minus_10": "16:50",
+        "t_minus_3": "16:57"
+      },
+      "estimated_win_probability_percent_range": [
+        10,
+        17
+      ],
+      "estimated_lay_edge_pp_range": [
+        1.29,
+        8.29
+      ],
+      "form_confidence": "Provisional",
+      "reassessment_trigger": "Reassess for Picks at a verified 5.00 or shorter if the named opposition and pace hold. Recheck if Barachiel is withdrawn or the pace gives Brasil Power an uncontested handy ride. Check at 16:50 and 16:57 GMT.",
+      "watchlist_test": "Brasil Power was beaten 12 lengths from off the pace over 1m4f on Tapeta at Southwell. Barachiel has won over this course and distance from both the front and second. The Dark Baron has won here from handy, and The Resdev Tyke has made a winning first move from the pack on Tapeta.",
+      "watchlist_assessment": {
+        "reasons": [
+          "Brasil Power was beaten 12 lengths from off the pace over 1m4f on Tapeta at Southwell. Barachiel has won over this course and distance from both the front and second. The Dark Baron has won here from handy, and The Resdev Tyke has made a winning first move from the pack on Tapeta."
+        ],
+        "plain_reasons": [
+          "Brasil Power was beaten 12 lengths from off the pace over 1m4f on Tapeta at Southwell. Barachiel has won over this course and distance from both the front and second. The Dark Baron has won here from handy, and The Resdev Tyke has made a winning first move from the pack on Tapeta."
+        ],
+        "counterarguments": [
+          "The drop from Class 2 and stall two could let him return to the handy ride that won here over 1m6f off 93. He runs off 87 today."
+        ],
+        "why_not_pick": [
+          "The +1.29 pp challenged edge clears the Watchlist floor and falls short of the 2 pp Pick cushion.",
+          "Reassess for Picks at a verified 5.00 or shorter if the named opposition and pace hold. Recheck if Barachiel is withdrawn or the pace gives Brasil Power an uncontested handy ride. Check at 16:50 and 16:57 GMT."
+        ]
+      },
+      "paper_booking_status": "UNBOOKED",
+      "watchlist_trial_pass": "ORDINARY",
+      "paper_replay": {
+        "liability_gbp": 250,
+        "commission_rate": 0.06,
+        "displayed_stake_gbp": 59.52,
+        "potential_net_profit_gbp": 55.95238095238094
+      }
     }
   ]
 }

@@ -1,0 +1,269 @@
+{
+  "schema_version": 2,
+  "bank_trial": {
+    "start_date": "2026-10-23",
+    "accounting_model": "ZERO_START_UNLIMITED_SIMULATED_OVERDRAFT",
+    "initial_balance_gbp": 0,
+    "percentage_benchmark_gbp": 10000,
+    "automatic_deposits": false,
+    "deposits": [],
+    "withdrawals": [],
+    "results_publish_when": "ALL_DAILY_RACES_FINISHED_AND_RESULTS_VERIFIED",
+    "performance_formula": "cumulative net profit or loss / 10000 * 100",
+    "authorization": "User replaced funded banks and top-ups with zero-start unlimited simulated overdraft; simplified results to the single £500-per-race view."
+  },
+  "preserve_device_choices": true,
+  "fictional_only": true,
+  "opening_balance_gbp": 0,
+  "commission_rate": 0.06,
+  "date": "2026-12-22",
+  "introduced_at": "2026-12-22T06:27:06Z",
+  "rows": [
+    {
+      "date": "2026-12-22",
+      "race_date": "2026-12-22",
+      "horse": "Yourcardismarked",
+      "horse_id": "hrs_59367203",
+      "race_id": "rac_32308312959",
+      "course": "Sedgefield",
+      "country": "Great Britain",
+      "off_time_uk": "14:15",
+      "scheduled_off_dt": "2026-12-22T14:15:00+00:00",
+      "race_name": "Virtus FM Handicap Steeple Chase (Go North One Man Series Qualifier)",
+      "going": "Good",
+      "surface": "Turf",
+      "field_size": 6,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-22/sedgefield/racecard/954526/virtus-fm-handicap-chase",
+      "sporting_life_race_id": "954526",
+      "racecard_verified_at": "2026-12-22T06:27:06Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-22",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2026-12-22T06:08:51Z",
+      "added_at": "2026-12-22T06:27:06Z",
+      "user_approved_at": "2026-12-22T06:26:06Z",
+      "user_approval_text": "Approve and add to app please",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "selection",
+      "original_status": "Selection",
+      "display_status": "Selection",
+      "selection_status": "SELECTION",
+      "original_assessment": "Selection",
+      "reason": "Yourcardismarked was beaten eight lengths when second over hurdles at Southwell, making mistakes at the last two. Applejack Poet has won over this course and distance on Good from the front and was third in a stronger Catterick chase at today's mark. Alidam has won here from behind over further and can finish through the field if the pace is pressed.",
+      "counterargument": "A fluent round on chase debut and a handy ride at 158 lb could let him take advantage if Applejack Poet is pressured and Alidam finds the shorter trip too sharp.",
+      "original_pre_race_assessment": "Yourcardismarked was beaten eight lengths when second over hurdles at Southwell, making mistakes at the last two. Applejack Poet has won over this course and distance on Good from the front and was third in a stronger Catterick chase at today's mark. Alidam has won here from behind over further and can finish through the field if the pace is pressed. A fluent round on chase debut and a handy ride at 158 lb could let him take advantage if Applejack Poet is pressured and Alidam finds the shorter trip too sharp.",
+      "identified_challengers": [
+        "Applejack Poet",
+        "Alidam"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Applejack Poet",
+          "horse_id": "hrs_30541329"
+        },
+        {
+          "rank": 2,
+          "horse": "Alidam",
+          "horse_id": "hrs_52741367"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Yourcardismarked was beaten eight lengths when second over hurdles at Southwell, making mistakes at the last two. Applejack Poet has won over this course and distance on Good from the front and was third in a stronger Catterick chase at today's mark. Alidam has won here from behind over further and can finish through the field if the pace is pressed.",
+        "counterargument": "A fluent round on chase debut and a handy ride at 158 lb could let him take advantage if Applejack Poet is pressured and Alidam finds the shorter trip too sharp.",
+        "challengers": [
+          "Applejack Poet",
+          "Alidam"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Applejack Poet",
+            "horse_id": "hrs_30541329"
+          },
+          {
+            "rank": 2,
+            "horse": "Alidam",
+            "horse_id": "hrs_52741367"
+          }
+        ],
+        "checked_at": "2026-12-22T06:08:51Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": 3,
+      "exchange_lay_rank": 1,
+      "odds_tag": "£",
+      "lay_odds": 2.28,
+      "indicative_lay_odds": 2.28,
+      "available_stake_gbp": 20.9,
+      "displayed_stake_coverage_percent": 5.35,
+      "price_observed_at": "2026-12-22T05:54:45.683214+00:00",
+      "commission_adjusted_break_even_probability_percent": 42.34,
+      "betfair_win_market_id": "1.267123407",
+      "betfair_selection_id": 92429321,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.267123407",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "2c9ddacac13968c1118297007510a94cc6c4efc2",
+        "snapshot_blob_sha": "ff005ff06f64ce6c13ddadc33395d4996441d296",
+        "started_at_utc": "2026-12-22T05:54:45.032024+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-22T05:54:45.893475+00:00",
+        "retrieved_at_utc": "2026-12-22T05:54:45.683214+00:00",
+        "retrieved_at": "2026-12-22T05:54:45.683214+00:00",
+        "market_id": "1.267123407",
+        "selection_id": 92429321,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "price": 2.28,
+        "displayed_amount_gbp": 20.9,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "2c9ddacac13968c1118297007510a94cc6c4efc2",
+          "snapshot_blob_sha": "ff005ff06f64ce6c13ddadc33395d4996441d296",
+          "started_at_utc": "2026-12-22T05:54:45.032024+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-22T05:54:45.893475+00:00",
+          "retrieved_at_utc": "2026-12-22T05:54:45.683214+00:00",
+          "retrieved_at": "2026-12-22T05:54:45.683214+00:00",
+          "market_id": "1.267123407",
+          "selection_id": 92429321,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "price": 2.28,
+          "displayed_amount_gbp": 20.9,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true
+        }
+      ],
+      "source": "Approved 22 December 2026 form-first paper review.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "form_decision": "KEEP",
+        "checked_at": "2026-12-22T06:27:06Z",
+        "source": "Racing API Pro declarations, Sporting Life racecard and verified delayed Betfair Win capture",
+        "notes": "Target and named challengers were active. The late price checks are pending."
+      },
+      "day_review_decision": "KEEP",
+      "day_review_reason": "Keep at a verified 2.42 or shorter while Applejack Poet and Alidam are active and the going and pace case hold. Recheck at 14:05 and 14:12 GMT.",
+      "day_review_non_runners": [],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "pre_off_checkpoint_times_gmt": {
+        "t_minus_10": "14:05",
+        "t_minus_3": "14:12"
+      },
+      "estimated_win_probability_percent_range": [
+        22,
+        36.5
+      ],
+      "estimated_lay_edge_pp_range": [
+        5.84,
+        20.34
+      ],
+      "form_confidence": "Medium",
+      "reassessment_trigger": "Keep at a verified 2.42 or shorter while Applejack Poet and Alidam are active and the going and pace case hold. Recheck at 14:05 and 14:12 GMT.",
+      "price_approved_at": "2026-12-22T06:26:06Z",
+      "price_approval_text": "Approve and add to app please",
+      "booked_at": "2026-12-22T06:27:06Z",
+      "booking_type": "PRE_OFF",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.06,
+        "required_stake_gbp": 390.62500000000006,
+        "displayed_stake_gbp": 390.62,
+        "potential_net_profit_gbp": 367.18750000000006,
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "SUPPORTED_FORM_ESTIMATE",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 26.75,
+        "booked_profit_gbp": 0
+      },
+      "unbooked_simulation_modes": [
+        "fixed",
+        "manual"
+      ],
+      "booked_profit_gbp": 0
+    }
+  ],
+  "simulation_note": "One approved £500 paper Pick at the frozen delayed price. Fixed and manual modes await separate entries.",
+  "published_simulations": {
+    "recorded_at": "2026-12-22T06:27:06Z",
+    "authorization": "Approve and add to app please",
+    "race": {
+      "entries": [
+        {
+          "race_id": "rac_32308312959",
+          "horse_id": "hrs_59367203",
+          "odds": 2.28,
+          "liability_cents": 50000
+        }
+      ]
+    },
+    "fixed": {
+      "entries": []
+    },
+    "manual": {
+      "entries": []
+    }
+  },
+  "published_simulation_history": [
+    {
+      "recorded_at": "2026-12-22T06:27:06Z",
+      "authorization": "Approve and add to app please",
+      "race": {
+        "entries": [
+          {
+            "race_id": "rac_32308312959",
+            "horse_id": "hrs_59367203",
+            "odds": 2.28,
+            "liability_cents": 50000
+          }
+        ]
+      },
+      "fixed": {
+        "entries": []
+      },
+      "manual": {
+        "entries": []
+      }
+    }
+  ],
+  "sync_published_default_entry_keys": [
+    "14:15|Sedgefield|Yourcardismarked"
+  ],
+  "pre_off_revisions": []
+}
