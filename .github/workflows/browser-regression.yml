@@ -3,11 +3,7 @@ on:
   pull_request:
     paths:
       - 'index.html'
-      - 'football.html'
       - 'scripts/jcm-shell.css'
-      - 'scripts/sport-switch.*'
-      - 'scripts/football-ui.js'
-      - 'data/football-results*.json'
       - 'tests/racing-football.spec.cjs'
       - 'data/unverified-results.json'
       - 'tests/fresh-tracker.spec.cjs'
