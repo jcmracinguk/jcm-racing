@@ -361,7 +361,7 @@ test('UK Watchlist entries can be browsed by date in bets and stay out of result
  await panel.getByRole('button',{name:/Saratoga/}).click();
  await expectRaceInformation(page,'https://www.betfair.com/exchange/plus/horse-racing/market/1.266110933');
  await page.getByRole('button',{name:'Close details'}).click();
- await expect(panel.getByRole('button',{name:/Mydaddypaddy/})).toHaveCSS('border-left-color','rgb(255, 215, 0)');
+ await expect(panel.getByRole('button',{name:/Mydaddypaddy/})).toHaveCSS('border-left-color','rgb(98, 231, 219)');
  await page.getByRole('button',{name:'Return to JCM Hub'}).click();
  await page.locator('[data-page="watchlist-results"]').click();
  await expect(panel).toContainText('No settled results for this date.');
@@ -522,7 +522,7 @@ test('Watchlist stars match the heading and detailed cases are readable on mobil
  const stars=row.getByRole('img',{name:'Almost at Picks level (3 of 3 stars)'});
  await expect(stars).toHaveText('★★★');
  await expect(stars).toHaveCSS('color',await title.evaluate(el=>getComputedStyle(el).color));
- await expect(group).toHaveCSS('color','rgb(255, 215, 0)');
+ await expect(group).toHaveCSS('color','rgb(98, 231, 219)');
  const [starBox,statusBox]=await Promise.all([stars.boundingBox(),row.getByText('Pending').boundingBox()]);
  expect(starBox.x+starBox.width).toBeLessThan(statusBox.x);
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBeTruthy();
