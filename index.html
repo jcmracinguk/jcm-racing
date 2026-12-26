@@ -59,6 +59,23 @@ if (new URLSearchParams(location.search).get('region') === 'international') {
 #jcm-official-panel .jcm-status.win{color:#85efb8}#jcm-official-panel .jcm-status.loss{color:#ff849d}
 @media(max-width:380px){.jcm-result-card{padding:18px 12px}.jcm-result-grid strong{font-size:17px}}
 @media(min-width:601px){body[data-racing-view] header .brand > #date{min-width:145px}}
+/* Pick of the Day uses the existing Pick accent. */
+#jcm-official-panel .jcm-pick-of-day{
+ box-shadow:0 0 0 1px var(--gold);
+}
+#jcm-official-panel .jcm-pick-of-day-badge{
+ display:inline-block;padding:2px 7px;border:1px solid var(--gold);
+ border-radius:999px;background:var(--bg);color:var(--gold);
+}
+@media (prefers-reduced-motion:no-preference){
+ #jcm-official-panel .jcm-pick-of-day{
+  animation:jcm-pick-pulse 1.5s ease-in-out 3;
+ }
+}
+@keyframes jcm-pick-pulse{
+ 0%,100%{box-shadow:0 0 0 1px var(--gold)}
+ 50%{box-shadow:0 0 0 1px var(--gold),0 0 12px rgba(255,215,0,.28)}
+}
 </style><link rel="stylesheet" href="scripts/international.css?v=20261127-parity"></head><body data-sport="racing"><header><div class="head"><div class="brand"><div class="identity"><img alt="JCM logo" src="./jcm-logo.svg"><div class="jcm-tagline">Better, informed</div></div><select id="date" aria-label="Racing date"><option value="2026-11-27">27th Nov-26</option><option value="2026-11-26">26th Nov-26</option><option value="2026-11-25">25th Nov-26</option><option value="2026-11-24">24th Nov-26</option><option value="2026-11-23">23rd Nov-26</option><option value="2026-11-22">22nd Nov-26</option><option value="2026-11-21">21st Nov-26</option><option value="2026-11-20">20th Nov-26</option><option value="2026-11-19">19th Nov-26</option><option value="2026-11-18">18th Nov-26</option><option value="2026-11-17">17th Nov-26</option><option value="2026-11-16">16th Nov-26</option><option value="2026-11-14">14th Nov-26</option><option value="2026-11-13">13th Nov-26</option><option value="2026-11-12">12th Nov-26</option><option value="2026-11-11">11th Nov-26</option><option value="2026-11-10">10th Nov-26</option><option value="2026-11-09">9th Nov-26</option><option value="2026-11-07">7th Nov-26</option><option value="2026-11-06">6th Nov-26</option></select></div><div class="metrics"><div class="metric"><strong>—</strong><small>OVERALL RESEARCH RESULTS</small></div><div class="metric"><strong>—</strong><small>WINS</small></div><div class="metric"><strong>—</strong><small>LOSSES</small></div><div class="metric"><strong>—</strong><small>NR</small></div></div></div></header><main></main><script src="scripts/racing-data.js?v=20261219-commission"></script><script>
 /* Presentation-only redesign; original results and audit data are preserved. */
 const streakTile=id=>'<span id="'+id+'" class="jcm-streak">'+
@@ -566,11 +583,14 @@ function watchlistBullets(points){
  return items.length?'<ul class="jcm-watchlist-bullets">'+items.map(point=>'<li>'+safe(point)+'</li>').join('')+'</ul>':'';
 }
 function entriesHtml(rows){
+ const featuredRows=activeView==='todays-bets'?rows.filter(row=>
+  row.pick_of_the_day===true&&!row.watchList&&!row.researchOnly&&!row.retrospective_pick_at):[];
+ const featured=featuredRows.length===1?featuredRows[0]:null;
  return rows.map((r,i)=>{
   const status=resultView(r);
   return '<button type="button" class="jcm-row jcm-research-row jcm-rating-'+confidenceTier(r)+
-   (r.watchList?' jcm-watch-row':'')+'" data-research-index="'+i+'">'+raceLocationHtml(r)+'<span class="jcm-horse">'+safe(r.horse)+
-   '<small class="jcm-entry-group">'+(r.researchOnly&&r.day_review_decision==='PASS'?'Advance Watchlist':(r.watchList?'Watchlist':r.retrospective_pick_at?'Retrospective Pick':'Pick')+watchlistStars(r))+'</small></span><span class="jcm-status '+status.css+'">'+
+   (r.watchList?' jcm-watch-row':'')+(r===featured?' jcm-pick-of-day':'')+'" data-research-index="'+i+'">'+raceLocationHtml(r)+'<span class="jcm-horse">'+safe(r.horse)+
+   '<small class="jcm-entry-group">'+(r===featured?'<span class="jcm-pick-of-day-badge">Pick of the Day</span>':r.researchOnly&&r.day_review_decision==='PASS'?'Advance Watchlist':(r.watchList?'Watchlist':r.retrospective_pick_at?'Retrospective Pick':'Pick')+watchlistStars(r))+'</small></span><span class="jcm-status '+status.css+'">'+
    safe(status.label)+'</span></button>';
  }).join('');
 }
