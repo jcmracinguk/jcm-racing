@@ -39454,7 +39454,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
       "price_review_stage": "APPROVED_WATCHLIST_PUBLICATION",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": true,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -39632,7 +39632,76 @@
         "commission_rate": 0.06,
         "displayed_stake_gbp": 113.63,
         "potential_net_profit_gbp": 106.8181818181818
-      }
+      },
+      "position": "4",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-26",
+      "result_off_time_uk": "15:39",
+      "result_course": "Lingfield (AW)",
+      "result_horse": "Caledonian",
+      "result_off_dt": "2026-12-26T15:39:00+00:00",
+      "result_retrieved_at": "2026-12-26T15:50:46.464956Z",
+      "result_race_id": "rac_32308603509",
+      "result_horse_id": "hrs_43228864",
+      "result_website_race_id": "955486",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-26/lingfield/955486/make-the-move-to-midnite-handicap",
+      "result_non_runners": [],
+      "result_website_horse_id": "1152517",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "2 ½",
+      "selected_beaten_lengths": "4.05",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Educator",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Raintown",
+          "margin_from_previous": "2 ½",
+          "cumulative_beaten_lengths": "2.5"
+        },
+        {
+          "position": "3",
+          "horse": "Appier",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "3.75"
+        },
+        {
+          "position": "4",
+          "horse": "Caledonian",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "4.05"
+        },
+        {
+          "position": "5",
+          "horse": "Rascallion",
+          "margin_from_previous": "1 ¾",
+          "cumulative_beaten_lengths": "5.8"
+        },
+        {
+          "position": "6",
+          "horse": "Moonlight Warrior",
+          "margin_from_previous": "14",
+          "cumulative_beaten_lengths": "19.8"
+        },
+        {
+          "position": "7",
+          "horse": "Champion Lawman",
+          "margin_from_previous": "2 ½",
+          "cumulative_beaten_lengths": "22.3"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-26/lingfield/955486/make-the-move-to-midnite-handicap",
+      "margin_retrieved_at": "2026-12-26T15:50:46.464956Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "4th",
+      "winner": "Educator"
     }
   ]
 }
