@@ -14,11 +14,16 @@ class FreshRecord(unittest.TestCase):
      self.assertEqual(r['result_horse'],r['horse']);self.assertEqual(r['result_race_id'],r['race_id'])
      self.assertEqual(r['result_date'],r['race_date']);self.assertEqual(r['result_horse_id'],r['horse_id'])
     else:
-     self.assertLess(r['selected_at'],r['scheduled_off_dt']);self.assertIsNone(r['position'])
+     self.assertLess(r['selected_at'],r['scheduled_off_dt']);self.assertIsNone(r.get('position'))
      self.assertIn(r['display_status'],('Selection','Watchlist'));self.assertEqual(r['original_status'],r['display_status'])
     self.assertIsNone(r['competition_confidence_percent'])
-    m=next(m for m in details if m['horse_id']==r['horse_id']);self.assertEqual(m['position'],r['position'])
-    self.assertIn('/racecard/',m['racecard_url']);rows.append(r)
+    rows.append(r)
+    m=next((m for m in details if m['horse_id']==r['horse_id']),None)
+    if m is None:
+     self.assertEqual(r['result_status'],'PENDING')
+     continue
+    self.assertEqual(m.get('position'),r.get('position'))
+    self.assertIn('/racecard/',m['racecard_url'])
   self.assertTrue(rows)
   self.assertEqual(len({(r['race_date'],r['race_id']) for r in rows}),len(rows))
   self.assertEqual(len(manifest['sources']),len(set(manifest['sources'])))

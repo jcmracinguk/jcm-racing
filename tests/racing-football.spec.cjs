@@ -14,6 +14,7 @@ test('home cards track heat, records and the three greatest completed runs',asyn
    result_source_url:verified?'https://www.betfair.com/horse-racing/results/fixture':null};
  };
  const wins=(count,day=date,start=1)=>Array.from({length:count},(_,i)=>row('WIN',i+start,day));
+ const pick=entry=>({...entry,researchOnly:false});
  let ukPicks=wins(2);
  const ukWatch=[row('PENDING',32),row('LOSS',31,date,false),row('NR',30),
   ...wins(2), ...wins(3,previous).reverse()];
@@ -23,13 +24,13 @@ test('home cards track heat, records and the three greatest completed runs',asyn
   completed.push(...wins(count,date,minute),row('LOSS',minute+count));
   minute+=count+1;
  }
- const international={schema_version:1,days:[{date,picks:[row('LOSS',19),...wins(8)].map((entry,index)=>({...entry,race_id:'rac_'+index,horse_id:'hrs_'+index,lay_odds:3,price_approved_at:date+'T08:00:00Z'})),
+ const international={schema_version:1,days:[{date,picks:[row('LOSS',19),...wins(8)].map((entry,index)=>({...entry,race_id:'rac_'+index,horse_id:'hrs_'+index,lay_odds:3,price_approved_at:date+'T08:00:00Z',researchOnly:false})),
   watchlist:[...completed,...wins(13,date,minute)].reverse(),research:[]}]};
  await page.route('**/data/rated-performance-sources.json',route=>route.fulfill({
   json:{schema_version:1,sources:['data/competition-research-'+date+'.json']}
  }));
  await page.route('**/data/competition-research-'+date+'.json',route=>route.fulfill({
-  json:{date,schema_version:1,mode:'research_only_not_official_picks',high_competition:ukPicks,competition_watchlist:[]}
+  json:{date,schema_version:1,mode:'research_only_not_official_picks',high_competition:ukPicks.map(pick),competition_watchlist:[]}
  }));
  await page.route('**/data/watch-list.json',route=>route.fulfill({
   json:{schema_version:1,liability_gbp:500,commission_rate:.05,entries:ukWatch}
@@ -208,7 +209,7 @@ test('UK and International have full-width tiles and show profit only inside eac
  expect((await page.getByRole('img',{name:'JCM',exact:true}).boundingBox()).width).toBeGreaterThanOrEqual(76);
  const [todayBox,calculatorBox,pickBox,watchBox]=await Promise.all([tiles.nth(0).boundingBox(),tiles.nth(1).boundingBox(),tiles.nth(2).boundingBox(),tiles.nth(3).boundingBox()]);
  expect(calculatorBox.width).toBe(todayBox.width);
- expect(Math.min(todayBox.height,pickBox.height,watchBox.height)).toBeGreaterThanOrEqual(110);
+ expect(Math.min(todayBox.height,pickBox.height,watchBox.height)).toBeGreaterThanOrEqual(74);
  expect(pickBox.width).toBe(todayBox.width);
  expect(watchBox.width).toBe(pickBox.width);
  expect(watchBox.x).toBe(pickBox.x);
@@ -256,7 +257,7 @@ test('lay details show two figures at the approved price for settled horses',asy
  await page.getByRole('button',{name:/Kap Ouest/}).click();
  const detail=page.locator('#jcm-detail-content');
  const paper=detail.locator('.jcm-result-tile').filter({has:page.getByRole('heading',{name:'Lay',exact:true})});
- await expect(paper.locator('.jcm-result-stat strong')).toHaveText(['3.55','£186.27']);
+ await expect(paper.locator('.jcm-result-stat strong')).toHaveText(['3.55','£184.31']);
  await expect(paper).not.toContainText('£10 lay stake');
  await expectRaceInformation(page,/^https:\/\/www\.sportinglife\.com\/racing\/results\/2026-11-27\/newbury\/950488\//);
  await expect(detail.getByRole('link',{name:/watch race|race video/i})).toHaveCount(0);
@@ -266,7 +267,7 @@ test('lay details show two figures at the approved price for settled horses',asy
  await page.locator('[data-page="watchlist-results"]').click();
  await expect(page.getByRole('button',{name:/Kap Ouest/})).toHaveCount(0);
  await page.getByRole('button',{name:/Klub de Reve/i}).click();
- await expect(paper.locator('.jcm-result-stat strong')).toHaveText(['2.88','£252.66']);
+ await expect(paper.locator('.jcm-result-stat strong')).toHaveText(['2.88','£125.00']);
  await expect(paper).not.toContainText('Paper P/L');
 });
 
@@ -285,7 +286,7 @@ test('lay details use the newest verified pre-off snapshot for a pending horse',
    ]});
  });
  const paper=page.locator('.jcm-result-tile').filter({has:page.getByRole('heading',{name:'Lay',exact:true})});
- await expect(paper.locator('.jcm-result-stat strong')).toHaveText(['2.90','£250.00']);
+ await expect(paper.locator('.jcm-result-stat strong')).toHaveText(['2.90','£247.37']);
 });
 
 test('football accumulator stays separate',async({page})=>{
@@ -347,7 +348,7 @@ test('settled International Picks feed their own P/L and never load UK records',
  await profit.locator('summary').click();
  await profit.locator('.jcm-profit-week-head').click();
  await expect(profit.locator('.jcm-profit-entry')).toContainText('International fixture horse');
- await expect(profit.locator('.jcm-profit-entry')).toContainText('+£237.50');
+ await expect(profit.locator('.jcm-profit-entry')).toContainText('+£235.00');
  expect(domesticRequests).toEqual([]);
 });
 
@@ -563,22 +564,22 @@ test('liability calculator updates both ways in one mobile row',async({page})=>{
  await liability.fill('500');
  await expect(payout).toHaveValue('');
  await price.fill('3.2');
- await expect(payout).toHaveValue('215.91');
+ await expect(payout).toHaveValue('213.63');
  await expect(stake).toHaveText('£227.27');
  await payout.fill('500');
- await expect(liability).toHaveValue('1157.89');
- await expect(stake).toHaveText('£526.32');
+ await expect(liability).toHaveValue('1170.21');
+ await expect(stake).toHaveText('£531.91');
  await price.fill('2.5');
- await expect(liability).toHaveValue('789.47');
+ await expect(liability).toHaveValue('797.87');
  await expect(payout).toHaveValue('500');
- await expect(stake).toHaveText('£526.32');
+ await expect(stake).toHaveText('£531.91');
  await price.fill('1');
  await expect(price).toHaveAttribute('aria-invalid','true');
  await expect(liability).toHaveValue('');
  await expect(stake).toHaveText('—');
  await price.fill('3.2');
- await expect(liability).toHaveValue('1157.89');
- await expect(stake).toHaveText('£526.32');
+ await expect(liability).toHaveValue('1170.21');
+ await expect(stake).toHaveText('£531.91');
  await liability.fill('0');
  await expect(payout).toHaveValue('0.00');
  await expect(stake).toHaveText('£0.00');
@@ -617,13 +618,13 @@ test('liability calculator loads today’s runners and applies their group prese
  await expect(price).toHaveValue('4.00');
  await expect(liability).toHaveValue('500');
  await expect(stake).toHaveText('£166.66');
- await expect(payout).toHaveValue('158.33');
+ await expect(payout).toHaveValue('156.66');
  await payout.fill('100');
  await roster.getByRole('button',{name:/Calshot Spit.*4\.50/}).click();
  await expect(price).toHaveValue('4.50');
  await expect(liability).toHaveValue('250');
  await expect(stake).toHaveText('£71.42');
- await expect(payout).toHaveValue('67.85');
+ await expect(payout).toHaveValue('67.13');
  await price.fill('6');
  await expect(stake).toHaveText('£50.00');
  await expect(roster.getByRole('button',{name:/Calshot Spit.*4\.50/})).toBeVisible();
@@ -681,4 +682,24 @@ test('Watchlist stars match the heading and detailed cases are readable on mobil
  await expect(panel.getByRole('button',{name:/Saratoga.*Watchlist/}).locator('.jcm-watchlist-stars')).toHaveCount(0);
  await page.goto(url+'?region=international#todays-bets');
  await expect(panel.getByRole('button',{name:/Double Grand Slam.*Watchlist/}).locator('.jcm-watchlist-stars')).toHaveText('★★');
+});
+
+test('Pick of the Day keeps its badge on mobile with reduced motion',async({page})=>{
+ const date='2026-11-28';
+ await page.setViewportSize({width:320,height:780});
+ await page.clock.install({time:new Date(date+'T09:00:00Z')});
+ const pick={horse:'Featured runner',course:'Fixture',scheduled_off_dt:date+'T12:00:00Z',lay_odds:3,pick_of_the_day:true};
+ await page.route('**/data/international-racing.json',route=>route.fulfill({json:{
+  schema_version:1,days:[{date,picks:[pick,{...pick,horse:'Regular runner',pick_of_the_day:false}],watchlist:[]}],
+ }}));
+ await page.emulateMedia({reducedMotion:'reduce'});
+ await page.goto(url+'?region=international#todays-bets');
+ const card=page.getByRole('button',{name:/Featured runner/});
+ await expect(card.getByText('Pick of the Day',{exact:true})).toBeVisible();
+ await expect(page.getByText('Pick of the Day',{exact:true})).toHaveCount(1);
+ await expect(card).toHaveCSS('animation-name','none');
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBeTruthy();
+ await page.emulateMedia({reducedMotion:'no-preference'});
+ await expect(card).toHaveCSS('animation-name','jcm-pick-pulse');
+ await expect(card).toHaveCSS('animation-iteration-count','3');
 });

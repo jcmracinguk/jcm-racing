@@ -317,6 +317,7 @@ async function watchProfitSummary(){
  const settled=ledger.entries.filter(window.jcmWatchList.isReplaySettled);
  let total=0,wins=0,losses=0;
  for(const row of settled){
+  if(window.jcmInternational && (row.researchOnly || price(row.lay_odds)===null))continue;
   const date=row.race_date, week=weekCommencing(date);
   if(!weeks.has(week))weeks.set(week,{week,profit:0,days:new Set(),estimated:0,entries:[]});
   const group=weeks.get(week);
