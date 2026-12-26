@@ -4,23 +4,12 @@ on:
   push:
     paths:
       - index.html
-      - international.html
-      - scripts/international.*
       - scripts/racing-data.js
-      - data/international-racing.json
       - jcm-logo.svg
-      - football.html
-      - football.webmanifest
       - manifest.webmanifest
       - scripts/jcm-shell.css
       - scripts/watch-list.js
       - data/watch-list.json
-      - scripts/sport-switch.css
-      - scripts/sport-switch.js
-      - scripts/football-ui.js
-      - scripts/football-acca.js
-      - data/football-bet-builder*.json
-      - data/football-results*.json
       - data/competition-research-*.json
       - data/result-card-details-*.json
       - data/bet-builder-*.json

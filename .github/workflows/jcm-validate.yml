@@ -31,7 +31,5 @@ jobs:
         run: python scripts/validate_race_analysis.py
       - name: Check simulation bankroll accounting
         run: node tests/bankroll.cjs
-      - name: Check active racing run and isolated football results
+      - name: Check active racing run
         run: node tests/current-run.cjs
-      - name: Check football accumulator settlement
-        run: node tests/football-acca.cjs
