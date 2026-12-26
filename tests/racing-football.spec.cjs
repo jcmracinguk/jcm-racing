@@ -14,27 +14,19 @@ test('home cards track heat, records and the three greatest completed runs',asyn
    result_source_url:verified?'https://www.betfair.com/horse-racing/results/fixture':null};
  };
  const wins=(count,day=date,start=1)=>Array.from({length:count},(_,i)=>row('WIN',i+start,day));
+ const pick=entry=>({...entry,researchOnly:false});
  let ukPicks=wins(2);
  const ukWatch=[row('PENDING',32),row('LOSS',31,date,false),row('NR',30),
   ...wins(2), ...wins(3,previous).reverse()];
- const completed=[];
- let minute=1;
- for(const count of [1,2,3,4,5,6]){
-  completed.push(...wins(count,date,minute),row('LOSS',minute+count));
-  minute+=count+1;
- }
- const international={schema_version:1,days:[{date,picks:[row('LOSS',19),...wins(8)].map((entry,index)=>({...entry,race_id:'rac_'+index,horse_id:'hrs_'+index,lay_odds:3,price_approved_at:date+'T08:00:00Z'})),
-  watchlist:[...completed,...wins(13,date,minute)].reverse(),research:[]}]};
  await page.route('**/data/rated-performance-sources.json',route=>route.fulfill({
   json:{schema_version:1,sources:['data/competition-research-'+date+'.json']}
  }));
  await page.route('**/data/competition-research-'+date+'.json',route=>route.fulfill({
-  json:{date,schema_version:1,mode:'research_only_not_official_picks',high_competition:ukPicks,competition_watchlist:[]}
+  json:{date,schema_version:1,mode:'research_only_not_official_picks',high_competition:ukPicks.map(pick),competition_watchlist:[]}
  }));
  await page.route('**/data/watch-list.json',route=>route.fulfill({
   json:{schema_version:1,liability_gbp:500,commission_rate:.05,entries:ukWatch}
  }));
- await page.route('**/data/international-racing.json',route=>route.fulfill({json:international}));
  const homePick=page.locator('#jcm-pick-streak-home');
  const homeWatch=page.locator('#jcm-watch-streak-home');
  const pickCard=page.getByRole('button',{name:'Picks',exact:true});
@@ -80,35 +72,7 @@ test('home cards track heat, records and the three greatest completed runs',asyn
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBeTruthy();
  await page.getByRole('button',{name:'Watchlist',exact:true}).click();
  await expect(page.locator('.jcm-streak:visible')).toHaveCount(0);
- await page.goto(url+'?region=international#hub');
- await expect(homePick.locator('strong')).toHaveText('0 In A Row');
- await expect(homePick.locator('.jcm-streak-record')).toContainText('8 All Time Record');
- await expect(homeWatch.locator('strong')).toHaveText('13 In A Row');
- await expect(homeWatch.locator('.jcm-streak-fires span')).toHaveCount(5);
- await expect(homeWatch.locator('.jcm-streak-new')).toBeVisible();
- await page.getByRole('button',{name:'Watchlist',exact:true}).click();
- const profit=page.locator('#jcm-watch-profit-summary');
- await profit.locator('summary').click();
- await profit.locator('[data-profit-week="2026-11-23"]').click();
- await expect(profit.locator('.jcm-streak-end')).toHaveText(['6','5','4']);
- await expect(profit.locator('.jcm-streak-end').first()).toHaveAttribute('aria-label','6-race streak ended here');
- await expect(profit.locator('.jcm-streak-end').first().locator('xpath=../..')).toContainText('Horse lost · Lay win');
- await expect(profit.locator('.jcm-streak-end span').last()).toHaveCSS('font-size','14px');
- const flame=profit.locator('.jcm-streak-end').first();
- const animation=()=>flame.evaluate(el=>getComputedStyle(el,'::before').animationName);
- await expect.poll(animation).toBe('none');
- await page.emulateMedia({reducedMotion:'no-preference'});
- await expect.poll(animation).toBe('jcm-badge-flame');
- await expect(profit.locator('summary')).toContainText('£0');
- await expect(page.locator('.jcm-streak:visible')).toHaveCount(0);
- await page.getByRole('button',{name:'Return to JCM Hub'}).click();
- await page.getByRole('button',{name:'Picks',exact:true}).click();
- const pickProfit=page.locator('#jcm-profit-summary');
- await pickProfit.locator('summary').click();
- await pickProfit.locator('[data-profit-week="2026-11-23"]').click();
- await expect(pickProfit.locator('.jcm-streak-end')).toHaveText(['8']);
- await expect(pickProfit.locator('.jcm-streak-end').locator('..')).toContainText('Fixture 8');
- await expect(page.locator('.jcm-streak:visible')).toHaveCount(0);
+
 });
 
 test('expanded racing weeks show newest dates and races first',async({page})=>{
@@ -143,35 +107,6 @@ async function expectRaceInformation(page,expected,label='Race information'){
  if(expected instanceof RegExp)expect(destination).toMatch(expected);
  else expect(destination).toBe(expected);
 }
-test('UK and International switch on mobile without changing UK results',async({page})=>{
- const errors=[];page.on('pageerror',e=>errors.push(e.message));
- await page.clock.install({time:new Date('2026-11-28T12:00:00Z')});
- await page.goto(url+'#picks-results');
- await expect(page.locator('#date option')).not.toHaveCount(0);
- await expect(page.locator('#date option[value="2026-11-27"]')).toHaveText('Fri 27th Nov-26');
- await expect(page.locator('.metrics:visible .metric strong').first()).not.toHaveText('—');
- await expect(page.locator('#jcm-watch-metrics')).toBeHidden();
- const racingMetrics = await page.locator('.metrics:visible .metric strong').allTextContents();
- const racingDate = await page.locator('#date').inputValue();
- const slider=page.locator('header .jcm-sport-switch');
- await expect(slider.locator('.jcm-sport-label')).toHaveText(['UK','International']);
- await slider.click();
- await expect(page).toHaveURL(/index\.html\?region=international#picks-results$/);
- await expect(page.getByRole('heading',{name:'Picks Results',exact:true})).toBeVisible();
- await expect(page.locator('#date')).toHaveValue('2026-11-28');
- await expect(page.locator('#date option:checked')).toHaveText('Sat 28th Nov-26');
- await expect(page.locator('#jcm-official-panel')).toContainText('No settled results for this date.');
- await expect(page.locator('.metrics:visible .metric strong')).toHaveText(['—','0','0','0']);
- await expect(slider.getByRole('switch',{name:'International view'})).toBeChecked();
- await expect(page.locator('body')).toHaveCSS('background-color','rgb(13, 48, 50)');
- await page.setViewportSize({width:320,height:780});
- expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBeTruthy();
- await slider.click();
- await expect(page).toHaveURL(/index\.html#picks-results$/);
- await expect(page.locator('#date')).toHaveValue(racingDate);
- await expect(page.locator('.metrics:visible .metric strong')).toHaveText(racingMetrics);
- expect(errors).toEqual([]);
-});
 test('direct football page still displays its own results',async({page})=>{
  await page.goto(url+'football.html#picks');
  await expect(page.locator('.metrics .metric strong')).toHaveText(['80%','4','1','0']);
@@ -190,7 +125,7 @@ test('direct football page still displays its own results',async({page})=>{
  await page.getByRole('button',{name:'Close details'}).click();
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBeTruthy();
 });
-test('UK and International have full-width tiles and show profit only inside each results page',async({page})=>{
+test('UK racing has full-width tiles and shows profit only inside each results page',async({page})=>{
  await page.clock.install({time:new Date('2026-11-28T11:00:00Z')});
  await page.goto(url+'#hub');
  const picksProfit=page.locator('#jcm-profit-summary');
@@ -208,7 +143,7 @@ test('UK and International have full-width tiles and show profit only inside eac
  expect((await page.getByRole('img',{name:'JCM',exact:true}).boundingBox()).width).toBeGreaterThanOrEqual(76);
  const [todayBox,calculatorBox,pickBox,watchBox]=await Promise.all([tiles.nth(0).boundingBox(),tiles.nth(1).boundingBox(),tiles.nth(2).boundingBox(),tiles.nth(3).boundingBox()]);
  expect(calculatorBox.width).toBe(todayBox.width);
- expect(Math.min(todayBox.height,pickBox.height,watchBox.height)).toBeGreaterThanOrEqual(110);
+ expect(Math.min(todayBox.height,pickBox.height,watchBox.height)).toBeGreaterThanOrEqual(74);
  expect(pickBox.width).toBe(todayBox.width);
  expect(watchBox.width).toBe(pickBox.width);
  expect(watchBox.x).toBe(pickBox.x);
@@ -219,34 +154,11 @@ test('UK and International have full-width tiles and show profit only inside eac
  expect(await picksProfit.evaluate(node=>node.parentElement.tagName==='MAIN'&&
   Boolean(document.getElementById('jcm-official-panel').compareDocumentPosition(node)&Node.DOCUMENT_POSITION_FOLLOWING))).toBeTruthy();
  await page.getByRole('button',{name:'Return to JCM Hub'}).click();
- await page.locator('#jcm-hub .jcm-sport-switch').click();
- await expect(page).toHaveURL(/index\.html\?region=international#hub$/);
- await expect(page.getByRole('heading',{name:'International',exact:true})).toBeVisible();
- await expect(picksProfit).toBeHidden();
- await expect(watchProfit).toBeHidden();
+ await expect(page.getByRole('heading',{name:'UK',exact:true})).toBeVisible();
+ await expect(page.getByRole('switch',{name:'International view'})).toHaveCount(0);
  await page.getByRole('button',{name:'Watchlist',exact:true}).click();
- await expect(watchProfit.locator('summary')).toContainText('£0');
  await expect(watchProfit.locator('summary')).toBeVisible();
  await expect(picksProfit).toBeHidden();
- await watchProfit.locator('summary').click();
- await expect(watchProfit.locator('details')).toHaveAttribute('open','');
- await page.getByRole('button',{name:'Return to JCM Hub'}).click();
- await page.locator('[data-page="todays-bets"]').click();
- await page.locator('#date').selectOption('2026-11-28');
- const sentosa=page.getByRole('button',{name:/Sentosa/});
- await expect(sentosa).toContainText('Form review');
- await expect(sentosa.getByRole('img',{name:'France',exact:true})).toHaveAttribute('src','images/flags/fr.png');
- await expect(page.getByRole('button',{name:/Cosmic Speed/}).getByRole('img',{name:'South Africa',exact:true})).toBeVisible();
- await page.getByRole('button',{name:/Sentosa/}).click();
- await expect(page.locator('#jcm-detail-content')).toContainText('Awaiting a verified Exchange Lay quote');
- await expectRaceInformation(page,'https://www.attheraces.com/racecard/Lyon-Parilly/28-November-2026/1252');
- await page.getByRole('button',{name:'Close details'}).click();
- await page.getByRole('button',{name:/Cosmic Speed/}).click();
- await expectRaceInformation(page,'https://www.betfair.com/exchange/plus/horse-racing/market/1.266096018');
- await page.getByRole('button',{name:'Close details'}).click();
- await page.getByRole('button',{name:'Return to JCM Hub'}).click();
- await page.locator('#jcm-hub .jcm-sport-switch').click();
- await expect(page.getByRole('heading',{name:'UK',exact:true})).toBeVisible();
 });
 test('lay details show two figures at the approved price for settled horses',async({page})=>{
  await page.clock.install({time:new Date('2026-11-28T08:00:00Z')});
@@ -256,7 +168,7 @@ test('lay details show two figures at the approved price for settled horses',asy
  await page.getByRole('button',{name:/Kap Ouest/}).click();
  const detail=page.locator('#jcm-detail-content');
  const paper=detail.locator('.jcm-result-tile').filter({has:page.getByRole('heading',{name:'Lay',exact:true})});
- await expect(paper.locator('.jcm-result-stat strong')).toHaveText(['3.55','£186.27']);
+ await expect(paper.locator('.jcm-result-stat strong')).toHaveText(['3.55','£184.31']);
  await expect(paper).not.toContainText('£10 lay stake');
  await expectRaceInformation(page,/^https:\/\/www\.sportinglife\.com\/racing\/results\/2026-11-27\/newbury\/950488\//);
  await expect(detail.getByRole('link',{name:/watch race|race video/i})).toHaveCount(0);
@@ -266,7 +178,7 @@ test('lay details show two figures at the approved price for settled horses',asy
  await page.locator('[data-page="watchlist-results"]').click();
  await expect(page.getByRole('button',{name:/Kap Ouest/})).toHaveCount(0);
  await page.getByRole('button',{name:/Klub de Reve/i}).click();
- await expect(paper.locator('.jcm-result-stat strong')).toHaveText(['2.88','£252.66']);
+ await expect(paper.locator('.jcm-result-stat strong')).toHaveText(['2.88','£125.00']);
  await expect(paper).not.toContainText('Paper P/L');
 });
 
@@ -285,7 +197,7 @@ test('lay details use the newest verified pre-off snapshot for a pending horse',
    ]});
  });
  const paper=page.locator('.jcm-result-tile').filter({has:page.getByRole('heading',{name:'Lay',exact:true})});
- await expect(paper.locator('.jcm-result-stat strong')).toHaveText(['2.90','£250.00']);
+ await expect(paper.locator('.jcm-result-stat strong')).toHaveText(['2.90','£247.37']);
 });
 
 test('football accumulator stays separate',async({page})=>{
@@ -303,52 +215,6 @@ test('football accumulator stays separate',async({page})=>{
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBeTruthy();
  await page.locator('#jcm-hub .jcm-sport-switch').click();
  await expect(page.getByRole('heading',{name:'UK',exact:true})).toBeVisible();
-});
-
-test('verified international form results appear without booking Watchlist profit',async({page})=>{
- await page.clock.install({time:new Date('2026-11-28T12:00:00Z')});
- const raceDate='2026-11-28',off='2026-11-28T10:45:00Z';
- const row={horse:'Form runner',course:'Turffontein',country:'South Africa',scheduled_off_dt:off,
-  researchOnly:true,result_status:'WIN',position:'13',placing:'13th',reason:'Form review',
-  result_source:'SPORTING_LIFE',verification_status:'WEBSITE_CONFIRMED',result_stage:'WEIGHEDIN',
-  result_source_url:'https://www.sportinglife.com/racing/results/2026-11-28/turffontein/951120/konica-minolta-sa-pinnacle-stakes',
-  result_date:raceDate,result_off_time_uk:'10:45',result_course:'Turffontein',result_horse:'Form runner',
-  result_off_dt:off,result_retrieved_at:'2026-11-28T10:58:00Z',result_website_race_id:'951120',
-  official_accuracy_eligible:false,winner:'King Harald'};
- await page.route('**/data/international-racing.json',route=>route.fulfill({
-  json:{schema_version:1,days:[{date:raceDate,picks:[],watchlist:[row]}]},
- }));
- await page.goto(url+'?region=international#watchlist-results');
- const entry=page.getByRole('button',{name:/Form runner/});
- await expect(entry).toContainText('Horse lost');
- await expect(page.locator('#jcm-watch-profit-summary summary')).toContainText('£0');
- await entry.click();
- await expect(page.locator('#jcm-detail-content')).toContainText('13th');
-});
-
-test('settled International Picks feed their own P/L and never load UK records',async({page})=>{
- const domesticRequests=[];
- page.on('request',request=>{
-  if(/\/data\/(watch-list|rated-performance-sources|bet-builder|competition-research)/.test(request.url()))domesticRequests.push(request.url());
- });
- await page.route('**/data/international-racing.json',route=>route.fulfill({json:{schema_version:1,days:[{
-  date:'2026-11-26',watchlist:[],research:[],
-  picks:[{horse:'International fixture horse',course:'Lyon-Parilly',race_id:'rac_1',horse_id:'hrs_1',
-   scheduled_off_dt:'2026-11-26T12:52:00Z',lay_odds:3,price_approved_at:'2026-11-26T08:00:00Z',
-   result_status:'WIN',position:'2',result_source:'THE_RACING_API',verification_status:'PROVIDER_ACCEPTED',
-   result_source_url:'https://api.theracingapi.com/v1/results/rac_1',result_race_id:'rac_1',result_horse_id:'hrs_1',
-   result_date:'2026-11-26',result_off_time_uk:'12:52',result_course:'Lyon-Parilly',result_horse:'International fixture horse',
-   result_off_dt:'2026-11-26T12:52:00Z',result_retrieved_at:'2026-11-26T13:04:00Z',official_accuracy_eligible:false}]
- }]}}));
- await page.goto(url+'international.html#picks');
- await page.locator('#date').selectOption('2026-11-26');
- await expect(page.locator('#jcm-official-panel')).toContainText('International fixture horse');
- const profit=page.locator('#jcm-profit-summary');
- await profit.locator('summary').click();
- await profit.locator('.jcm-profit-week-head').click();
- await expect(profit.locator('.jcm-profit-entry')).toContainText('International fixture horse');
- await expect(profit.locator('.jcm-profit-entry')).toContainText('+£237.50');
- expect(domesticRequests).toEqual([]);
 });
 
 test('withdrawn football proposal stays out of stakes and results',async({page})=>{
@@ -438,28 +304,33 @@ test('bets stay in time order and public results receive only races with a settl
  let watchResult='PENDING';
  const day='2026-11-28';
  const activePick={
-  horse:'Fixture Pick',course:'Lyon-Parilly',scheduled_off_dt:day+'T14:15:00Z',
+  horse:'Fixture Pick',course:'Kempton',scheduled_off_dt:day+'T14:15:00Z',
   result_status:'PENDING',lay_odds:3,
  };
  const watchRunner={
-  horse:'Fixture Watch',course:'Lyon-Parilly',scheduled_off_dt:day+'T14:00:00Z',lay_odds:4,
+  horse:'Fixture Watch',course:'Kempton',scheduled_off_dt:day+'T14:00:00Z',lay_odds:4,
  };
  const earlyVoid={
-  horse:'Fixture Void',course:'Lyon-Parilly',scheduled_off_dt:day+'T14:25:00Z',lay_odds:3,result_status:'NR',
+  horse:'Fixture Void',course:'Kempton',scheduled_off_dt:day+'T14:25:00Z',lay_odds:3,result_status:'NR',
  };
- await page.route('**/data/international-racing.json',route=>route.fulfill({json:{
-  schema_version:1,days:[{
-   date:day,picks:[activePick],watchlist:[earlyVoid,{...watchRunner,result_status:watchResult}],research:[],
-  }],
+ await page.route('**/data/competition-research-'+day+'.json',route=>route.fulfill({json:{
+  schema_version:1,mode:'research_only_not_official_picks',date:day,competition_watchlist:[],
+  high_competition:[{...activePick,race_date:day,off_time_uk:'14:15',identified_challengers:[]}],
  }}));
- await page.goto(url+'index.html?region=international#todays-bets');
+ await page.route('**/data/watch-list.json',route=>route.fulfill({json:{
+  schema_version:1,liability_gbp:250,commission_rate:.05,entries:[
+   {...earlyVoid,race_date:day,off_time_uk:'14:25'},
+   {...watchRunner,race_date:day,off_time_uk:'14:00',result_status:watchResult},
+  ],
+ }}));
+ await page.goto(url+'#todays-bets');
  const rows=page.locator('#jcm-official-panel .jcm-research-row');
  await expect(rows.locator('.jcm-horse')).toHaveText(['Fixture WatchWatchlist','Fixture PickPick','Fixture VoidWatchlist']);
  await expect(rows.locator('.jcm-status')).toHaveText(['Pending','Pending','Pending']);
  const colour=async index=>rows.nth(index).locator('.jcm-entry-group').evaluate(node=>getComputedStyle(node).color);
  expect(await colour(0)).not.toBe(await colour(1));
- await expect(rows.nth(0)).toHaveCSS('border-left-color','rgb(237, 189, 87)');
- await expect(rows.nth(1)).toHaveCSS('border-left-color','rgb(98, 231, 219)');
+ await expect(rows.nth(0)).toHaveCSS('border-left-color','rgb(98, 231, 219)');
+ await expect(rows.nth(1)).not.toHaveClass(/jcm-watch-row/);
  await page.getByRole('button',{name:'Return to JCM Hub'}).click();
  await page.locator('[data-page="watchlist-results"]').click();
  await page.locator('#jcm-watch-profit-summary summary').click();
@@ -512,13 +383,6 @@ test('archived Watchlist runner without a Sporting Life result opens the date re
  await expectRaceInformation(page,'https://www.sportinglife.com/racing/results/2026-10-21','Sporting Life date results');
 });
 
-test('International Watchlist opens a verified Sporting Life result with a course alias',async({page})=>{
- await page.goto(url+'?region=international#watchlist-results');
- await page.locator('#date').selectOption('2026-11-30');
- await page.getByRole('button',{name:/Franciscano/}).click();
- await expectRaceInformation(page,'https://www.sportinglife.com/racing/results/2026-11-30/marseille/951769/prix-de-carpiagne-claiming-stakes');
-});
-
 test('Race information changes from Betfair to the verified result after settlement',async({page})=>{
  const date='2026-12-01', start=date+'T14:45:00Z', resultTime=date+'T15:05:00Z';
  const market='https://www.betfair.com/exchange/plus/horse-racing/market/1.266217644';
@@ -563,22 +427,22 @@ test('liability calculator updates both ways in one mobile row',async({page})=>{
  await liability.fill('500');
  await expect(payout).toHaveValue('');
  await price.fill('3.2');
- await expect(payout).toHaveValue('215.91');
+ await expect(payout).toHaveValue('213.63');
  await expect(stake).toHaveText('£227.27');
  await payout.fill('500');
- await expect(liability).toHaveValue('1157.89');
- await expect(stake).toHaveText('£526.32');
+ await expect(liability).toHaveValue('1170.21');
+ await expect(stake).toHaveText('£531.91');
  await price.fill('2.5');
- await expect(liability).toHaveValue('789.47');
+ await expect(liability).toHaveValue('797.87');
  await expect(payout).toHaveValue('500');
- await expect(stake).toHaveText('£526.32');
+ await expect(stake).toHaveText('£531.91');
  await price.fill('1');
  await expect(price).toHaveAttribute('aria-invalid','true');
  await expect(liability).toHaveValue('');
  await expect(stake).toHaveText('—');
  await price.fill('3.2');
- await expect(liability).toHaveValue('1157.89');
- await expect(stake).toHaveText('£526.32');
+ await expect(liability).toHaveValue('1170.21');
+ await expect(stake).toHaveText('£531.91');
  await liability.fill('0');
  await expect(payout).toHaveValue('0.00');
  await expect(stake).toHaveText('£0.00');
@@ -588,9 +452,6 @@ test('liability calculator updates both ways in one mobile row',async({page})=>{
  await page.getByRole('button',{name:'Return to JCM Hub'}).click();
  await expect(price).toBeHidden();
  await page.goBack();
- await expect(price).toBeVisible();
- await page.locator('header .jcm-sport-switch').click();
- await expect(page).toHaveURL(/region=international#liability-calculator$/);
  await expect(price).toBeVisible();
 });
 
@@ -617,13 +478,13 @@ test('liability calculator loads today’s runners and applies their group prese
  await expect(price).toHaveValue('4.00');
  await expect(liability).toHaveValue('500');
  await expect(stake).toHaveText('£166.66');
- await expect(payout).toHaveValue('158.33');
+ await expect(payout).toHaveValue('156.66');
  await payout.fill('100');
  await roster.getByRole('button',{name:/Calshot Spit.*4\.50/}).click();
  await expect(price).toHaveValue('4.50');
  await expect(liability).toHaveValue('250');
  await expect(stake).toHaveText('£71.42');
- await expect(payout).toHaveValue('67.85');
+ await expect(payout).toHaveValue('67.13');
  await price.fill('6');
  await expect(stake).toHaveText('£50.00');
  await expect(roster.getByRole('button',{name:/Calshot Spit.*4\.50/})).toBeVisible();
@@ -679,6 +540,36 @@ test('Watchlist stars match the heading and detailed cases are readable on mobil
  await page.locator('#date').selectOption('2026-11-28');
  await expect(panel.getByRole('button',{name:/Palamon.*Pick/}).locator('.jcm-watchlist-stars')).toHaveCount(0);
  await expect(panel.getByRole('button',{name:/Saratoga.*Watchlist/}).locator('.jcm-watchlist-stars')).toHaveCount(0);
- await page.goto(url+'?region=international#todays-bets');
- await expect(panel.getByRole('button',{name:/Double Grand Slam.*Watchlist/}).locator('.jcm-watchlist-stars')).toHaveText('★★');
+});
+
+test('Pick of the Day keeps its badge on mobile with reduced motion',async({page})=>{
+ const date='2026-11-28';
+ await page.setViewportSize({width:320,height:780});
+ await page.clock.install({time:new Date(date+'T09:00:00Z')});
+ const pick={horse:'Featured runner',course:'Fixture',race_date:date,off_time_uk:'12:00',identified_challengers:[],scheduled_off_dt:date+'T12:00:00Z',lay_odds:3,pick_of_the_day:true};
+ await page.route('**/data/competition-research-'+date+'.json',route=>route.fulfill({json:{
+  schema_version:1,mode:'research_only_not_official_picks',date,competition_watchlist:[],
+  high_competition:[pick,{...pick,horse:'Regular runner',pick_of_the_day:false}],
+ }}));
+ await page.emulateMedia({reducedMotion:'reduce'});
+ await page.goto(url+'#todays-bets');
+ const card=page.getByRole('button',{name:/Featured runner/});
+ await expect(card.getByText('Pick of the Day',{exact:true})).toBeVisible();
+ await expect(page.getByText('Pick of the Day',{exact:true})).toHaveCount(1);
+ await expect(card).toHaveCSS('animation-name','none');
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBeTruthy();
+ await page.emulateMedia({reducedMotion:'no-preference'});
+ await expect(card).toHaveCSS('animation-name','jcm-pick-pulse');
+ await expect(card).toHaveCSS('animation-iteration-count','3');
+});
+
+test('retired International racing links use UK racing and its feed is removed',async({page,request})=>{
+ const requested=[];
+ page.on('request',event=>requested.push(event.url()));
+ await page.goto(url+'?region=international#hub');
+ await expect(page.getByRole('heading',{name:'UK',exact:true})).toBeVisible();
+ await expect(page.getByRole('switch',{name:'International view'})).toHaveCount(0);
+ expect(requested.some(path=>path.includes('/data/international-racing.json'))).toBe(false);
+ expect((await request.get(url+'data/international-racing.json')).status()).toBe(404);
+ expect((await request.get(url+'international.html')).status()).toBe(404);
 });

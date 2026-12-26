@@ -1,8 +1,8 @@
 const {test,expect}=require('@playwright/test');
 test('Test 1 opens from Hub, records lay/back strategies and preserves other tiles',async({page})=>{
  await page.goto('http://127.0.0.1:8765/#hub');
- await expect(page.locator('[data-page="picks"]')).toHaveCount(1);
- await expect(page.locator('[data-page="dummy-account"]')).toHaveCount(1);
+ await expect(page.locator('[data-page="picks-results"]')).toHaveCount(1);
+ await expect(page.locator('[data-page="todays-bets"]')).toHaveCount(1);
  await page.addStyleTag({url:'http://127.0.0.1:8765/scripts/test1.css'});await page.addScriptTag({url:'http://127.0.0.1:8765/scripts/test1.js'});await page.evaluate(()=>window.jcmOpenTest1());
  await expect(page.locator('.jcm-test1-panel')).toBeVisible();
  await expect(page.locator('#t1-liability')).toHaveValue('500');
