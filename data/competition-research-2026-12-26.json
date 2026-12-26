@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-26",
+  "mode": "research_only_not_official_picks",
+  "methodology_version": "challenged_form_first_2026-12-13",
+  "review_stage": "APPROVED_RACE_DAY_BASELINE",
+  "approval_recorded_at": "2026-12-26T09:38:50Z",
+  "last_price_approval_recorded_at": "2026-12-26T09:38:50Z",
+  "price_capture_note": "09:22 GMT delayed Betfair Win capture. One approved £500 paper Pick. Watchlist research appears in the separate public Watchlist ledger.",
+  "high_competition": [
+    {
+      "date": "2026-12-26",
+      "race_date": "2026-12-26",
+      "horse": "The Flaggy Shore",
+      "horse_id": "hrs_52495646",
+      "race_id": "rac_32308632564",
+      "course": "Wincanton",
+      "country": "Great Britain",
+      "off_time_uk": "14:03",
+      "scheduled_off_dt": "2026-12-26T14:03:00+00:00",
+      "race_name": "Fitzdares Mares' Novices' Hurdle (Herring Queen Series Qualifier) (GBB Race)",
+      "going": "Good",
+      "surface": "Turf",
+      "field_size": 9,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-26/wincanton/racecard/955253/fitzdares-mares-novices-hurdle-gbb-race",
+      "sporting_life_race_id": "955253",
+      "racecard_verified_at": "2026-12-26T09:38:50Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-26",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2026-12-26T09:32:44Z",
+      "added_at": "2026-12-26T09:38:50Z",
+      "user_approved_at": "2026-12-26T09:38:50Z",
+      "user_approval_text": "Approve, add to the app please",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "price_review_stage": "APPROVED_RACE_DAY_BASELINE",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "selection",
+      "original_status": "Selection",
+      "display_status": "Selection",
+      "selection_status": "SELECTION",
+      "original_assessment": "Selection",
+      "reason": "She raced freely and made late jumping errors in recent novice seconds. Lilly Lux took the lead after two out when second on her hurdle debut over this course and distance and receives 7 lb. Maxi Mirage finished strongly here over further.",
+      "counterargument": "Her rating of 121 and recent novice seconds are the best exposed form. She can win by controlling the pace if she settles and jumps cleanly.",
+      "original_pre_race_assessment": "She raced freely and made late jumping errors in recent novice seconds. Lilly Lux took the lead after two out when second on her hurdle debut over this course and distance and receives 7 lb. Maxi Mirage finished strongly here over further. Her rating of 121 and recent novice seconds are the best exposed form. She can win by controlling the pace if she settles and jumps cleanly.",
+      "identified_challengers": [
+        "Lilly Lux",
+        "Maxi Mirage"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Lilly Lux",
+          "horse_id": "hrs_39719008"
+        },
+        {
+          "rank": 2,
+          "horse": "Maxi Mirage",
+          "horse_id": "hrs_17395298669"
+        }
+      ],
+      "selection_reason": {
+        "summary": "She raced freely and made late jumping errors in recent novice seconds. Lilly Lux took the lead after two out when second on her hurdle debut over this course and distance and receives 7 lb. Maxi Mirage finished strongly here over further.",
+        "counterargument": "Her rating of 121 and recent novice seconds are the best exposed form. She can win by controlling the pace if she settles and jumps cleanly.",
+        "challengers": [
+          "Lilly Lux",
+          "Maxi Mirage"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Lilly Lux",
+            "horse_id": "hrs_39719008"
+          },
+          {
+            "rank": 2,
+            "horse": "Maxi Mirage",
+            "horse_id": "hrs_17395298669"
+          }
+        ],
+        "checked_at": "2026-12-26T09:38:50Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": 1,
+      "exchange_lay_rank": 1,
+      "odds_tag": "£",
+      "lay_odds": 1.26,
+      "indicative_lay_odds": 1.26,
+      "available_stake_gbp": 100,
+      "displayed_stake_coverage_percent": 5.2,
+      "price_observed_at": "2026-12-26T09:22:14.331290+00:00",
+      "commission_adjusted_break_even_probability_percent": 78.33,
+      "betfair_win_market_id": "1.267225661",
+      "betfair_selection_id": 91405473,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.267225661",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "0af81e3a143fe46e8d2d4da7a94b12bffe1fecf1",
+        "snapshot_blob_sha": "3e5ba8c1fa8391e822f5eb310a18f4d8ba18359e",
+        "started_at_utc": "2026-12-26T09:22:13.188559+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-26T09:22:14.732240+00:00",
+        "retrieved_at_utc": "2026-12-26T09:22:14.331290+00:00",
+        "retrieved_at": "2026-12-26T09:22:14.331290+00:00",
+        "market_id": "1.267225661",
+        "selection_id": 91405473,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "price": 1.26,
+        "displayed_amount_gbp": 100,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_RACE_DAY_BASELINE",
+        "race_day_capture": true
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "0af81e3a143fe46e8d2d4da7a94b12bffe1fecf1",
+          "snapshot_blob_sha": "3e5ba8c1fa8391e822f5eb310a18f4d8ba18359e",
+          "started_at_utc": "2026-12-26T09:22:13.188559+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-26T09:22:14.732240+00:00",
+          "retrieved_at_utc": "2026-12-26T09:22:14.331290+00:00",
+          "retrieved_at": "2026-12-26T09:22:14.331290+00:00",
+          "market_id": "1.267225661",
+          "selection_id": 91405473,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "price": 1.26,
+          "displayed_amount_gbp": 100,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_RACE_DAY_BASELINE",
+          "race_day_capture": true
+        }
+      ],
+      "source": "Approved Boxing Day form-first paper review.",
+      "pre_publication_check": {
+        "decision": "KEEP",
+        "form_decision": "KEEP",
+        "checked_at": "2026-12-26T09:38:50Z",
+        "source": "Racing API Pro declarations and frozen delayed Betfair Win capture",
+        "notes": "Target and named rivals were active. Late price checks are pending."
+      },
+      "day_review_decision": "KEEP",
+      "day_review_reason": "Keep at 1.28 or shorter if Lilly Lux stays in and the going and pace case hold.",
+      "day_review_non_runners": [],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "pre_off_checkpoint_times_gmt": {
+        "t_minus_10": "13:53",
+        "t_minus_3": "14:00"
+      },
+      "estimated_win_probability_upper_percent": 74,
+      "estimated_lay_edge_pp_at_upper": 4.33,
+      "form_confidence": "Medium",
+      "reassessment_trigger": "Keep at 1.28 or shorter if Lilly Lux stays in and the going and pace case hold.",
+      "estimated_win_probability_percent_range": [
+        62,
+        74
+      ],
+      "estimated_lay_edge_pp_range": [
+        4.33,
+        16.33
+      ],
+      "price_approved_at": "2026-12-26T09:38:50Z",
+      "price_approval_text": "Approve, add to the app please",
+      "booked_at": "2026-12-26T09:38:50Z",
+      "booking_type": "PRE_OFF",
+      "simulation": {
+        "liability_gbp": 500,
+        "commission_rate": 0.06,
+        "required_stake_gbp": 1923.076923076923,
+        "displayed_stake_gbp": 1923.07,
+        "potential_net_profit_gbp": 1807.6923076923076,
+        "failure_gbp": -500,
+        "nr_gbp": 0,
+        "full_stake_match_verified": false,
+        "value_status": "SUPPORTED_FORM_ESTIMATE",
+        "accounting_basis": "ACTUAL_DELAYED_API_QUOTE_PAPER_TRIAL_ASSUMED_FULL_STAKE_NOT_VERIFIED_FILL",
+        "displayed_liability_gbp": 26
+      },
+      "unbooked_simulation_modes": [
+        "fixed",
+        "manual"
+      ]
+    }
+  ],
+  "competition_watchlist": [],
+  "pre_off_revisions": [],
+  "superseded_picks": [],
+  "retrospective_picks": []
+}

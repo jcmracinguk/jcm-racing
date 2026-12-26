@@ -38867,6 +38867,638 @@
       "margin_verification_status": "WEBSITE_CONFIRMED",
       "placing": "3rd",
       "winner": "Duc De Kent"
+    },
+    {
+      "date": "2026-12-26",
+      "race_date": "2026-12-26",
+      "horse": "Forager",
+      "horse_id": "hrs_412693386",
+      "race_id": "rac_32308595761",
+      "course": "Lingfield (AW)",
+      "country": "Great Britain",
+      "off_time_uk": "13:25",
+      "scheduled_off_dt": "2026-12-26T13:25:00+00:00",
+      "race_name": "Midnite: Built For 2026 Not 2006 Handicap",
+      "going": "Standard",
+      "surface": "AW",
+      "field_size": 7,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-26/lingfield/racecard/955247/midnite-built-for-2026-not-2006-handicap",
+      "sporting_life_race_id": "955247",
+      "racecard_verified_at": "2026-12-26T09:38:50Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-26",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2026-12-26T09:32:44Z",
+      "added_at": "2026-12-26T09:38:50Z",
+      "user_approved_at": "2026-12-26T09:38:50Z",
+      "user_approval_text": "Approve, add to the app please",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
+      "price_review_stage": "APPROVED_WATCHLIST_PUBLICATION",
+      "result_status": "PENDING",
+      "researchOnly": true,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "reason": "She weakened late after racing handy in two Wolverhampton 5f runs. Diomed Spirit won over this course and distance and Ruby’s Profit can dictate with a 7 lb claim.",
+      "counterargument": "A clean first run from stall three on Polytrack could revive the winning handy ride she showed at Bath.",
+      "original_pre_race_assessment": "She weakened late after racing handy in two Wolverhampton 5f runs. Diomed Spirit won over this course and distance and Ruby’s Profit can dictate with a 7 lb claim. A clean first run from stall three on Polytrack could revive the winning handy ride she showed at Bath.",
+      "identified_challengers": [
+        "Diomed Spirit",
+        "Ruby's Profit",
+        "Saffron Dandy",
+        "Cayman Tai"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Diomed Spirit",
+          "horse_id": "hrs_30123499"
+        },
+        {
+          "rank": 2,
+          "horse": "Ruby's Profit",
+          "horse_id": "hrs_39060497"
+        },
+        {
+          "rank": 3,
+          "horse": "Saffron Dandy",
+          "horse_id": "hrs_51897629"
+        },
+        {
+          "rank": 4,
+          "horse": "Cayman Tai",
+          "horse_id": "hrs_39191495"
+        }
+      ],
+      "selection_reason": {
+        "summary": "She weakened late after racing handy in two Wolverhampton 5f runs. Diomed Spirit won over this course and distance and Ruby’s Profit can dictate with a 7 lb claim.",
+        "counterargument": "A clean first run from stall three on Polytrack could revive the winning handy ride she showed at Bath.",
+        "challengers": [
+          "Diomed Spirit",
+          "Ruby's Profit",
+          "Saffron Dandy",
+          "Cayman Tai"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Diomed Spirit",
+            "horse_id": "hrs_30123499"
+          },
+          {
+            "rank": 2,
+            "horse": "Ruby's Profit",
+            "horse_id": "hrs_39060497"
+          },
+          {
+            "rank": 3,
+            "horse": "Saffron Dandy",
+            "horse_id": "hrs_51897629"
+          },
+          {
+            "rank": 4,
+            "horse": "Cayman Tai",
+            "horse_id": "hrs_39191495"
+          }
+        ],
+        "checked_at": "2026-12-26T09:38:50Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": 3,
+      "exchange_lay_rank": 1,
+      "odds_tag": "££",
+      "lay_odds": 4.1,
+      "indicative_lay_odds": 4.1,
+      "available_stake_gbp": 21.92,
+      "displayed_stake_coverage_percent": 27.18,
+      "price_observed_at": "2026-12-26T09:22:14.026355+00:00",
+      "commission_adjusted_break_even_probability_percent": 23.27,
+      "betfair_win_market_id": "1.267226053",
+      "betfair_selection_id": 410529,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.267226053",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "0af81e3a143fe46e8d2d4da7a94b12bffe1fecf1",
+        "snapshot_blob_sha": "3e5ba8c1fa8391e822f5eb310a18f4d8ba18359e",
+        "started_at_utc": "2026-12-26T09:22:13.188559+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-26T09:22:14.732240+00:00",
+        "retrieved_at_utc": "2026-12-26T09:22:14.026355+00:00",
+        "retrieved_at": "2026-12-26T09:22:14.026355+00:00",
+        "market_id": "1.267226053",
+        "selection_id": 410529,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "price": 4.1,
+        "displayed_amount_gbp": 21.92,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_WATCHLIST_PUBLICATION",
+        "race_day_capture": true
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "0af81e3a143fe46e8d2d4da7a94b12bffe1fecf1",
+          "snapshot_blob_sha": "3e5ba8c1fa8391e822f5eb310a18f4d8ba18359e",
+          "started_at_utc": "2026-12-26T09:22:13.188559+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-26T09:22:14.732240+00:00",
+          "retrieved_at_utc": "2026-12-26T09:22:14.026355+00:00",
+          "retrieved_at": "2026-12-26T09:22:14.026355+00:00",
+          "market_id": "1.267226053",
+          "selection_id": 410529,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "price": 4.1,
+          "displayed_amount_gbp": 21.92,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_WATCHLIST_PUBLICATION",
+          "race_day_capture": true
+        }
+      ],
+      "source": "Approved Boxing Day form-first paper review.",
+      "pre_publication_check": {
+        "decision": "WATCHLIST",
+        "form_decision": "WATCHLIST",
+        "checked_at": "2026-12-26T09:38:50Z",
+        "source": "Racing API Pro declarations and frozen delayed Betfair Win capture",
+        "notes": "Target and named rivals were active. Late price checks are pending."
+      },
+      "day_review_decision": "WATCHLIST",
+      "day_review_reason": "Reassess at 3.95 or shorter if the named opposition, pace and claims hold.",
+      "day_review_non_runners": [
+        "Almaty Star"
+      ],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "pre_off_checkpoint_times_gmt": {
+        "t_minus_10": "13:15",
+        "t_minus_3": "13:22"
+      },
+      "estimated_win_probability_upper_percent": 22,
+      "estimated_lay_edge_pp_at_upper": 1.27,
+      "form_confidence": "Provisional",
+      "reassessment_trigger": "Reassess at 3.95 or shorter if the named opposition, pace and claims hold.",
+      "watchlist_test": "She weakened late after racing handy in two Wolverhampton 5f runs. Diomed Spirit won over this course and distance and Ruby’s Profit can dictate with a 7 lb claim.",
+      "watchlist_assessment": {
+        "reasons": [
+          "She weakened late after racing handy in two Wolverhampton 5f runs. Diomed Spirit won over this course and distance and Ruby’s Profit can dictate with a 7 lb claim."
+        ],
+        "plain_reasons": [
+          "She weakened late after racing handy in two Wolverhampton 5f runs. Diomed Spirit won over this course and distance and Ruby’s Profit can dictate with a 7 lb claim."
+        ],
+        "counterarguments": [
+          "A clean first run from stall three on Polytrack could revive the winning handy ride she showed at Bath."
+        ],
+        "why_not_pick": [
+          "The +1.27 pp edge falls short of the 2 pp Pick cushion.",
+          "Reassess at 3.95 or shorter if the named opposition, pace and claims hold."
+        ]
+      },
+      "paper_booking_status": "UNBOOKED",
+      "watchlist_trial_pass": "ORDINARY",
+      "paper_replay": {
+        "liability_gbp": 250,
+        "commission_rate": 0.06,
+        "displayed_stake_gbp": 80.64,
+        "potential_net_profit_gbp": 75.80645161290323
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "race_date": "2026-12-26",
+      "horse": "Macanudo",
+      "horse_id": "hrs_35767543",
+      "race_id": "rac_32308646123",
+      "course": "Wolverhampton (AW)",
+      "country": "Great Britain",
+      "off_time_uk": "15:29",
+      "scheduled_off_dt": "2026-12-26T15:29:00+00:00",
+      "race_name": "Midnite Ain't Your Grandad's Bookie Handicap",
+      "going": "Standard",
+      "surface": "AW",
+      "field_size": 6,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-26/wolverhampton/racecard/955232/midnite-ain-t-your-grandad-s-bookie-handicap",
+      "sporting_life_race_id": "955232",
+      "racecard_verified_at": "2026-12-26T09:38:50Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-26",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2026-12-26T09:32:44Z",
+      "added_at": "2026-12-26T09:38:50Z",
+      "user_approved_at": "2026-12-26T09:38:50Z",
+      "user_approval_text": "Approve, add to the app please",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
+      "price_review_stage": "APPROVED_WATCHLIST_PUBLICATION",
+      "result_status": "PENDING",
+      "researchOnly": true,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "reason": "Let’s Go Hugo closed past Macanudo over this course and distance on 14 December. Level Up can deny him a clear lead and Gustav Graves has demonstrated a late run.",
+      "counterargument": "He made all over 6f here on Tuesday. A clean lead remains a plausible winning route and he can also challenge from cover.",
+      "original_pre_race_assessment": "Let’s Go Hugo closed past Macanudo over this course and distance on 14 December. Level Up can deny him a clear lead and Gustav Graves has demonstrated a late run. He made all over 6f here on Tuesday. A clean lead remains a plausible winning route and he can also challenge from cover.",
+      "identified_challengers": [
+        "Let's Go Hugo",
+        "Level Up",
+        "Gustav Graves"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Let's Go Hugo",
+          "horse_id": "hrs_29748740"
+        },
+        {
+          "rank": 2,
+          "horse": "Level Up",
+          "horse_id": "hrs_25810869"
+        },
+        {
+          "rank": 3,
+          "horse": "Gustav Graves",
+          "horse_id": "hrs_24698562"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Let’s Go Hugo closed past Macanudo over this course and distance on 14 December. Level Up can deny him a clear lead and Gustav Graves has demonstrated a late run.",
+        "counterargument": "He made all over 6f here on Tuesday. A clean lead remains a plausible winning route and he can also challenge from cover.",
+        "challengers": [
+          "Let's Go Hugo",
+          "Level Up",
+          "Gustav Graves"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Let's Go Hugo",
+            "horse_id": "hrs_29748740"
+          },
+          {
+            "rank": 2,
+            "horse": "Level Up",
+            "horse_id": "hrs_25810869"
+          },
+          {
+            "rank": 3,
+            "horse": "Gustav Graves",
+            "horse_id": "hrs_24698562"
+          }
+        ],
+        "checked_at": "2026-12-26T09:38:50Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": 2,
+      "exchange_lay_rank": 1,
+      "odds_tag": "£",
+      "lay_odds": 2.6,
+      "indicative_lay_odds": 2.6,
+      "available_stake_gbp": 11,
+      "displayed_stake_coverage_percent": 7.04,
+      "price_observed_at": "2026-12-26T09:22:14.533019+00:00",
+      "commission_adjusted_break_even_probability_percent": 37.01,
+      "betfair_win_market_id": "1.267225830",
+      "betfair_selection_id": 57047843,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.267225830",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "0af81e3a143fe46e8d2d4da7a94b12bffe1fecf1",
+        "snapshot_blob_sha": "3e5ba8c1fa8391e822f5eb310a18f4d8ba18359e",
+        "started_at_utc": "2026-12-26T09:22:13.188559+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-26T09:22:14.732240+00:00",
+        "retrieved_at_utc": "2026-12-26T09:22:14.533019+00:00",
+        "retrieved_at": "2026-12-26T09:22:14.533019+00:00",
+        "market_id": "1.267225830",
+        "selection_id": 57047843,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "price": 2.6,
+        "displayed_amount_gbp": 11,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_WATCHLIST_PUBLICATION",
+        "race_day_capture": true
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "0af81e3a143fe46e8d2d4da7a94b12bffe1fecf1",
+          "snapshot_blob_sha": "3e5ba8c1fa8391e822f5eb310a18f4d8ba18359e",
+          "started_at_utc": "2026-12-26T09:22:13.188559+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-26T09:22:14.732240+00:00",
+          "retrieved_at_utc": "2026-12-26T09:22:14.533019+00:00",
+          "retrieved_at": "2026-12-26T09:22:14.533019+00:00",
+          "market_id": "1.267225830",
+          "selection_id": 57047843,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "price": 2.6,
+          "displayed_amount_gbp": 11,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_WATCHLIST_PUBLICATION",
+          "race_day_capture": true
+        }
+      ],
+      "source": "Approved Boxing Day form-first paper review.",
+      "pre_publication_check": {
+        "decision": "WATCHLIST",
+        "form_decision": "WATCHLIST",
+        "checked_at": "2026-12-26T09:38:50Z",
+        "source": "Racing API Pro declarations and frozen delayed Betfair Win capture",
+        "notes": "Target and named rivals were active. Late price checks are pending."
+      },
+      "day_review_decision": "WATCHLIST",
+      "day_review_reason": "Reassess at 2.52 or shorter with both opposition routes intact. Recheck if Level Up or Let’s Go Hugo comes out.",
+      "day_review_non_runners": [],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "pre_off_checkpoint_times_gmt": {
+        "t_minus_10": "15:19",
+        "t_minus_3": "15:26"
+      },
+      "estimated_win_probability_upper_percent": 36,
+      "estimated_lay_edge_pp_at_upper": 1.01,
+      "form_confidence": "Provisional",
+      "reassessment_trigger": "Reassess at 2.52 or shorter with both opposition routes intact. Recheck if Level Up or Let’s Go Hugo comes out.",
+      "watchlist_test": "Let’s Go Hugo closed past Macanudo over this course and distance on 14 December. Level Up can deny him a clear lead and Gustav Graves has demonstrated a late run.",
+      "watchlist_assessment": {
+        "reasons": [
+          "Let’s Go Hugo closed past Macanudo over this course and distance on 14 December. Level Up can deny him a clear lead and Gustav Graves has demonstrated a late run."
+        ],
+        "plain_reasons": [
+          "Let’s Go Hugo closed past Macanudo over this course and distance on 14 December. Level Up can deny him a clear lead and Gustav Graves has demonstrated a late run."
+        ],
+        "counterarguments": [
+          "He made all over 6f here on Tuesday. A clean lead remains a plausible winning route and he can also challenge from cover."
+        ],
+        "why_not_pick": [
+          "The +1.01 pp edge falls short of the 2 pp Pick cushion.",
+          "Reassess at 2.52 or shorter with both opposition routes intact. Recheck if Level Up or Let’s Go Hugo comes out."
+        ]
+      },
+      "paper_booking_status": "UNBOOKED",
+      "watchlist_trial_pass": "ORDINARY",
+      "paper_replay": {
+        "liability_gbp": 250,
+        "commission_rate": 0.06,
+        "displayed_stake_gbp": 156.25,
+        "potential_net_profit_gbp": 146.875
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "race_date": "2026-12-26",
+      "horse": "Caledonian",
+      "horse_id": "hrs_43228864",
+      "race_id": "rac_32308603509",
+      "course": "Lingfield (AW)",
+      "country": "Great Britain",
+      "off_time_uk": "15:39",
+      "scheduled_off_dt": "2026-12-26T15:39:00+00:00",
+      "race_name": "Make The Move To Midnite Handicap",
+      "going": "Standard",
+      "surface": "AW",
+      "field_size": 7,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-26/lingfield/racecard/955486/make-the-move-to-midnite-handicap",
+      "sporting_life_race_id": "955486",
+      "racecard_verified_at": "2026-12-26T09:38:50Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-26",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2026-12-26T09:32:44Z",
+      "added_at": "2026-12-26T09:38:50Z",
+      "user_approved_at": "2026-12-26T09:38:50Z",
+      "user_approval_text": "Approve, add to the app please",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
+      "price_review_stage": "APPROVED_WATCHLIST_PUBLICATION",
+      "result_status": "PENDING",
+      "researchOnly": true,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "reason": "He faded late when third here over 1m2f last time. Educator and Appier have recent 1m4f evidence. Champion Lawman has made all at that trip at Kempton.",
+      "counterargument": "He won here over 1m2f from handy and can save ground from stall one with a 5 lb claim.",
+      "original_pre_race_assessment": "He faded late when third here over 1m2f last time. Educator and Appier have recent 1m4f evidence. Champion Lawman has made all at that trip at Kempton. He won here over 1m2f from handy and can save ground from stall one with a 5 lb claim.",
+      "identified_challengers": [
+        "Educator",
+        "Appier",
+        "Champion Lawman"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Educator",
+          "horse_id": "hrs_26036332"
+        },
+        {
+          "rank": 2,
+          "horse": "Appier",
+          "horse_id": "hrs_25427731"
+        },
+        {
+          "rank": 3,
+          "horse": "Champion Lawman",
+          "horse_id": "hrs_52236177"
+        }
+      ],
+      "selection_reason": {
+        "summary": "He faded late when third here over 1m2f last time. Educator and Appier have recent 1m4f evidence. Champion Lawman has made all at that trip at Kempton.",
+        "counterargument": "He won here over 1m2f from handy and can save ground from stall one with a 5 lb claim.",
+        "challengers": [
+          "Educator",
+          "Appier",
+          "Champion Lawman"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Educator",
+            "horse_id": "hrs_26036332"
+          },
+          {
+            "rank": 2,
+            "horse": "Appier",
+            "horse_id": "hrs_25427731"
+          },
+          {
+            "rank": 3,
+            "horse": "Champion Lawman",
+            "horse_id": "hrs_52236177"
+          }
+        ],
+        "checked_at": "2026-12-26T09:38:50Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": 3,
+      "exchange_lay_rank": 1,
+      "odds_tag": "££",
+      "lay_odds": 3.2,
+      "indicative_lay_odds": 3.2,
+      "available_stake_gbp": 20,
+      "displayed_stake_coverage_percent": 17.6,
+      "price_observed_at": "2026-12-26T09:22:14.533019+00:00",
+      "commission_adjusted_break_even_probability_percent": 29.94,
+      "betfair_win_market_id": "1.267226078",
+      "betfair_selection_id": 598780,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.267226078",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "0af81e3a143fe46e8d2d4da7a94b12bffe1fecf1",
+        "snapshot_blob_sha": "3e5ba8c1fa8391e822f5eb310a18f4d8ba18359e",
+        "started_at_utc": "2026-12-26T09:22:13.188559+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-26T09:22:14.732240+00:00",
+        "retrieved_at_utc": "2026-12-26T09:22:14.533019+00:00",
+        "retrieved_at": "2026-12-26T09:22:14.533019+00:00",
+        "market_id": "1.267226078",
+        "selection_id": 598780,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "price": 3.2,
+        "displayed_amount_gbp": 20,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "APPROVED_WATCHLIST_PUBLICATION",
+        "race_day_capture": true
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "0af81e3a143fe46e8d2d4da7a94b12bffe1fecf1",
+          "snapshot_blob_sha": "3e5ba8c1fa8391e822f5eb310a18f4d8ba18359e",
+          "started_at_utc": "2026-12-26T09:22:13.188559+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-26T09:22:14.732240+00:00",
+          "retrieved_at_utc": "2026-12-26T09:22:14.533019+00:00",
+          "retrieved_at": "2026-12-26T09:22:14.533019+00:00",
+          "market_id": "1.267226078",
+          "selection_id": 598780,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "price": 3.2,
+          "displayed_amount_gbp": 20,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "APPROVED_WATCHLIST_PUBLICATION",
+          "race_day_capture": true
+        }
+      ],
+      "source": "Approved Boxing Day form-first paper review.",
+      "pre_publication_check": {
+        "decision": "WATCHLIST",
+        "form_decision": "WATCHLIST",
+        "checked_at": "2026-12-26T09:38:50Z",
+        "source": "Racing API Pro declarations and frozen delayed Betfair Win capture",
+        "notes": "Target and named rivals were active. Late price checks are pending."
+      },
+      "day_review_decision": "WATCHLIST",
+      "day_review_reason": "Reassess at 3.10 or shorter if the pace and stamina test remain intact.",
+      "day_review_non_runners": [],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "pre_off_checkpoint_times_gmt": {
+        "t_minus_10": "15:29",
+        "t_minus_3": "15:36"
+      },
+      "estimated_win_probability_upper_percent": 28.5,
+      "estimated_lay_edge_pp_at_upper": 1.44,
+      "form_confidence": "Provisional",
+      "reassessment_trigger": "Reassess at 3.10 or shorter if the pace and stamina test remain intact.",
+      "watchlist_test": "He faded late when third here over 1m2f last time. Educator and Appier have recent 1m4f evidence. Champion Lawman has made all at that trip at Kempton.",
+      "watchlist_assessment": {
+        "reasons": [
+          "He faded late when third here over 1m2f last time. Educator and Appier have recent 1m4f evidence. Champion Lawman has made all at that trip at Kempton."
+        ],
+        "plain_reasons": [
+          "He faded late when third here over 1m2f last time. Educator and Appier have recent 1m4f evidence. Champion Lawman has made all at that trip at Kempton."
+        ],
+        "counterarguments": [
+          "He won here over 1m2f from handy and can save ground from stall one with a 5 lb claim."
+        ],
+        "why_not_pick": [
+          "The +1.44 pp edge falls short of the 2 pp Pick cushion.",
+          "Reassess at 3.10 or shorter if the pace and stamina test remain intact."
+        ]
+      },
+      "paper_booking_status": "UNBOOKED",
+      "watchlist_trial_pass": "ORDINARY",
+      "paper_replay": {
+        "liability_gbp": 250,
+        "commission_rate": 0.06,
+        "displayed_stake_gbp": 113.63,
+        "potential_net_profit_gbp": 106.8181818181818
+      }
     }
   ]
 }
