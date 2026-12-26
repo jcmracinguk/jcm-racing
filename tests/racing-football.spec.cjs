@@ -243,7 +243,7 @@ test('UK and International have full-width tiles and show profit only inside eac
  await expectRaceInformation(page,'https://www.attheraces.com/racecard/Lyon-Parilly/28-November-2026/1252');
  await page.getByRole('button',{name:'Close details'}).click();
  await page.getByRole('button',{name:/Cosmic Speed/}).click();
- await expectRaceInformation(page,'https://www.betfair.com/exchange/plus/horse-racing/market/1.266096018');
+ await expectRaceInformation(page,'https://www.sportinglife.com/racing/racecards/2026-11-28/turffontein/racecard/951120/konica-minolta-sa-pinnacle-stakes');
  await page.getByRole('button',{name:'Close details'}).click();
  await page.getByRole('button',{name:'Return to JCM Hub'}).click();
  await page.locator('#jcm-hub .jcm-sport-switch').click();
