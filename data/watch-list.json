@@ -39185,7 +39185,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
       "price_review_stage": "APPROVED_WATCHLIST_PUBLICATION",
-      "result_status": "PENDING",
+      "result_status": "LOSS",
       "researchOnly": true,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -39363,7 +39363,70 @@
         "commission_rate": 0.06,
         "displayed_stake_gbp": 156.25,
         "potential_net_profit_gbp": 146.875
-      }
+      },
+      "position": "1",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-26",
+      "result_off_time_uk": "15:29",
+      "result_course": "Wolverhampton (AW)",
+      "result_horse": "Macanudo",
+      "result_off_dt": "2026-12-26T15:29:00+00:00",
+      "result_retrieved_at": "2026-12-26T15:40:45.752839Z",
+      "result_race_id": "rac_32308646123",
+      "result_horse_id": "hrs_35767543",
+      "result_website_race_id": "955232",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-26/wolverhampton/955232/midnite-aint-your-grandads-bookie-handicap",
+      "result_non_runners": [],
+      "result_website_horse_id": "1105711",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "¾",
+      "selected_beaten_lengths": null,
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Macanudo",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Lieutenant Kije",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "0.75"
+        },
+        {
+          "position": "3",
+          "horse": "Gustav Graves",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "2"
+        },
+        {
+          "position": "4",
+          "horse": "Let's Go Hugo",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "2.75"
+        },
+        {
+          "position": "5",
+          "horse": "Level Up",
+          "margin_from_previous": "1 ½",
+          "cumulative_beaten_lengths": "4.25"
+        },
+        {
+          "position": "6",
+          "horse": "Son Of Astar",
+          "margin_from_previous": "4 ½",
+          "cumulative_beaten_lengths": "8.75"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-26/wolverhampton/955232/midnite-aint-your-grandads-bookie-handicap",
+      "margin_retrieved_at": "2026-12-26T15:40:45.752839Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "1st",
+      "winner": "Macanudo"
     },
     {
       "date": "2026-12-26",
