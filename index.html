@@ -1,12 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><title>JCM | Favourite Vulnerability</title><meta name="jcm-app-version" content="2026-11-16-rounded-profit"><meta name="description" content="JCM Favourite Vulnerability — UK & Ireland racing research dashboard"><link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png"><link rel="manifest" href="./manifest.webmanifest"><meta name="theme-color" content="#121626"><style>
 html { color-scheme: dark; background-color: #121626; }
-html[data-region="international"] { background-color: #0d3032; }
-</style><script>
-if (new URLSearchParams(location.search).get('region') === 'international') {
- document.documentElement.dataset.region = 'international';
- document.querySelector('meta[name="theme-color"]').content = '#0d3032';
-}
-</script><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="JCM Racing"><link rel="stylesheet" href="scripts/jcm-shell.css?v=20261217-bank-history"><link rel="stylesheet" href="scripts/sport-switch.css?v=20261116-weekly-profit-switch-fix">
+</style><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="JCM Racing"><link rel="stylesheet" href="scripts/jcm-shell.css?v=20261217-bank-history">
 <style>#jcm-official-panel .jcm-research-row.jcm-competition-watchlist{border-color:#edbd57}.jcm-competition-watchlist .jcm-confidence.low{background:#70521b;border-color:#edbd57}</style>
 <style>
 #jcm-field-test{max-width:900px;margin:18px auto;padding:0 16px}#jcm-field-test[hidden]{display:none!important}.jcm-ft-wrap{border:1px solid #77623a;background:#202b3e;border-radius:14px;padding:16px}.jcm-ft-wrap h2{margin:0 0 7px;color:#ffd700;font-size:18px}.jcm-ft-note{font-size:12px;line-height:1.6;color:#d4dce9}.jcm-ft-card{background:#182336;border:1px solid #42516b;border-radius:10px;margin:9px 0;padding:12px;display:flex;align-items:center;justify-content:space-between;gap:10px}.jcm-ft-name{font-weight:800}.jcm-ft-where{color:#d0d9e6;font-size:12px;margin-top:4px}.jcm-ft-rating{white-space:nowrap;color:#fff;background:#42506a;padding:7px;border-radius:7px;font-size:12px;font-weight:800}.jcm-ft-hub{border:1px solid #77623a!important}
@@ -76,7 +70,7 @@ if (new URLSearchParams(location.search).get('region') === 'international') {
  0%,100%{box-shadow:0 0 0 1px var(--gold)}
  50%{box-shadow:0 0 0 1px var(--gold),0 0 12px rgba(255,215,0,.28)}
 }
-</style><link rel="stylesheet" href="scripts/international.css?v=20261127-parity"></head><body data-sport="racing"><header><div class="head"><div class="brand"><div class="identity"><img alt="JCM logo" src="./jcm-logo.svg"><div class="jcm-tagline">Better, informed</div></div><select id="date" aria-label="Racing date"><option value="2026-11-27">27th Nov-26</option><option value="2026-11-26">26th Nov-26</option><option value="2026-11-25">25th Nov-26</option><option value="2026-11-24">24th Nov-26</option><option value="2026-11-23">23rd Nov-26</option><option value="2026-11-22">22nd Nov-26</option><option value="2026-11-21">21st Nov-26</option><option value="2026-11-20">20th Nov-26</option><option value="2026-11-19">19th Nov-26</option><option value="2026-11-18">18th Nov-26</option><option value="2026-11-17">17th Nov-26</option><option value="2026-11-16">16th Nov-26</option><option value="2026-11-14">14th Nov-26</option><option value="2026-11-13">13th Nov-26</option><option value="2026-11-12">12th Nov-26</option><option value="2026-11-11">11th Nov-26</option><option value="2026-11-10">10th Nov-26</option><option value="2026-11-09">9th Nov-26</option><option value="2026-11-07">7th Nov-26</option><option value="2026-11-06">6th Nov-26</option></select></div><div class="metrics"><div class="metric"><strong>—</strong><small>OVERALL RESEARCH RESULTS</small></div><div class="metric"><strong>—</strong><small>WINS</small></div><div class="metric"><strong>—</strong><small>LOSSES</small></div><div class="metric"><strong>—</strong><small>NR</small></div></div></div></header><main></main><script src="scripts/racing-data.js?v=20261219-commission"></script><script>
+</style></head><body data-sport="racing"><header><div class="head"><div class="brand"><div class="identity"><img alt="JCM logo" src="./jcm-logo.svg"><div class="jcm-tagline">Better, informed</div></div><select id="date" aria-label="Racing date"><option value="2026-11-27">27th Nov-26</option><option value="2026-11-26">26th Nov-26</option><option value="2026-11-25">25th Nov-26</option><option value="2026-11-24">24th Nov-26</option><option value="2026-11-23">23rd Nov-26</option><option value="2026-11-22">22nd Nov-26</option><option value="2026-11-21">21st Nov-26</option><option value="2026-11-20">20th Nov-26</option><option value="2026-11-19">19th Nov-26</option><option value="2026-11-18">18th Nov-26</option><option value="2026-11-17">17th Nov-26</option><option value="2026-11-16">16th Nov-26</option><option value="2026-11-14">14th Nov-26</option><option value="2026-11-13">13th Nov-26</option><option value="2026-11-12">12th Nov-26</option><option value="2026-11-11">11th Nov-26</option><option value="2026-11-10">10th Nov-26</option><option value="2026-11-09">9th Nov-26</option><option value="2026-11-07">7th Nov-26</option><option value="2026-11-06">6th Nov-26</option></select></div><div class="metrics"><div class="metric"><strong>—</strong><small>OVERALL RESEARCH RESULTS</small></div><div class="metric"><strong>—</strong><small>WINS</small></div><div class="metric"><strong>—</strong><small>LOSSES</small></div><div class="metric"><strong>—</strong><small>NR</small></div></div></div></header><main></main><script src="scripts/racing-data.js?v=20261226-uk"></script><script>
 /* Presentation-only redesign; original results and audit data are preserved. */
 const streakTile=id=>'<span id="'+id+'" class="jcm-streak">'+
  '<span class="jcm-streak-line"><strong>— In A Row</strong><span class="jcm-streak-fires" aria-hidden="true"></span>'+
@@ -151,7 +145,7 @@ const jcmEscapeHtml=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&l
  hub.innerHTML=`<div class="jcm-hub-inner">
   <div class="jcm-hub-top">
    ${logo?'<img class="jcm-hub-mark" alt="JCM" src="'+logo.getAttribute('src')+'">':''}
-   <div><div class="jcm-hub-eyebrow">JCM Racing</div><h1 class="jcm-hub-title">${window.jcmInternational?'International':'UK'}</h1></div>
+   <div><div class="jcm-hub-eyebrow">JCM Racing</div><h1 class="jcm-hub-title">UK</h1></div>
   </div>
   <div class="jcm-hub-primary">
    <button type="button" class="jcm-hub-tile jcm-today-link" data-page="todays-bets" aria-labelledby="jcm-bets-heading" aria-describedby="jcm-bets-subtitle">
@@ -418,7 +412,7 @@ const refreshPickMetrics=window.jcmRefreshPickMetrics=(function(){
  let request;
  async function load(){try{
   const manifest=await window.jcmReadRacingData('data/rated-performance-sources.json');
-  if(manifest.schema_version!==1||!Array.isArray(manifest.sources)||(!window.jcmInternational&&!manifest.sources.length)||new Set(manifest.sources).size!==manifest.sources.length||manifest.sources.some(p=>!/^data\/competition-research-\d{4}-\d{2}-\d{2}\.json$/.test(p)))throw Error('Invalid manifest');
+  if(manifest.schema_version!==1||!Array.isArray(manifest.sources)||!manifest.sources.length||new Set(manifest.sources).size!==manifest.sources.length||manifest.sources.some(p=>!/^data\/competition-research-\d{4}-\d{2}-\d{2}\.json$/.test(p)))throw Error('Invalid manifest');
   const rows=[];const seen=new Set(rows.map(r=>[r.date,r.time,r.course,r.horse].join('|')));
   for(const path of manifest.sources){const d=await window.jcmReadRacingData(path);if(d.schema_version!==1||!Array.isArray(d.high_competition)||!Array.isArray(d.competition_watchlist)||path!=='data/competition-research-'+d.date+'.json')throw Error('Invalid results');
    for(const r of d.high_competition){if(r.race_date!==d.date)throw Error('Wrong result date');const key=[r.race_date,r.off_time_uk,r.course,r.horse].join('|');if(seen.has(key))throw Error('Duplicate result');seen.add(key);if(!window.jcmIsSettledPick(r))continue;rows.push({date:r.race_date,time:r.off_time_uk,course:r.course,horse:r.horse,status:r.result_status});}
@@ -562,7 +556,7 @@ function raceFlag(row){
   Object.keys(flagCountries).find(code=>flagKey(flagCountries[code])===country));
  // The Irish racing jurisdiction includes two courses physically in the UK.
  const code=venue==='downroyal'||venue==='downpatrick'?'gb':explicit??overseasVenues[venue]??
-  (irelandVenues.has(venue)?'ie':window.jcmInternational?null:'gb');
+  (irelandVenues.has(venue)?'ie':'gb');
  return Object.hasOwn(flagCountries,code)?'<img class="jcm-race-flag" src="images/flags/'+code+'.png" alt="'+flagCountries[code]+'" width="15" height="15">':'';
 }
 function raceLocationHtml(row){
@@ -615,7 +609,7 @@ function paint(){
    safe(r.horse)+'</span><span class="jcm-status pending">Form review</span></button>'
   ).join('');
  }
- const showAdvance=!results&&!window.jcmInternational&&today()>='2026-12-01'&&
+ const showAdvance=!results&&today()>='2026-12-01'&&
   Date.now()<Date.parse('2026-12-02T16:40:00Z')&&(day==='2026-12-01'||(day==='2026-12-02'&&!detailRows.length));
  const advanceLink=showAdvance?'<p><a class="jcm-race-action jcm-exchange-link" href="advance-2026-12-02.html">Wednesday 2 December · Advance review</a></p>':'';
  panel.innerHTML='<div class="jcm-panel-heading"><h2>'+title+'</h2></div>'+advanceLink+content;
@@ -742,25 +736,23 @@ async function loadDay(){
  }
  paint();
  try{
-  const international=window.jcmInternational;
-  const [ledger,source]=await Promise.all([
+   const [ledger,source]=await Promise.all([
    showWatchlist?window.jcmWatchList.read():null,
-   international?window.jcmInternationalDays():showPicks?readManifest():null,
+   showPicks?readManifest():null,
   ]);
   if(version!==loadVersion)return;
-  const pickDates=showPicks&&!international?[...originalDates,...source.sources.map(path=>
+  const pickDates=showPicks?[...originalDates,...source.sources.map(path=>
    /^data\/competition-research-(\d{4}-\d{2}-\d{2})\.json$/.exec(path)?.[1]).filter(Boolean)]:[];
   const watchDates=ledger?.entries.map(r=>r.race_date)??[];
-  const dates=[...new Set([today(),...pickDates,...watchDates,...(international?source.map(r=>r.date):[])])].sort().reverse();
+  const dates=[...new Set([today(),...pickDates,...watchDates])].sort().reverse();
   day=dates.includes(requested)?requested:today();
   if(!calculatorView){
    date.replaceChildren(...dates.map(value=>new Option(window.jcmWatchList.dateLabel(value),value)));
    date.value=day;
   }
-  const internationalDay=international?source.find(record=>record.date===day):null;
   const [picks,metadata]=await Promise.all([
-   showPicks&&international?(internationalDay?.picks??[]):pickDates.includes(day)?readPicks(day):[],
-   !calculatorView&&showPicks&&(internationalDay||pickDates.includes(day))?window.jcmReadRacingData('data/result-card-details-'+day+'.json').catch(()=>null):null,
+   pickDates.includes(day)?readPicks(day):[],
+   !calculatorView&&showPicks&&pickDates.includes(day)?window.jcmReadRacingData('data/result-card-details-'+day+'.json').catch(()=>null):null,
   ]);
   if(version!==loadVersion)return;
   const watchRows=(ledger?.entries??[]).filter(r=>r.race_date===day&&!r.retrospective_pick_at).map(row=>({
@@ -769,7 +761,7 @@ async function loadDay(){
   if(view==='watchlist-results'){
    displayWatchMetrics(ledger);
   }
-  researchRows=[...(internationalDay?.research??[])].sort(raceOrder);
+  researchRows=[];
   detailRows=[...picks,...watchRows].filter(r=>!calculatorView||!r.retrospective_pick_at).sort(raceOrder);
   if(!calculatorView&&view!=='todays-bets')detailRows=detailRows.filter(r=>resultView(r).css!=='pending');
   const pickDetails=metadata?.schema_version===1&&metadata.date===day&&Array.isArray(metadata.details)?metadata.details:[];
@@ -787,5 +779,5 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadDay();
 setInterval(()=>{if(!document.hidden)loadDay();},30000);
 loadDay();
 })();
-</script><script src="scripts/fresh-tracker.js?v=20261128-full-width"></script><link rel="stylesheet" href="scripts/bet-builder.css?v=results-refresh-20261024"><script src="scripts/bet-builder.js?v=20261226-watch-profit"></script><link rel="stylesheet" href="scripts/roundup.css?v=1"><script src="scripts/roundup.js?v=1"></script><script src="scripts/sport-switch.js?v=20261129-calculator"></script></body></html>
+</script><script src="scripts/fresh-tracker.js?v=20261128-full-width"></script><link rel="stylesheet" href="scripts/bet-builder.css?v=results-refresh-20261024"><script src="scripts/bet-builder.js?v=20261226-watch-profit"></script><link rel="stylesheet" href="scripts/roundup.css?v=1"><script src="scripts/roundup.js?v=1"></script></body></html>
 

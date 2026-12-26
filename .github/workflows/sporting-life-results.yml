@@ -63,7 +63,7 @@ jobs:
               if git diff --quiet -- data; then
                 published=true
               else
-                git add data/competition-research-*.json data/result-card-details-*.json data/bet-builder-*.json data/watch-list.json data/international-racing.json
+                git add data/competition-research-*.json data/result-card-details-*.json data/bet-builder-*.json data/watch-list.json
                 git commit -m 'Update verified Sporting Life race results'
                 if git push origin HEAD:main; then
                   pages_pending=true

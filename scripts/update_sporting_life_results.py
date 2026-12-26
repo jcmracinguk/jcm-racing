@@ -344,43 +344,6 @@ def settle_watch_list(now, write, links_by_day):
     return changes, pending
 
 
-def settle_international(now, today, write, links_by_day):
-    path = ROOT / 'data' / 'international-racing.json'
-    if not path.exists():
-        return 0, []
-    feed = json.loads(path.read_text())
-    changes, pending = 0, []
-    for day in feed['days']:
-        if not str(today - timedelta(days=3)) <= day['date'] <= str(today):
-            continue
-        for row in day['picks'] + day['watchlist']:
-            if row.get('result_status', 'PENDING') != 'PENDING':
-                continue
-            off = datetime.fromisoformat(row['scheduled_off_dt'])
-            if now < off + RESULT_CHECK_DELAY:
-                continue
-            local = off.astimezone(ZoneInfo('Europe/London'))
-            if local.date().isoformat() != day['date']:
-                pending.append(day['date'] + ' ' + row['horse'] + ': date mismatch')
-                continue
-            entry = dict(row, race_date=day['date'], off_time_uk=local.strftime('%H:%M'))
-            try:
-                url = find_full_result(day['date'], row.get('sporting_life_racecard_url') or row.get('racecard_url'), links_by_day)
-                page, _ = fetch(url)
-                update, detail = result(entry, page, url, now)
-            except (ValueError, KeyError, OSError) as error:
-                pending.append(day['date'] + ' ' + row['horse'] + ': ' + str(error))
-                continue
-            row.update(update, winner=detail['winner'], field_size=detail['field_size'], race_name=detail['race_name'])
-            if row.get('researchOnly'):
-                row['booked_profit_gbp'] = 0
-            changes += 1
-            print(day['date'], row['horse'], 'International', row['result_status'])
-    if write and changes:
-        path.write_text(json.dumps(feed, indent=2, ensure_ascii=False) + '\n')
-    return changes, pending
-
-
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--write', action='store_true')
@@ -498,9 +461,8 @@ def main():
             for target, data in ((path, research), (details_path, details), (builder_path, builder)):
                 target.write_text(json.dumps(data, indent=2, ensure_ascii=False) + '\n')
     watch_changes, watch_pending = settle_watch_list(now, args.write, links_by_day)
-    international_changes, international_pending = settle_international(now, today, args.write, links_by_day)
-    changes += watch_changes + international_changes
-    pending.extend(watch_pending + international_pending)
+    changes += watch_changes
+    pending.extend(watch_pending)
     print(f'{changes} supported changes; write={args.write}')
     for item in pending:
         print('PENDING:', item)
