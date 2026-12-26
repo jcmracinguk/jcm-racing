@@ -38894,7 +38894,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "APPROVED_WATCHLIST_PUBLICATION",
       "price_review_stage": "APPROVED_WATCHLIST_PUBLICATION",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": true,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -39086,7 +39086,78 @@
         "commission_rate": 0.06,
         "displayed_stake_gbp": 80.64,
         "potential_net_profit_gbp": 75.80645161290323
-      }
+      },
+      "position": "2",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-26",
+      "result_off_time_uk": "13:25",
+      "result_course": "Lingfield (AW)",
+      "result_horse": "Forager",
+      "result_off_dt": "2026-12-26T13:25:00+00:00",
+      "result_retrieved_at": "2026-12-26T13:37:50.743603Z",
+      "result_race_id": "rac_32308595761",
+      "result_horse_id": "hrs_412693386",
+      "result_website_race_id": "955247",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-26/lingfield/955247/midnite-built-for-2026-not-2006-handicap",
+      "result_non_runners": [
+        "Almaty Star"
+      ],
+      "result_website_horse_id": "1144278",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "1 ¼",
+      "selected_beaten_lengths": "1.25",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Diomed Spirit",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Forager",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "1.25"
+        },
+        {
+          "position": "3",
+          "horse": "Ruby's Profit",
+          "margin_from_previous": "hd",
+          "cumulative_beaten_lengths": "1.45"
+        },
+        {
+          "position": "4",
+          "horse": "Saffron Dandy",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "2.2"
+        },
+        {
+          "position": "5",
+          "horse": "One And Gone",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "2.5"
+        },
+        {
+          "position": "6",
+          "horse": "Call Margot",
+          "margin_from_previous": "hd",
+          "cumulative_beaten_lengths": "2.7"
+        },
+        {
+          "position": "7",
+          "horse": "Cayman Tai",
+          "margin_from_previous": "hd",
+          "cumulative_beaten_lengths": "2.9"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-26/lingfield/955247/midnite-built-for-2026-not-2006-handicap",
+      "margin_retrieved_at": "2026-12-26T13:37:50.743603Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "2nd",
+      "winner": "Diomed Spirit"
     },
     {
       "date": "2026-12-26",
