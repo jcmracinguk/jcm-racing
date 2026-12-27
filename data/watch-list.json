@@ -41102,7 +41102,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "STANDING_APP_PUBLICATION",
       "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -41284,7 +41284,64 @@
         "commission_rate": 0.06,
         "displayed_stake_gbp": 64.1,
         "potential_net_profit_gbp": 60.256410256410255
-      }
+      },
+      "position": "4",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-27",
+      "result_off_time_uk": "14:05",
+      "result_course": "Hereford",
+      "result_horse": "Pigeon Forge",
+      "result_off_dt": "2026-12-27T14:05:00+00:00",
+      "result_retrieved_at": "2026-12-27T14:23:10.188678Z",
+      "result_race_id": "rac_32308663556",
+      "result_horse_id": "hrs_52236667",
+      "result_website_race_id": "955261",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-27/hereford/955261/bettom-new-betting-site-mares-handicap-hurdle",
+      "result_non_runners": [],
+      "result_website_horse_id": "1210784",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "8 ½",
+      "selected_beaten_lengths": "44.5",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Diamond Grace",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Katie's Melody",
+          "margin_from_previous": "8 ½",
+          "cumulative_beaten_lengths": "8.5"
+        },
+        {
+          "position": "3",
+          "horse": "Windsor Blue",
+          "margin_from_previous": "13",
+          "cumulative_beaten_lengths": "21.5"
+        },
+        {
+          "position": "4",
+          "horse": "Pigeon Forge",
+          "margin_from_previous": "23",
+          "cumulative_beaten_lengths": "44.5"
+        },
+        {
+          "position": "5",
+          "horse": "Delta Blues Belle",
+          "margin_from_previous": "7",
+          "cumulative_beaten_lengths": "51.5"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-27/hereford/955261/bettom-new-betting-site-mares-handicap-hurdle",
+      "margin_retrieved_at": "2026-12-27T14:23:10.188678Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "4th",
+      "winner": "Diamond Grace"
     },
     {
       "date": "2026-12-27",
