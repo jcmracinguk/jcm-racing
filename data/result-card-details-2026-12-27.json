@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-27",
+  "details": [
+    {
+      "date": "2026-12-27",
+      "race_date": "2026-12-27",
+      "horse": "Ostrava du Berlais",
+      "horse_id": "hrs_26740252",
+      "race_id": "rac_32308661619",
+      "course": "Hereford",
+      "country": "Great Britain",
+      "off_time_uk": "13:30",
+      "scheduled_off_dt": "2026-12-27T13:30:00+00:00",
+      "race_name": "BetTOM Bet £10 Get £10 Mares' Handicap Chase (GBB Race)",
+      "going": "GOOD TO SOFT",
+      "surface": "Turf",
+      "field_size": 8,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-27/hereford/racecard/955260/bettom-bet-10-pound-get-10-pound-mares-handicap-chase-gbb-race",
+      "sporting_life_race_id": "955260",
+      "racecard_verified_at": "2026-12-27T11:38:58Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-27",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2026-12-27T11:16:39Z",
+      "added_at": "2026-12-27T11:38:58Z",
+      "user_approved_at": "2026-12-27T11:38:58Z",
+      "user_approval_text": "Standing authority granted 27 December: publish immediately without confirmation; publication only.",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "STANDING_APP_PUBLICATION",
+      "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "selection",
+      "original_status": "Selection",
+      "display_status": "Selection",
+      "selection_status": "SELECTION",
+      "original_assessment": "Discretionary daily selection — strict method PASS; edge unproven",
+      "reason": "DISCRETIONARY PICK OF THE DAY — edge unproven. Two wins from 18 archived chases, both under 2m3f; 0/7 at 4,400 yards or longer. Faded after last when fourth, 22.75L beaten over 3m at Exeter. Subtle Fortune won here over 3m1f, Presenting Doy was second by 0.2L over 3m, and Overabottleofred has two near-3m wins.",
+      "counterargument": "OR97 and 140lb after claim, encouraging 2m3f second after wind surgery; reduced mark and resurgent stable could restore form. The original strict-method verdict was Pass; the 21.86% qualifying upper remains unproven.",
+      "original_pre_race_assessment": "DISCRETIONARY PICK OF THE DAY — edge unproven. Two wins from 18 archived chases, both under 2m3f; 0/7 at 4,400 yards or longer. Faded after last when fourth, 22.75L beaten over 3m at Exeter. Subtle Fortune won here over 3m1f, Presenting Doy was second by 0.2L over 3m, and Overabottleofred has two near-3m wins. OR97 and 140lb after claim, encouraging 2m3f second after wind surgery; reduced mark and resurgent stable could restore form. The original strict-method verdict was Pass; the 21.86% qualifying upper remains unproven.",
+      "identified_challengers": [
+        "Subtle Fortune",
+        "Presenting Doy",
+        "Overabottleofred"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Subtle Fortune",
+          "horse_id": "hrs_34238176"
+        },
+        {
+          "rank": 2,
+          "horse": "Presenting Doy",
+          "horse_id": "hrs_37790382"
+        },
+        {
+          "rank": 3,
+          "horse": "Overabottleofred",
+          "horse_id": "hrs_35321636"
+        }
+      ],
+      "selection_reason": {
+        "summary": "DISCRETIONARY PICK OF THE DAY — edge unproven. Two wins from 18 archived chases, both under 2m3f; 0/7 at 4,400 yards or longer. Faded after last when fourth, 22.75L beaten over 3m at Exeter. Subtle Fortune won here over 3m1f, Presenting Doy was second by 0.2L over 3m, and Overabottleofred has two near-3m wins.",
+        "counterargument": "OR97 and 140lb after claim, encouraging 2m3f second after wind surgery; reduced mark and resurgent stable could restore form. The original strict-method verdict was Pass; the 21.86% qualifying upper remains unproven.",
+        "challengers": [
+          "Subtle Fortune",
+          "Presenting Doy",
+          "Overabottleofred"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Subtle Fortune",
+            "horse_id": "hrs_34238176"
+          },
+          {
+            "rank": 2,
+            "horse": "Presenting Doy",
+            "horse_id": "hrs_37790382"
+          },
+          {
+            "rank": 3,
+            "horse": "Overabottleofred",
+            "horse_id": "hrs_35321636"
+          }
+        ],
+        "checked_at": "2026-12-27T11:38:58Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": null,
+      "exchange_lay_rank": 1,
+      "odds_tag": "££",
+      "lay_odds": 4,
+      "indicative_lay_odds": 4,
+      "available_stake_gbp": 50.83,
+      "price_observed_at": "2026-12-27T10:55:21.814645+00:00",
+      "commission_adjusted_break_even_probability_percent": 23.86,
+      "qualifying_max_upper_percent": 21.86,
+      "cushion_pp": 2,
+      "betfair_win_market_id": "1.267294643",
+      "betfair_selection_id": 40908980,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.267294643",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "f518fb4ccdc0b1a5683124fef8c777ebfe41fd69",
+        "snapshot_blob_sha": "f9b0a19565834d35fae4a9596c4b626e7fada269",
+        "started_at_utc": "2026-12-27T10:55:21.509160+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-27T10:55:22.263206+00:00",
+        "retrieved_at_utc": "2026-12-27T10:55:21.814645+00:00",
+        "retrieved_at": "2026-12-27T10:55:21.814645+00:00",
+        "market_id": "1.267294643",
+        "selection_id": 40908980,
+        "country_code": "GB",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "price": 4,
+        "displayed_amount_gbp": 50.83,
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "STANDING_APP_PUBLICATION",
+        "race_day_capture": true
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "f518fb4ccdc0b1a5683124fef8c777ebfe41fd69",
+          "snapshot_blob_sha": "f9b0a19565834d35fae4a9596c4b626e7fada269",
+          "started_at_utc": "2026-12-27T10:55:21.509160+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-27T10:55:22.263206+00:00",
+          "retrieved_at_utc": "2026-12-27T10:55:21.814645+00:00",
+          "retrieved_at": "2026-12-27T10:55:21.814645+00:00",
+          "market_id": "1.267294643",
+          "selection_id": 40908980,
+          "country_code": "GB",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "price": 4,
+          "displayed_amount_gbp": 50.83,
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "STANDING_APP_PUBLICATION",
+          "race_day_capture": true
+        }
+      ],
+      "source": "27 December form-first pre-off review; standing publication authority.",
+      "pre_publication_check": {
+        "decision": "DISCRETIONARY",
+        "form_decision": "PASS",
+        "checked_at": "2026-12-27T11:38:58Z",
+        "source": "Racing API Pro declarations, verified same-day delayed quote and published non-runner sources.",
+        "notes": "Target and named rivals active at capture and still declared at refresh; quote is indicative, no contemporaneous new capture. T−10 and T−3 pending."
+      },
+      "day_review_decision": "KEEP",
+      "day_review_reason": "Daily discretionary nomination; strict established and challenged verdicts PASS; mathematical edge unproven.",
+      "day_review_non_runners": [],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "pre_off_checkpoint_times_gmt": {
+        "t_minus_10": "13:20",
+        "t_minus_3": "13:27"
+      },
+      "estimated_win_probability_upper_percent": null,
+      "estimated_lay_edge_pp_at_upper": null,
+      "form_confidence": "Unproven edge",
+      "reassessment_trigger": "New verified pre-off capture and demonstrated comparable evidence supporting the required upper win probability. No numeric estimate invented.",
+      "paper_booking_status": "UNBOOKED",
+      "strict_method_verdict": "PASS",
+      "edge_status": "UNPROVEN",
+      "discretionary_daily_selection": true,
+      "pick_of_the_day": true,
+      "unbooked_simulation_modes": [
+        "race",
+        "fixed",
+        "manual"
+      ]
+    }
+  ]
+}
