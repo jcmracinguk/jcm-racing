@@ -12,14 +12,14 @@
       "country": "Great Britain",
       "off_time_uk": "13:30",
       "scheduled_off_dt": "2026-12-27T13:30:00+00:00",
-      "race_name": "BetTOM Bet £10 Get £10 Mares' Handicap Chase (GBB Race)",
+      "race_name": "BetTOM Bet 10 Pound Get 10 Pound Mares' Handicap Chase (GBB Race)",
       "going": "GOOD TO SOFT",
       "surface": "Turf",
       "field_size": 8,
       "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-27/hereford/racecard/955260/bettom-bet-10-pound-get-10-pound-mares-handicap-chase-gbb-race",
       "sporting_life_race_id": "955260",
       "racecard_verified_at": "2026-12-27T11:38:58Z",
-      "results_url": "https://www.sportinglife.com/racing/results/2026-12-27",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-27/hereford/955260/bettom-bet-10-pound-get-10-pound-mares-handicap-chase-gbb-race",
       "results_link_type": "DATE_FALLBACK",
       "selected_at": "2026-12-27T11:16:39Z",
       "added_at": "2026-12-27T11:38:58Z",
@@ -28,7 +28,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "STANDING_APP_PUBLICATION",
       "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -193,7 +193,82 @@
         "race",
         "fixed",
         "manual"
-      ]
+      ],
+      "position": "5",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-27",
+      "result_off_time_uk": "13:30",
+      "result_course": "Hereford",
+      "result_horse": "Ostrava du Berlais",
+      "result_off_dt": "2026-12-27T13:30:00+00:00",
+      "result_retrieved_at": "2026-12-27T13:46:00.720444Z",
+      "result_race_id": "rac_32308661619",
+      "result_horse_id": "hrs_26740252",
+      "result_website_race_id": "955260",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-27/hereford/955260/bettom-bet-10-pound-get-10-pound-mares-handicap-chase-gbb-race",
+      "result_non_runners": [],
+      "result_website_horse_id": "1036246",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "16",
+      "selected_beaten_lengths": "21.8",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Broomfield Aderra",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Star Of Honour",
+          "margin_from_previous": "16",
+          "cumulative_beaten_lengths": "16"
+        },
+        {
+          "position": "3",
+          "horse": "Presenting Doy",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "16.3"
+        },
+        {
+          "position": "4",
+          "horse": "Overabottleofred",
+          "margin_from_previous": "1 ½",
+          "cumulative_beaten_lengths": "17.8"
+        },
+        {
+          "position": "5",
+          "horse": "Ostrava Du Berlais",
+          "margin_from_previous": "4",
+          "cumulative_beaten_lengths": "21.8"
+        },
+        {
+          "position": "6",
+          "horse": "Subtle Fortune",
+          "margin_from_previous": "8",
+          "cumulative_beaten_lengths": "29.8"
+        },
+        {
+          "position": "7",
+          "horse": "Crazierthandaisy",
+          "margin_from_previous": "7 ½",
+          "cumulative_beaten_lengths": "37.3"
+        },
+        {
+          "position": "8",
+          "horse": "Hard Dealt",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "37.6"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-27/hereford/955260/bettom-bet-10-pound-get-10-pound-mares-handicap-chase-gbb-race",
+      "margin_retrieved_at": "2026-12-27T13:46:00.720444Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "5th",
+      "winner": "Broomfield Aderra"
     }
   ]
 }
