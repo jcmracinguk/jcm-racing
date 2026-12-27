@@ -39729,7 +39729,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "STANDING_APP_PUBLICATION",
       "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
-      "result_status": "PENDING",
+      "result_status": "LOSS",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -39899,7 +39899,78 @@
         "commission_rate": 0.06,
         "displayed_stake_gbp": 104.16,
         "potential_net_profit_gbp": 97.91666666666667
-      }
+      },
+      "position": "1",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-27",
+      "result_off_time_uk": "13:17",
+      "result_course": "Wetherby",
+      "result_horse": "Adel",
+      "result_off_dt": "2026-12-27T13:17:00+00:00",
+      "result_retrieved_at": "2026-12-27T13:32:00.592046Z",
+      "result_race_id": "rac_32308684863",
+      "result_horse_id": "hrs_55061979",
+      "result_website_race_id": "955292",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-27/wetherby/955292/boyle-sports-juvenile-hurdle-gbb-race",
+      "result_non_runners": [
+        "Trio Magic"
+      ],
+      "result_website_horse_id": "1193023",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "½",
+      "selected_beaten_lengths": null,
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Adel",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Next Play",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "0.5"
+        },
+        {
+          "position": "3",
+          "horse": "Lion In Zion",
+          "margin_from_previous": "14",
+          "cumulative_beaten_lengths": "14.5"
+        },
+        {
+          "position": "4",
+          "horse": "Bumaan",
+          "margin_from_previous": "12",
+          "cumulative_beaten_lengths": "26.5"
+        },
+        {
+          "position": "5",
+          "horse": "Jubilate",
+          "margin_from_previous": "13",
+          "cumulative_beaten_lengths": "39.5"
+        },
+        {
+          "position": "6",
+          "horse": "Barbury Boy",
+          "margin_from_previous": "11",
+          "cumulative_beaten_lengths": "50.5"
+        },
+        {
+          "position": "7",
+          "horse": "Al's River",
+          "margin_from_previous": "6",
+          "cumulative_beaten_lengths": "56.5"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-27/wetherby/955292/boyle-sports-juvenile-hurdle-gbb-race",
+      "margin_retrieved_at": "2026-12-27T13:32:00.592046Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "1st",
+      "winner": "Adel"
     },
     {
       "date": "2026-12-27",
