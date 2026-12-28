@@ -43468,7 +43468,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "STANDING_APP_PUBLICATION",
       "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -43652,7 +43652,76 @@
         "commission_rate": 0.06,
         "displayed_stake_gbp": 37.87,
         "potential_net_profit_gbp": 35.60606060606061
-      }
+      },
+      "position": "3",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-28",
+      "result_off_time_uk": "14:15",
+      "result_course": "Southwell (AW)",
+      "result_horse": "Tees Spirit",
+      "result_off_dt": "2026-12-28T14:15:00+00:00",
+      "result_retrieved_at": "2026-12-28T14:25:28.124547Z",
+      "result_race_id": "rac_32308843697",
+      "result_horse_id": "hrs_22372525",
+      "result_website_race_id": "955407",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-28/southwell/955407/make-the-move-to-midnite-handicap",
+      "result_non_runners": [],
+      "result_website_horse_id": "986871",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "1 ¼",
+      "selected_beaten_lengths": "1.55",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Kylian",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Bassenthwaite",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "1.25"
+        },
+        {
+          "position": "3",
+          "horse": "Tees Spirit",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "1.55"
+        },
+        {
+          "position": "4",
+          "horse": "Toolatetonegotiate",
+          "margin_from_previous": "1 ½",
+          "cumulative_beaten_lengths": "3.05"
+        },
+        {
+          "position": "5",
+          "horse": "Alligator Alley",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "3.55"
+        },
+        {
+          "position": "6",
+          "horse": "Ay Up Duck",
+          "margin_from_previous": "2 ¼",
+          "cumulative_beaten_lengths": "5.8"
+        },
+        {
+          "position": "7",
+          "horse": "Alvin",
+          "margin_from_previous": "7",
+          "cumulative_beaten_lengths": "12.8"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-28/southwell/955407/make-the-move-to-midnite-handicap",
+      "margin_retrieved_at": "2026-12-28T14:25:28.124547Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "3rd",
+      "winner": "Kylian"
     },
     {
       "date": "2026-12-28",
