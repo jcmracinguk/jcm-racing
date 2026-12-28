@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-28",
+  "mode": "research_only_not_official_picks",
+  "methodology_version": "challenged_form_first_2026-12-13",
+  "review_stage": "STANDING_APP_PUBLICATION",
+  "approval_recorded_at": "2026-12-28T10:31:59.202Z",
+  "last_price_approval_recorded_at": "2026-12-28T10:31:59.202Z",
+  "price_capture_note": "10:26 GMT same-day delayed capture. Both strict methods passed all reviewed cases. One discretionary Pick of the Day, edge unproven. Publication only, no paper booking.",
+  "high_competition": [
+    {
+      "date": "2026-12-28",
+      "race_date": "2026-12-28",
+      "horse": "Bowmore",
+      "horse_id": "hrs_32683301",
+      "race_id": "rac_32308837886",
+      "course": "Leicester",
+      "country": "Great Britain",
+      "off_time_uk": "14:05",
+      "scheduled_off_dt": "2026-12-28T14:05:00+00:00",
+      "race_name": "Aspalls Cyder Leicestershire Silver Fox Handicap Chase (GBB Race)",
+      "going": "GOOD, Good to firm in places",
+      "surface": "Turf",
+      "field_size": 6,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-28/leicester/racecard/955420/aspalls-cyder-leicestershire-silver-fox-handicap-chase-gbb-race",
+      "sporting_life_race_id": "955420",
+      "racecard_verified_at": "2026-12-28T10:31:59.202Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-28",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2026-12-28T10:31:59.202Z",
+      "added_at": "2026-12-28T10:31:59.202Z",
+      "user_approved_at": "2026-12-28T10:31:59.202Z",
+      "user_approval_text": "Standing authority granted 27 December 2026 for automatic app publication only.",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "STANDING_APP_PUBLICATION",
+      "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "selection",
+      "original_status": "Selection",
+      "display_status": "Selection",
+      "selection_status": "SELECTION",
+      "original_assessment": "Discretionary daily selection — strict method PASS; edge unproven",
+      "reason": "DISCRETIONARY PICK OF THE DAY — edge unproven. Third in his last three comparable chase runs at 19–20f, beaten 11.75L, 10L and 11.25L after coming under pressure before the finish. Mr McWhinny receives 20 lb and has a 19.5f chase win plus a recent 23.5f second. Ukantango has won at 20.5f from cover and was recently second over 20f.",
+      "counterargument": "Bowmore can lead or track, has run respectably in this class, and could get an economical round on good ground if Duke of Luckley leaves him alone. The two rival routes are credible, but the six-runner field leaves his win-probability upper bound unproven.",
+      "original_pre_race_assessment": "DISCRETIONARY PICK OF THE DAY — edge unproven. Third in his last three comparable chase runs at 19–20f, beaten 11.75L, 10L and 11.25L after coming under pressure before the finish. Mr McWhinny receives 20 lb and has a 19.5f chase win plus a recent 23.5f second. Ukantango has won at 20.5f from cover and was recently second over 20f. Bowmore can lead or track, has run respectably in this class, and could get an economical round on good ground if Duke of Luckley leaves him alone. The two rival routes are credible, but the six-runner field leaves his win-probability upper bound unproven.",
+      "identified_challengers": [
+        "Mr McWhinny",
+        "Ukantango",
+        "Duke of Luckley"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Mr McWhinny",
+          "horse_id": "hrs_412694786"
+        },
+        {
+          "rank": 2,
+          "horse": "Ukantango",
+          "horse_id": "hrs_24675203"
+        },
+        {
+          "rank": 3,
+          "horse": "Duke of Luckley",
+          "horse_id": "hrs_27166377"
+        }
+      ],
+      "selection_reason": {
+        "summary": "DISCRETIONARY PICK OF THE DAY — edge unproven. Third in his last three comparable chase runs at 19–20f, beaten 11.75L, 10L and 11.25L after coming under pressure before the finish. Mr McWhinny receives 20 lb and has a 19.5f chase win plus a recent 23.5f second. Ukantango has won at 20.5f from cover and was recently second over 20f.",
+        "counterargument": "Bowmore can lead or track, has run respectably in this class, and could get an economical round on good ground if Duke of Luckley leaves him alone. The two rival routes are credible, but the six-runner field leaves his win-probability upper bound unproven.",
+        "challengers": [
+          "Mr McWhinny",
+          "Ukantango",
+          "Duke of Luckley"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Mr McWhinny",
+            "horse_id": "hrs_412694786"
+          },
+          {
+            "rank": 2,
+            "horse": "Ukantango",
+            "horse_id": "hrs_24675203"
+          },
+          {
+            "rank": 3,
+            "horse": "Duke of Luckley",
+            "horse_id": "hrs_27166377"
+          }
+        ],
+        "checked_at": "2026-12-28T10:31:59.202Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": null,
+      "exchange_lay_rank": 1,
+      "odds_tag": "££",
+      "lay_odds": 3.75,
+      "indicative_lay_odds": 3.75,
+      "available_stake_gbp": 122.01,
+      "price_observed_at": "2026-12-28T10:26:08.815528+00:00",
+      "commission_adjusted_break_even_probability_percent": 25.47,
+      "qualifying_max_upper_percent": 23.47,
+      "cushion_pp": 2,
+      "betfair_win_market_id": "1.267294902",
+      "betfair_selection_id": 154962,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.267294902",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "776820f1bf665f5aa585f602ea2bbdb503ee2ade",
+        "snapshot_blob_sha": "cdcfc978f3887495ba623a655b8c247cce9d900e",
+        "started_at_utc": "2026-12-28T10:26:08.401451+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-28T10:26:09.236530+00:00",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "STANDING_APP_PUBLICATION",
+        "race_day_capture": true,
+        "retrieved_at_utc": "2026-12-28T10:26:08.815528+00:00",
+        "retrieved_at": "2026-12-28T10:26:08.815528+00:00",
+        "market_id": "1.267294902",
+        "selection_id": 154962,
+        "country_code": "GB",
+        "price": 3.75,
+        "displayed_amount_gbp": 122.01
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "776820f1bf665f5aa585f602ea2bbdb503ee2ade",
+          "snapshot_blob_sha": "cdcfc978f3887495ba623a655b8c247cce9d900e",
+          "started_at_utc": "2026-12-28T10:26:08.401451+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-28T10:26:09.236530+00:00",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "STANDING_APP_PUBLICATION",
+          "race_day_capture": true,
+          "retrieved_at_utc": "2026-12-28T10:26:08.815528+00:00",
+          "retrieved_at": "2026-12-28T10:26:08.815528+00:00",
+          "market_id": "1.267294902",
+          "selection_id": 154962,
+          "country_code": "GB",
+          "price": 3.75,
+          "displayed_amount_gbp": 122.01
+        }
+      ],
+      "source": "28 December form-first pre-off review; standing publication authority.",
+      "pre_publication_check": {
+        "decision": "DISCRETIONARY",
+        "form_decision": "PASS",
+        "checked_at": "2026-12-28T10:31:59.202Z",
+        "source": "Racing API Pro declarations, Sporting Life cards and pinned Betfair delayed capture.",
+        "notes": "Target and named rivals matched and quoted where applicable. Delayed indicative capture. T−10 and T−3 pending."
+      },
+      "day_review_decision": "KEEP",
+      "day_review_reason": "Both strict verdicts PASS. Discretionary nomination with unproven edge.",
+      "day_review_non_runners": [],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "pre_off_checkpoint_times_gmt": {
+        "t_minus_10": "13:55",
+        "t_minus_3": "14:02"
+      },
+      "estimated_win_probability_upper_percent": null,
+      "estimated_lay_edge_pp_at_upper": null,
+      "form_confidence": "Unproven edge",
+      "reassessment_trigger": "Reassess if fresh declarations preserve both tactical alternatives and a comparable performance at these weights supports an upper win chance below the qualifying limit.",
+      "paper_booking_status": "UNBOOKED",
+      "established_method_verdict": "PASS",
+      "challenged_method_verdict": "PASS",
+      "strict_method_verdict": "PASS",
+      "edge_status": "UNPROVEN",
+      "discretionary_daily_selection": true,
+      "pick_of_the_day": true,
+      "unbooked_simulation_modes": [
+        "race",
+        "fixed",
+        "manual"
+      ]
+    }
+  ],
+  "competition_watchlist": [],
+  "pre_off_revisions": [],
+  "superseded_picks": [],
+  "retrospective_picks": []
+}
