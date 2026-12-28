@@ -42900,7 +42900,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "STANDING_APP_PUBLICATION",
       "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -43072,7 +43072,82 @@
         "commission_rate": 0.06,
         "displayed_stake_gbp": 60.97,
         "potential_net_profit_gbp": 57.31707317073171
-      }
+      },
+      "position": "2",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-28",
+      "result_off_time_uk": "12:50",
+      "result_course": "Leopardstown",
+      "result_horse": "Ballyfad",
+      "result_off_dt": "2026-12-28T12:50:00+00:00",
+      "result_retrieved_at": "2026-12-28T13:07:27.533626Z",
+      "result_race_id": "rac_32308711981",
+      "result_horse_id": "hrs_52236751",
+      "result_website_race_id": "955200",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-28/leopardstown/955200/ballymaloe-relish-rising-stars-beginners-chase",
+      "result_non_runners": [],
+      "result_website_horse_id": "1204726",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "17",
+      "selected_beaten_lengths": "17",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "King Rasko Grey",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Ballyfad",
+          "margin_from_previous": "17",
+          "cumulative_beaten_lengths": "17"
+        },
+        {
+          "position": "3",
+          "horse": "Kiely's Place",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "18.25"
+        },
+        {
+          "position": "4",
+          "horse": "King Of Aces",
+          "margin_from_previous": "1 ½",
+          "cumulative_beaten_lengths": "19.75"
+        },
+        {
+          "position": "5",
+          "horse": "Legend Du Lemo",
+          "margin_from_previous": "1 ¾",
+          "cumulative_beaten_lengths": "21.5"
+        },
+        {
+          "position": "6",
+          "horse": "Le Grand Peinture",
+          "margin_from_previous": "47",
+          "cumulative_beaten_lengths": "68.5"
+        },
+        {
+          "position": "7",
+          "horse": "Forty Coats",
+          "margin_from_previous": "8",
+          "cumulative_beaten_lengths": "76.5"
+        },
+        {
+          "position": "8",
+          "horse": "Strong Link",
+          "margin_from_previous": "41",
+          "cumulative_beaten_lengths": "117.5"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-28/leopardstown/955200/ballymaloe-relish-rising-stars-beginners-chase",
+      "margin_retrieved_at": "2026-12-28T13:07:27.533626Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "2nd",
+      "winner": "King Rasko Grey"
     },
     {
       "date": "2026-12-28",
