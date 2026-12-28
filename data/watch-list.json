@@ -42242,7 +42242,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "STANDING_APP_PUBLICATION",
       "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -42416,7 +42416,134 @@
         "commission_rate": 0.06,
         "displayed_stake_gbp": 65.78,
         "potential_net_profit_gbp": 61.8421052631579
-      }
+      },
+      "position": "4",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-28",
+      "result_off_time_uk": "12:00",
+      "result_course": "Limerick",
+      "result_horse": "Leonard Vallis",
+      "result_off_dt": "2026-12-28T12:00:00+00:00",
+      "result_retrieved_at": "2026-12-28T12:15:27.294647Z",
+      "result_race_id": "rac_32308719729",
+      "result_horse_id": "hrs_57223460",
+      "result_website_race_id": "955218",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-28/limerick/955218/whitebox-property-group-maiden-hurdle",
+      "result_non_runners": [
+        "Broadway Ted",
+        "Galmoore",
+        "Uknowjohnny"
+      ],
+      "result_website_horse_id": "1201031",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "½",
+      "selected_beaten_lengths": "5.05",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Clean As A Whistle",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Milo Miller",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "0.5"
+        },
+        {
+          "position": "3",
+          "horse": "Jessbers Wish",
+          "margin_from_previous": "4 ¼",
+          "cumulative_beaten_lengths": "4.75"
+        },
+        {
+          "position": "4",
+          "horse": "Leonard Vallis",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "5.05"
+        },
+        {
+          "position": "5",
+          "horse": "Khormor Syd",
+          "margin_from_previous": "4",
+          "cumulative_beaten_lengths": "9.05"
+        },
+        {
+          "position": "6",
+          "horse": "Kanzler",
+          "margin_from_previous": "2 ½",
+          "cumulative_beaten_lengths": "11.55"
+        },
+        {
+          "position": "7",
+          "horse": "All Decked Out",
+          "margin_from_previous": "2",
+          "cumulative_beaten_lengths": "13.55"
+        },
+        {
+          "position": "8",
+          "horse": "Galway Star",
+          "margin_from_previous": "5 ½",
+          "cumulative_beaten_lengths": "19.05"
+        },
+        {
+          "position": "9",
+          "horse": "My Fault Again",
+          "margin_from_previous": "4",
+          "cumulative_beaten_lengths": "23.05"
+        },
+        {
+          "position": "10",
+          "horse": "Racing Royalty",
+          "margin_from_previous": "2",
+          "cumulative_beaten_lengths": "25.05"
+        },
+        {
+          "position": "11",
+          "horse": "Dreams Delight",
+          "margin_from_previous": "hd",
+          "cumulative_beaten_lengths": "25.25"
+        },
+        {
+          "position": "12",
+          "horse": "Mineola Farloe",
+          "margin_from_previous": "hd",
+          "cumulative_beaten_lengths": "25.45"
+        },
+        {
+          "position": "13",
+          "horse": "Two Tall",
+          "margin_from_previous": "5",
+          "cumulative_beaten_lengths": "30.45"
+        },
+        {
+          "position": "14",
+          "horse": "Satono Chevalier",
+          "margin_from_previous": "12",
+          "cumulative_beaten_lengths": "42.45"
+        },
+        {
+          "position": "15",
+          "horse": "Reds And Wolves",
+          "margin_from_previous": "30",
+          "cumulative_beaten_lengths": "72.45"
+        },
+        {
+          "position": "16",
+          "horse": "Sumdreamer",
+          "margin_from_previous": "2",
+          "cumulative_beaten_lengths": "74.45"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-28/limerick/955218/whitebox-property-group-maiden-hurdle",
+      "margin_retrieved_at": "2026-12-28T12:15:27.294647Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "4th",
+      "winner": "Clean As A Whistle"
     },
     {
       "date": "2026-12-28",
