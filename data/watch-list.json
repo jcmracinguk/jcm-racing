@@ -44583,7 +44583,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "STANDING_APP_PUBLICATION",
       "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -44766,7 +44766,94 @@
         "commission_rate": 0.06,
         "displayed_stake_gbp": 55.55,
         "potential_net_profit_gbp": 52.22222222222222
-      }
+      },
+      "position": "5",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-29",
+      "result_off_time_uk": "13:10",
+      "result_course": "Kelso",
+      "result_horse": "Measure of A Man",
+      "result_off_dt": "2026-12-29T13:10:00+00:00",
+      "result_retrieved_at": "2026-12-29T13:24:05.236210Z",
+      "result_race_id": "rac_32308932799",
+      "result_horse_id": "hrs_17394321378",
+      "result_website_race_id": "955488",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-29/kelso/955488/border-chainsaw-and-stihl-maiden-hurdle-gbb-race-div-2",
+      "result_non_runners": [],
+      "result_website_horse_id": "1243066",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "1 ¾",
+      "selected_beaten_lengths": "20.45",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Koaly Play",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "King Kubala",
+          "margin_from_previous": "1 ¾",
+          "cumulative_beaten_lengths": "1.75"
+        },
+        {
+          "position": "3",
+          "horse": "Camden Bard",
+          "margin_from_previous": "13",
+          "cumulative_beaten_lengths": "14.75"
+        },
+        {
+          "position": "4",
+          "horse": "Onyerbike",
+          "margin_from_previous": "hd",
+          "cumulative_beaten_lengths": "14.95"
+        },
+        {
+          "position": "5",
+          "horse": "Measure Of A Man",
+          "margin_from_previous": "5 ½",
+          "cumulative_beaten_lengths": "20.45"
+        },
+        {
+          "position": "6",
+          "horse": "Yorgunnarock",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "20.95"
+        },
+        {
+          "position": "7",
+          "horse": "Magical Major",
+          "margin_from_previous": "8",
+          "cumulative_beaten_lengths": "28.95"
+        },
+        {
+          "position": "8",
+          "horse": "Doubleosue",
+          "margin_from_previous": "6",
+          "cumulative_beaten_lengths": "34.95"
+        },
+        {
+          "position": "9",
+          "horse": "Borders Eagle",
+          "margin_from_previous": "3 ¼",
+          "cumulative_beaten_lengths": "38.2"
+        },
+        {
+          "position": "10",
+          "horse": "Koa Beau",
+          "margin_from_previous": "6",
+          "cumulative_beaten_lengths": "44.2"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-29/kelso/955488/border-chainsaw-and-stihl-maiden-hurdle-gbb-race-div-2",
+      "margin_retrieved_at": "2026-12-29T13:24:05.236210Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "5th",
+      "winner": "Koaly Play"
     },
     {
       "date": "2026-12-29",
