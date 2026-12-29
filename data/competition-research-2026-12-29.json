@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-29",
+  "mode": "research_only_not_official_picks",
+  "methodology_version": "challenged_form_first_2026-12-13",
+  "review_stage": "STANDING_APP_PUBLICATION",
+  "approval_recorded_at": "2026-12-29T10:03:10.052Z",
+  "last_price_approval_recorded_at": "2026-12-29T10:03:10.052Z",
+  "price_capture_note": "09:55 GMT same-day delayed capture. Both strict methods passed all reviewed cases. One discretionary Pick of the Day, edge unproven. Publication only; no paper booking.",
+  "high_competition": [
+    {
+      "date": "2026-12-29",
+      "race_date": "2026-12-29",
+      "horse": "Quebecois",
+      "horse_id": "hrs_34457262",
+      "race_id": "rac_32308907618",
+      "course": "Newbury",
+      "country": "Great Britain",
+      "off_time_uk": "13:50",
+      "scheduled_off_dt": "2026-12-29T13:50:00+00:00",
+      "race_name": "Coral \"Pipped-At-The Post\" Payouts Novices' Limited Handicap Chase (GBB Race)",
+      "going": "GOOD",
+      "surface": "Turf",
+      "field_size": 5,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-29/newbury/racecard/955511/coral-pipped-at-the-post-payouts-novices-limited-handicap-chase-gbb-race",
+      "sporting_life_race_id": "955511",
+      "racecard_verified_at": "2026-12-29T10:03:10.052Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-29",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2026-12-29T10:03:10.052Z",
+      "added_at": "2026-12-29T10:03:10.052Z",
+      "user_approved_at": "2026-12-29T10:03:10.052Z",
+      "user_approval_text": "Standing authority granted 27 December 2026 for automatic app publication only.",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "STANDING_APP_PUBLICATION",
+      "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "selection",
+      "original_status": "Selection",
+      "display_status": "Selection",
+      "selection_status": "SELECTION",
+      "original_assessment": "Discretionary daily selection — strict method PASS; edge unproven",
+      "reason": "DISCRETIONARY PICK OF THE DAY — edge unproven. Quebecois was caught after jumping the last slowly at Newton Abbot on 17 October, weakened before the last at Cheltenham on 14 November and faded on the run-in there on 12 December. Those three chase runs span 2m4f to 3m1f around today's 2m6f. Quay Item receives 6 lb and stayed on strongly under pressure after stalking the pace in his 3m Bangor chase win on 11 December. Royal Rambler receives 9 lb and moved up from the rear into third on chase debut at Aintree. Onewaywest won at Worcester with a strong finish from midfield.",
+      "counterargument": "He has the most established class, led by six lengths before the last at Newton Abbot and could control the five-runner field. First-time cheekpieces and an efficient last fence could help him sustain that lead. A Pai de Nom is out and Onewaywest was pulled up last time. Royal Rambler's staying chase form is still developing.",
+      "original_pre_race_assessment": "DISCRETIONARY PICK OF THE DAY — edge unproven. Quebecois was caught after jumping the last slowly at Newton Abbot on 17 October, weakened before the last at Cheltenham on 14 November and faded on the run-in there on 12 December. Those three chase runs span 2m4f to 3m1f around today's 2m6f. Quay Item receives 6 lb and stayed on strongly under pressure after stalking the pace in his 3m Bangor chase win on 11 December. Royal Rambler receives 9 lb and moved up from the rear into third on chase debut at Aintree. Onewaywest won at Worcester with a strong finish from midfield. He has the most established class, led by six lengths before the last at Newton Abbot and could control the five-runner field. First-time cheekpieces and an efficient last fence could help him sustain that lead. A Pai de Nom is out and Onewaywest was pulled up last time. Royal Rambler's staying chase form is still developing.",
+      "identified_challengers": [
+        "Quay Item",
+        "Royal Rambler",
+        "Onewaywest"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Quay Item",
+          "horse_id": "hrs_41052228"
+        },
+        {
+          "rank": 2,
+          "horse": "Royal Rambler",
+          "horse_id": "hrs_47588079"
+        },
+        {
+          "rank": 3,
+          "horse": "Onewaywest",
+          "horse_id": "hrs_35335734"
+        }
+      ],
+      "selection_reason": {
+        "summary": "DISCRETIONARY PICK OF THE DAY — edge unproven. Quebecois was caught after jumping the last slowly at Newton Abbot on 17 October, weakened before the last at Cheltenham on 14 November and faded on the run-in there on 12 December. Those three chase runs span 2m4f to 3m1f around today's 2m6f. Quay Item receives 6 lb and stayed on strongly under pressure after stalking the pace in his 3m Bangor chase win on 11 December. Royal Rambler receives 9 lb and moved up from the rear into third on chase debut at Aintree. Onewaywest won at Worcester with a strong finish from midfield.",
+        "counterargument": "He has the most established class, led by six lengths before the last at Newton Abbot and could control the five-runner field. First-time cheekpieces and an efficient last fence could help him sustain that lead. A Pai de Nom is out and Onewaywest was pulled up last time. Royal Rambler's staying chase form is still developing.",
+        "challengers": [
+          "Quay Item",
+          "Royal Rambler",
+          "Onewaywest"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Quay Item",
+            "horse_id": "hrs_41052228"
+          },
+          {
+            "rank": 2,
+            "horse": "Royal Rambler",
+            "horse_id": "hrs_47588079"
+          },
+          {
+            "rank": 3,
+            "horse": "Onewaywest",
+            "horse_id": "hrs_35335734"
+          }
+        ],
+        "checked_at": "2026-12-29T10:03:10.052Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": 2,
+      "exchange_lay_rank": 3,
+      "odds_tag": "£££",
+      "lay_odds": 5.2,
+      "indicative_lay_odds": 5.2,
+      "available_stake_gbp": 12.35,
+      "price_observed_at": "2026-12-29T09:55:21.116418+00:00",
+      "commission_adjusted_break_even_probability_percent": 18.2879,
+      "qualifying_max_upper_percent": 16.2879,
+      "cushion_pp": 2,
+      "betfair_win_market_id": "1.267339481",
+      "betfair_selection_id": 1152177,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.267339481",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "9f6ed51fdada61e21e1fc97a544987d9c4c93e4e",
+        "snapshot_blob_sha": "63b80fafbef2b03a45d6e86c64cea73f3add214f",
+        "started_at_utc": "2026-12-29T09:55:20.673126+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-29T09:55:21.397195+00:00",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "STANDING_APP_PUBLICATION",
+        "race_day_capture": true,
+        "retrieved_at_utc": "2026-12-29T09:55:21.116418+00:00",
+        "retrieved_at": "2026-12-29T09:55:21.116418+00:00",
+        "market_id": "1.267339481",
+        "selection_id": 1152177,
+        "country_code": "GB",
+        "price": 5.2,
+        "displayed_amount_gbp": 12.35
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "9f6ed51fdada61e21e1fc97a544987d9c4c93e4e",
+          "snapshot_blob_sha": "63b80fafbef2b03a45d6e86c64cea73f3add214f",
+          "started_at_utc": "2026-12-29T09:55:20.673126+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-29T09:55:21.397195+00:00",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "STANDING_APP_PUBLICATION",
+          "race_day_capture": true,
+          "retrieved_at_utc": "2026-12-29T09:55:21.116418+00:00",
+          "retrieved_at": "2026-12-29T09:55:21.116418+00:00",
+          "market_id": "1.267339481",
+          "selection_id": 1152177,
+          "country_code": "GB",
+          "price": 5.2,
+          "displayed_amount_gbp": 12.35
+        }
+      ],
+      "source": "29 December form-first pre-off review; standing publication authority.",
+      "pre_publication_check": {
+        "decision": "DISCRETIONARY",
+        "form_decision": "PASS",
+        "checked_at": "2026-12-29T10:03:10.052Z",
+        "source": "Refreshed Racing API Pro declarations, verified Sporting Life card and pinned Betfair delayed capture.",
+        "notes": "Matched venue, time, active runner and selection. T−10 and T−3 pending."
+      },
+      "day_review_decision": "KEEP",
+      "day_review_reason": "At 5.20, the 6% break-even win chance is 18.29% and the supported upper limit would need to be 16.29% or lower. The plausible winning ride leaves that upper bound unproven. Both strict verdicts are Pass. The original comparison remains an unproven-edge discretionary nomination.",
+      "day_review_non_runners": [
+        "A Pai de Nom"
+      ],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "pre_off_checkpoint_times_gmt": {
+        "t_minus_10": "13:40",
+        "t_minus_3": "13:47"
+      },
+      "estimated_win_probability_upper_percent": null,
+      "estimated_lay_edge_pp_at_upper": null,
+      "form_confidence": "moderate",
+      "reassessment_trigger": "Reassess on a fresh quote and declarations if Quay Item remains active and at least one additional challenger is likely to sustain pressure. Any further loss of pressure strengthens the leader's winning route.",
+      "paper_booking_status": "UNBOOKED",
+      "established_method_verdict": "PASS",
+      "challenged_method_verdict": "PASS",
+      "strict_method_verdict": "PASS",
+      "edge_status": "UNPROVEN",
+      "discretionary_daily_selection": true,
+      "pick_of_the_day": true,
+      "unbooked_simulation_modes": [
+        "race",
+        "fixed",
+        "manual"
+      ]
+    }
+  ],
+  "competition_watchlist": [],
+  "pre_off_revisions": [],
+  "superseded_picks": [],
+  "retrospective_picks": []
+}
