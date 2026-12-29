@@ -44881,7 +44881,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "STANDING_APP_PUBLICATION",
       "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -45066,7 +45066,96 @@
         "commission_rate": 0.06,
         "displayed_stake_gbp": 83.33,
         "potential_net_profit_gbp": 78.33333333333333
-      }
+      },
+      "position": "7",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-29",
+      "result_off_time_uk": "13:30",
+      "result_course": "Doncaster",
+      "result_horse": "Tread Carefully",
+      "result_off_dt": "2026-12-29T13:30:00+00:00",
+      "result_retrieved_at": "2026-12-29T13:44:04.482897Z",
+      "result_race_id": "rac_32308894059",
+      "result_horse_id": "hrs_50401750",
+      "result_website_race_id": "955504",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-29/doncaster/955504/bettom-betting-site-uk-ebf-national-hunt-novices-hurdle-gbb-race",
+      "result_non_runners": [
+        "Sammy Baloo"
+      ],
+      "result_website_horse_id": "1176236",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "13",
+      "selected_beaten_lengths": "26.35",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Mister Realistic",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Clondaw Buster",
+          "margin_from_previous": "13",
+          "cumulative_beaten_lengths": "13"
+        },
+        {
+          "position": "3",
+          "horse": "Geissler",
+          "margin_from_previous": "1 ¾",
+          "cumulative_beaten_lengths": "14.75"
+        },
+        {
+          "position": "4",
+          "horse": "Poets Whisper",
+          "margin_from_previous": "4 ¾",
+          "cumulative_beaten_lengths": "19.5"
+        },
+        {
+          "position": "5",
+          "horse": "Idaho Road",
+          "margin_from_previous": "2 ¾",
+          "cumulative_beaten_lengths": "22.25"
+        },
+        {
+          "position": "6",
+          "horse": "Killygowan",
+          "margin_from_previous": "sh",
+          "cumulative_beaten_lengths": "22.35"
+        },
+        {
+          "position": "7",
+          "horse": "Tread Carefully",
+          "margin_from_previous": "4",
+          "cumulative_beaten_lengths": "26.35"
+        },
+        {
+          "position": "8",
+          "horse": "Jet To London",
+          "margin_from_previous": "20",
+          "cumulative_beaten_lengths": "46.35"
+        },
+        {
+          "position": "9",
+          "horse": "Claim The Throne",
+          "margin_from_previous": "3 ¼",
+          "cumulative_beaten_lengths": "49.6"
+        },
+        {
+          "position": "10",
+          "horse": "Zains Hope",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "50.85"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-29/doncaster/955504/bettom-betting-site-uk-ebf-national-hunt-novices-hurdle-gbb-race",
+      "margin_retrieved_at": "2026-12-29T13:44:04.482897Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "7th",
+      "winner": "Mister Realistic"
     },
     {
       "date": "2026-12-29",
