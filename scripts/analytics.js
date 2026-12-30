@@ -15,8 +15,8 @@ const addDays=(d,n)=>{const t=dateObj(d);t.setUTCDate(t.getUTCDate()+n);return t
 const weekday=d=>(dateObj(d).getUTCDay()+6)%7;
 const monday=d=>addDays(d,-weekday(d));
 const validPrice=v=>typeof v==='number'&&Number.isFinite(v)&&v>=1.01&&v<=1000?v:null;
-const band=v=>validPrice(v)===null?'unknown':String(Math.max(2,Math.ceil(v)));
-const bandLabel=b=>b==='unknown'?'No recorded odds':b==='2'?'Up to 2.00':(Number(b)-1+.01).toFixed(2)+'–'+Number(b).toFixed(2);
+const band=v=>validPrice(v)===null?'unknown':v>10?'over10':String(Math.max(2,Math.ceil(v)));
+const bandLabel=b=>b==='unknown'?'No recorded odds':b==='over10'?'Over 10.00':b==='2'?'Up to 2.00':(Number(b)-1+.01).toFixed(2)+'–'+Number(b).toFixed(2);
 const key=r=>[r.race_date,r.off_time_uk,String(r.course).trim().toLowerCase(),String(r.horse).trim().toLowerCase()].join('|');
 const eligible=r=>DAY.test(r.race_date||'')&&/^\d{2}:\d{2}$/.test(r.off_time_uk||'')&&r.course&&r.horse&&(!r.country||['united kingdom','great britain','ireland','gb','ire','uk'].includes(String(r.country).toLowerCase()));
 const statusLabel={WIN:'Lay win',LOSS:'Lay loss',NR:'Void / NR',PENDING:'Pending'};
@@ -91,10 +91,9 @@ async function loadHistory(read,watchRead){
  }
  return {feeds,ledger:ledger&&Array.isArray(ledger.entries)?ledger:{entries:[],liability_gbp:250,commission_rate:.05,unpriced_win_profit_gbp:75},errors};
 }
-function availableBands(rows){
- const observed=rows.map(r=>r.band).filter(b=>b!=='unknown').map(Number);
- const end=Math.min(50,Math.max(10,...observed));
- return [...new Set([...Array.from({length:end-1},(_,i)=>String(i+2)),...observed.map(String)])].sort((a,b)=>Number(a)-Number(b)).concat('unknown');
+function availableBands(){
+ // Fixed, non-overlapping groups: 10.00 belongs to 9.01–10.00; all higher valid odds share one band.
+ return [...Array.from({length:9},(_,i)=>String(i+2)),'over10','unknown'];
 }
 const api={normalize,summarize,filterRows,defaults,band,bandLabel,monday,loadHistory,availableBands};
 if(typeof module==='object'&&module.exports){module.exports=api;return}
