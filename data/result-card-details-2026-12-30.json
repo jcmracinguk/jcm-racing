@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-30",
+  "details": [
+    {
+      "date": "2026-12-30",
+      "race_date": "2026-12-30",
+      "horse": "Pass The Buck",
+      "horse_id": "hrs_58065532",
+      "race_id": "rac_32308973476",
+      "course": "Taunton",
+      "country": "Great Britain",
+      "off_time_uk": "12:30",
+      "scheduled_off_dt": "2026-12-30T12:30:00+00:00",
+      "race_name": "Boyle Sports Now Open In Taunton Juvenile Hurdle (£50,000 Cheltenham Bonus Qualifier) (GBB Race)",
+      "going": "GOOD",
+      "surface": "Turf",
+      "field_size": 13,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-30/taunton/racecard/955523/boyle-sports-now-open-in-taunton-juvenile-hurdle-gbb-race",
+      "sporting_life_race_id": "955523",
+      "racecard_verified_at": "2026-12-30T10:01:55.714Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-30",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2026-12-30T10:00:32.613667+00:00",
+      "added_at": "2026-12-30T10:01:55.714Z",
+      "user_approved_at": "2026-12-30T10:01:55.714Z",
+      "user_approval_text": "Standing authority granted 27 December 2026 for automatic app publication only.",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "STANDING_APP_PUBLICATION",
+      "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "selection",
+      "original_status": "Selection",
+      "display_status": "Selection",
+      "selection_status": "SELECTION",
+      "original_assessment": "discretionary — edge unproven",
+      "reason": "discretionary — edge unproven. At Newbury on 16 December he stayed on at one pace for second, 11L down, over 2m½f on good. At Chepstow over 2m he led and was overtaken at the last, weakening late; at Market Rasen over 2m½f he dropped away after two out. Poetry of Time won at Catterick on good, staying on after taking over at the last. Gypsy Beat won at Fontwell from the rear. Pantile's Gift can make the running and make Pass The Buck work before the last.",
+      "counterargument": "His Newbury Class 3 second is the strongest completed class effort of the exposed group, and he receives 7lb from Poetry of Time. A cleaner round, juvenile improvement and a controlled handy ride on good could make him hard to beat. Gypsy Beat has only one hurdle run and Poetry was outpaced at Aintree.",
+      "original_pre_race_assessment": "discretionary — edge unproven. At Newbury on 16 December he stayed on at one pace for second, 11L down, over 2m½f on good. At Chepstow over 2m he led and was overtaken at the last, weakening late; at Market Rasen over 2m½f he dropped away after two out. Poetry of Time won at Catterick on good, staying on after taking over at the last. Gypsy Beat won at Fontwell from the rear. Pantile's Gift can make the running and make Pass The Buck work before the last. His Newbury Class 3 second is the strongest completed class effort of the exposed group, and he receives 7lb from Poetry of Time. A cleaner round, juvenile improvement and a controlled handy ride on good could make him hard to beat. Gypsy Beat has only one hurdle run and Poetry was outpaced at Aintree.",
+      "identified_challengers": [
+        "Poetry of Time",
+        "Gypsy Beat",
+        "Pantile's Gift"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Poetry of Time",
+          "horse_id": "hrs_50434748"
+        },
+        {
+          "rank": 2,
+          "horse": "Gypsy Beat",
+          "horse_id": "hrs_55851369"
+        },
+        {
+          "rank": 3,
+          "horse": "Pantile's Gift",
+          "horse_id": "hrs_50435119"
+        }
+      ],
+      "selection_reason": {
+        "summary": "discretionary — edge unproven. At Newbury on 16 December he stayed on at one pace for second, 11L down, over 2m½f on good. At Chepstow over 2m he led and was overtaken at the last, weakening late; at Market Rasen over 2m½f he dropped away after two out. Poetry of Time won at Catterick on good, staying on after taking over at the last. Gypsy Beat won at Fontwell from the rear. Pantile's Gift can make the running and make Pass The Buck work before the last.",
+        "counterargument": "His Newbury Class 3 second is the strongest completed class effort of the exposed group, and he receives 7lb from Poetry of Time. A cleaner round, juvenile improvement and a controlled handy ride on good could make him hard to beat. Gypsy Beat has only one hurdle run and Poetry was outpaced at Aintree.",
+        "challengers": [
+          "Poetry of Time",
+          "Gypsy Beat",
+          "Pantile's Gift"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Poetry of Time",
+            "horse_id": "hrs_50434748"
+          },
+          {
+            "rank": 2,
+            "horse": "Gypsy Beat",
+            "horse_id": "hrs_55851369"
+          },
+          {
+            "rank": 3,
+            "horse": "Pantile's Gift",
+            "horse_id": "hrs_50435119"
+          }
+        ],
+        "checked_at": "2026-12-30T10:00:32.613667+00:00",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": 1,
+      "exchange_lay_rank": 1,
+      "odds_tag": "££",
+      "lay_odds": 3.85,
+      "indicative_lay_odds": 3.85,
+      "available_stake_gbp": 13.92,
+      "price_observed_at": "2026-12-30T09:49:38.043169+00:00",
+      "commission_adjusted_break_even_probability_percent": 24.8021,
+      "qualifying_max_upper_percent": 22.8021,
+      "cushion_pp": 2,
+      "betfair_win_market_id": "1.267365866",
+      "betfair_selection_id": 3830875,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.267365866",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "e295a1bd98fb02e38566679382218c092aea3821",
+        "snapshot_blob_sha": "61405951cd6ad8ab0a3c4dc2a32df2b36e41844b",
+        "started_at_utc": "2026-12-30T09:49:37.716791+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-30T09:49:38.372296+00:00",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "STANDING_APP_PUBLICATION",
+        "race_day_capture": true,
+        "retrieved_at_utc": "2026-12-30T09:49:38.043169+00:00",
+        "retrieved_at": "2026-12-30T09:49:38.043169+00:00",
+        "market_id": "1.267365866",
+        "selection_id": 3830875,
+        "country_code": "GB",
+        "price": 3.85,
+        "displayed_amount_gbp": 13.92
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "e295a1bd98fb02e38566679382218c092aea3821",
+          "snapshot_blob_sha": "61405951cd6ad8ab0a3c4dc2a32df2b36e41844b",
+          "started_at_utc": "2026-12-30T09:49:37.716791+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-30T09:49:38.372296+00:00",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "STANDING_APP_PUBLICATION",
+          "race_day_capture": true,
+          "retrieved_at_utc": "2026-12-30T09:49:38.043169+00:00",
+          "retrieved_at": "2026-12-30T09:49:38.043169+00:00",
+          "market_id": "1.267365866",
+          "selection_id": 3830875,
+          "country_code": "GB",
+          "price": 3.85,
+          "displayed_amount_gbp": 13.92
+        }
+      ],
+      "source": "30 December form-first pre-off review; standing publication authority.",
+      "pre_publication_check": {
+        "decision": "DISCRETIONARY",
+        "form_decision": "PASS",
+        "checked_at": "2026-12-30T10:01:55.714Z",
+        "source": "Refreshed Racing API Pro declarations, verified Sporting Life card and pinned Betfair delayed capture.",
+        "notes": "Matched active venue, time, runner and selection. T−10/T−3 pending."
+      },
+      "day_review_decision": "KEEP",
+      "day_review_reason": "At 3.85, 6% commission-adjusted break-even is 24.80% and the required supported upper win chance is 22.80% or lower. The best plausible winning ride leaves that upper bound unproven. Both strict methods PASS.",
+      "day_review_non_runners": [],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "pre_off_checkpoint_times_gmt": {
+        "t_minus_10": "12:20",
+        "t_minus_3": "12:27"
+      },
+      "estimated_win_probability_upper_percent": null,
+      "estimated_lay_edge_pp_at_upper": null,
+      "form_confidence": "moderate",
+      "reassessment_trigger": "If Pantile's Gift withdraws, the chance of a soft lead increases; if Poetry withdraws the proven good-ground winning route is lost; if Gypsy Beat withdraws the independent closer route weakens. A fresh shorter quote plus intact pace/closers and stronger evidence ruling down the best class/weight ride would reopen strict promotion. No calibrated upper bound supported.",
+      "paper_booking_status": "UNBOOKED",
+      "established_method_verdict": "PASS",
+      "challenged_method_verdict": "PASS",
+      "strict_method_verdict": "PASS",
+      "edge_status": "UNPROVEN",
+      "discretionary_daily_selection": true,
+      "pick_of_the_day": true,
+      "unbooked_simulation_modes": [
+        "race",
+        "fixed",
+        "manual"
+      ]
+    }
+  ]
+}

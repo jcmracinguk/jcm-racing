@@ -46766,6 +46766,2106 @@
       "margin_verification_status": "WEBSITE_CONFIRMED",
       "placing": "4th",
       "winner": "Veronique"
+    },
+    {
+      "date": "2026-12-30",
+      "race_date": "2026-12-30",
+      "horse": "Lost Frequencies",
+      "horse_id": "hrs_39148137",
+      "race_id": "rac_32308944421",
+      "course": "Haydock",
+      "country": "Great Britain",
+      "off_time_uk": "12:15",
+      "scheduled_off_dt": "2026-12-30T12:15:00+00:00",
+      "race_name": "Betway Best Odds Guaranteed Conditional Jockeys' Handicap Hurdle (Go North Brindisi Breeze Series Qualifier)",
+      "going": "GOOD TO SOFT",
+      "surface": "Turf",
+      "field_size": 9,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-30/haydock/racecard/955516/betway-best-odds-guaranteed-conditional-jockeys-handicap-hurdle",
+      "sporting_life_race_id": "955516",
+      "racecard_verified_at": "2026-12-30T10:01:55.714Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-30",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2026-12-30T10:00:32.613667+00:00",
+      "added_at": "2026-12-30T10:01:55.714Z",
+      "user_approved_at": "2026-12-30T10:01:55.714Z",
+      "user_approval_text": "Standing authority granted 27 December 2026 for automatic app publication only.",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "STANDING_APP_PUBLICATION",
+      "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "reason": "He faded after making the running in the 2m6f good-to-soft Class 2 at Newcastle on 29 November 2025, and was flat late at Carlisle over 2m4f on soft. Crack Ops was only half a length behind over this course and trip; Biglesisback won at 3m½f and Aire Spray won at 2m7f. The 3m trip tests the shorter-distance finishing weakness.",
+      "counterargument": "Won at Hexham over 2m4f on good after tracking the leaders and edging ahead late, and receives an 8lb claim. The earlier Newcastle defeat was stronger company and the April defeat included stumbles. A measured handy ride in this easier class could conserve enough.",
+      "original_pre_race_assessment": "He faded after making the running in the 2m6f good-to-soft Class 2 at Newcastle on 29 November 2025, and was flat late at Carlisle over 2m4f on soft. Crack Ops was only half a length behind over this course and trip; Biglesisback won at 3m½f and Aire Spray won at 2m7f. The 3m trip tests the shorter-distance finishing weakness. Won at Hexham over 2m4f on good after tracking the leaders and edging ahead late, and receives an 8lb claim. The earlier Newcastle defeat was stronger company and the April defeat included stumbles. A measured handy ride in this easier class could conserve enough.",
+      "identified_challengers": [
+        "Crack Ops",
+        "Biglesisback",
+        "Aire Spray"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Crack Ops",
+          "horse_id": "hrs_55177724"
+        },
+        {
+          "rank": 2,
+          "horse": "Biglesisback",
+          "horse_id": "hrs_52451658"
+        },
+        {
+          "rank": 3,
+          "horse": "Aire Spray",
+          "horse_id": "hrs_38131387"
+        }
+      ],
+      "selection_reason": {
+        "summary": "He faded after making the running in the 2m6f good-to-soft Class 2 at Newcastle on 29 November 2025, and was flat late at Carlisle over 2m4f on soft. Crack Ops was only half a length behind over this course and trip; Biglesisback won at 3m½f and Aire Spray won at 2m7f. The 3m trip tests the shorter-distance finishing weakness.",
+        "counterargument": "Won at Hexham over 2m4f on good after tracking the leaders and edging ahead late, and receives an 8lb claim. The earlier Newcastle defeat was stronger company and the April defeat included stumbles. A measured handy ride in this easier class could conserve enough.",
+        "challengers": [
+          "Crack Ops",
+          "Biglesisback",
+          "Aire Spray"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Crack Ops",
+            "horse_id": "hrs_55177724"
+          },
+          {
+            "rank": 2,
+            "horse": "Biglesisback",
+            "horse_id": "hrs_52451658"
+          },
+          {
+            "rank": 3,
+            "horse": "Aire Spray",
+            "horse_id": "hrs_38131387"
+          }
+        ],
+        "checked_at": "2026-12-30T10:00:32.613667+00:00",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": null,
+      "exchange_lay_rank": 1,
+      "odds_tag": "£££",
+      "lay_odds": 5.7,
+      "indicative_lay_odds": 5.7,
+      "available_stake_gbp": 14.92,
+      "price_observed_at": "2026-12-30T09:49:38.043169+00:00",
+      "commission_adjusted_break_even_probability_percent": 16.6667,
+      "qualifying_max_upper_percent": 14.6667,
+      "cushion_pp": 2,
+      "betfair_win_market_id": "1.267365818",
+      "betfair_selection_id": 22624874,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.267365818",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "e295a1bd98fb02e38566679382218c092aea3821",
+        "snapshot_blob_sha": "61405951cd6ad8ab0a3c4dc2a32df2b36e41844b",
+        "started_at_utc": "2026-12-30T09:49:37.716791+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-30T09:49:38.372296+00:00",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "STANDING_APP_PUBLICATION",
+        "race_day_capture": true,
+        "retrieved_at_utc": "2026-12-30T09:49:38.043169+00:00",
+        "retrieved_at": "2026-12-30T09:49:38.043169+00:00",
+        "market_id": "1.267365818",
+        "selection_id": 22624874,
+        "country_code": "GB",
+        "price": 5.7,
+        "displayed_amount_gbp": 14.92
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "e295a1bd98fb02e38566679382218c092aea3821",
+          "snapshot_blob_sha": "61405951cd6ad8ab0a3c4dc2a32df2b36e41844b",
+          "started_at_utc": "2026-12-30T09:49:37.716791+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-30T09:49:38.372296+00:00",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "STANDING_APP_PUBLICATION",
+          "race_day_capture": true,
+          "retrieved_at_utc": "2026-12-30T09:49:38.043169+00:00",
+          "retrieved_at": "2026-12-30T09:49:38.043169+00:00",
+          "market_id": "1.267365818",
+          "selection_id": 22624874,
+          "country_code": "GB",
+          "price": 5.7,
+          "displayed_amount_gbp": 14.92
+        }
+      ],
+      "source": "30 December form-first pre-off review; standing publication authority.",
+      "pre_publication_check": {
+        "decision": "WATCHLIST",
+        "form_decision": "PASS",
+        "checked_at": "2026-12-30T10:01:55.714Z",
+        "source": "Refreshed Racing API Pro declarations, verified Sporting Life card and pinned Betfair delayed capture.",
+        "notes": "Matched active venue, time, runner and selection. T−10/T−3 pending."
+      },
+      "day_review_decision": "WATCHLIST",
+      "day_review_reason": "At 5.70, 6% commission-adjusted break-even is 16.67% and the required supported upper win chance is 14.67% or lower. The best plausible winning ride leaves that upper bound unproven. Both strict methods PASS.",
+      "day_review_non_runners": [],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "pre_off_checkpoint_times_gmt": {
+        "t_minus_10": "12:05",
+        "t_minus_3": "12:12"
+      },
+      "estimated_win_probability_upper_percent": null,
+      "estimated_lay_edge_pp_at_upper": null,
+      "form_confidence": "moderate",
+      "reassessment_trigger": "Loss of Biglesisback or Clondaw Royale reduces likely early pressure; loss of Crack Ops removes the closest C&D comparison, and loss of Aire Spray weakens the wider closer. Reopen only with intact proven stayers and a shorter fresh quote that addresses the easier-class win.",
+      "paper_booking_status": "UNBOOKED",
+      "established_method_verdict": "PASS",
+      "challenged_method_verdict": "PASS",
+      "strict_method_verdict": "PASS",
+      "edge_status": "UNPROVEN",
+      "watchlist_test": "Stamina under pressure — He faded after making the running in the 2m6f good-to-soft Class 2 at Newcastle on 29 November 2025, and was flat late at Carlisle over 2m4f on soft. Crack Ops was only half a length behind over this course and trip; Biglesisback won at 3m½f and Aire Spray won at 2m7f. The 3m trip tests the shorter-distance finishing weakness.",
+      "watchlist_assessment": {
+        "reasons": [
+          "He faded after making the running in the 2m6f good-to-soft Class 2 at Newcastle on 29 November 2025, and was flat late at Carlisle over 2m4f on soft. Crack Ops was only half a length behind over this course and trip; Biglesisback won at 3m½f and Aire Spray won at 2m7f. The 3m trip tests the shorter-distance finishing weakness."
+        ],
+        "plain_reasons": [
+          "He faded after making the running in the 2m6f good-to-soft Class 2 at Newcastle on 29 November 2025, and was flat late at Carlisle over 2m4f on soft. Crack Ops was only half a length behind over this course and trip; Biglesisback won at 3m½f and Aire Spray won at 2m7f. The 3m trip tests the shorter-distance finishing weakness."
+        ],
+        "counterarguments": [
+          "Won at Hexham over 2m4f on good after tracking the leaders and edging ahead late, and receives an 8lb claim. The earlier Newcastle defeat was stronger company and the April defeat included stumbles. A measured handy ride in this easier class could conserve enough."
+        ],
+        "why_not_pick": [
+          "At 5.70, 6% commission-adjusted break-even is 16.67% and the required supported upper win chance is 14.67% or lower. The best plausible winning ride leaves that upper bound unproven. Both strict methods PASS.",
+          "Loss of Biglesisback or Clondaw Royale reduces likely early pressure; loss of Crack Ops removes the closest C&D comparison, and loss of Aire Spray weakens the wider closer. Reopen only with intact proven stayers and a shorter fresh quote that addresses the easier-class win."
+        ]
+      },
+      "watchlist_trial_pass": "ORDINARY",
+      "paper_replay": {
+        "liability_gbp": 250,
+        "commission_rate": 0.06,
+        "displayed_stake_gbp": 53.19,
+        "potential_net_profit_gbp": 50
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "race_date": "2026-12-30",
+      "horse": "No Boundaries",
+      "horse_id": "hrs_57909670",
+      "race_id": "rac_32308977350",
+      "course": "Taunton",
+      "country": "Great Britain",
+      "off_time_uk": "13:30",
+      "scheduled_off_dt": "2026-12-30T13:30:00+00:00",
+      "race_name": "Thank You Dr Tim Tilsley Novices' Handicap Chase (GBB Race)",
+      "going": "GOOD",
+      "surface": "Turf",
+      "field_size": 6,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-30/taunton/racecard/955525/thank-you-dr-tim-tilsley-novices-handicap-chase-gbb-race",
+      "sporting_life_race_id": "955525",
+      "racecard_verified_at": "2026-12-30T10:01:55.714Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-30",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2026-12-30T10:00:32.613667+00:00",
+      "added_at": "2026-12-30T10:01:55.714Z",
+      "user_approved_at": "2026-12-30T10:01:55.714Z",
+      "user_approval_text": "Standing authority granted 27 December 2026 for automatic app publication only.",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "STANDING_APP_PUBLICATION",
+      "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "reason": "In two Ffos Las 2m4f good-to-soft handicaps on 18 and 29 November and at Worcester on 21 October he made the running but was passed late. These were HURDLES, not chases: the raw race type and title correct the advance narrative. Today's novice chase is longer. Ignore The Door has placed over 2m7½f and 3m on good and led at Stratford; Patriotik was beaten only 0.3L at Chepstow over 2m7½f on good from the rear.",
+      "counterargument": "He receives 13lb from Ignore The Door and 19lb from Patriotik, and the last Ffos Las hurdle was only 3¼L behind. A clean chase debut and uncontested lead at significantly lower effective weight could transform the picture; no completed chase comparator for the target.",
+      "original_pre_race_assessment": "In two Ffos Las 2m4f good-to-soft handicaps on 18 and 29 November and at Worcester on 21 October he made the running but was passed late. These were HURDLES, not chases: the raw race type and title correct the advance narrative. Today's novice chase is longer. Ignore The Door has placed over 2m7½f and 3m on good and led at Stratford; Patriotik was beaten only 0.3L at Chepstow over 2m7½f on good from the rear. He receives 13lb from Ignore The Door and 19lb from Patriotik, and the last Ffos Las hurdle was only 3¼L behind. A clean chase debut and uncontested lead at significantly lower effective weight could transform the picture; no completed chase comparator for the target.",
+      "identified_challengers": [
+        "Ignore The Door",
+        "Patriotik",
+        "Havefunontherun"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Ignore The Door",
+          "horse_id": "hrs_41052445"
+        },
+        {
+          "rank": 2,
+          "horse": "Patriotik",
+          "horse_id": "hrs_35335790"
+        },
+        {
+          "rank": 3,
+          "horse": "Havefunontherun",
+          "horse_id": "hrs_50401757"
+        }
+      ],
+      "selection_reason": {
+        "summary": "In two Ffos Las 2m4f good-to-soft handicaps on 18 and 29 November and at Worcester on 21 October he made the running but was passed late. These were HURDLES, not chases: the raw race type and title correct the advance narrative. Today's novice chase is longer. Ignore The Door has placed over 2m7½f and 3m on good and led at Stratford; Patriotik was beaten only 0.3L at Chepstow over 2m7½f on good from the rear.",
+        "counterargument": "He receives 13lb from Ignore The Door and 19lb from Patriotik, and the last Ffos Las hurdle was only 3¼L behind. A clean chase debut and uncontested lead at significantly lower effective weight could transform the picture; no completed chase comparator for the target.",
+        "challengers": [
+          "Ignore The Door",
+          "Patriotik",
+          "Havefunontherun"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Ignore The Door",
+            "horse_id": "hrs_41052445"
+          },
+          {
+            "rank": 2,
+            "horse": "Patriotik",
+            "horse_id": "hrs_35335790"
+          },
+          {
+            "rank": 3,
+            "horse": "Havefunontherun",
+            "horse_id": "hrs_50401757"
+          }
+        ],
+        "checked_at": "2026-12-30T10:00:32.613667+00:00",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": 3,
+      "exchange_lay_rank": 1,
+      "odds_tag": "££",
+      "lay_odds": 3.6,
+      "indicative_lay_odds": 3.6,
+      "available_stake_gbp": 33.06,
+      "price_observed_at": "2026-12-30T09:49:38.043169+00:00",
+      "commission_adjusted_break_even_probability_percent": 26.5537,
+      "qualifying_max_upper_percent": 23.5537,
+      "cushion_pp": 3,
+      "betfair_win_market_id": "1.267365879",
+      "betfair_selection_id": 12031796,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.267365879",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "e295a1bd98fb02e38566679382218c092aea3821",
+        "snapshot_blob_sha": "61405951cd6ad8ab0a3c4dc2a32df2b36e41844b",
+        "started_at_utc": "2026-12-30T09:49:37.716791+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-30T09:49:38.372296+00:00",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "STANDING_APP_PUBLICATION",
+        "race_day_capture": true,
+        "retrieved_at_utc": "2026-12-30T09:49:38.043169+00:00",
+        "retrieved_at": "2026-12-30T09:49:38.043169+00:00",
+        "market_id": "1.267365879",
+        "selection_id": 12031796,
+        "country_code": "GB",
+        "price": 3.6,
+        "displayed_amount_gbp": 33.06
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "e295a1bd98fb02e38566679382218c092aea3821",
+          "snapshot_blob_sha": "61405951cd6ad8ab0a3c4dc2a32df2b36e41844b",
+          "started_at_utc": "2026-12-30T09:49:37.716791+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-30T09:49:38.372296+00:00",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "STANDING_APP_PUBLICATION",
+          "race_day_capture": true,
+          "retrieved_at_utc": "2026-12-30T09:49:38.043169+00:00",
+          "retrieved_at": "2026-12-30T09:49:38.043169+00:00",
+          "market_id": "1.267365879",
+          "selection_id": 12031796,
+          "country_code": "GB",
+          "price": 3.6,
+          "displayed_amount_gbp": 33.06
+        }
+      ],
+      "source": "30 December form-first pre-off review; standing publication authority.",
+      "pre_publication_check": {
+        "decision": "WATCHLIST",
+        "form_decision": "PASS",
+        "checked_at": "2026-12-30T10:01:55.714Z",
+        "source": "Refreshed Racing API Pro declarations, verified Sporting Life card and pinned Betfair delayed capture.",
+        "notes": "Matched active venue, time, runner and selection. T−10/T−3 pending."
+      },
+      "day_review_decision": "WATCHLIST",
+      "day_review_reason": "At 3.60, 6% commission-adjusted break-even is 26.55% and the required supported upper win chance is 23.55% or lower. The best plausible winning ride leaves that upper bound unproven. Both strict methods PASS.",
+      "day_review_non_runners": [],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "pre_off_checkpoint_times_gmt": {
+        "t_minus_10": "13:20",
+        "t_minus_3": "13:27"
+      },
+      "estimated_win_probability_upper_percent": null,
+      "estimated_lay_edge_pp_at_upper": null,
+      "form_confidence": "moderate",
+      "reassessment_trigger": "Ignore withdrawing removes demonstrated pace pressure; Patriotik withdrawing removes the best separate staying chase close; Havefunontherun is a weaker but evidenced late alternative. Reopen only on a shorter quote, intact two routes and verified evidence of chase competence; apply 3pp code-switch cushion.",
+      "paper_booking_status": "UNBOOKED",
+      "established_method_verdict": "PASS",
+      "challenged_method_verdict": "PASS",
+      "strict_method_verdict": "PASS",
+      "edge_status": "UNPROVEN",
+      "watchlist_test": "Repeated hurdle fade, chase debut and stamina test — In two Ffos Las 2m4f good-to-soft handicaps on 18 and 29 November and at Worcester on 21 October he made the running but was passed late. These were HURDLES, not chases: the raw race type and title correct the advance narrative. Today's novice chase is longer. Ignore The Door has placed over 2m7½f and 3m on good and led at Stratford; Patriotik was beaten only 0.3L at Chepstow over 2m7½f on good from the rear.",
+      "watchlist_assessment": {
+        "reasons": [
+          "In two Ffos Las 2m4f good-to-soft handicaps on 18 and 29 November and at Worcester on 21 October he made the running but was passed late. These were HURDLES, not chases: the raw race type and title correct the advance narrative. Today's novice chase is longer. Ignore The Door has placed over 2m7½f and 3m on good and led at Stratford; Patriotik was beaten only 0.3L at Chepstow over 2m7½f on good from the rear."
+        ],
+        "plain_reasons": [
+          "In two Ffos Las 2m4f good-to-soft handicaps on 18 and 29 November and at Worcester on 21 October he made the running but was passed late. These were HURDLES, not chases: the raw race type and title correct the advance narrative. Today's novice chase is longer. Ignore The Door has placed over 2m7½f and 3m on good and led at Stratford; Patriotik was beaten only 0.3L at Chepstow over 2m7½f on good from the rear."
+        ],
+        "counterarguments": [
+          "He receives 13lb from Ignore The Door and 19lb from Patriotik, and the last Ffos Las hurdle was only 3¼L behind. A clean chase debut and uncontested lead at significantly lower effective weight could transform the picture; no completed chase comparator for the target."
+        ],
+        "why_not_pick": [
+          "At 3.60, 6% commission-adjusted break-even is 26.55% and the required supported upper win chance is 23.55% or lower. The best plausible winning ride leaves that upper bound unproven. Both strict methods PASS.",
+          "Ignore withdrawing removes demonstrated pace pressure; Patriotik withdrawing removes the best separate staying chase close; Havefunontherun is a weaker but evidenced late alternative. Reopen only on a shorter quote, intact two routes and verified evidence of chase competence; apply 3pp code-switch cushion."
+        ]
+      },
+      "watchlist_trial_pass": "ORDINARY",
+      "paper_replay": {
+        "liability_gbp": 250,
+        "commission_rate": 0.06,
+        "displayed_stake_gbp": 96.15,
+        "potential_net_profit_gbp": 90.38461538461539
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "race_date": "2026-12-30",
+      "horse": "The Dog Thief",
+      "horse_id": "hrs_59895612",
+      "race_id": "rac_32308950232",
+      "course": "Haydock",
+      "country": "Great Britain",
+      "off_time_uk": "13:45",
+      "scheduled_off_dt": "2026-12-30T13:45:00+00:00",
+      "race_name": "Betway Bet The Responsible Way Handicap Chase (GBB Race)",
+      "going": "GOOD TO SOFT",
+      "surface": "Turf",
+      "field_size": 11,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-30/haydock/racecard/955519/betway-bet-the-responsible-way-handicap-chase-gbb-race",
+      "sporting_life_race_id": "955519",
+      "racecard_verified_at": "2026-12-30T10:01:55.714Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-30",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2026-12-30T10:00:32.613667+00:00",
+      "added_at": "2026-12-30T10:01:55.714Z",
+      "user_approved_at": "2026-12-30T10:01:55.714Z",
+      "user_approval_text": "Standing authority granted 27 December 2026 for automatic app publication only.",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "STANDING_APP_PUBLICATION",
+      "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "reason": "At Worcester on 1 November he was handy but folded two out over 2m4f on good to soft in a Class 3 chase, 19L beaten. Ned Tanner won a good-to-soft chase over today's course and trip, and Heeztheboy finished ¾L second at Hexham over 2m4f. Modern Man is a credible further chase rival with a recent Lingfield third.",
+      "counterargument": "His Class 3 2m4f Perth hurdle win and 2m4½f good-to-soft Market Rasen hurdle win demonstrate a stronger finish in his previous code. This is a lightly raced chaser and he can improve markedly with a cleaner round and handy rhythm.",
+      "original_pre_race_assessment": "At Worcester on 1 November he was handy but folded two out over 2m4f on good to soft in a Class 3 chase, 19L beaten. Ned Tanner won a good-to-soft chase over today's course and trip, and Heeztheboy finished ¾L second at Hexham over 2m4f. Modern Man is a credible further chase rival with a recent Lingfield third. His Class 3 2m4f Perth hurdle win and 2m4½f good-to-soft Market Rasen hurdle win demonstrate a stronger finish in his previous code. This is a lightly raced chaser and he can improve markedly with a cleaner round and handy rhythm.",
+      "identified_challengers": [
+        "Ned Tanner",
+        "Heeztheboy",
+        "Modern Man"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Ned Tanner",
+          "horse_id": "hrs_23634240"
+        },
+        {
+          "rank": 2,
+          "horse": "Heeztheboy",
+          "horse_id": "hrs_33359991"
+        },
+        {
+          "rank": 3,
+          "horse": "Modern Man",
+          "horse_id": "hrs_46233894"
+        }
+      ],
+      "selection_reason": {
+        "summary": "At Worcester on 1 November he was handy but folded two out over 2m4f on good to soft in a Class 3 chase, 19L beaten. Ned Tanner won a good-to-soft chase over today's course and trip, and Heeztheboy finished ¾L second at Hexham over 2m4f. Modern Man is a credible further chase rival with a recent Lingfield third.",
+        "counterargument": "His Class 3 2m4f Perth hurdle win and 2m4½f good-to-soft Market Rasen hurdle win demonstrate a stronger finish in his previous code. This is a lightly raced chaser and he can improve markedly with a cleaner round and handy rhythm.",
+        "challengers": [
+          "Ned Tanner",
+          "Heeztheboy",
+          "Modern Man"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Ned Tanner",
+            "horse_id": "hrs_23634240"
+          },
+          {
+            "rank": 2,
+            "horse": "Heeztheboy",
+            "horse_id": "hrs_33359991"
+          },
+          {
+            "rank": 3,
+            "horse": "Modern Man",
+            "horse_id": "hrs_46233894"
+          }
+        ],
+        "checked_at": "2026-12-30T10:00:32.613667+00:00",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": null,
+      "exchange_lay_rank": 2,
+      "odds_tag": "£££",
+      "lay_odds": 5.6,
+      "indicative_lay_odds": 5.6,
+      "available_stake_gbp": 40.1,
+      "price_observed_at": "2026-12-30T09:49:38.043169+00:00",
+      "commission_adjusted_break_even_probability_percent": 16.9675,
+      "qualifying_max_upper_percent": 14.9675,
+      "cushion_pp": 2,
+      "betfair_win_market_id": "1.267365831",
+      "betfair_selection_id": 94457604,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.267365831",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "e295a1bd98fb02e38566679382218c092aea3821",
+        "snapshot_blob_sha": "61405951cd6ad8ab0a3c4dc2a32df2b36e41844b",
+        "started_at_utc": "2026-12-30T09:49:37.716791+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-30T09:49:38.372296+00:00",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "STANDING_APP_PUBLICATION",
+        "race_day_capture": true,
+        "retrieved_at_utc": "2026-12-30T09:49:38.043169+00:00",
+        "retrieved_at": "2026-12-30T09:49:38.043169+00:00",
+        "market_id": "1.267365831",
+        "selection_id": 94457604,
+        "country_code": "GB",
+        "price": 5.6,
+        "displayed_amount_gbp": 40.1
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "e295a1bd98fb02e38566679382218c092aea3821",
+          "snapshot_blob_sha": "61405951cd6ad8ab0a3c4dc2a32df2b36e41844b",
+          "started_at_utc": "2026-12-30T09:49:37.716791+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-30T09:49:38.372296+00:00",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "STANDING_APP_PUBLICATION",
+          "race_day_capture": true,
+          "retrieved_at_utc": "2026-12-30T09:49:38.043169+00:00",
+          "retrieved_at": "2026-12-30T09:49:38.043169+00:00",
+          "market_id": "1.267365831",
+          "selection_id": 94457604,
+          "country_code": "GB",
+          "price": 5.6,
+          "displayed_amount_gbp": 40.1
+        }
+      ],
+      "source": "30 December form-first pre-off review; standing publication authority.",
+      "pre_publication_check": {
+        "decision": "WATCHLIST",
+        "form_decision": "PASS",
+        "checked_at": "2026-12-30T10:01:55.714Z",
+        "source": "Refreshed Racing API Pro declarations, verified Sporting Life card and pinned Betfair delayed capture.",
+        "notes": "Matched active venue, time, runner and selection. T−10/T−3 pending."
+      },
+      "day_review_decision": "WATCHLIST",
+      "day_review_reason": "At 5.60, 6% commission-adjusted break-even is 16.97% and the required supported upper win chance is 14.97% or lower. The best plausible winning ride leaves that upper bound unproven. Both strict methods PASS.",
+      "day_review_non_runners": [],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "pre_off_checkpoint_times_gmt": {
+        "t_minus_10": "13:35",
+        "t_minus_3": "13:42"
+      },
+      "estimated_win_probability_upper_percent": null,
+      "estimated_lay_edge_pp_at_upper": null,
+      "form_confidence": "moderate",
+      "reassessment_trigger": "If Walking On A Dream withdraws, pressure on a handy target decreases; Ned Tanner withdrawing removes the direct C&D winner, Heeztheboy withdrawing weakens another demonstrated close. Reopen only on a shorter verified quote with those chase rivals intact and enough evidence to rule down second-start improvement.",
+      "paper_booking_status": "UNBOOKED",
+      "established_method_verdict": "PASS",
+      "challenged_method_verdict": "PASS",
+      "strict_method_verdict": "PASS",
+      "edge_status": "UNPROVEN",
+      "watchlist_test": "Same-trip chase finishing weakness — At Worcester on 1 November he was handy but folded two out over 2m4f on good to soft in a Class 3 chase, 19L beaten. Ned Tanner won a good-to-soft chase over today's course and trip, and Heeztheboy finished ¾L second at Hexham over 2m4f. Modern Man is a credible further chase rival with a recent Lingfield third.",
+      "watchlist_assessment": {
+        "reasons": [
+          "At Worcester on 1 November he was handy but folded two out over 2m4f on good to soft in a Class 3 chase, 19L beaten. Ned Tanner won a good-to-soft chase over today's course and trip, and Heeztheboy finished ¾L second at Hexham over 2m4f. Modern Man is a credible further chase rival with a recent Lingfield third."
+        ],
+        "plain_reasons": [
+          "At Worcester on 1 November he was handy but folded two out over 2m4f on good to soft in a Class 3 chase, 19L beaten. Ned Tanner won a good-to-soft chase over today's course and trip, and Heeztheboy finished ¾L second at Hexham over 2m4f. Modern Man is a credible further chase rival with a recent Lingfield third."
+        ],
+        "counterarguments": [
+          "His Class 3 2m4f Perth hurdle win and 2m4½f good-to-soft Market Rasen hurdle win demonstrate a stronger finish in his previous code. This is a lightly raced chaser and he can improve markedly with a cleaner round and handy rhythm."
+        ],
+        "why_not_pick": [
+          "At 5.60, 6% commission-adjusted break-even is 16.97% and the required supported upper win chance is 14.97% or lower. The best plausible winning ride leaves that upper bound unproven. Both strict methods PASS.",
+          "If Walking On A Dream withdraws, pressure on a handy target decreases; Ned Tanner withdrawing removes the direct C&D winner, Heeztheboy withdrawing weakens another demonstrated close. Reopen only on a shorter verified quote with those chase rivals intact and enough evidence to rule down second-start improvement."
+        ]
+      },
+      "watchlist_trial_pass": "ORDINARY",
+      "paper_replay": {
+        "liability_gbp": 250,
+        "commission_rate": 0.06,
+        "displayed_stake_gbp": 54.34,
+        "potential_net_profit_gbp": 51.08695652173913
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "race_date": "2026-12-30",
+      "horse": "Roi du Risk",
+      "horse_id": "hrs_46265562",
+      "race_id": "rac_32308952169",
+      "course": "Haydock",
+      "country": "Great Britain",
+      "off_time_uk": "14:18",
+      "scheduled_off_dt": "2026-12-30T14:18:00+00:00",
+      "race_name": "Betway All The Best Novices' Handicap Chase (Go North Forgive 'N Forget Series Qualifier) (GBB Race)",
+      "going": "GOOD TO SOFT",
+      "surface": "Turf",
+      "field_size": 8,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-30/haydock/racecard/955520/betway-all-the-best-novices-handicap-chase-gbb-race",
+      "sporting_life_race_id": "955520",
+      "racecard_verified_at": "2026-12-30T10:01:55.714Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-30",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2026-12-30T10:00:32.613667+00:00",
+      "added_at": "2026-12-30T10:01:55.714Z",
+      "user_approved_at": "2026-12-30T10:01:55.714Z",
+      "user_approval_text": "Standing authority granted 27 December 2026 for automatic app publication only.",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "STANDING_APP_PUBLICATION",
+      "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "reason": "At Bangor over 2m4½f on good to soft he was driven before two out, clumsy at the last and outpaced by the first two, and at Fontwell over 2m3½f he plugged on without closing. President Scottie won a 4m chase at Hexham and Senator won at 2m6½f at Stratford from the rear. Today's 3m1f puts sustained pressure on the target.",
+      "counterargument": "Two chase thirds show ability to stay in contention and the Bangor mistake offers a credible excuse. An economical stalking ride on the current less testing going could let him take first run and conserve stamina.",
+      "original_pre_race_assessment": "At Bangor over 2m4½f on good to soft he was driven before two out, clumsy at the last and outpaced by the first two, and at Fontwell over 2m3½f he plugged on without closing. President Scottie won a 4m chase at Hexham and Senator won at 2m6½f at Stratford from the rear. Today's 3m1f puts sustained pressure on the target. Two chase thirds show ability to stay in contention and the Bangor mistake offers a credible excuse. An economical stalking ride on the current less testing going could let him take first run and conserve stamina.",
+      "identified_challengers": [
+        "President Scottie",
+        "Senator",
+        "Green Book"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "President Scottie",
+          "horse_id": "hrs_32598475"
+        },
+        {
+          "rank": 2,
+          "horse": "Senator",
+          "horse_id": "hrs_60492397"
+        },
+        {
+          "rank": 3,
+          "horse": "Green Book",
+          "horse_id": "hrs_19107795"
+        }
+      ],
+      "selection_reason": {
+        "summary": "At Bangor over 2m4½f on good to soft he was driven before two out, clumsy at the last and outpaced by the first two, and at Fontwell over 2m3½f he plugged on without closing. President Scottie won a 4m chase at Hexham and Senator won at 2m6½f at Stratford from the rear. Today's 3m1f puts sustained pressure on the target.",
+        "counterargument": "Two chase thirds show ability to stay in contention and the Bangor mistake offers a credible excuse. An economical stalking ride on the current less testing going could let him take first run and conserve stamina.",
+        "challengers": [
+          "President Scottie",
+          "Senator",
+          "Green Book"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "President Scottie",
+            "horse_id": "hrs_32598475"
+          },
+          {
+            "rank": 2,
+            "horse": "Senator",
+            "horse_id": "hrs_60492397"
+          },
+          {
+            "rank": 3,
+            "horse": "Green Book",
+            "horse_id": "hrs_19107795"
+          }
+        ],
+        "checked_at": "2026-12-30T10:00:32.613667+00:00",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": 2,
+      "exchange_lay_rank": 3,
+      "odds_tag": "£££",
+      "lay_odds": 6.2,
+      "indicative_lay_odds": 6.2,
+      "available_stake_gbp": 13.82,
+      "price_observed_at": "2026-12-30T09:49:38.043169+00:00",
+      "commission_adjusted_break_even_probability_percent": 15.3094,
+      "qualifying_max_upper_percent": 13.3094,
+      "cushion_pp": 2,
+      "betfair_win_market_id": "1.267365852",
+      "betfair_selection_id": 75281326,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.267365852",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "e295a1bd98fb02e38566679382218c092aea3821",
+        "snapshot_blob_sha": "61405951cd6ad8ab0a3c4dc2a32df2b36e41844b",
+        "started_at_utc": "2026-12-30T09:49:37.716791+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-30T09:49:38.372296+00:00",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "STANDING_APP_PUBLICATION",
+        "race_day_capture": true,
+        "retrieved_at_utc": "2026-12-30T09:49:38.043169+00:00",
+        "retrieved_at": "2026-12-30T09:49:38.043169+00:00",
+        "market_id": "1.267365852",
+        "selection_id": 75281326,
+        "country_code": "GB",
+        "price": 6.2,
+        "displayed_amount_gbp": 13.82
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "e295a1bd98fb02e38566679382218c092aea3821",
+          "snapshot_blob_sha": "61405951cd6ad8ab0a3c4dc2a32df2b36e41844b",
+          "started_at_utc": "2026-12-30T09:49:37.716791+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-30T09:49:38.372296+00:00",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "STANDING_APP_PUBLICATION",
+          "race_day_capture": true,
+          "retrieved_at_utc": "2026-12-30T09:49:38.043169+00:00",
+          "retrieved_at": "2026-12-30T09:49:38.043169+00:00",
+          "market_id": "1.267365852",
+          "selection_id": 75281326,
+          "country_code": "GB",
+          "price": 6.2,
+          "displayed_amount_gbp": 13.82
+        }
+      ],
+      "source": "30 December form-first pre-off review; standing publication authority.",
+      "pre_publication_check": {
+        "decision": "WATCHLIST",
+        "form_decision": "PASS",
+        "checked_at": "2026-12-30T10:01:55.714Z",
+        "source": "Refreshed Racing API Pro declarations, verified Sporting Life card and pinned Betfair delayed capture.",
+        "notes": "Matched active venue, time, runner and selection. T−10/T−3 pending."
+      },
+      "day_review_decision": "WATCHLIST",
+      "day_review_reason": "At 6.20, 6% commission-adjusted break-even is 15.31% and the required supported upper win chance is 13.31% or lower. The best plausible winning ride leaves that upper bound unproven. Both strict methods PASS.",
+      "day_review_non_runners": [
+        "Coolanna"
+      ],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "pre_off_checkpoint_times_gmt": {
+        "t_minus_10": "14:08",
+        "t_minus_3": "14:15"
+      },
+      "estimated_win_probability_upper_percent": null,
+      "estimated_lay_edge_pp_at_upper": null,
+      "form_confidence": "moderate",
+      "reassessment_trigger": "Green Book withdrawing may allow easier early position. President Scottie withdrawing loses the proven extreme-staying route; Senator withdrawing loses the wider closing chase winner. Reopen only with both staying rivals intact and an advantageous shorter price; no exact-trip completed target chase.",
+      "paper_booking_status": "UNBOOKED",
+      "established_method_verdict": "PASS",
+      "challenged_method_verdict": "PASS",
+      "strict_method_verdict": "PASS",
+      "edge_status": "UNPROVEN",
+      "watchlist_test": "Longer-trip stamina under sustained pressure — At Bangor over 2m4½f on good to soft he was driven before two out, clumsy at the last and outpaced by the first two, and at Fontwell over 2m3½f he plugged on without closing. President Scottie won a 4m chase at Hexham and Senator won at 2m6½f at Stratford from the rear. Today's 3m1f puts sustained pressure on the target.",
+      "watchlist_assessment": {
+        "reasons": [
+          "At Bangor over 2m4½f on good to soft he was driven before two out, clumsy at the last and outpaced by the first two, and at Fontwell over 2m3½f he plugged on without closing. President Scottie won a 4m chase at Hexham and Senator won at 2m6½f at Stratford from the rear. Today's 3m1f puts sustained pressure on the target."
+        ],
+        "plain_reasons": [
+          "At Bangor over 2m4½f on good to soft he was driven before two out, clumsy at the last and outpaced by the first two, and at Fontwell over 2m3½f he plugged on without closing. President Scottie won a 4m chase at Hexham and Senator won at 2m6½f at Stratford from the rear. Today's 3m1f puts sustained pressure on the target."
+        ],
+        "counterarguments": [
+          "Two chase thirds show ability to stay in contention and the Bangor mistake offers a credible excuse. An economical stalking ride on the current less testing going could let him take first run and conserve stamina."
+        ],
+        "why_not_pick": [
+          "At 6.20, 6% commission-adjusted break-even is 15.31% and the required supported upper win chance is 13.31% or lower. The best plausible winning ride leaves that upper bound unproven. Both strict methods PASS.",
+          "Green Book withdrawing may allow easier early position. President Scottie withdrawing loses the proven extreme-staying route; Senator withdrawing loses the wider closing chase winner. Reopen only with both staying rivals intact and an advantageous shorter price; no exact-trip completed target chase."
+        ]
+      },
+      "watchlist_trial_pass": "ORDINARY",
+      "paper_replay": {
+        "liability_gbp": 250,
+        "commission_rate": 0.06,
+        "displayed_stake_gbp": 48.07,
+        "potential_net_profit_gbp": 45.19230769230769
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "race_date": "2026-12-30",
+      "horse": "Titainium",
+      "horse_id": "hrs_41130194",
+      "race_id": "rac_32308957980",
+      "course": "Newcastle (AW)",
+      "country": "Great Britain",
+      "off_time_uk": "15:20",
+      "scheduled_off_dt": "2026-12-30T15:20:00+00:00",
+      "race_name": "Midnite A Next Generation Betting App Handicap",
+      "going": "STANDARD",
+      "surface": "AW",
+      "field_size": 7,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-30/newcastle/racecard/955530/midnite-a-next-generation-betting-app-handicap",
+      "sporting_life_race_id": "955530",
+      "racecard_verified_at": "2026-12-30T10:01:55.714Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-30",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2026-12-30T10:00:32.613667+00:00",
+      "added_at": "2026-12-30T10:01:55.714Z",
+      "user_approved_at": "2026-12-30T10:01:55.714Z",
+      "user_approval_text": "Standing authority granted 27 December 2026 for automatic app publication only.",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "STANDING_APP_PUBLICATION",
+      "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "reason": "At Newcastle on 19 December he led over 1m and was overtaken approaching the final furlong, weakening to third (¾L). At Southwell on 3 December and Newcastle on 21 November and 20 October he again faded late at a mile. The near-trip 1m3f Southwell run was sixth, 3¾L down. West Tyrone won over this Newcastle 1m4½f from the front; Jujubella won C&D from midfield; Clansman has a strong 2m½f second.",
+      "counterargument": "Stall 6 and 128lb against West Tyrone 138lb and Jujubella 137lb give an opening if he can obtain cover and then an economical lead; the Southwell mile second was only 0.3L down. Slow early fractions could make the extra distance less taxing. No verified sectionals.",
+      "original_pre_race_assessment": "At Newcastle on 19 December he led over 1m and was overtaken approaching the final furlong, weakening to third (¾L). At Southwell on 3 December and Newcastle on 21 November and 20 October he again faded late at a mile. The near-trip 1m3f Southwell run was sixth, 3¾L down. West Tyrone won over this Newcastle 1m4½f from the front; Jujubella won C&D from midfield; Clansman has a strong 2m½f second. Stall 6 and 128lb against West Tyrone 138lb and Jujubella 137lb give an opening if he can obtain cover and then an economical lead; the Southwell mile second was only 0.3L down. Slow early fractions could make the extra distance less taxing. No verified sectionals.",
+      "identified_challengers": [
+        "West Tyrone",
+        "Jujubella",
+        "Clansman"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "West Tyrone",
+          "horse_id": "hrs_43605632"
+        },
+        {
+          "rank": 2,
+          "horse": "Jujubella",
+          "horse_id": "hrs_37701216"
+        },
+        {
+          "rank": 3,
+          "horse": "Clansman",
+          "horse_id": "hrs_22064812"
+        }
+      ],
+      "selection_reason": {
+        "summary": "At Newcastle on 19 December he led over 1m and was overtaken approaching the final furlong, weakening to third (¾L). At Southwell on 3 December and Newcastle on 21 November and 20 October he again faded late at a mile. The near-trip 1m3f Southwell run was sixth, 3¾L down. West Tyrone won over this Newcastle 1m4½f from the front; Jujubella won C&D from midfield; Clansman has a strong 2m½f second.",
+        "counterargument": "Stall 6 and 128lb against West Tyrone 138lb and Jujubella 137lb give an opening if he can obtain cover and then an economical lead; the Southwell mile second was only 0.3L down. Slow early fractions could make the extra distance less taxing. No verified sectionals.",
+        "challengers": [
+          "West Tyrone",
+          "Jujubella",
+          "Clansman"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "West Tyrone",
+            "horse_id": "hrs_43605632"
+          },
+          {
+            "rank": 2,
+            "horse": "Jujubella",
+            "horse_id": "hrs_37701216"
+          },
+          {
+            "rank": 3,
+            "horse": "Clansman",
+            "horse_id": "hrs_22064812"
+          }
+        ],
+        "checked_at": "2026-12-30T10:00:32.613667+00:00",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": null,
+      "exchange_lay_rank": 2,
+      "odds_tag": "£££",
+      "lay_odds": 5.1,
+      "indicative_lay_odds": 5.1,
+      "available_stake_gbp": 32.36,
+      "price_observed_at": "2026-12-30T09:49:38.043169+00:00",
+      "commission_adjusted_break_even_probability_percent": 18.6508,
+      "qualifying_max_upper_percent": 16.6508,
+      "cushion_pp": 2,
+      "betfair_win_market_id": "1.267365912",
+      "betfair_selection_id": 68866377,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.267365912",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "e295a1bd98fb02e38566679382218c092aea3821",
+        "snapshot_blob_sha": "61405951cd6ad8ab0a3c4dc2a32df2b36e41844b",
+        "started_at_utc": "2026-12-30T09:49:37.716791+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-30T09:49:38.372296+00:00",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "STANDING_APP_PUBLICATION",
+        "race_day_capture": true,
+        "retrieved_at_utc": "2026-12-30T09:49:38.043169+00:00",
+        "retrieved_at": "2026-12-30T09:49:38.043169+00:00",
+        "market_id": "1.267365912",
+        "selection_id": 68866377,
+        "country_code": "GB",
+        "price": 5.1,
+        "displayed_amount_gbp": 32.36
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "e295a1bd98fb02e38566679382218c092aea3821",
+          "snapshot_blob_sha": "61405951cd6ad8ab0a3c4dc2a32df2b36e41844b",
+          "started_at_utc": "2026-12-30T09:49:37.716791+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-30T09:49:38.372296+00:00",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "STANDING_APP_PUBLICATION",
+          "race_day_capture": true,
+          "retrieved_at_utc": "2026-12-30T09:49:38.043169+00:00",
+          "retrieved_at": "2026-12-30T09:49:38.043169+00:00",
+          "market_id": "1.267365912",
+          "selection_id": 68866377,
+          "country_code": "GB",
+          "price": 5.1,
+          "displayed_amount_gbp": 32.36
+        }
+      ],
+      "source": "30 December form-first pre-off review; standing publication authority.",
+      "pre_publication_check": {
+        "decision": "WATCHLIST",
+        "form_decision": "PASS",
+        "checked_at": "2026-12-30T10:01:55.714Z",
+        "source": "Refreshed Racing API Pro declarations, verified Sporting Life card and pinned Betfair delayed capture.",
+        "notes": "Matched active venue, time, runner and selection. T−10/T−3 pending."
+      },
+      "day_review_decision": "WATCHLIST",
+      "day_review_reason": "At 5.10, 6% commission-adjusted break-even is 18.65% and the required supported upper win chance is 16.65% or lower. The best plausible winning ride leaves that upper bound unproven. Both strict methods PASS.",
+      "day_review_non_runners": [],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "pre_off_checkpoint_times_gmt": {
+        "t_minus_10": "15:10",
+        "t_minus_3": "15:17"
+      },
+      "estimated_win_probability_upper_percent": null,
+      "estimated_lay_edge_pp_at_upper": null,
+      "form_confidence": "moderate",
+      "reassessment_trigger": "West Tyrone withdrawing eases pace pressure; Jujubella withdrawing removes the strongest C&D midfield finish; Clansman withdrawing reduces the staying alternative. Reopen if field remains intact and a shorter live quote can cover low-weight race control.",
+      "paper_booking_status": "UNBOOKED",
+      "established_method_verdict": "PASS",
+      "challenged_method_verdict": "PASS",
+      "strict_method_verdict": "PASS",
+      "edge_status": "UNPROVEN",
+      "watchlist_test": "Repeated Tapeta late fade and distance extension — At Newcastle on 19 December he led over 1m and was overtaken approaching the final furlong, weakening to third (¾L). At Southwell on 3 December and Newcastle on 21 November and 20 October he again faded late at a mile. The near-trip 1m3f Southwell run was sixth, 3¾L down. West Tyrone won over this Newcastle 1m4½f from the front; Jujubella won C&D from midfield; Clansman has a strong 2m½f second.",
+      "watchlist_assessment": {
+        "reasons": [
+          "At Newcastle on 19 December he led over 1m and was overtaken approaching the final furlong, weakening to third (¾L). At Southwell on 3 December and Newcastle on 21 November and 20 October he again faded late at a mile. The near-trip 1m3f Southwell run was sixth, 3¾L down. West Tyrone won over this Newcastle 1m4½f from the front; Jujubella won C&D from midfield; Clansman has a strong 2m½f second."
+        ],
+        "plain_reasons": [
+          "At Newcastle on 19 December he led over 1m and was overtaken approaching the final furlong, weakening to third (¾L). At Southwell on 3 December and Newcastle on 21 November and 20 October he again faded late at a mile. The near-trip 1m3f Southwell run was sixth, 3¾L down. West Tyrone won over this Newcastle 1m4½f from the front; Jujubella won C&D from midfield; Clansman has a strong 2m½f second."
+        ],
+        "counterarguments": [
+          "Stall 6 and 128lb against West Tyrone 138lb and Jujubella 137lb give an opening if he can obtain cover and then an economical lead; the Southwell mile second was only 0.3L down. Slow early fractions could make the extra distance less taxing. No verified sectionals."
+        ],
+        "why_not_pick": [
+          "At 5.10, 6% commission-adjusted break-even is 18.65% and the required supported upper win chance is 16.65% or lower. The best plausible winning ride leaves that upper bound unproven. Both strict methods PASS.",
+          "West Tyrone withdrawing eases pace pressure; Jujubella withdrawing removes the strongest C&D midfield finish; Clansman withdrawing reduces the staying alternative. Reopen if field remains intact and a shorter live quote can cover low-weight race control."
+        ]
+      },
+      "watchlist_trial_pass": "ORDINARY",
+      "paper_replay": {
+        "liability_gbp": 250,
+        "commission_rate": 0.06,
+        "displayed_stake_gbp": 60.97,
+        "potential_net_profit_gbp": 57.31707317073171
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "race_date": "2026-12-30",
+      "horse": "One Flash",
+      "horse_id": "hrs_17392959220",
+      "race_id": "rac_32308959917",
+      "course": "Newcastle (AW)",
+      "country": "Great Britain",
+      "off_time_uk": "15:55",
+      "scheduled_off_dt": "2026-12-30T15:55:00+00:00",
+      "race_name": "ARC £1M Bonus Nursery Handicap",
+      "going": "STANDARD",
+      "surface": "AW",
+      "field_size": 9,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-30/newcastle/racecard/955531/arc-1m-bonus-nursery",
+      "sporting_life_race_id": "955531",
+      "racecard_verified_at": "2026-12-30T10:01:55.714Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-30",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2026-12-30T10:00:32.613667+00:00",
+      "added_at": "2026-12-30T10:01:55.714Z",
+      "user_approved_at": "2026-12-30T10:01:55.714Z",
+      "user_approval_text": "Standing authority granted 27 December 2026 for automatic app publication only.",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "STANDING_APP_PUBLICATION",
+      "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "reason": "At the Curragh on 20 October he was handy over 6f but out of steam late; over 7f on heavy on 27 September he could not threaten from an early handy position. At Naas over 6f he stayed at one speed, 12L second. Friendly Force finished only half a length behind over 7f at Lingfield from the rear; Huwa Baree can lead and Court Legend has a credible Newcastle mile run.",
+      "counterargument": "The heavy-ground 7f run is not a clean Tapeta comparator. A juvenile can improve on surface switch and take up a good position from stall 8, with better room and cover. There is no verified AW performance for him, so the upper bound is unproven.",
+      "original_pre_race_assessment": "At the Curragh on 20 October he was handy over 6f but out of steam late; over 7f on heavy on 27 September he could not threaten from an early handy position. At Naas over 6f he stayed at one speed, 12L second. Friendly Force finished only half a length behind over 7f at Lingfield from the rear; Huwa Baree can lead and Court Legend has a credible Newcastle mile run. The heavy-ground 7f run is not a clean Tapeta comparator. A juvenile can improve on surface switch and take up a good position from stall 8, with better room and cover. There is no verified AW performance for him, so the upper bound is unproven.",
+      "identified_challengers": [
+        "Friendly Force",
+        "Huwa Baree",
+        "Court Legend"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Friendly Force",
+          "horse_id": "hrs_17389573642"
+        },
+        {
+          "rank": 2,
+          "horse": "Huwa Baree",
+          "horse_id": "hrs_17390462278"
+        },
+        {
+          "rank": 3,
+          "horse": "Court Legend",
+          "horse_id": "hrs_65610426"
+        }
+      ],
+      "selection_reason": {
+        "summary": "At the Curragh on 20 October he was handy over 6f but out of steam late; over 7f on heavy on 27 September he could not threaten from an early handy position. At Naas over 6f he stayed at one speed, 12L second. Friendly Force finished only half a length behind over 7f at Lingfield from the rear; Huwa Baree can lead and Court Legend has a credible Newcastle mile run.",
+        "counterargument": "The heavy-ground 7f run is not a clean Tapeta comparator. A juvenile can improve on surface switch and take up a good position from stall 8, with better room and cover. There is no verified AW performance for him, so the upper bound is unproven.",
+        "challengers": [
+          "Friendly Force",
+          "Huwa Baree",
+          "Court Legend"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Friendly Force",
+            "horse_id": "hrs_17389573642"
+          },
+          {
+            "rank": 2,
+            "horse": "Huwa Baree",
+            "horse_id": "hrs_17390462278"
+          },
+          {
+            "rank": 3,
+            "horse": "Court Legend",
+            "horse_id": "hrs_65610426"
+          }
+        ],
+        "checked_at": "2026-12-30T10:00:32.613667+00:00",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": null,
+      "exchange_lay_rank": 1,
+      "odds_tag": "££",
+      "lay_odds": 4.3,
+      "indicative_lay_odds": 4.3,
+      "available_stake_gbp": 17.55,
+      "price_observed_at": "2026-12-30T09:49:38.165067+00:00",
+      "commission_adjusted_break_even_probability_percent": 22.1698,
+      "qualifying_max_upper_percent": 19.1698,
+      "cushion_pp": 3,
+      "betfair_win_market_id": "1.267365919",
+      "betfair_selection_id": 103206172,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.267365919",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "e295a1bd98fb02e38566679382218c092aea3821",
+        "snapshot_blob_sha": "61405951cd6ad8ab0a3c4dc2a32df2b36e41844b",
+        "started_at_utc": "2026-12-30T09:49:37.716791+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-30T09:49:38.372296+00:00",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "STANDING_APP_PUBLICATION",
+        "race_day_capture": true,
+        "retrieved_at_utc": "2026-12-30T09:49:38.165067+00:00",
+        "retrieved_at": "2026-12-30T09:49:38.165067+00:00",
+        "market_id": "1.267365919",
+        "selection_id": 103206172,
+        "country_code": "GB",
+        "price": 4.3,
+        "displayed_amount_gbp": 17.55
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "e295a1bd98fb02e38566679382218c092aea3821",
+          "snapshot_blob_sha": "61405951cd6ad8ab0a3c4dc2a32df2b36e41844b",
+          "started_at_utc": "2026-12-30T09:49:37.716791+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-30T09:49:38.372296+00:00",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "STANDING_APP_PUBLICATION",
+          "race_day_capture": true,
+          "retrieved_at_utc": "2026-12-30T09:49:38.165067+00:00",
+          "retrieved_at": "2026-12-30T09:49:38.165067+00:00",
+          "market_id": "1.267365919",
+          "selection_id": 103206172,
+          "country_code": "GB",
+          "price": 4.3,
+          "displayed_amount_gbp": 17.55
+        }
+      ],
+      "source": "30 December form-first pre-off review; standing publication authority.",
+      "pre_publication_check": {
+        "decision": "WATCHLIST",
+        "form_decision": "PASS",
+        "checked_at": "2026-12-30T10:01:55.714Z",
+        "source": "Refreshed Racing API Pro declarations, verified Sporting Life card and pinned Betfair delayed capture.",
+        "notes": "Matched active venue, time, runner and selection. T−10/T−3 pending."
+      },
+      "day_review_decision": "WATCHLIST",
+      "day_review_reason": "At 4.30, 6% commission-adjusted break-even is 22.17% and the required supported upper win chance is 19.17% or lower. The best plausible winning ride leaves that upper bound unproven. Both strict methods PASS.",
+      "day_review_non_runners": [],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "pre_off_checkpoint_times_gmt": {
+        "t_minus_10": "15:45",
+        "t_minus_3": "15:52"
+      },
+      "estimated_win_probability_upper_percent": null,
+      "estimated_lay_edge_pp_at_upper": null,
+      "form_confidence": "moderate",
+      "reassessment_trigger": "Without Huwa Baree the pressure case weakens; without Friendly Force the strongest demonstrated AW 7f closer is gone; without Court Legend lose the track alternative. Reopen only on a shorter quote, confirmed rivals and more surface-specific evidence. Use 3pp uncertainty cushion for first AW.",
+      "paper_booking_status": "UNBOOKED",
+      "established_method_verdict": "PASS",
+      "challenged_method_verdict": "PASS",
+      "strict_method_verdict": "PASS",
+      "edge_status": "UNPROVEN",
+      "watchlist_test": "Comparable late weakness and surface uncertainty — At the Curragh on 20 October he was handy over 6f but out of steam late; over 7f on heavy on 27 September he could not threaten from an early handy position. At Naas over 6f he stayed at one speed, 12L second. Friendly Force finished only half a length behind over 7f at Lingfield from the rear; Huwa Baree can lead and Court Legend has a credible Newcastle mile run.",
+      "watchlist_assessment": {
+        "reasons": [
+          "At the Curragh on 20 October he was handy over 6f but out of steam late; over 7f on heavy on 27 September he could not threaten from an early handy position. At Naas over 6f he stayed at one speed, 12L second. Friendly Force finished only half a length behind over 7f at Lingfield from the rear; Huwa Baree can lead and Court Legend has a credible Newcastle mile run."
+        ],
+        "plain_reasons": [
+          "At the Curragh on 20 October he was handy over 6f but out of steam late; over 7f on heavy on 27 September he could not threaten from an early handy position. At Naas over 6f he stayed at one speed, 12L second. Friendly Force finished only half a length behind over 7f at Lingfield from the rear; Huwa Baree can lead and Court Legend has a credible Newcastle mile run."
+        ],
+        "counterarguments": [
+          "The heavy-ground 7f run is not a clean Tapeta comparator. A juvenile can improve on surface switch and take up a good position from stall 8, with better room and cover. There is no verified AW performance for him, so the upper bound is unproven."
+        ],
+        "why_not_pick": [
+          "At 4.30, 6% commission-adjusted break-even is 22.17% and the required supported upper win chance is 19.17% or lower. The best plausible winning ride leaves that upper bound unproven. Both strict methods PASS.",
+          "Without Huwa Baree the pressure case weakens; without Friendly Force the strongest demonstrated AW 7f closer is gone; without Court Legend lose the track alternative. Reopen only on a shorter quote, confirmed rivals and more surface-specific evidence. Use 3pp uncertainty cushion for first AW."
+        ]
+      },
+      "watchlist_trial_pass": "ORDINARY",
+      "paper_replay": {
+        "liability_gbp": 250,
+        "commission_rate": 0.06,
+        "displayed_stake_gbp": 75.75,
+        "potential_net_profit_gbp": 71.21212121212122
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "race_date": "2026-12-30",
+      "horse": "Lord Capulet",
+      "horse_id": "hrs_45701782",
+      "race_id": "rac_32308963791",
+      "course": "Newcastle (AW)",
+      "country": "Great Britain",
+      "off_time_uk": "16:55",
+      "scheduled_off_dt": "2026-12-30T16:55:00+00:00",
+      "race_name": "Chelmsford Now Included In ARC £1M Bonus Handicap",
+      "going": "STANDARD",
+      "surface": "AW",
+      "field_size": 12,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-30/newcastle/racecard/955533/chelmsford-now-included-in-arc-1m-bonus-handicap",
+      "sporting_life_race_id": "955533",
+      "racecard_verified_at": "2026-12-30T10:01:55.714Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-30",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2026-12-30T10:00:32.613667+00:00",
+      "added_at": "2026-12-30T10:01:55.714Z",
+      "user_approved_at": "2026-12-30T10:01:55.714Z",
+      "user_approval_text": "Standing authority granted 27 December 2026 for automatic app publication only.",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "STANDING_APP_PUBLICATION",
+      "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "reason": "He led at Newcastle over 7f in Class 3 on 2 December, drifted right after two furlongs out and faded inside the last furlong, ninth 5¼L down. Similar 7f turf fades at Carlisle and Doncaster support the mechanism. Atmosphere was beaten 0.3L here over 7f and receives 8lb; Flowstate has C&D wins, and Packetofbiscuits won a Southwell 7f race from the back.",
+      "counterargument": "His September Class 5 C&D win from the front is the best exact-condition effort; he also won from behind pace on turf and was second here. Class 4 is easier than last time. From stall 9, a clean break, cover or first run can offset pressure. OR 80 versus 75 at the C&D win.",
+      "original_pre_race_assessment": "He led at Newcastle over 7f in Class 3 on 2 December, drifted right after two furlongs out and faded inside the last furlong, ninth 5¼L down. Similar 7f turf fades at Carlisle and Doncaster support the mechanism. Atmosphere was beaten 0.3L here over 7f and receives 8lb; Flowstate has C&D wins, and Packetofbiscuits won a Southwell 7f race from the back. His September Class 5 C&D win from the front is the best exact-condition effort; he also won from behind pace on turf and was second here. Class 4 is easier than last time. From stall 9, a clean break, cover or first run can offset pressure. OR 80 versus 75 at the C&D win.",
+      "identified_challengers": [
+        "Atmosphere",
+        "Flowstate",
+        "Packetofbiscuits"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Atmosphere",
+          "horse_id": "hrs_39962272"
+        },
+        {
+          "rank": 2,
+          "horse": "Flowstate",
+          "horse_id": "hrs_42326613"
+        },
+        {
+          "rank": 3,
+          "horse": "Packetofbiscuits",
+          "horse_id": "hrs_39960368"
+        }
+      ],
+      "selection_reason": {
+        "summary": "He led at Newcastle over 7f in Class 3 on 2 December, drifted right after two furlongs out and faded inside the last furlong, ninth 5¼L down. Similar 7f turf fades at Carlisle and Doncaster support the mechanism. Atmosphere was beaten 0.3L here over 7f and receives 8lb; Flowstate has C&D wins, and Packetofbiscuits won a Southwell 7f race from the back.",
+        "counterargument": "His September Class 5 C&D win from the front is the best exact-condition effort; he also won from behind pace on turf and was second here. Class 4 is easier than last time. From stall 9, a clean break, cover or first run can offset pressure. OR 80 versus 75 at the C&D win.",
+        "challengers": [
+          "Atmosphere",
+          "Flowstate",
+          "Packetofbiscuits"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Atmosphere",
+            "horse_id": "hrs_39962272"
+          },
+          {
+            "rank": 2,
+            "horse": "Flowstate",
+            "horse_id": "hrs_42326613"
+          },
+          {
+            "rank": 3,
+            "horse": "Packetofbiscuits",
+            "horse_id": "hrs_39960368"
+          }
+        ],
+        "checked_at": "2026-12-30T10:00:32.613667+00:00",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": null,
+      "exchange_lay_rank": 2,
+      "odds_tag": "£££",
+      "lay_odds": 5.4,
+      "indicative_lay_odds": 5.4,
+      "available_stake_gbp": 18.27,
+      "price_observed_at": "2026-12-30T09:49:38.165067+00:00",
+      "commission_adjusted_break_even_probability_percent": 17.603,
+      "qualifying_max_upper_percent": 15.603,
+      "cushion_pp": 2,
+      "betfair_win_market_id": "1.267365931",
+      "betfair_selection_id": 61753877,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.267365931",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "e295a1bd98fb02e38566679382218c092aea3821",
+        "snapshot_blob_sha": "61405951cd6ad8ab0a3c4dc2a32df2b36e41844b",
+        "started_at_utc": "2026-12-30T09:49:37.716791+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-30T09:49:38.372296+00:00",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "STANDING_APP_PUBLICATION",
+        "race_day_capture": true,
+        "retrieved_at_utc": "2026-12-30T09:49:38.165067+00:00",
+        "retrieved_at": "2026-12-30T09:49:38.165067+00:00",
+        "market_id": "1.267365931",
+        "selection_id": 61753877,
+        "country_code": "GB",
+        "price": 5.4,
+        "displayed_amount_gbp": 18.27
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "e295a1bd98fb02e38566679382218c092aea3821",
+          "snapshot_blob_sha": "61405951cd6ad8ab0a3c4dc2a32df2b36e41844b",
+          "started_at_utc": "2026-12-30T09:49:37.716791+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-30T09:49:38.372296+00:00",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "STANDING_APP_PUBLICATION",
+          "race_day_capture": true,
+          "retrieved_at_utc": "2026-12-30T09:49:38.165067+00:00",
+          "retrieved_at": "2026-12-30T09:49:38.165067+00:00",
+          "market_id": "1.267365931",
+          "selection_id": 61753877,
+          "country_code": "GB",
+          "price": 5.4,
+          "displayed_amount_gbp": 18.27
+        }
+      ],
+      "source": "30 December form-first pre-off review; standing publication authority.",
+      "pre_publication_check": {
+        "decision": "WATCHLIST",
+        "form_decision": "PASS",
+        "checked_at": "2026-12-30T10:01:55.714Z",
+        "source": "Refreshed Racing API Pro declarations, verified Sporting Life card and pinned Betfair delayed capture.",
+        "notes": "Matched active venue, time, runner and selection. T−10/T−3 pending."
+      },
+      "day_review_decision": "WATCHLIST",
+      "day_review_reason": "At 5.40, 6% commission-adjusted break-even is 17.60% and the required supported upper win chance is 15.60% or lower. The best plausible winning ride leaves that upper bound unproven. Both strict methods PASS.",
+      "day_review_non_runners": [],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "pre_off_checkpoint_times_gmt": {
+        "t_minus_10": "16:45",
+        "t_minus_3": "16:52"
+      },
+      "estimated_win_probability_upper_percent": null,
+      "estimated_lay_edge_pp_at_upper": null,
+      "form_confidence": "moderate",
+      "reassessment_trigger": "If Benacre or Dagger Strike withdraw, likely early pressure reduces; losing Atmosphere removes the close weighted C&D form and losing Flowstate/Packetofbiscuits reduces alternative routes. Reopen only with an intact contested pace and a better quote; verified comments, not sectional timing.",
+      "paper_booking_status": "UNBOOKED",
+      "established_method_verdict": "PASS",
+      "challenged_method_verdict": "PASS",
+      "strict_method_verdict": "PASS",
+      "edge_status": "UNPROVEN",
+      "watchlist_test": "C&D late weakness against multiple pace rivals — He led at Newcastle over 7f in Class 3 on 2 December, drifted right after two furlongs out and faded inside the last furlong, ninth 5¼L down. Similar 7f turf fades at Carlisle and Doncaster support the mechanism. Atmosphere was beaten 0.3L here over 7f and receives 8lb; Flowstate has C&D wins, and Packetofbiscuits won a Southwell 7f race from the back.",
+      "watchlist_assessment": {
+        "reasons": [
+          "He led at Newcastle over 7f in Class 3 on 2 December, drifted right after two furlongs out and faded inside the last furlong, ninth 5¼L down. Similar 7f turf fades at Carlisle and Doncaster support the mechanism. Atmosphere was beaten 0.3L here over 7f and receives 8lb; Flowstate has C&D wins, and Packetofbiscuits won a Southwell 7f race from the back."
+        ],
+        "plain_reasons": [
+          "He led at Newcastle over 7f in Class 3 on 2 December, drifted right after two furlongs out and faded inside the last furlong, ninth 5¼L down. Similar 7f turf fades at Carlisle and Doncaster support the mechanism. Atmosphere was beaten 0.3L here over 7f and receives 8lb; Flowstate has C&D wins, and Packetofbiscuits won a Southwell 7f race from the back."
+        ],
+        "counterarguments": [
+          "His September Class 5 C&D win from the front is the best exact-condition effort; he also won from behind pace on turf and was second here. Class 4 is easier than last time. From stall 9, a clean break, cover or first run can offset pressure. OR 80 versus 75 at the C&D win."
+        ],
+        "why_not_pick": [
+          "At 5.40, 6% commission-adjusted break-even is 17.60% and the required supported upper win chance is 15.60% or lower. The best plausible winning ride leaves that upper bound unproven. Both strict methods PASS.",
+          "If Benacre or Dagger Strike withdraw, likely early pressure reduces; losing Atmosphere removes the close weighted C&D form and losing Flowstate/Packetofbiscuits reduces alternative routes. Reopen only with an intact contested pace and a better quote; verified comments, not sectional timing."
+        ]
+      },
+      "watchlist_trial_pass": "ORDINARY",
+      "paper_replay": {
+        "liability_gbp": 250,
+        "commission_rate": 0.06,
+        "displayed_stake_gbp": 56.81,
+        "potential_net_profit_gbp": 53.40909090909091
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "race_date": "2026-12-30",
+      "horse": "Battle Borne",
+      "horse_id": "hrs_54525478",
+      "race_id": "rac_32308967665",
+      "course": "Newcastle (AW)",
+      "country": "Great Britain",
+      "off_time_uk": "17:55",
+      "scheduled_off_dt": "2026-12-30T17:55:00+00:00",
+      "race_name": "ARC AW Horse Of The Month Bonus Handicap (Div II)",
+      "going": "STANDARD",
+      "surface": "AW",
+      "field_size": 10,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-30/newcastle/racecard/955535/arc-aw-horse-of-the-month-bonus-handicap-div-2",
+      "sporting_life_race_id": "955535",
+      "racecard_verified_at": "2026-12-30T10:01:55.714Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-30",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2026-12-30T10:00:32.613667+00:00",
+      "added_at": "2026-12-30T10:01:55.714Z",
+      "user_approved_at": "2026-12-30T10:01:55.714Z",
+      "user_approval_text": "Standing authority granted 27 December 2026 for automatic app publication only.",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "STANDING_APP_PUBLICATION",
+      "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "reason": "At Dundalk over 7f on 23 October he made progress into third at a furlong out but found little late, and over a mile on 30 October he faded in the final 150 yards. He was also well held at 7f on 9 October. Tasever was a 1½L C&D second on 5 December and Sanditon was beaten half a length at Lingfield over 7f; Pallas Lord can go forward.",
+      "counterargument": "Dundalk Polytrack is not Newcastle Tapeta, and he can improve for a first run in this yard/surface context. Stall 3 offers a chance to get cover behind Pallas Lord, then find room at the right time. The shorter trip and equal weight with Tasever leave credible upside.",
+      "original_pre_race_assessment": "At Dundalk over 7f on 23 October he made progress into third at a furlong out but found little late, and over a mile on 30 October he faded in the final 150 yards. He was also well held at 7f on 9 October. Tasever was a 1½L C&D second on 5 December and Sanditon was beaten half a length at Lingfield over 7f; Pallas Lord can go forward. Dundalk Polytrack is not Newcastle Tapeta, and he can improve for a first run in this yard/surface context. Stall 3 offers a chance to get cover behind Pallas Lord, then find room at the right time. The shorter trip and equal weight with Tasever leave credible upside.",
+      "identified_challengers": [
+        "Tasever",
+        "Sanditon",
+        "Pallas Lord"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Tasever",
+          "horse_id": "hrs_30765105"
+        },
+        {
+          "rank": 2,
+          "horse": "Sanditon",
+          "horse_id": "hrs_45855138"
+        },
+        {
+          "rank": 3,
+          "horse": "Pallas Lord",
+          "horse_id": "hrs_24651375"
+        }
+      ],
+      "selection_reason": {
+        "summary": "At Dundalk over 7f on 23 October he made progress into third at a furlong out but found little late, and over a mile on 30 October he faded in the final 150 yards. He was also well held at 7f on 9 October. Tasever was a 1½L C&D second on 5 December and Sanditon was beaten half a length at Lingfield over 7f; Pallas Lord can go forward.",
+        "counterargument": "Dundalk Polytrack is not Newcastle Tapeta, and he can improve for a first run in this yard/surface context. Stall 3 offers a chance to get cover behind Pallas Lord, then find room at the right time. The shorter trip and equal weight with Tasever leave credible upside.",
+        "challengers": [
+          "Tasever",
+          "Sanditon",
+          "Pallas Lord"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Tasever",
+            "horse_id": "hrs_30765105"
+          },
+          {
+            "rank": 2,
+            "horse": "Sanditon",
+            "horse_id": "hrs_45855138"
+          },
+          {
+            "rank": 3,
+            "horse": "Pallas Lord",
+            "horse_id": "hrs_24651375"
+          }
+        ],
+        "checked_at": "2026-12-30T10:00:32.613667+00:00",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": null,
+      "exchange_lay_rank": 2,
+      "odds_tag": "££",
+      "lay_odds": 3.7,
+      "indicative_lay_odds": 3.7,
+      "available_stake_gbp": 41.53,
+      "price_observed_at": "2026-12-30T09:49:38.165067+00:00",
+      "commission_adjusted_break_even_probability_percent": 25.8242,
+      "qualifying_max_upper_percent": 23.8242,
+      "cushion_pp": 2,
+      "betfair_win_market_id": "1.267365945",
+      "betfair_selection_id": 85725324,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.267365945",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "e295a1bd98fb02e38566679382218c092aea3821",
+        "snapshot_blob_sha": "61405951cd6ad8ab0a3c4dc2a32df2b36e41844b",
+        "started_at_utc": "2026-12-30T09:49:37.716791+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-30T09:49:38.372296+00:00",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "STANDING_APP_PUBLICATION",
+        "race_day_capture": true,
+        "retrieved_at_utc": "2026-12-30T09:49:38.165067+00:00",
+        "retrieved_at": "2026-12-30T09:49:38.165067+00:00",
+        "market_id": "1.267365945",
+        "selection_id": 85725324,
+        "country_code": "GB",
+        "price": 3.7,
+        "displayed_amount_gbp": 41.53
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "e295a1bd98fb02e38566679382218c092aea3821",
+          "snapshot_blob_sha": "61405951cd6ad8ab0a3c4dc2a32df2b36e41844b",
+          "started_at_utc": "2026-12-30T09:49:37.716791+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-30T09:49:38.372296+00:00",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "STANDING_APP_PUBLICATION",
+          "race_day_capture": true,
+          "retrieved_at_utc": "2026-12-30T09:49:38.165067+00:00",
+          "retrieved_at": "2026-12-30T09:49:38.165067+00:00",
+          "market_id": "1.267365945",
+          "selection_id": 85725324,
+          "country_code": "GB",
+          "price": 3.7,
+          "displayed_amount_gbp": 41.53
+        }
+      ],
+      "source": "30 December form-first pre-off review; standing publication authority.",
+      "pre_publication_check": {
+        "decision": "WATCHLIST",
+        "form_decision": "PASS",
+        "checked_at": "2026-12-30T10:01:55.714Z",
+        "source": "Refreshed Racing API Pro declarations, verified Sporting Life card and pinned Betfair delayed capture.",
+        "notes": "Matched active venue, time, runner and selection. T−10/T−3 pending."
+      },
+      "day_review_decision": "WATCHLIST",
+      "day_review_reason": "At 3.70, 6% commission-adjusted break-even is 25.82% and the required supported upper win chance is 23.82% or lower. The best plausible winning ride leaves that upper bound unproven. Both strict methods PASS.",
+      "day_review_non_runners": [],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "pre_off_checkpoint_times_gmt": {
+        "t_minus_10": "17:45",
+        "t_minus_3": "17:52"
+      },
+      "estimated_win_probability_upper_percent": null,
+      "estimated_lay_edge_pp_at_upper": null,
+      "form_confidence": "moderate",
+      "reassessment_trigger": "Pallas Lord withdrawing may lessen the early pace; Tasever withdrawing removes the strongest C&D comparator; losing Sanditon weakens a lower-weight late challenge. Reopen only with shorter fresh quote and intact rivals, especially if surface competence is supported.",
+      "paper_booking_status": "UNBOOKED",
+      "established_method_verdict": "PASS",
+      "challenged_method_verdict": "PASS",
+      "strict_method_verdict": "PASS",
+      "edge_status": "UNPROVEN",
+      "watchlist_test": "Repeated 7f and mile late weakness on AW — At Dundalk over 7f on 23 October he made progress into third at a furlong out but found little late, and over a mile on 30 October he faded in the final 150 yards. He was also well held at 7f on 9 October. Tasever was a 1½L C&D second on 5 December and Sanditon was beaten half a length at Lingfield over 7f; Pallas Lord can go forward.",
+      "watchlist_assessment": {
+        "reasons": [
+          "At Dundalk over 7f on 23 October he made progress into third at a furlong out but found little late, and over a mile on 30 October he faded in the final 150 yards. He was also well held at 7f on 9 October. Tasever was a 1½L C&D second on 5 December and Sanditon was beaten half a length at Lingfield over 7f; Pallas Lord can go forward."
+        ],
+        "plain_reasons": [
+          "At Dundalk over 7f on 23 October he made progress into third at a furlong out but found little late, and over a mile on 30 October he faded in the final 150 yards. He was also well held at 7f on 9 October. Tasever was a 1½L C&D second on 5 December and Sanditon was beaten half a length at Lingfield over 7f; Pallas Lord can go forward."
+        ],
+        "counterarguments": [
+          "Dundalk Polytrack is not Newcastle Tapeta, and he can improve for a first run in this yard/surface context. Stall 3 offers a chance to get cover behind Pallas Lord, then find room at the right time. The shorter trip and equal weight with Tasever leave credible upside."
+        ],
+        "why_not_pick": [
+          "At 3.70, 6% commission-adjusted break-even is 25.82% and the required supported upper win chance is 23.82% or lower. The best plausible winning ride leaves that upper bound unproven. Both strict methods PASS.",
+          "Pallas Lord withdrawing may lessen the early pace; Tasever withdrawing removes the strongest C&D comparator; losing Sanditon weakens a lower-weight late challenge. Reopen only with shorter fresh quote and intact rivals, especially if surface competence is supported."
+        ]
+      },
+      "watchlist_trial_pass": "ORDINARY",
+      "paper_replay": {
+        "liability_gbp": 250,
+        "commission_rate": 0.06,
+        "displayed_stake_gbp": 92.59,
+        "potential_net_profit_gbp": 87.03703703703704
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "race_date": "2026-12-30",
+      "horse": "Kimbara",
+      "horse_id": "hrs_49141813",
+      "race_id": "rac_32308969602",
+      "course": "Newcastle (AW)",
+      "country": "Great Britain",
+      "off_time_uk": "18:55",
+      "scheduled_off_dt": "2026-12-30T18:55:00+00:00",
+      "race_name": "Midnite It's Actually Pretty Good Handicap",
+      "going": "STANDARD",
+      "surface": "AW",
+      "field_size": 13,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-30/newcastle/racecard/955537/midnite-it-s-actually-pretty-good-handicap",
+      "sporting_life_race_id": "955537",
+      "racecard_verified_at": "2026-12-30T10:01:55.714Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-30",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2026-12-30T10:00:32.613667+00:00",
+      "added_at": "2026-12-30T10:01:55.714Z",
+      "user_approved_at": "2026-12-30T10:01:55.714Z",
+      "user_approval_text": "Standing authority granted 27 December 2026 for automatic app publication only.",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "STANDING_APP_PUBLICATION",
+      "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "reason": "Over 6f at Lingfield on 15 August he was unable to accelerate beyond the same pace in third, 3¾L behind. At Newmarket over 6f on 22 October he plugged on at one pace and at Yarmouth he weakened. Generous Rascal and Mythical Phoenix were separated by 0.2L at Newcastle over 6f, both having won over 6f on AW.",
+      "counterargument": "He was beaten just 0.05L at Kempton over 7f on 1 December after taking the lead, and fought to the line. In stall 3 a handy position, cover and clear run may let him carry that improvement to the shorter trip. Some prior sprint weakness was on turf, not Tapeta.",
+      "original_pre_race_assessment": "Over 6f at Lingfield on 15 August he was unable to accelerate beyond the same pace in third, 3¾L behind. At Newmarket over 6f on 22 October he plugged on at one pace and at Yarmouth he weakened. Generous Rascal and Mythical Phoenix were separated by 0.2L at Newcastle over 6f, both having won over 6f on AW. He was beaten just 0.05L at Kempton over 7f on 1 December after taking the lead, and fought to the line. In stall 3 a handy position, cover and clear run may let him carry that improvement to the shorter trip. Some prior sprint weakness was on turf, not Tapeta.",
+      "identified_challengers": [
+        "Generous Rascal",
+        "Mythical Phoenix"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Generous Rascal",
+          "horse_id": "hrs_54494279"
+        },
+        {
+          "rank": 2,
+          "horse": "Mythical Phoenix",
+          "horse_id": "hrs_35446243"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Over 6f at Lingfield on 15 August he was unable to accelerate beyond the same pace in third, 3¾L behind. At Newmarket over 6f on 22 October he plugged on at one pace and at Yarmouth he weakened. Generous Rascal and Mythical Phoenix were separated by 0.2L at Newcastle over 6f, both having won over 6f on AW.",
+        "counterargument": "He was beaten just 0.05L at Kempton over 7f on 1 December after taking the lead, and fought to the line. In stall 3 a handy position, cover and clear run may let him carry that improvement to the shorter trip. Some prior sprint weakness was on turf, not Tapeta.",
+        "challengers": [
+          "Generous Rascal",
+          "Mythical Phoenix"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Generous Rascal",
+            "horse_id": "hrs_54494279"
+          },
+          {
+            "rank": 2,
+            "horse": "Mythical Phoenix",
+            "horse_id": "hrs_35446243"
+          }
+        ],
+        "checked_at": "2026-12-30T10:00:32.613667+00:00",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": null,
+      "exchange_lay_rank": 1,
+      "odds_tag": "££",
+      "lay_odds": 3.05,
+      "indicative_lay_odds": 3.05,
+      "available_stake_gbp": 26.3,
+      "price_observed_at": "2026-12-30T09:49:38.165067+00:00",
+      "commission_adjusted_break_even_probability_percent": 31.4381,
+      "qualifying_max_upper_percent": 29.4381,
+      "cushion_pp": 2,
+      "betfair_win_market_id": "1.267365958",
+      "betfair_selection_id": 95890853,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.267365958",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "e295a1bd98fb02e38566679382218c092aea3821",
+        "snapshot_blob_sha": "61405951cd6ad8ab0a3c4dc2a32df2b36e41844b",
+        "started_at_utc": "2026-12-30T09:49:37.716791+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-30T09:49:38.372296+00:00",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "STANDING_APP_PUBLICATION",
+        "race_day_capture": true,
+        "retrieved_at_utc": "2026-12-30T09:49:38.165067+00:00",
+        "retrieved_at": "2026-12-30T09:49:38.165067+00:00",
+        "market_id": "1.267365958",
+        "selection_id": 95890853,
+        "country_code": "GB",
+        "price": 3.05,
+        "displayed_amount_gbp": 26.3
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "e295a1bd98fb02e38566679382218c092aea3821",
+          "snapshot_blob_sha": "61405951cd6ad8ab0a3c4dc2a32df2b36e41844b",
+          "started_at_utc": "2026-12-30T09:49:37.716791+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-30T09:49:38.372296+00:00",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "STANDING_APP_PUBLICATION",
+          "race_day_capture": true,
+          "retrieved_at_utc": "2026-12-30T09:49:38.165067+00:00",
+          "retrieved_at": "2026-12-30T09:49:38.165067+00:00",
+          "market_id": "1.267365958",
+          "selection_id": 95890853,
+          "country_code": "GB",
+          "price": 3.05,
+          "displayed_amount_gbp": 26.3
+        }
+      ],
+      "source": "30 December form-first pre-off review; standing publication authority.",
+      "pre_publication_check": {
+        "decision": "WATCHLIST",
+        "form_decision": "PASS",
+        "checked_at": "2026-12-30T10:01:55.714Z",
+        "source": "Refreshed Racing API Pro declarations, verified Sporting Life card and pinned Betfair delayed capture.",
+        "notes": "Matched active venue, time, runner and selection. T−10/T−3 pending."
+      },
+      "day_review_decision": "WATCHLIST",
+      "day_review_reason": "At 3.05, 6% commission-adjusted break-even is 31.44% and the required supported upper win chance is 29.44% or lower. The best plausible winning ride leaves that upper bound unproven. Both strict methods PASS.",
+      "day_review_non_runners": [],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "pre_off_checkpoint_times_gmt": {
+        "t_minus_10": "18:45",
+        "t_minus_3": "18:52"
+      },
+      "estimated_win_probability_upper_percent": null,
+      "estimated_lay_edge_pp_at_upper": null,
+      "form_confidence": "moderate",
+      "reassessment_trigger": "If Generous Rascal withdraws, loss of the proved forward C&D route improves Kimbara's first-run chance; without Mythical Phoenix the demonstrated late C&D rival is gone. Reopen only at a materially shorter fresh quote with both present and credible pace; no verified sectionals.",
+      "paper_booking_status": "UNBOOKED",
+      "established_method_verdict": "PASS",
+      "challenged_method_verdict": "PASS",
+      "strict_method_verdict": "PASS",
+      "edge_status": "UNPROVEN",
+      "watchlist_test": "Shorter-trip late acceleration test — Over 6f at Lingfield on 15 August he was unable to accelerate beyond the same pace in third, 3¾L behind. At Newmarket over 6f on 22 October he plugged on at one pace and at Yarmouth he weakened. Generous Rascal and Mythical Phoenix were separated by 0.2L at Newcastle over 6f, both having won over 6f on AW.",
+      "watchlist_assessment": {
+        "reasons": [
+          "Over 6f at Lingfield on 15 August he was unable to accelerate beyond the same pace in third, 3¾L behind. At Newmarket over 6f on 22 October he plugged on at one pace and at Yarmouth he weakened. Generous Rascal and Mythical Phoenix were separated by 0.2L at Newcastle over 6f, both having won over 6f on AW."
+        ],
+        "plain_reasons": [
+          "Over 6f at Lingfield on 15 August he was unable to accelerate beyond the same pace in third, 3¾L behind. At Newmarket over 6f on 22 October he plugged on at one pace and at Yarmouth he weakened. Generous Rascal and Mythical Phoenix were separated by 0.2L at Newcastle over 6f, both having won over 6f on AW."
+        ],
+        "counterarguments": [
+          "He was beaten just 0.05L at Kempton over 7f on 1 December after taking the lead, and fought to the line. In stall 3 a handy position, cover and clear run may let him carry that improvement to the shorter trip. Some prior sprint weakness was on turf, not Tapeta."
+        ],
+        "why_not_pick": [
+          "At 3.05, 6% commission-adjusted break-even is 31.44% and the required supported upper win chance is 29.44% or lower. The best plausible winning ride leaves that upper bound unproven. Both strict methods PASS.",
+          "If Generous Rascal withdraws, loss of the proved forward C&D route improves Kimbara's first-run chance; without Mythical Phoenix the demonstrated late C&D rival is gone. Reopen only at a materially shorter fresh quote with both present and credible pace; no verified sectionals."
+        ]
+      },
+      "watchlist_trial_pass": "ORDINARY",
+      "paper_replay": {
+        "liability_gbp": 250,
+        "commission_rate": 0.06,
+        "displayed_stake_gbp": 121.95,
+        "potential_net_profit_gbp": 114.63414634146342
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "race_date": "2026-12-30",
+      "horse": "Lord Abama",
+      "horse_id": "hrs_27166524",
+      "race_id": "rac_32308971539",
+      "course": "Newcastle (AW)",
+      "country": "Great Britain",
+      "off_time_uk": "19:25",
+      "scheduled_off_dt": "2026-12-30T19:25:00+00:00",
+      "race_name": "Midnite: Built For 2026 Not 2006 Handicap",
+      "going": "STANDARD",
+      "surface": "AW",
+      "field_size": 14,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2026-12-30/newcastle/racecard/956083/midnite-built-for-2026-not-2006-handicap",
+      "sporting_life_race_id": "956083",
+      "racecard_verified_at": "2026-12-30T10:01:55.714Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2026-12-30",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2026-12-30T10:00:32.613667+00:00",
+      "added_at": "2026-12-30T10:01:55.714Z",
+      "user_approved_at": "2026-12-30T10:01:55.714Z",
+      "user_approval_text": "Standing authority granted 27 December 2026 for automatic app publication only.",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "STANDING_APP_PUBLICATION",
+      "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "reason": "At Newcastle over 6f on 19 December he chased the pace but found nothing extra over the last furlong, fifth 1¾L down; on 2 December he kept on at one pace from the front group, fifth 4L down. Teddy Shaw was only half a length behind Lord Abama here on 23 November despite a bump at the start. Winter Crown has an earlier close C&D third and Tickets a 0.2L C&D second.",
+      "counterargument": "Lord Abama has won twice over C&D recently, one from the front and one rallying after being passed. A clean break from stall 13 and a suitable pace could give first run; crowding or denial of room may befall the closers instead.",
+      "original_pre_race_assessment": "At Newcastle over 6f on 19 December he chased the pace but found nothing extra over the last furlong, fifth 1¾L down; on 2 December he kept on at one pace from the front group, fifth 4L down. Teddy Shaw was only half a length behind Lord Abama here on 23 November despite a bump at the start. Winter Crown has an earlier close C&D third and Tickets a 0.2L C&D second. Lord Abama has won twice over C&D recently, one from the front and one rallying after being passed. A clean break from stall 13 and a suitable pace could give first run; crowding or denial of room may befall the closers instead.",
+      "identified_challengers": [
+        "Teddy Shaw",
+        "Winter Crown",
+        "Tickets"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Teddy Shaw",
+          "horse_id": "hrs_61307155"
+        },
+        {
+          "rank": 2,
+          "horse": "Winter Crown",
+          "horse_id": "hrs_30151303"
+        },
+        {
+          "rank": 3,
+          "horse": "Tickets",
+          "horse_id": "hrs_24065818"
+        }
+      ],
+      "selection_reason": {
+        "summary": "At Newcastle over 6f on 19 December he chased the pace but found nothing extra over the last furlong, fifth 1¾L down; on 2 December he kept on at one pace from the front group, fifth 4L down. Teddy Shaw was only half a length behind Lord Abama here on 23 November despite a bump at the start. Winter Crown has an earlier close C&D third and Tickets a 0.2L C&D second.",
+        "counterargument": "Lord Abama has won twice over C&D recently, one from the front and one rallying after being passed. A clean break from stall 13 and a suitable pace could give first run; crowding or denial of room may befall the closers instead.",
+        "challengers": [
+          "Teddy Shaw",
+          "Winter Crown",
+          "Tickets"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Teddy Shaw",
+            "horse_id": "hrs_61307155"
+          },
+          {
+            "rank": 2,
+            "horse": "Winter Crown",
+            "horse_id": "hrs_30151303"
+          },
+          {
+            "rank": 3,
+            "horse": "Tickets",
+            "horse_id": "hrs_24065818"
+          }
+        ],
+        "checked_at": "2026-12-30T10:00:32.613667+00:00",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": 1,
+      "exchange_lay_rank": 1,
+      "odds_tag": "££",
+      "lay_odds": 3.9,
+      "indicative_lay_odds": 3.9,
+      "available_stake_gbp": 12.33,
+      "price_observed_at": "2026-12-30T09:49:38.165067+00:00",
+      "commission_adjusted_break_even_probability_percent": 24.4792,
+      "qualifying_max_upper_percent": 22.4792,
+      "cushion_pp": 2,
+      "betfair_win_market_id": "1.267365966",
+      "betfair_selection_id": 41456618,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.267365966",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "e295a1bd98fb02e38566679382218c092aea3821",
+        "snapshot_blob_sha": "61405951cd6ad8ab0a3c4dc2a32df2b36e41844b",
+        "started_at_utc": "2026-12-30T09:49:37.716791+00:00",
+        "snapshot_retrieved_at_utc": "2026-12-30T09:49:38.372296+00:00",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "STANDING_APP_PUBLICATION",
+        "race_day_capture": true,
+        "retrieved_at_utc": "2026-12-30T09:49:38.165067+00:00",
+        "retrieved_at": "2026-12-30T09:49:38.165067+00:00",
+        "market_id": "1.267365966",
+        "selection_id": 41456618,
+        "country_code": "GB",
+        "price": 3.9,
+        "displayed_amount_gbp": 12.33
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "e295a1bd98fb02e38566679382218c092aea3821",
+          "snapshot_blob_sha": "61405951cd6ad8ab0a3c4dc2a32df2b36e41844b",
+          "started_at_utc": "2026-12-30T09:49:37.716791+00:00",
+          "snapshot_retrieved_at_utc": "2026-12-30T09:49:38.372296+00:00",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "STANDING_APP_PUBLICATION",
+          "race_day_capture": true,
+          "retrieved_at_utc": "2026-12-30T09:49:38.165067+00:00",
+          "retrieved_at": "2026-12-30T09:49:38.165067+00:00",
+          "market_id": "1.267365966",
+          "selection_id": 41456618,
+          "country_code": "GB",
+          "price": 3.9,
+          "displayed_amount_gbp": 12.33
+        }
+      ],
+      "source": "30 December form-first pre-off review; standing publication authority.",
+      "pre_publication_check": {
+        "decision": "WATCHLIST",
+        "form_decision": "PASS",
+        "checked_at": "2026-12-30T10:01:55.714Z",
+        "source": "Refreshed Racing API Pro declarations, verified Sporting Life card and pinned Betfair delayed capture.",
+        "notes": "Matched active venue, time, runner and selection. T−10/T−3 pending."
+      },
+      "day_review_decision": "WATCHLIST",
+      "day_review_reason": "At 3.90, 6% commission-adjusted break-even is 24.48% and the required supported upper win chance is 22.48% or lower. The best plausible winning ride leaves that upper bound unproven. Both strict methods PASS.",
+      "day_review_non_runners": [],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "pre_off_checkpoint_times_gmt": {
+        "t_minus_10": "19:15",
+        "t_minus_3": "19:22"
+      },
+      "estimated_win_probability_upper_percent": null,
+      "estimated_lay_edge_pp_at_upper": null,
+      "form_confidence": "moderate",
+      "reassessment_trigger": "Aspire To Glory withdrawing reduces potential forward pressure; Teddy Shaw withdrawing loses the direct close rival; losing Tickets or Winter Crown weakens wider opposition. Reopen only on a shorter quote and genuine pressure with clear routes for the closers.",
+      "paper_booking_status": "UNBOOKED",
+      "established_method_verdict": "PASS",
+      "challenged_method_verdict": "PASS",
+      "strict_method_verdict": "PASS",
+      "edge_status": "UNPROVEN",
+      "watchlist_test": "Repeated C&D one-paced finish despite C&D wins — At Newcastle over 6f on 19 December he chased the pace but found nothing extra over the last furlong, fifth 1¾L down; on 2 December he kept on at one pace from the front group, fifth 4L down. Teddy Shaw was only half a length behind Lord Abama here on 23 November despite a bump at the start. Winter Crown has an earlier close C&D third and Tickets a 0.2L C&D second.",
+      "watchlist_assessment": {
+        "reasons": [
+          "At Newcastle over 6f on 19 December he chased the pace but found nothing extra over the last furlong, fifth 1¾L down; on 2 December he kept on at one pace from the front group, fifth 4L down. Teddy Shaw was only half a length behind Lord Abama here on 23 November despite a bump at the start. Winter Crown has an earlier close C&D third and Tickets a 0.2L C&D second."
+        ],
+        "plain_reasons": [
+          "At Newcastle over 6f on 19 December he chased the pace but found nothing extra over the last furlong, fifth 1¾L down; on 2 December he kept on at one pace from the front group, fifth 4L down. Teddy Shaw was only half a length behind Lord Abama here on 23 November despite a bump at the start. Winter Crown has an earlier close C&D third and Tickets a 0.2L C&D second."
+        ],
+        "counterarguments": [
+          "Lord Abama has won twice over C&D recently, one from the front and one rallying after being passed. A clean break from stall 13 and a suitable pace could give first run; crowding or denial of room may befall the closers instead."
+        ],
+        "why_not_pick": [
+          "At 3.90, 6% commission-adjusted break-even is 24.48% and the required supported upper win chance is 22.48% or lower. The best plausible winning ride leaves that upper bound unproven. Both strict methods PASS.",
+          "Aspire To Glory withdrawing reduces potential forward pressure; Teddy Shaw withdrawing loses the direct close rival; losing Tickets or Winter Crown weakens wider opposition. Reopen only on a shorter quote and genuine pressure with clear routes for the closers."
+        ]
+      },
+      "watchlist_trial_pass": "ORDINARY",
+      "paper_replay": {
+        "liability_gbp": 250,
+        "commission_rate": 0.06,
+        "displayed_stake_gbp": 86.2,
+        "potential_net_profit_gbp": 81.0344827586207
+      }
     }
   ]
 }
