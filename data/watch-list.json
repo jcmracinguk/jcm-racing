@@ -48769,7 +48769,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "STANDING_APP_PUBLICATION",
       "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -48952,7 +48952,94 @@
         "commission_rate": 0.06,
         "displayed_stake_gbp": 92.59,
         "potential_net_profit_gbp": 87.03703703703704
-      }
+      },
+      "position": "7",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-30",
+      "result_off_time_uk": "17:55",
+      "result_course": "Newcastle (AW)",
+      "result_horse": "Battle Borne",
+      "result_off_dt": "2026-12-30T17:55:00+00:00",
+      "result_retrieved_at": "2026-12-30T18:07:29.513576Z",
+      "result_race_id": "rac_32308967665",
+      "result_horse_id": "hrs_54525478",
+      "result_website_race_id": "955535",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-30/newcastle/955535/arc-aw-horse-of-the-month-bonus-handicap-div-2",
+      "result_non_runners": [],
+      "result_website_horse_id": "1191495",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "1 ¼",
+      "selected_beaten_lengths": null,
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Tasever",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Ottawa",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "1.25"
+        },
+        {
+          "position": "2",
+          "horse": "Pallas Lord",
+          "margin_from_previous": "dh",
+          "cumulative_beaten_lengths": null
+        },
+        {
+          "position": "4",
+          "horse": "Brave Empire",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": null
+        },
+        {
+          "position": "5",
+          "horse": "Oscar's Sister",
+          "margin_from_previous": "1",
+          "cumulative_beaten_lengths": null
+        },
+        {
+          "position": "6",
+          "horse": "Electric Avenue",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": null
+        },
+        {
+          "position": "7",
+          "horse": "Battle Borne",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": null
+        },
+        {
+          "position": "8",
+          "horse": "Sanditon",
+          "margin_from_previous": "sh",
+          "cumulative_beaten_lengths": null
+        },
+        {
+          "position": "9",
+          "horse": "March Ahead",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": null
+        },
+        {
+          "position": "10",
+          "horse": "Marcello Si",
+          "margin_from_previous": "13",
+          "cumulative_beaten_lengths": null
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-30/newcastle/955535/arc-aw-horse-of-the-month-bonus-handicap-div-2",
+      "margin_retrieved_at": "2026-12-30T18:07:29.513576Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "7th",
+      "winner": "Tasever"
     },
     {
       "date": "2026-12-30",
