@@ -46793,7 +46793,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "STANDING_APP_PUBLICATION",
       "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -46976,7 +46976,70 @@
         "commission_rate": 0.06,
         "displayed_stake_gbp": 53.19,
         "potential_net_profit_gbp": 50
-      }
+      },
+      "position": "2",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-30",
+      "result_off_time_uk": "12:15",
+      "result_course": "Haydock",
+      "result_horse": "Lost Frequencies",
+      "result_off_dt": "2026-12-30T12:15:00+00:00",
+      "result_retrieved_at": "2026-12-30T12:29:31.618560Z",
+      "result_race_id": "rac_32308944421",
+      "result_horse_id": "hrs_39148137",
+      "result_website_race_id": "955516",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-30/haydock/955516/betway-best-odds-guaranteed-conditional-jockeys-handicap-hurdle",
+      "result_non_runners": [],
+      "result_website_horse_id": "1142482",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "1 ¾",
+      "selected_beaten_lengths": "1.75",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Supreme Force",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Lost Frequencies",
+          "margin_from_previous": "1 ¾",
+          "cumulative_beaten_lengths": "1.75"
+        },
+        {
+          "position": "3",
+          "horse": "Doctor Midas",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "3"
+        },
+        {
+          "position": "4",
+          "horse": "Crack Ops",
+          "margin_from_previous": "1 ¾",
+          "cumulative_beaten_lengths": "4.75"
+        },
+        {
+          "position": "5",
+          "horse": "Monaco Rules",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "5.05"
+        },
+        {
+          "position": "6",
+          "horse": "Biglesisback",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "5.8"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-30/haydock/955516/betway-best-odds-guaranteed-conditional-jockeys-handicap-hurdle",
+      "margin_retrieved_at": "2026-12-30T12:29:31.618560Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "2nd",
+      "winner": "Supreme Force"
     },
     {
       "date": "2026-12-30",
