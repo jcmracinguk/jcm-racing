@@ -432,3 +432,39 @@ body:not([data-racing-view="all-results"]) #jcm-all-metrics,body:not([data-racin
  .jcm-racing-hub .jcm-hub-primary>.jcm-hub-tile{min-height:60px}
  .jcm-racing-hub .jcm-hub-grid .jcm-results-link{min-height:64px}
 }
+
+/* Today’s Bets: one set of existing race cards, two local-only views. */
+.jcm-today-switch{
+ display:flex;position:relative;isolation:isolate;gap:4px;background:#121626;
+ border:1px solid #65748a;border-radius:24px;padding:4px;margin:0 0 16px;
+}
+.jcm-today-switch::before{
+ content:"";position:absolute;z-index:0;left:4px;top:4px;bottom:4px;
+ width:calc(50% - 6px);border-radius:20px;background:#176664;border:1px solid #62e7db;
+ transition:transform .18s ease;
+}
+.jcm-today-switch[data-layout="odds"]::before{transform:translateX(calc(100% + 4px))}
+.jcm-today-switch button{
+ flex:1;position:relative;z-index:1;min-width:0;min-height:44px;padding:9px 8px;
+ border:0;border-radius:20px;background:transparent;color:#c6d0df;
+ font:inherit;font-weight:750;cursor:pointer;touch-action:manipulation;
+}
+.jcm-today-switch button[aria-pressed="true"]{color:#fff}
+.jcm-today-switch button:focus-visible,.jcm-today-odds-group > summary:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.jcm-today-odds-groups{display:grid;gap:9px}
+.jcm-today-odds-group{border:1px solid #465672;border-radius:13px;background:#192438;overflow:clip}
+.jcm-today-odds-group > summary{
+ list-style:none;display:flex;align-items:center;gap:10px;min-height:54px;padding:12px;
+ cursor:pointer;touch-action:manipulation;
+}
+.jcm-today-odds-group > summary::-webkit-details-marker{display:none}
+.jcm-today-band-title{color:#83e7df;font-weight:850;font-size:16px;flex:1;min-width:0}
+.jcm-today-band-title small{display:block;color:#c4cfdf;font-size:11px;font-weight:650;margin-top:3px}
+.jcm-today-band-count{color:#d0d9e8;font-size:12px;white-space:nowrap;flex:none}
+.jcm-today-band-chevron{width:9px;height:9px;flex:none;border-right:2px solid #b6c4d8;border-bottom:2px solid #b6c4d8;transform:rotate(45deg);margin:0 3px 4px}
+.jcm-today-odds-group[open] .jcm-today-band-chevron{transform:rotate(225deg);margin:4px 3px 0}
+.jcm-today-odds-entries{padding:0 8px 5px;border-top:1px solid #364157}
+.jcm-today-odds-entries .jcm-row{margin:8px 0}
+.jcm-today-row-odds{display:block;margin-top:4px;color:#e5edf8;font-size:12px;font-weight:750;font-variant-numeric:tabular-nums}
+.jcm-today-empty{color:var(--muted);font-size:13px;margin:12px 4px}
+@media(prefers-reduced-motion:reduce){.jcm-today-switch::before{transition:none}}
