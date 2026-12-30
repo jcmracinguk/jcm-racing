@@ -1,6 +1,6 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><title>JCM | Favourite Vulnerability</title><meta name="jcm-app-version" content="2026-12-30-all-results"><meta name="description" content="JCM Favourite Vulnerability — UK & Ireland racing research dashboard"><link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png"><link rel="manifest" href="./manifest.webmanifest"><meta name="theme-color" content="#121626"><style>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><title>JCM | Favourite Vulnerability</title><meta name="jcm-app-version" content="2026-12-30-today-odds"><meta name="description" content="JCM Favourite Vulnerability — UK & Ireland racing research dashboard"><link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png"><link rel="manifest" href="./manifest.webmanifest"><meta name="theme-color" content="#121626"><style>
 html { color-scheme: dark; background-color: #121626; }
-</style><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="JCM Racing"><link rel="stylesheet" href="scripts/jcm-shell.css?v=20261230-all-results-square">
+</style><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="JCM Racing"><link rel="stylesheet" href="scripts/jcm-shell.css?v=20261230-today-odds">
 <style>#jcm-official-panel .jcm-research-row.jcm-competition-watchlist{border-color:#edbd57}.jcm-competition-watchlist .jcm-confidence.low{background:#70521b;border-color:#edbd57}</style>
 <style>
 #jcm-field-test{max-width:900px;margin:18px auto;padding:0 16px}#jcm-field-test[hidden]{display:none!important}.jcm-ft-wrap{border:1px solid #77623a;background:#202b3e;border-radius:14px;padding:16px}.jcm-ft-wrap h2{margin:0 0 7px;color:#ffd700;font-size:18px}.jcm-ft-note{font-size:12px;line-height:1.6;color:#d4dce9}.jcm-ft-card{background:#182336;border:1px solid #42516b;border-radius:10px;margin:9px 0;padding:12px;display:flex;align-items:center;justify-content:space-between;gap:10px}.jcm-ft-name{font-weight:800}.jcm-ft-where{color:#d0d9e6;font-size:12px;margin-top:4px}.jcm-ft-rating{white-space:nowrap;color:#fff;background:#42506a;padding:7px;border-radius:7px;font-size:12px;font-weight:800}.jcm-ft-hub{border:1px solid #77623a!important}
@@ -441,7 +441,7 @@ const refreshPickMetrics=window.jcmRefreshPickMetrics=(function(){
  refresh();
  return refresh;
 })();
-</script><script src="scripts/watch-list.js?v=20261219-commission"></script><script>
+</script><script src="scripts/watch-list.js?v=20261219-commission"></script><script src="scripts/todays-odds.js?v=20261230"></script><script>
 (function(){
 const date=document.getElementById('date'),panel=document.getElementById('jcm-official-panel');
 if(!date||!panel)return;
@@ -453,6 +453,15 @@ const viewTitles={'todays-bets':'Today’s Bets','picks-results':'Picks Results'
 const originalDates=[...date.options].map(option=>option.value);
 for(const option of date.options)option.textContent=window.jcmWatchList.dateLabel(option.value);
 let selectedDate,day,activeView,detailRows=[],researchRows=[],state='loading',cardDetails=[],loadVersion=0;
+const todayViewKey='jcm-todays-bets-view';
+let todayLayout='time';
+try{if(localStorage.getItem(todayViewKey)==='odds')todayLayout='odds';}catch(_){}
+const groupOpen=new Map();
+function todayViewToggle(){
+ return '<div class="jcm-today-switch" role="group" aria-label="Today’s Bets layout" data-layout="'+todayLayout+'">'+
+  '<button type="button" data-today-layout="time" aria-pressed="'+(todayLayout==='time')+'">Race time</button>'+
+  '<button type="button" data-today-layout="odds" aria-pressed="'+(todayLayout==='odds')+'">Lay odds</button></div>';
+}
 function displayedLayOdds(r){
  const valid=price=>Number.isFinite(price)&&price>1;
  const recorded=valid(r.lay_odds)?r.lay_odds:null;
@@ -585,17 +594,29 @@ function watchlistBullets(points){
  const items=points.filter(point=>typeof point==='string'&&point.trim());
  return items.length?'<ul class="jcm-watchlist-bullets">'+items.map(point=>'<li>'+safe(point)+'</li>').join('')+'</ul>':'';
 }
-function entriesHtml(rows){
+function entriesHtml(rows,grouped=false){
  const featuredRows=activeView==='todays-bets'?rows.filter(row=>
   row.pick_of_the_day===true&&!row.watchList&&!row.researchOnly&&!row.retrospective_pick_at):[];
  const featured=featuredRows.length===1?featuredRows[0]:null;
- return rows.map((r,i)=>{
+ const renderEntry=(r,i,price=null)=>{
   const status=resultView(r);
   return '<button type="button" class="jcm-row jcm-research-row jcm-rating-'+confidenceTier(r)+
    (r.watchList?' jcm-watch-row':'')+(r===featured?' jcm-pick-of-day':'')+'" data-research-index="'+i+'">'+raceLocationHtml(r)+'<span class="jcm-horse">'+safe(r.horse)+
-   '<small class="jcm-entry-group">'+(r===featured?'<span class="jcm-pick-of-day-badge">Pick of the Day</span>':r.researchOnly&&r.day_review_decision==='PASS'?'Advance Watchlist':(r.watchList?'Watchlist':r.retrospective_pick_at?'Retrospective Pick':'Pick')+watchlistStars(r))+'</small></span><span class="jcm-status '+status.css+'">'+
+   '<small class="jcm-entry-group">'+(r===featured?'<span class="jcm-pick-of-day-badge">Pick of the Day</span>':r.researchOnly&&r.day_review_decision==='PASS'?'Advance Watchlist':(r.watchList?'Watchlist':r.retrospective_pick_at?'Retrospective Pick':'Pick')+watchlistStars(r))+'</small>'+
+   (grouped?'<small class="jcm-today-row-odds">'+(price===null?'No recorded odds':'Lay '+price.toFixed(2))+'</small>':'')+'</span><span class="jcm-status '+status.css+'">'+
    safe(status.label)+'</span></button>';
- }).join('');
+ };
+ if(!grouped)return rows.map((r,i)=>renderEntry(r,i)).join('');
+ const priceFor=r=>r.researchOnly&&!isPublishedWatchlist(r)&&Number.isFinite(r.indicative_lay_odds)&&r.indicative_lay_odds>1?r.indicative_lay_odds:displayedLayOdds(r);
+ const brackets=window.jcmTodayOdds.group(rows,priceFor);
+ return '<div class="jcm-today-odds-groups">'+brackets.filter(b=>b.key!=='unknown'||b.entries.length).map(b=>{
+  const isOpen=groupOpen.has(b.key)?groupOpen.get(b.key):b.entries.length>0;
+  const count=b.entries.length;
+  const typeCounts=b.entries.reduce((a,{row})=>{if(row.watchList)a.watch++;else if(row.retrospective_pick_at||row.researchOnly&&row.day_review_decision==='PASS')a.other++;else a.pick++;return a;},{pick:0,watch:0,other:0});
+  const note=[typeCounts.pick?typeCounts.pick+' Pick'+(typeCounts.pick===1?'':'s'):'',typeCounts.watch?typeCounts.watch+' Watchlist':'',typeCounts.other?typeCounts.other+' other':''].filter(Boolean).join(' · ');
+  return '<details class="jcm-today-odds-group" data-odds-band="'+b.key+'"'+(isOpen?' open':'')+'><summary><span class="jcm-today-band-title">'+safe(b.label)+(note?'<small>'+safe(note)+'</small>':'')+'</span><span class="jcm-today-band-count">'+count+' runner'+(count===1?'':'s')+'</span><span class="jcm-today-band-chevron" aria-hidden="true"></span></summary>'+
+   '<div class="jcm-today-odds-entries">'+(count?b.entries.map(({row,index,price})=>renderEntry(row,index,price)).join(''):'<p class="jcm-today-empty">No runners in this bracket.</p>')+'</div></details>';
+ }).join('')+'</div>';
 }
 function paint(){
  if(activeView==='liability-calculator'){
@@ -611,7 +632,7 @@ function paint(){
  if(state==='loading')content='<p role="status">Loading '+(results?'results':'bets')+'…</p>';
  else if(state==='error')content='<p role="status">Could not load this date. The app will retry automatically.</p>';
  else if(!detailRows.length)content='<p role="status">'+(results?'No settled results for this date.':'No bets for this date.')+'</p>';
- else content=entriesHtml(detailRows);
+ else content=entriesHtml(detailRows,!results&&todayLayout==='odds');
  if(!results&&state==='ready'&&researchRows.length){
   content+='<h3>Form to recheck</h3>'+researchRows.map((r,i)=>
    '<button type="button" class="jcm-row jcm-research-row" data-form-index="'+i+'">'+raceLocationHtml(r)+'<span class="jcm-horse">'+
@@ -621,7 +642,7 @@ function paint(){
  const showAdvance=!results&&today()>='2026-12-01'&&
   Date.now()<Date.parse('2026-12-02T16:40:00Z')&&(day==='2026-12-01'||(day==='2026-12-02'&&!detailRows.length));
  const advanceLink=showAdvance?'<p><a class="jcm-race-action jcm-exchange-link" href="advance-2026-12-02.html">Wednesday 2 December · Advance review</a></p>':'';
- panel.innerHTML='<div class="jcm-panel-heading"><h2>'+title+'</h2></div>'+advanceLink+content;
+ panel.innerHTML='<div class="jcm-panel-heading"><h2>'+title+'</h2></div>'+(!results?todayViewToggle():'')+advanceLink+content;
 }
 window.jcmResearchResultView=resultView;
 window.jcmShowResearchCard=(r,m=null,allResult=null)=>{
@@ -689,6 +710,18 @@ window.jcmShowResearchCard=(r,m=null,allResult=null)=>{
  overlay.classList.add('open');overlay.querySelector('.jcm-close').focus();
 };
 panel.addEventListener('click',e=>{
+ const layout=e.target.closest('[data-today-layout]');
+ if(layout&&activeView==='todays-bets'){
+  const next=layout.dataset.todayLayout;
+  if(next!==todayLayout&&(next==='time'||next==='odds')){
+   todayLayout=next;
+   try{localStorage.setItem(todayViewKey,next);}catch(_){}
+   paint();panel.querySelector('[data-today-layout="'+next+'"]')?.focus();
+  }
+  return;
+ }
+ const summary=e.target.closest('.jcm-today-odds-group > summary');
+ if(summary){const group=summary.parentElement;groupOpen.set(group.dataset.oddsBand,!group.open);return;}
  const review=e.target.closest('[data-form-index]');
  if(review){const row=researchRows[Number(review.dataset.formIndex)];if(row)window.jcmShowResearchCard(row,row);return;}
  const button=e.target.closest('[data-research-index]');if(!button)return;
