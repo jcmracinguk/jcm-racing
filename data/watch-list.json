@@ -47067,7 +47067,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "STANDING_APP_PUBLICATION",
       "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -47250,7 +47250,58 @@
         "commission_rate": 0.06,
         "displayed_stake_gbp": 96.15,
         "potential_net_profit_gbp": 90.38461538461539
-      }
+      },
+      "position": "4",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-30",
+      "result_off_time_uk": "13:30",
+      "result_course": "Taunton",
+      "result_horse": "No Boundaries",
+      "result_off_dt": "2026-12-30T13:30:00+00:00",
+      "result_retrieved_at": "2026-12-30T13:45:32.801209Z",
+      "result_race_id": "rac_32308977350",
+      "result_horse_id": "hrs_57909670",
+      "result_website_race_id": "955525",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-30/taunton/955525/thank-you-dr-tim-tilsley-novices-handicap-chase-gbb-race",
+      "result_non_runners": [],
+      "result_website_horse_id": "1203445",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "2 ¾",
+      "selected_beaten_lengths": "27.25",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Ignore The Door",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Noble Blue",
+          "margin_from_previous": "2 ¾",
+          "cumulative_beaten_lengths": "2.75"
+        },
+        {
+          "position": "3",
+          "horse": "Patriotik",
+          "margin_from_previous": "17",
+          "cumulative_beaten_lengths": "19.75"
+        },
+        {
+          "position": "4",
+          "horse": "No Boundaries",
+          "margin_from_previous": "7 ½",
+          "cumulative_beaten_lengths": "27.25"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-30/taunton/955525/thank-you-dr-tim-tilsley-novices-handicap-chase-gbb-race",
+      "margin_retrieved_at": "2026-12-30T13:45:32.801209Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "4th",
+      "winner": "Ignore The Door"
     },
     {
       "date": "2026-12-30",
