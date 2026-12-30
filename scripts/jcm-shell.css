@@ -246,7 +246,7 @@ body[data-racing-view="watchlist-results"] header .head > .metrics:not(#jcm-watc
 body[data-racing-view="liability-calculator"] header .head > .metrics,
 body[data-racing-view="liability-calculator"] #date,
 body[data-racing-view="liability-calculator"] #jcm-official-panel,
-body[data-racing-view] main > :not(#jcm-official-panel,.jcm-results-profit,#jcm-liability-calculator,#jcm-analytics){display:none!important}
+body[data-racing-view] main > :not(#jcm-official-panel,.jcm-results-profit,#jcm-liability-calculator,#jcm-analytics,#jcm-betfair-panel){display:none!important}
 
 #jcm-hub .jcm-results-link .jcm-tile-copy{flex:1;min-width:0}
 #jcm-hub .jcm-results-link .jcm-streak{
@@ -411,24 +411,25 @@ body[data-sport="international"]{--jcm-watch-accent:#edbd57}
 }
 
 
-/* Keep three Results destinations accessible on one mobile hub screen. */
-.jcm-racing-hub .jcm-bank-tile strong{font-size:clamp(17px,4.7vw,27px);line-height:1.15}
-.jcm-racing-hub .jcm-hub-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
-.jcm-racing-hub .jcm-hub-grid .jcm-results-link{min-height:108px;padding:12px 13px;gap:4px;align-items:center}
-.jcm-racing-hub .jcm-hub-grid .jcm-results-link strong{font-size:clamp(16px,4.7vw,24px)}
-.jcm-racing-hub .jcm-hub-grid .jcm-results-link .jcm-tile-arrow{display:none}
-#jcm-hub .jcm-hub-grid .jcm-streak{font-size:clamp(13px,3.4vw,18px)}
-#jcm-hub .jcm-hub-grid .jcm-streak-record{font-size:11px}
-.jcm-racing-hub .jcm-analytics-link{grid-column:1/-1;min-height:52px;padding:12px 16px;display:flex;flex-direction:row;align-items:center;justify-content:space-between;border-left:4px solid #62e7db}
-.jcm-racing-hub .jcm-analytics-link strong{font-size:clamp(18px,4.8vw,26px);color:#62e7db}
-.jcm-racing-hub .jcm-analytics-link .jcm-tile-arrow{color:#62e7db}
+/* Hub: one full-width entry, two square tools, full-width results. */
+.jcm-racing-hub .jcm-hub-primary{grid-auto-rows:auto}
+.jcm-racing-hub .jcm-hub-tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:stretch}
+.jcm-racing-hub .jcm-hub-tools>.jcm-hub-tile{display:flex;flex-direction:column;justify-content:center;align-items:center;aspect-ratio:1;min-height:0;max-height:190px;padding:14px 8px;text-align:center;gap:10px;border-color:#526682}
+.jcm-racing-hub .jcm-hub-tools>.jcm-hub-tile strong{font-size:clamp(17px,4.7vw,26px);line-height:1.2;color:#ffd700}
+.jcm-racing-hub .jcm-hub-tools .jcm-tool-icon{font-size:clamp(25px,7vw,38px);line-height:1}
+.jcm-racing-hub .jcm-hub-tools .jcm-bank-amount{font-size:clamp(20px,5vw,32px);color:#62e7db}
+.jcm-racing-hub .jcm-hub-grid{grid-template-columns:minmax(0,1fr);gap:9px}
+.jcm-racing-hub .jcm-hub-grid .jcm-results-link{min-height:clamp(68px,10dvh,100px);padding-block:10px}
+.jcm-racing-hub .jcm-all-link{--jcm-tile-accent:#62e7db}
+.jcm-racing-hub .jcm-hub-results{margin-top:16px}
+#jcm-betfair-panel[hidden],#jcm-analytics[hidden]{display:none!important}
+body[data-racing-view="betfair"] header .metrics,body[data-racing-view="betfair"] #date,body[data-racing-view="betfair"] #jcm-official-panel,
+body[data-racing-view="all-results"] header .metrics:not(#jcm-all-metrics),body[data-racing-view="all-results"] #date,body[data-racing-view="all-results"] #jcm-official-panel{display:none!important}
+body:not([data-racing-view="all-results"]) #jcm-all-metrics,body:not([data-racing-view="all-results"]) #jcm-all-settings{display:none!important}
 @media(max-height:760px){
  #jcm-hub.jcm-racing-hub{padding-top:max(16px,env(safe-area-inset-top,0px))}
  .jcm-racing-hub .jcm-hub-top{margin-bottom:9px}
- .jcm-racing-hub .jcm-hub-primary>.jcm-hub-tile,.jcm-racing-hub .jcm-bank-history>.jcm-bank-tile{min-height:60px}
- .jcm-racing-hub .jcm-hub-grid .jcm-results-link{min-height:91px}
- .jcm-racing-hub .jcm-analytics-link{min-height:48px}
+ .jcm-racing-hub .jcm-hub-primary>.jcm-hub-tile{min-height:60px}
+ .jcm-racing-hub .jcm-hub-grid .jcm-results-link{min-height:64px}
+ .jcm-racing-hub .jcm-hub-tools>.jcm-hub-tile{max-height:145px}
 }
-body[data-racing-view="analytics"] header .metrics,
-body[data-racing-view="analytics"] #date,
-body[data-racing-view="analytics"] #jcm-official-panel{display:none!important}
