@@ -1,6 +1,6 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><title>JCM | Favourite Vulnerability</title><meta name="jcm-app-version" content="2026-12-30-analytics"><meta name="description" content="JCM Favourite Vulnerability — UK & Ireland racing research dashboard"><link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png"><link rel="manifest" href="./manifest.webmanifest"><meta name="theme-color" content="#121626"><style>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><title>JCM | Favourite Vulnerability</title><meta name="jcm-app-version" content="2026-12-30-all-results"><meta name="description" content="JCM Favourite Vulnerability — UK & Ireland racing research dashboard"><link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png"><link rel="manifest" href="./manifest.webmanifest"><meta name="theme-color" content="#121626"><style>
 html { color-scheme: dark; background-color: #121626; }
-</style><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="JCM Racing"><link rel="stylesheet" href="scripts/jcm-shell.css?v=20261230-analytics">
+</style><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="JCM Racing"><link rel="stylesheet" href="scripts/jcm-shell.css?v=20261230-all-results">
 <style>#jcm-official-panel .jcm-research-row.jcm-competition-watchlist{border-color:#edbd57}.jcm-competition-watchlist .jcm-confidence.low{background:#70521b;border-color:#edbd57}</style>
 <style>
 #jcm-field-test{max-width:900px;margin:18px auto;padding:0 16px}#jcm-field-test[hidden]{display:none!important}.jcm-ft-wrap{border:1px solid #77623a;background:#202b3e;border-radius:14px;padding:16px}.jcm-ft-wrap h2{margin:0 0 7px;color:#ffd700;font-size:18px}.jcm-ft-note{font-size:12px;line-height:1.6;color:#d4dce9}.jcm-ft-card{background:#182336;border:1px solid #42516b;border-radius:10px;margin:9px 0;padding:12px;display:flex;align-items:center;justify-content:space-between;gap:10px}.jcm-ft-name{font-weight:800}.jcm-ft-where{color:#d0d9e6;font-size:12px;margin-top:4px}.jcm-ft-rating{white-space:nowrap;color:#fff;background:#42506a;padding:7px;border-radius:7px;font-size:12px;font-weight:800}.jcm-ft-hub{border:1px solid #77623a!important}
@@ -152,15 +152,30 @@ const jcmEscapeHtml=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&l
     <span class="jcm-tile-copy"><strong id="jcm-bets-heading">Today’s Bets</strong><span id="jcm-bets-subtitle" class="jcm-tile-subtitle"><span aria-hidden="true">🔒</span> Subscribe to unlock</span></span>
     <span class="jcm-tile-arrow" aria-hidden="true">›</span>
    </button>
-   <button type="button" class="jcm-hub-tile jcm-calculator-link" data-page="liability-calculator">
-    <strong><span aria-hidden="true">🧮</span> Liability Calculator</strong>
-    <span class="jcm-tile-arrow" aria-hidden="true">›</span>
-   </button>
-   <details class="jcm-bank-history">
-    <summary class="jcm-hub-tile jcm-bank-tile">
-     <strong>Betfair profit margin</strong>
-     <span class="jcm-bank-value"><span class="jcm-bank-amount">${pounds.format(bankHistory.at(-1).pence/100)}</span><span class="jcm-bank-chevron" aria-hidden="true"></span></span>
-    </summary>
+   <div class="jcm-hub-tools">
+    <button type="button" class="jcm-hub-tile jcm-calculator-link" data-page="liability-calculator">
+     <span class="jcm-tool-icon" aria-hidden="true">🧮</span><strong>Liability<br>Calculator</strong>
+    </button>
+    <button type="button" class="jcm-hub-tile jcm-bank-tile" data-page="betfair">
+     <strong>Betfair</strong><span class="jcm-bank-amount">${pounds.format(bankHistory.at(-1).pence/100)}</span>
+    </button>
+   </div>
+  </div>
+  <section class="jcm-hub-results" aria-labelledby="jcm-hub-results-heading">
+   <h2 id="jcm-hub-results-heading"><span aria-hidden="true">📊</span> Results</h2>
+   <p class="jcm-results-subtitle">Historical results tracking with profit / loss indicators</p>
+   <div class="jcm-hub-grid">
+    <button type="button" class="jcm-hub-tile jcm-results-link jcm-all-link" data-page="all-results"><strong><span aria-hidden="true">📊</span> All</strong><span class="jcm-tile-arrow" aria-hidden="true">›</span></button>
+    <button type="button" class="jcm-hub-tile jcm-results-link" data-page="picks-results" aria-labelledby="jcm-home-picks" aria-describedby="jcm-pick-streak-home"><span class="jcm-tile-copy"><strong id="jcm-home-picks"><span aria-hidden="true">🏆</span> Picks</strong>${streakTile('jcm-pick-streak-home')}</span><span class="jcm-tile-arrow" aria-hidden="true">›</span></button>
+    <button type="button" class="jcm-hub-tile jcm-results-link jcm-watch-link" data-page="watchlist-results" aria-labelledby="jcm-home-watch" aria-describedby="jcm-watch-streak-home"><span class="jcm-tile-copy"><strong id="jcm-home-watch"><span aria-hidden="true">📋</span> Watchlist</strong>${streakTile('jcm-watch-streak-home')}</span><span class="jcm-tile-arrow" aria-hidden="true">›</span></button>
+   </div>
+  </section>
+ </div>`;
+ document.body.append(hub);
+ const bankPage=document.createElement('section');
+ bankPage.id='jcm-betfair-panel';bankPage.hidden=true;
+ bankPage.setAttribute('aria-labelledby','jcm-betfair-heading');
+ bankPage.innerHTML=`<div class="jcm-panel-heading"><h2 id="jcm-betfair-heading" tabindex="-1">Betfair</h2></div>
     <div class="jcm-bank-panel">
      <table>
       <caption>Balance history</caption>
@@ -173,19 +188,8 @@ const jcmEscapeHtml=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&l
      </table>
      <div class="jcm-calculator-input jcm-bank-change"><strong>Change from start</strong><span>${signedPounds.format(bankChange/100)} <small>(${bankPercent})</small></span></div>
     </div>
-   </details>
-  </div>
-  <section class="jcm-hub-results" aria-labelledby="jcm-hub-results-heading">
-   <h2 id="jcm-hub-results-heading"><span aria-hidden="true">📊</span> Results</h2>
-   <p class="jcm-results-subtitle">Historical results tracking with profit / loss indicators</p>
-   <div class="jcm-hub-grid">
-    <button type="button" class="jcm-hub-tile jcm-results-link" data-page="picks-results" aria-labelledby="jcm-home-picks" aria-describedby="jcm-pick-streak-home"><span class="jcm-tile-copy"><strong id="jcm-home-picks"><span aria-hidden="true">🏆</span> Picks</strong>${streakTile('jcm-pick-streak-home')}</span><span class="jcm-tile-arrow" aria-hidden="true">›</span></button>
-    <button type="button" class="jcm-hub-tile jcm-results-link jcm-watch-link" data-page="watchlist-results" aria-labelledby="jcm-home-watch" aria-describedby="jcm-watch-streak-home"><span class="jcm-tile-copy"><strong id="jcm-home-watch"><span aria-hidden="true">📋</span> Watchlist</strong>${streakTile('jcm-watch-streak-home')}</span><span class="jcm-tile-arrow" aria-hidden="true">›</span></button>
-    <button type="button" class="jcm-hub-tile jcm-analytics-link" data-page="analytics"><strong><span aria-hidden="true">📈</span> Analytics</strong><span class="jcm-tile-arrow" aria-hidden="true">›</span></button>
-   </div>
-  </section>
- </div>`;
- document.body.append(hub);
+`;
+ document.querySelector('main').append(bankPage);
  const calculator=document.createElement('section');
  calculator.id='jcm-liability-calculator';
  calculator.setAttribute('aria-labelledby','jcm-calculator-heading');
@@ -303,7 +307,7 @@ const jcmEscapeHtml=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&l
  const head=document.querySelector('header .head');
  const home=document.createElement('button');home.type='button';home.className='jcm-home-link';home.innerHTML='<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7"/><path d="M5 9v12h14V9"/><path d="M9 21v-8h6v8"/></svg>';home.setAttribute('aria-label','Return to JCM Hub');
  if(head)head.querySelector('.brand').append(home);
- const pages=new Set(['todays-bets','picks-results','watchlist-results','liability-calculator','analytics']);
+ const pages=new Set(['todays-bets','picks-results','watchlist-results','liability-calculator','all-results','betfair']);
  function navigate(page,writeHistory){
   document.getElementById('jcm-detail-overlay').classList.remove('open');
   document.body.dataset.racingView=page;
@@ -311,6 +315,7 @@ const jcmEscapeHtml=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&l
   hub.classList.toggle('active',showHub);
   home.hidden=showHub;
   calculator.hidden=page!=='liability-calculator';
+  bankPage.hidden=page!=='betfair';
   for(const [view,card] of profitCards)card.hidden=view!==page;
   document.body.style.overflow=showHub?'hidden':'';
   if(writeHistory){
@@ -324,12 +329,14 @@ const jcmEscapeHtml=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&l
   if(!pages.has(page))return;
   navigate(page,true);
   if(page==='liability-calculator')calculator.querySelector('h2').focus();
+  if(page==='betfair')bankPage.querySelector('h2').focus();
  });
  home.addEventListener('click',()=>navigate('hub',true));
  const currentPage=()=>{
   const page=location.hash.slice(1);
   if(page==='picks'||page==='results')return 'picks-results';
   if(page==='watch-list')return 'watchlist-results';
+  if(page==='analytics'||page==='all')return 'all-results';
   return pages.has(page)?page:'hub';
  };
  window.addEventListener('popstate',()=>navigate(currentPage(),false));
@@ -560,6 +567,7 @@ function raceFlag(row){
   (irelandVenues.has(venue)?'ie':'gb');
  return Object.hasOwn(flagCountries,code)?'<img class="jcm-race-flag" src="images/flags/'+code+'.png" alt="'+flagCountries[code]+'" width="15" height="15">':'';
 }
+window.jcmRaceLocationHtml=raceLocationHtml;
 function raceLocationHtml(row){
  return '<span><span class="jcm-race-off">'+raceFlag(row)+'<span class="jcm-time">'+safe(row.off_time_uk)+
   '</span></span><span class="jcm-ground">'+safe(row.course)+'</span></span>';
@@ -616,7 +624,7 @@ function paint(){
  panel.innerHTML='<div class="jcm-panel-heading"><h2>'+title+'</h2></div>'+advanceLink+content;
 }
 window.jcmResearchResultView=resultView;
-window.jcmShowResearchCard=(r,m=null)=>{
+window.jcmShowResearchCard=(r,m=null,allResult=null)=>{
  const overlay=document.getElementById('jcm-detail-overlay');
  if(!r||!overlay)return;
  const day=r.race_date;
@@ -624,7 +632,7 @@ window.jcmShowResearchCard=(r,m=null)=>{
  const roundup=r.researchOnly||r.watchList?r.reason:hasReason?reason.summary:r.identified_challengers.length?'Chosen for review because '+r.identified_challengers.join(', ')+' were identified as competing threats.':'Selection reason not supplied.';
  const reasonContent='<p>'+safe(roundup)+'</p>'+(hasReason?'<p><strong>Counterargument</strong><br>'+safe(reason.counterargument||'Not supplied.')+'</p>'+(Array.isArray(reason.challengers)&&reason.challengers.length?'<p><strong>Main challengers</strong><br>'+safe(reason.challengers.join(', '))+'</p>':'')+'<small>'+safe(reason.evidence_status==='RACING_API_PRO_AND_SPORTING_LIFE'?'The Racing API Pro + Sporting Life pre-race assessment':reason.evidence_status==='RACING_API_AND_USER_ASSESSMENT'?'User-confirmed pre-race assessment':reason.evidence_status==='ORIGINAL_SCREENSHOT_ANALYSIS'?'Original pre-race assessment':'Recovered morning research · underlying source data not reverified.')+'</small>':'');
  const nonCompletion=r.result_stage==='WEIGHEDIN'?({PU:'Pulled up',F:'Fell',UR:'Unseated rider',RO:'Ran out'})[r.position]:null;
- const view=resultView(r),accepted=view.css!=='pending'&&m&&m.race_id===r.result_race_id&&m.horse_id===r.result_horse_id&&m.position===r.position&&((r.result_status==='LOSS'&&m.position==='1')||(r.result_status==='WIN'&&(Number(m.position)>1||nonCompletion)))&&(!r.placing||r.placing===ordinal(m.position));
+ const view=allResult?({WIN:{label:'Horse lost',css:'win'},LOSS:{label:'Horse won',css:'loss'},NR:{label:'NR',css:'nr'},PENDING:{label:'Pending',css:'pending'}}[allResult.status]):resultView(r),accepted=view.css!=='pending'&&m&&m.race_id===r.result_race_id&&m.horse_id===r.result_horse_id&&m.position===r.position&&((r.result_status==='LOSS'&&m.position==='1')||(r.result_status==='WIN'&&(Number(m.position)>1||nonCompletion)))&&(!r.placing||r.placing===ordinal(m.position));
  const card=raceInformationLink(m,r);
  const publishedWatchlist=isPublishedWatchlist(r);
  const indicative=r.researchOnly&&!publishedWatchlist&&Number.isFinite(r.indicative_lay_odds)&&r.indicative_lay_odds>1;
@@ -650,7 +658,7 @@ window.jcmShowResearchCard=(r,m=null)=>{
   tile(r.researchOnly?'Reason for review':'Reason for selection',reasonContent);
  const winner=stat('Winner',accepted||r.watchList&&m?.winner?m.winner:'Not yet available')+stat('Winning margin',accepted?margin(m.winning_margin_lengths):'Not yet available')+(view.css==='loss'?'':stat('Selected horse beaten by',accepted?(nonCompletion?'Not applicable — '+nonCompletion.toLowerCase():margin(m.selected_beaten_lengths)):'Not yet available'));
  const dayReview=r.day_review_reason?tile('Day review','<p>'+safe(r.day_review_reason)+'</p>'):'';
- const odds=indicative?r.indicative_lay_odds:displayedLayOdds(r);
+ const odds=allResult?allResult.odds:indicative?r.indicative_lay_odds:displayedLayOdds(r);
  const upcoming=activeView==='todays-bets'&&r.race_date===today()&&view.css==='pending'&&
   (!r.researchOnly||publishedWatchlist)&&r.result_status!=='NR'&&Date.parse(r.scheduled_off_dt)>Date.now();
  const layLiabilityGbp=r.watchList?250:500;
@@ -665,10 +673,10 @@ window.jcmShowResearchCard=(r,m=null)=>{
   '</a>'+(advanceMarket?'':'<small>Find '+safe(r.horse)+
   ' and choose the pink Lay price. Check the odds before using this stake.</small>'):'';
  const delayedPick=!r.researchOnly&&view.css==='pending'&&r.lay_price_provenance?.is_market_data_delayed===true;
- const priceTile=tile('Lay',stat(indicative||delayedPick?'Indicative Lay odds':'Lay odds',odds===null?'Unavailable':odds.toFixed(2))+
+ const priceTile=tile('Lay',stat(allResult?'Recorded Lay odds':indicative||delayedPick?'Indicative Lay odds':'Lay odds',odds===null?'Unavailable':odds.toFixed(2))+
   ((indicative||publishedWatchlist||delayedPick)&&Number.isFinite(r.available_stake_gbp)?stat('Displayed at this price',gbp.format(r.available_stake_gbp)):'')+
   (showStake?stat((indicative?'Indicative stake for ':'Lay stake for ')+liabilityLabel,stake===null?'Unavailable':gbp.format(stake)):'')+
-  (passed||expired?'':stat((r.retrospective_pick_at?'Hypothetical net':'Net if beaten')+' ('+liabilityLabel+')',odds===null?'—':gbp.format(layLiabilityGbp*(1-window.jcmLayCommissionRate)/(odds-1))))+
+  (allResult?stat('Paper profit / loss',allResult.pnl===null?'Unavailable':gbp.format(allResult.pnl/100)+(allResult.estimated?' (estimate)':'')):passed||expired?'':stat((r.retrospective_pick_at?'Hypothetical net':'Net if beaten')+' ('+liabilityLabel+')',odds===null?'—':gbp.format(layLiabilityGbp*(1-window.jcmLayCommissionRate)/(odds-1))))+
   exchangeLink);
  const raceAction=card?'<button type="button" class="jcm-race-action">'+safe(card.label??'Race information')+'</button>':'';
  overlay.querySelector('#jcm-detail-content').innerHTML='<article class="jcm-result-card"><div class="jcm-result-top"><span class="jcm-result-time">'+safe(r.off_time_uk)+'</span><div class="jcm-result-course"><strong class="jcm-race-off">'+raceFlag(r)+safe(r.course)+'</strong><small>'+safe(new Date(day+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'Europe/London'}))+' · UK time</small></div>'+confidenceBox(r,true)+'</div><div class="jcm-result-summary"><span class="jcm-result-outcome '+view.css+'">'+safe(view.label)+'</span><strong class="jcm-result-finish">'+safe(finish)+'</strong></div><div class="jcm-result-body">'+tile('Selected horse','<h2>'+safe(r.horse)+'</h2><p>'+safe(m?.race_name||'Race details not supplied')+'</p>')+tile('Race winner',winner)+dayReview+assessmentTiles+priceTile+raceAction+'</div></article>';
@@ -718,6 +726,7 @@ function displayWatchMetrics(ledger){
 async function loadDay(){
  const version=++loadVersion;
  const view=document.body.dataset.racingView;
+ if(view==='all-results'||view==='betfair'){activeView=view;return;}
  if(view==='hub'){
   refreshPickMetrics();
   try{
@@ -780,6 +789,6 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadDay();
 setInterval(()=>{if(!document.hidden)loadDay();},30000);
 loadDay();
 })();
-</script><script src="scripts/fresh-tracker.js?v=20261128-full-width"></script><link rel="stylesheet" href="scripts/bet-builder.css?v=results-refresh-20261024"><script src="scripts/bet-builder.js?v=20261226-watch-profit"></script><link rel="stylesheet" href="scripts/roundup.css?v=1"><script src="scripts/roundup.js?v=1"></script><link rel="stylesheet" href="scripts/analytics.css?v=20261230"><script src="scripts/analytics.js?v=20261230"></script></body></html>
+</script><script src="scripts/fresh-tracker.js?v=20261128-full-width"></script><link rel="stylesheet" href="scripts/bet-builder.css?v=results-refresh-20261024"><script src="scripts/bet-builder.js?v=20261226-watch-profit"></script><link rel="stylesheet" href="scripts/roundup.css?v=1"><script src="scripts/roundup.js?v=1"></script><link rel="stylesheet" href="scripts/analytics.css?v=20261230-all"><script src="scripts/analytics.js?v=20261230-all"></script></body></html>
 
 
