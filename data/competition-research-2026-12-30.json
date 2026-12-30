@@ -34,7 +34,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "STANDING_APP_PUBLICATION",
       "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
-      "result_status": "PENDING",
+      "result_status": "LOSS",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -201,7 +201,93 @@
         "race",
         "fixed",
         "manual"
-      ]
+      ],
+      "position": "1",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-30",
+      "result_off_time_uk": "12:30",
+      "result_course": "Taunton",
+      "result_horse": "Pass The Buck",
+      "result_off_dt": "2026-12-30T12:30:00+00:00",
+      "result_retrieved_at": "2026-12-30T12:43:32.002277Z",
+      "result_race_id": "rac_32308973476",
+      "result_horse_id": "hrs_58065532",
+      "result_website_race_id": "955523",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-30/taunton/955523/boyle-sports-now-open-in-taunton-juvenile-hurdle-gbb-race",
+      "result_non_runners": [],
+      "result_website_horse_id": "1203946",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "3 ½",
+      "selected_beaten_lengths": null,
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Pass The Buck",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Valpovo",
+          "margin_from_previous": "3 ½",
+          "cumulative_beaten_lengths": "3.5"
+        },
+        {
+          "position": "3",
+          "horse": "Nicomede",
+          "margin_from_previous": "2",
+          "cumulative_beaten_lengths": "5.5"
+        },
+        {
+          "position": "4",
+          "horse": "Pantile's Gift",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "5.8"
+        },
+        {
+          "position": "5",
+          "horse": "Gypsy Beat",
+          "margin_from_previous": "8",
+          "cumulative_beaten_lengths": "13.8"
+        },
+        {
+          "position": "6",
+          "horse": "Plan C",
+          "margin_from_previous": "3 ¾",
+          "cumulative_beaten_lengths": "17.55"
+        },
+        {
+          "position": "7",
+          "horse": "Mississippi Shine",
+          "margin_from_previous": "6 ½",
+          "cumulative_beaten_lengths": "24.05"
+        },
+        {
+          "position": "8",
+          "horse": "Hey Stella",
+          "margin_from_previous": "9",
+          "cumulative_beaten_lengths": "33.05"
+        },
+        {
+          "position": "9",
+          "horse": "Mick The Hat",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "34.3"
+        },
+        {
+          "position": "10",
+          "horse": "Accelereight",
+          "margin_from_previous": "20",
+          "cumulative_beaten_lengths": "54.3"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-30/taunton/955523/boyle-sports-now-open-in-taunton-juvenile-hurdle-gbb-race",
+      "margin_retrieved_at": "2026-12-30T12:43:32.002277Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "1st"
     }
   ],
   "competition_watchlist": [],
