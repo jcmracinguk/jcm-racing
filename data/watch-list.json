@@ -49067,7 +49067,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "STANDING_APP_PUBLICATION",
       "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -49238,7 +49238,112 @@
         "commission_rate": 0.06,
         "displayed_stake_gbp": 121.95,
         "potential_net_profit_gbp": 114.63414634146342
-      }
+      },
+      "position": "13",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-30",
+      "result_off_time_uk": "18:55",
+      "result_course": "Newcastle (AW)",
+      "result_horse": "Kimbara",
+      "result_off_dt": "2026-12-30T18:55:00+00:00",
+      "result_retrieved_at": "2026-12-30T19:07:30.309488Z",
+      "result_race_id": "rac_32308969602",
+      "result_horse_id": "hrs_49141813",
+      "result_website_race_id": "955537",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-30/newcastle/955537/midnite-its-actually-pretty-good-handicap",
+      "result_non_runners": [],
+      "result_website_horse_id": "1183724",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "nk",
+      "selected_beaten_lengths": "10.25",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Massimo Blue",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Mythical Phoenix",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "0.3"
+        },
+        {
+          "position": "3",
+          "horse": "Yorkshire Glory",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "0.8"
+        },
+        {
+          "position": "4",
+          "horse": "Tactical Blitz",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "1.3"
+        },
+        {
+          "position": "5",
+          "horse": "Generous Rascal",
+          "margin_from_previous": "hd",
+          "cumulative_beaten_lengths": "1.5"
+        },
+        {
+          "position": "6",
+          "horse": "Dicko The Legend",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "1.8"
+        },
+        {
+          "position": "7",
+          "horse": "Kats Bob",
+          "margin_from_previous": "1 ¾",
+          "cumulative_beaten_lengths": "3.55"
+        },
+        {
+          "position": "8",
+          "horse": "Jimmy Knocker",
+          "margin_from_previous": "hd",
+          "cumulative_beaten_lengths": "3.75"
+        },
+        {
+          "position": "9",
+          "horse": "Ormolulu",
+          "margin_from_previous": "1 ¾",
+          "cumulative_beaten_lengths": "5.5"
+        },
+        {
+          "position": "10",
+          "horse": "Mattice",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "6.75"
+        },
+        {
+          "position": "11",
+          "horse": "Judgment Call",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "7.5"
+        },
+        {
+          "position": "12",
+          "horse": "Justmyluck",
+          "margin_from_previous": "1 ½",
+          "cumulative_beaten_lengths": "9"
+        },
+        {
+          "position": "13",
+          "horse": "Kimbara",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "10.25"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-30/newcastle/955537/midnite-its-actually-pretty-good-handicap",
+      "margin_retrieved_at": "2026-12-30T19:07:30.309488Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "13th",
+      "winner": "Massimo Blue"
     },
     {
       "date": "2026-12-30",
