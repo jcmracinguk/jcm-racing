@@ -1,6 +1,6 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><title>JCM | Favourite Vulnerability</title><meta name="jcm-app-version" content="2026-12-30-today-odds"><meta name="description" content="JCM Favourite Vulnerability — UK & Ireland racing research dashboard"><link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png"><link rel="manifest" href="./manifest.webmanifest"><meta name="theme-color" content="#121626"><style>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><title>JCM | Favourite Vulnerability</title><meta name="jcm-app-version" content="2026-12-30-break-even"><meta name="description" content="JCM Favourite Vulnerability — UK & Ireland racing research dashboard"><link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png"><link rel="manifest" href="./manifest.webmanifest"><meta name="theme-color" content="#121626"><style>
 html { color-scheme: dark; background-color: #121626; }
-</style><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="JCM Racing"><link rel="stylesheet" href="scripts/jcm-shell.css?v=20261230-today-odds">
+</style><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="JCM Racing"><link rel="stylesheet" href="scripts/jcm-shell.css?v=20261230-break-even">
 <style>#jcm-official-panel .jcm-research-row.jcm-competition-watchlist{border-color:#edbd57}.jcm-competition-watchlist .jcm-confidence.low{background:#70521b;border-color:#edbd57}</style>
 <style>
 #jcm-field-test{max-width:900px;margin:18px auto;padding:0 16px}#jcm-field-test[hidden]{display:none!important}.jcm-ft-wrap{border:1px solid #77623a;background:#202b3e;border-radius:14px;padding:16px}.jcm-ft-wrap h2{margin:0 0 7px;color:#ffd700;font-size:18px}.jcm-ft-note{font-size:12px;line-height:1.6;color:#d4dce9}.jcm-ft-card{background:#182336;border:1px solid #42516b;border-radius:10px;margin:9px 0;padding:12px;display:flex;align-items:center;justify-content:space-between;gap:10px}.jcm-ft-name{font-weight:800}.jcm-ft-where{color:#d0d9e6;font-size:12px;margin-top:4px}.jcm-ft-rating{white-space:nowrap;color:#fff;background:#42506a;padding:7px;border-radius:7px;font-size:12px;font-weight:800}.jcm-ft-hub{border:1px solid #77623a!important}
@@ -126,6 +126,8 @@ const jcmEscapeHtml=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&l
  const pounds=new Intl.NumberFormat('en-GB',{style:'currency',currency:'GBP'});
  const signedPounds=new Intl.NumberFormat('en-GB',{style:'currency',currency:'GBP',signDisplay:'exceptZero'});
  const bankDateLabel=new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',timeZone:'UTC'});
+ // User-defined target, separate from the most recent recorded Betfair balance.
+ const breakEvenTargetPence=200000;
  const bankHistory=[
   {date:'2026-12-01',label:'Starting bank',pence:100000},
   {date:'2026-12-16',label:'Earlier update',pence:122100},
@@ -157,7 +159,7 @@ const jcmEscapeHtml=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&l
      <span class="jcm-tool-icon" aria-hidden="true">🧮</span><strong>Liability<br>Calculator</strong>
     </button>
     <button type="button" class="jcm-hub-tile jcm-bank-tile" data-page="betfair">
-     <strong>Betfair</strong><span class="jcm-bank-amount">${pounds.format(bankHistory.at(-1).pence/100)}</span>
+     <strong>Break Even</strong><span class="jcm-bank-amount">${pounds.format(breakEvenTargetPence/100)}</span>
     </button>
    </div>
   </div>
@@ -175,10 +177,11 @@ const jcmEscapeHtml=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&l
  const bankPage=document.createElement('section');
  bankPage.id='jcm-betfair-panel';bankPage.hidden=true;
  bankPage.setAttribute('aria-labelledby','jcm-betfair-heading');
- bankPage.innerHTML=`<div class="jcm-panel-heading"><h2 id="jcm-betfair-heading" tabindex="-1">Betfair</h2></div>
+ bankPage.innerHTML=`<div class="jcm-panel-heading"><h2 id="jcm-betfair-heading" tabindex="-1">Break Even</h2></div>
     <div class="jcm-bank-panel">
+     <div class="jcm-calculator-input jcm-bank-change jcm-break-even-target"><strong>Break-even target</strong><span>${pounds.format(breakEvenTargetPence/100)}</span></div>
      <table>
-      <caption>Balance history</caption>
+      <caption>Betfair balance history</caption>
       <thead><tr><th scope="col">Date</th><th scope="col">Balance</th><th scope="col">Change</th></tr></thead>
       <tbody>${bankHistory.map((entry,index)=>`<tr>
        <th scope="row"><time datetime="${entry.date}">${bankDateLabel.format(new Date(entry.date))}</time><small>${entry.label}</small></th>
