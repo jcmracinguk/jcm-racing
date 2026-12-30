@@ -24,6 +24,15 @@ f.states=new Set(['LOSS']);assert.equal(A.filterRows(rows,f).length,0);
 f=A.defaults();f.weekdays=new Set([0]);assert.equal(A.filterRows(rows,f).length,0);
 f=A.defaults();f.start='2027-01-01';assert.equal(A.filterRows(rows,f).length,0);
 f=A.defaults();f.markedOnly=true;f.marked.add(rows[0].id);assert.equal(A.filterRows(rows,f).length,1);
+// All defaults to every odds band including unpriced, while selecting none really means no rows.
+f=A.defaults();assert.equal(f.bands,null);assert.equal(A.filterRows(rows,f).length,8);
+f.bands=new Set();assert.equal(A.filterRows(rows,f).length,0);
+f.bands=new Set(['unknown']);assert.equal(A.filterRows(rows,f).length,2);
+f=A.defaults();f.bands=new Set(['2','3']);const combined=A.filterRows(rows,f);assert.equal(combined.length,3);
+assert.equal(A.summarize(combined).wins,2);assert.equal(A.summarize(combined).voids,1);
+assert.deepEqual(A.availableBands([{band:'12'},{band:'unknown'}]),['2','3','4','5','6','7','8','9','10','11','12','unknown']);
+assert.equal(A.availableBands([{band:'1000'}]).at(-2),'1000');
+assert.equal(rows.find(r=>r.horse==='Pick').raw.horse,'Pick');
 const s=A.summarize(rows);assert.equal(s.wins,5);assert.equal(s.losses,1);assert.equal(s.voids,1);assert.equal(s.pending,1);assert(Math.abs(s.rate-100*5/6)<1e-10);
 assert.equal(A.summarize([]).pnl,null);
 (async()=>{
