@@ -51433,7 +51433,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "STANDING_APP_PUBLICATION",
       "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -51629,7 +51629,78 @@
         "commission_rate": 0.06,
         "displayed_stake_gbp": 39.06,
         "potential_net_profit_gbp": 36.72
-      }
+      },
+      "position": "2",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-31",
+      "result_off_time_uk": "13:50",
+      "result_course": "Warwick",
+      "result_horse": "Devilsrollthedice",
+      "result_off_dt": "2026-12-31T13:50:00+00:00",
+      "result_retrieved_at": "2026-12-31T14:04:02.934775Z",
+      "result_race_id": "rac_32309180735",
+      "result_horse_id": "hrs_46697154",
+      "result_website_race_id": "955918",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-31/warwick/955918/moore-and-tibbits-new-years-celebrations-handicap-chase",
+      "result_non_runners": [
+        "Vivre Le Reve"
+      ],
+      "result_website_horse_id": "1206834",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "6",
+      "selected_beaten_lengths": "6",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Imperial Bede",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Devilsrollthedice",
+          "margin_from_previous": "6",
+          "cumulative_beaten_lengths": "6"
+        },
+        {
+          "position": "3",
+          "horse": "Rangatira Jack",
+          "margin_from_previous": "6 ½",
+          "cumulative_beaten_lengths": "12.5"
+        },
+        {
+          "position": "4",
+          "horse": "King Of Brazil",
+          "margin_from_previous": "hd",
+          "cumulative_beaten_lengths": "12.7"
+        },
+        {
+          "position": "5",
+          "horse": "Count Adhemar",
+          "margin_from_previous": "3",
+          "cumulative_beaten_lengths": "15.7"
+        },
+        {
+          "position": "6",
+          "horse": "Misteroddsocks",
+          "margin_from_previous": "15",
+          "cumulative_beaten_lengths": "30.7"
+        },
+        {
+          "position": "7",
+          "horse": "Fury Lad",
+          "margin_from_previous": "15",
+          "cumulative_beaten_lengths": "45.7"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-31/warwick/955918/moore-and-tibbits-new-years-celebrations-handicap-chase",
+      "margin_retrieved_at": "2026-12-31T14:04:02.934775Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "2nd",
+      "winner": "Imperial Bede"
     },
     {
       "date": "2026-12-31",
