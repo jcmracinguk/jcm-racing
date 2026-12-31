@@ -50558,7 +50558,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "STANDING_APP_PUBLICATION",
       "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -50740,7 +50740,94 @@
         "commission_rate": 0.06,
         "displayed_stake_gbp": 53.19,
         "potential_net_profit_gbp": 50
-      }
+      },
+      "position": "PU",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-31",
+      "result_off_time_uk": "12:56",
+      "result_course": "Punchestown",
+      "result_horse": "Begorra Man",
+      "result_off_dt": "2026-12-31T12:56:00+00:00",
+      "result_retrieved_at": "2026-12-31T13:14:02.386078Z",
+      "result_race_id": "rac_32308758469",
+      "result_horse_id": "hrs_48290634",
+      "result_website_race_id": "955305",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-31/punchestown/955305/celebrate-the-new-year-with-tote-handicap-chase",
+      "result_non_runners": [],
+      "result_website_horse_id": "1170031",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "4 ¼",
+      "selected_beaten_lengths": null,
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "One Last Tango",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Three In A Row",
+          "margin_from_previous": "4 ¼",
+          "cumulative_beaten_lengths": "4.25"
+        },
+        {
+          "position": "3",
+          "horse": "Ifallgoeswell",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "4.55"
+        },
+        {
+          "position": "4",
+          "horse": "Kobalt St Georges",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "5.05"
+        },
+        {
+          "position": "5",
+          "horse": "Our Boy Rocky",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "6.3"
+        },
+        {
+          "position": "6",
+          "horse": "Duffys Hodey",
+          "margin_from_previous": "4 ½",
+          "cumulative_beaten_lengths": "10.8"
+        },
+        {
+          "position": "7",
+          "horse": "Clonmeen",
+          "margin_from_previous": "2 ½",
+          "cumulative_beaten_lengths": "13.3"
+        },
+        {
+          "position": "8",
+          "horse": "Battle Of Mirbat",
+          "margin_from_previous": "2 ¾",
+          "cumulative_beaten_lengths": "16.05"
+        },
+        {
+          "position": "9",
+          "horse": "Mercury Mission",
+          "margin_from_previous": "31",
+          "cumulative_beaten_lengths": "47.05"
+        },
+        {
+          "position": "PU",
+          "horse": "Begorra Man",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": null
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-31/punchestown/955305/celebrate-the-new-year-with-tote-handicap-chase",
+      "margin_retrieved_at": "2026-12-31T13:14:02.386078Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "PU",
+      "winner": "One Last Tango"
     },
     {
       "date": "2026-12-31",
