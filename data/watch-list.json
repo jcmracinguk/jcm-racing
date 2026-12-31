@@ -51128,7 +51128,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "STANDING_APP_PUBLICATION",
       "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -51310,7 +51310,102 @@
         "commission_rate": 0.06,
         "displayed_stake_gbp": 37.87,
         "potential_net_profit_gbp": 35.61
-      }
+      },
+      "position": "5",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2026-12-31",
+      "result_off_time_uk": "13:15",
+      "result_course": "Warwick",
+      "result_horse": "Top Coeur",
+      "result_off_dt": "2026-12-31T13:15:00+00:00",
+      "result_retrieved_at": "2026-12-31T13:52:02.692334Z",
+      "result_race_id": "rac_32309178798",
+      "result_horse_id": "hrs_50036364",
+      "result_website_race_id": "955917",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2026-12-31/warwick/955917/moore-and-tibbits-solicitors-new-years-eve-novices-handicap-hurdle",
+      "result_non_runners": [
+        "Gallant Lion"
+      ],
+      "result_website_horse_id": "1175123",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "4",
+      "selected_beaten_lengths": "8.8",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Debrave Soldier",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Court One",
+          "margin_from_previous": "4",
+          "cumulative_beaten_lengths": "4"
+        },
+        {
+          "position": "3",
+          "horse": "Look Don't Stare",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "4.3"
+        },
+        {
+          "position": "4",
+          "horse": "On Subs",
+          "margin_from_previous": "2 ½",
+          "cumulative_beaten_lengths": "6.8"
+        },
+        {
+          "position": "5",
+          "horse": "Top Coeur",
+          "margin_from_previous": "2",
+          "cumulative_beaten_lengths": "8.8"
+        },
+        {
+          "position": "6",
+          "horse": "Thepassingcyclone",
+          "margin_from_previous": "8",
+          "cumulative_beaten_lengths": "16.8"
+        },
+        {
+          "position": "7",
+          "horse": "Sweet Magic",
+          "margin_from_previous": "1",
+          "cumulative_beaten_lengths": "17.8"
+        },
+        {
+          "position": "8",
+          "horse": "Gaelic Heather",
+          "margin_from_previous": "12",
+          "cumulative_beaten_lengths": "29.8"
+        },
+        {
+          "position": "9",
+          "horse": "Sugar Road",
+          "margin_from_previous": "28",
+          "cumulative_beaten_lengths": "57.8"
+        },
+        {
+          "position": "10",
+          "horse": "Vale Of Tears",
+          "margin_from_previous": "1 ¼",
+          "cumulative_beaten_lengths": "59.05"
+        },
+        {
+          "position": "11",
+          "horse": "Present De Vango",
+          "margin_from_previous": "4 ½",
+          "cumulative_beaten_lengths": "63.55"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2026-12-31/warwick/955917/moore-and-tibbits-solicitors-new-years-eve-novices-handicap-hurdle",
+      "margin_retrieved_at": "2026-12-31T13:52:02.692334Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "5th",
+      "winner": "Debrave Soldier"
     },
     {
       "date": "2026-12-31",
