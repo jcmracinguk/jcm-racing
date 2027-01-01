@@ -51985,6 +51985,1688 @@
       "margin_verification_status": "WEBSITE_CONFIRMED",
       "placing": "UR",
       "winner": "A Good Yomp"
+    },
+    {
+      "date": "2027-01-01",
+      "race_date": "2027-01-01",
+      "horse": "Rockbrook",
+      "horse_id": "hrs_29104593",
+      "race_id": "rac_32308859193",
+      "course": "Tramore",
+      "country": "Ireland",
+      "off_time_uk": "12:37",
+      "scheduled_off_dt": "2027-01-01T12:37:00+00:00",
+      "race_name": "Jimmy Shanahan Memorial Handicap Hurdle",
+      "going": "HEAVY",
+      "surface": "Turf",
+      "field_size": 6,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2027-01-01/tramore/racecard/955429/jimmy-shanahan-memorial-handicap-hurdle",
+      "sporting_life_race_id": "955429",
+      "racecard_verified_at": "2027-01-01T10:36:33.685Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2027-01-01",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2027-01-01T10:36:33.685Z",
+      "added_at": "2027-01-01T10:36:33.685Z",
+      "user_approved_at": "2027-01-01T10:36:33.685Z",
+      "user_approval_text": "James's standing authority for app publication, reiterated 1 January 2027.",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "STANDING_APP_PUBLICATION",
+      "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "reason": "Rockbrook led before weakening at about two miles at Navan on 13 December and Galway on 25 October. The Galway run included an early mistake. Lanzhou has won here around this trip and Faithful Follower has won over two miles at Kilbeggan.",
+      "counterargument": "Rockbrook made all on soft at Naas in January. With Colesberg out, six runners and a 7 lb claim, a clean lead is a credible countercase. Heavy ground changes the demands for the rivals too.",
+      "original_pre_race_assessment": "Rockbrook led before weakening at about two miles at Navan on 13 December and Galway on 25 October. The Galway run included an early mistake. Lanzhou has won here around this trip and Faithful Follower has won over two miles at Kilbeggan. Rockbrook made all on soft at Naas in January. With Colesberg out, six runners and a 7 lb claim, a clean lead is a credible countercase. Heavy ground changes the demands for the rivals too.",
+      "identified_challengers": [
+        "Lanzhou",
+        "Faithful Follower",
+        "Kimy"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Lanzhou",
+          "horse_id": "hrs_52055654"
+        },
+        {
+          "rank": 2,
+          "horse": "Faithful Follower",
+          "horse_id": "hrs_41171802"
+        },
+        {
+          "rank": 3,
+          "horse": "Kimy",
+          "horse_id": "hrs_37789969"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Rockbrook led before weakening at about two miles at Navan on 13 December and Galway on 25 October. The Galway run included an early mistake. Lanzhou has won here around this trip and Faithful Follower has won over two miles at Kilbeggan.",
+        "counterargument": "Rockbrook made all on soft at Naas in January. With Colesberg out, six runners and a 7 lb claim, a clean lead is a credible countercase. Heavy ground changes the demands for the rivals too.",
+        "challengers": [
+          "Lanzhou",
+          "Faithful Follower",
+          "Kimy"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Lanzhou",
+            "horse_id": "hrs_52055654"
+          },
+          {
+            "rank": 2,
+            "horse": "Faithful Follower",
+            "horse_id": "hrs_41171802"
+          },
+          {
+            "rank": 3,
+            "horse": "Kimy",
+            "horse_id": "hrs_37789969"
+          }
+        ],
+        "checked_at": "2027-01-01T10:36:33.685Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": null,
+      "exchange_lay_rank": 2,
+      "lay_odds": 4.8,
+      "indicative_lay_odds": 4.8,
+      "available_stake_gbp": 21.33,
+      "price_observed_at": "2027-01-01T09:55:30.742872+00:00",
+      "commission_adjusted_break_even_probability_percent": 19.8312,
+      "qualifying_max_upper_percent": 17.8312,
+      "cushion_pp": 2,
+      "betfair_win_market_id": "1.267431862",
+      "betfair_selection_id": 43388868,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.267431862",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "2578c9bf481021714760491b24681293605e317d",
+        "snapshot_blob_sha": "71fab7b7fe93d5ad1046418512a9f0149873890a",
+        "started_at_utc": "2027-01-01T09:55:30.430006+00:00",
+        "snapshot_retrieved_at_utc": "2027-01-01T09:55:31.391445+00:00",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "STANDING_APP_PUBLICATION",
+        "race_day_capture": true,
+        "retrieved_at_utc": "2027-01-01T09:55:30.742872+00:00",
+        "retrieved_at": "2027-01-01T09:55:30.742872+00:00",
+        "market_id": "1.267431862",
+        "selection_id": 43388868,
+        "country_code": "IE",
+        "price": 4.8,
+        "displayed_amount_gbp": 21.33
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "2578c9bf481021714760491b24681293605e317d",
+          "snapshot_blob_sha": "71fab7b7fe93d5ad1046418512a9f0149873890a",
+          "started_at_utc": "2027-01-01T09:55:30.430006+00:00",
+          "snapshot_retrieved_at_utc": "2027-01-01T09:55:31.391445+00:00",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "STANDING_APP_PUBLICATION",
+          "race_day_capture": true,
+          "retrieved_at_utc": "2027-01-01T09:55:30.742872+00:00",
+          "retrieved_at": "2027-01-01T09:55:30.742872+00:00",
+          "market_id": "1.267431862",
+          "selection_id": 43388868,
+          "country_code": "IE",
+          "price": 4.8,
+          "displayed_amount_gbp": 21.33
+        }
+      ],
+      "source": "1 January form-first pre-off review and standing app publication authority.",
+      "pre_publication_check": {
+        "decision": "WATCHLIST",
+        "form_decision": "PASS",
+        "checked_at": "2027-01-01T10:36:33.685Z",
+        "source": "Racing API Pro declarations, verified Sporting Life card and pinned Betfair delayed capture.",
+        "notes": "Active matched runner and verified indicative quote. Full matched stake unverified."
+      },
+      "day_review_decision": "WATCHLIST",
+      "day_review_reason": "At 4.80, 6% commission-adjusted break-even is 19.83%. A strict Pick requires a supported upper win chance below 17.83%. The winning countercase prevents a supported upper bound. Both methods Pass.",
+      "day_review_non_runners": [
+        "Colesberg"
+      ],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "pre_off_checkpoint_times_gmt": {
+        "t_minus_10": "12:27",
+        "t_minus_3": "12:34"
+      },
+      "estimated_win_probability_upper_percent": null,
+      "estimated_lay_edge_pp_at_upper": null,
+      "form_confidence": "moderate",
+      "reassessment_trigger": "Retain only while Lanzhou and Faithful Follower stay in. Reopen strict review if a verified runner is likely to deny a soft lead and the price still clears the supported cushion.",
+      "paper_booking_status": "UNBOOKED",
+      "established_method_verdict": "PASS",
+      "challenged_method_verdict": "PASS",
+      "strict_method_verdict": "PASS",
+      "edge_status": "UNPROVEN",
+      "watchlist_test": "Late weakness after racing forward — Rockbrook led before weakening at about two miles at Navan on 13 December and Galway on 25 October. The Galway run included an early mistake. Lanzhou has won here around this trip and Faithful Follower has won over two miles at Kilbeggan.",
+      "watchlist_assessment": {
+        "reasons": [
+          "Rockbrook led before weakening at about two miles at Navan on 13 December and Galway on 25 October. The Galway run included an early mistake. Lanzhou has won here around this trip and Faithful Follower has won over two miles at Kilbeggan."
+        ],
+        "plain_reasons": [
+          "Rockbrook led before weakening at about two miles at Navan on 13 December and Galway on 25 October. The Galway run included an early mistake. Lanzhou has won here around this trip and Faithful Follower has won over two miles at Kilbeggan."
+        ],
+        "counterarguments": [
+          "Rockbrook made all on soft at Naas in January. With Colesberg out, six runners and a 7 lb claim, a clean lead is a credible countercase. Heavy ground changes the demands for the rivals too."
+        ],
+        "why_not_pick": [
+          "At 4.80, 6% commission-adjusted break-even is 19.83%. A strict Pick requires a supported upper win chance below 17.83%. The winning countercase prevents a supported upper bound. Both methods Pass.",
+          "Retain only while Lanzhou and Faithful Follower stay in. Reopen strict review if a verified runner is likely to deny a soft lead and the price still clears the supported cushion."
+        ]
+      },
+      "watchlist_trial_pass": "ORDINARY",
+      "paper_replay": {
+        "liability_gbp": 250,
+        "commission_rate": 0.06,
+        "displayed_stake_gbp": 65.79,
+        "potential_net_profit_gbp": 61.84
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "race_date": "2027-01-01",
+      "horse": "Fasol",
+      "horse_id": "hrs_29785504",
+      "race_id": "rac_32309138121",
+      "course": "Musselburgh",
+      "country": "Great Britain",
+      "off_time_uk": "13:35",
+      "scheduled_off_dt": "2027-01-01T13:35:00+00:00",
+      "race_name": "BetGoodwin Hogmaneigh Handicap Hurdle",
+      "going": "SOFT",
+      "surface": "Turf",
+      "field_size": 7,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2027-01-01/musselburgh/racecard/955869/betgoodwin-hogmaneigh-handicap-hurdle",
+      "sporting_life_race_id": "955869",
+      "racecard_verified_at": "2027-01-01T10:36:33.685Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2027-01-01",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2027-01-01T10:36:33.685Z",
+      "added_at": "2027-01-01T10:36:33.685Z",
+      "user_approved_at": "2027-01-01T10:36:33.685Z",
+      "user_approval_text": "James's standing authority for app publication, reiterated 1 January 2027.",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "STANDING_APP_PUBLICATION",
+      "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "reason": "Fasol pulled hard and faded after pressing the lead over 2m3½f at Chepstow. He also weakened on the Ascot run-in over a shorter trip. Wise Eagle was a close second in a Class 2 over 2m4f at Carlisle and Sanilam won a Class 2 around this course and distance.",
+      "counterargument": "Fasol won this race last year and won at Windsor over two miles in November. Settling behind Wise Eagle and conserving energy could reproduce his course form.",
+      "original_pre_race_assessment": "Fasol pulled hard and faded after pressing the lead over 2m3½f at Chepstow. He also weakened on the Ascot run-in over a shorter trip. Wise Eagle was a close second in a Class 2 over 2m4f at Carlisle and Sanilam won a Class 2 around this course and distance. Fasol won this race last year and won at Windsor over two miles in November. Settling behind Wise Eagle and conserving energy could reproduce his course form.",
+      "identified_challengers": [
+        "Wise Eagle",
+        "Sanilam",
+        "Indian River"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Wise Eagle",
+          "horse_id": "hrs_21028140"
+        },
+        {
+          "rank": 2,
+          "horse": "Sanilam",
+          "horse_id": "hrs_50590309"
+        },
+        {
+          "rank": 3,
+          "horse": "Indian River",
+          "horse_id": "hrs_55273113"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Fasol pulled hard and faded after pressing the lead over 2m3½f at Chepstow. He also weakened on the Ascot run-in over a shorter trip. Wise Eagle was a close second in a Class 2 over 2m4f at Carlisle and Sanilam won a Class 2 around this course and distance.",
+        "counterargument": "Fasol won this race last year and won at Windsor over two miles in November. Settling behind Wise Eagle and conserving energy could reproduce his course form.",
+        "challengers": [
+          "Wise Eagle",
+          "Sanilam",
+          "Indian River"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Wise Eagle",
+            "horse_id": "hrs_21028140"
+          },
+          {
+            "rank": 2,
+            "horse": "Sanilam",
+            "horse_id": "hrs_50590309"
+          },
+          {
+            "rank": 3,
+            "horse": "Indian River",
+            "horse_id": "hrs_55273113"
+          }
+        ],
+        "checked_at": "2027-01-01T10:36:33.685Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": null,
+      "exchange_lay_rank": 3,
+      "lay_odds": 4.9,
+      "indicative_lay_odds": 4.9,
+      "available_stake_gbp": 27.07,
+      "price_observed_at": "2027-01-01T09:55:30.742872+00:00",
+      "commission_adjusted_break_even_probability_percent": 19.4215,
+      "qualifying_max_upper_percent": 17.4215,
+      "cushion_pp": 2,
+      "betfair_win_market_id": "1.267431244",
+      "betfair_selection_id": 41776950,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.267431244",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "2578c9bf481021714760491b24681293605e317d",
+        "snapshot_blob_sha": "71fab7b7fe93d5ad1046418512a9f0149873890a",
+        "started_at_utc": "2027-01-01T09:55:30.430006+00:00",
+        "snapshot_retrieved_at_utc": "2027-01-01T09:55:31.391445+00:00",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "STANDING_APP_PUBLICATION",
+        "race_day_capture": true,
+        "retrieved_at_utc": "2027-01-01T09:55:30.742872+00:00",
+        "retrieved_at": "2027-01-01T09:55:30.742872+00:00",
+        "market_id": "1.267431244",
+        "selection_id": 41776950,
+        "country_code": "GB",
+        "price": 4.9,
+        "displayed_amount_gbp": 27.07
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "2578c9bf481021714760491b24681293605e317d",
+          "snapshot_blob_sha": "71fab7b7fe93d5ad1046418512a9f0149873890a",
+          "started_at_utc": "2027-01-01T09:55:30.430006+00:00",
+          "snapshot_retrieved_at_utc": "2027-01-01T09:55:31.391445+00:00",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "STANDING_APP_PUBLICATION",
+          "race_day_capture": true,
+          "retrieved_at_utc": "2027-01-01T09:55:30.742872+00:00",
+          "retrieved_at": "2027-01-01T09:55:30.742872+00:00",
+          "market_id": "1.267431244",
+          "selection_id": 41776950,
+          "country_code": "GB",
+          "price": 4.9,
+          "displayed_amount_gbp": 27.07
+        }
+      ],
+      "source": "1 January form-first pre-off review and standing app publication authority.",
+      "pre_publication_check": {
+        "decision": "WATCHLIST",
+        "form_decision": "PASS",
+        "checked_at": "2027-01-01T10:36:33.685Z",
+        "source": "Racing API Pro declarations, verified Sporting Life card and pinned Betfair delayed capture.",
+        "notes": "Active matched runner and verified indicative quote. Full matched stake unverified."
+      },
+      "day_review_decision": "WATCHLIST",
+      "day_review_reason": "At 4.90, 6% commission-adjusted break-even is 19.42%. A strict Pick requires a supported upper win chance below 17.42%. The winning countercase prevents a supported upper bound. Both methods Pass.",
+      "day_review_non_runners": [],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "pre_off_checkpoint_times_gmt": {
+        "t_minus_10": "13:25",
+        "t_minus_3": "13:32"
+      },
+      "estimated_win_probability_upper_percent": null,
+      "estimated_lay_edge_pp_at_upper": null,
+      "form_confidence": "moderate",
+      "reassessment_trigger": "Rebuild the pace if Wise Eagle withdraws. Reopen the strict review only if the anticipated pressure and soft-ground evidence outweigh Fasol's direct course countercase.",
+      "paper_booking_status": "UNBOOKED",
+      "established_method_verdict": "PASS",
+      "challenged_method_verdict": "PASS",
+      "strict_method_verdict": "PASS",
+      "edge_status": "UNPROVEN",
+      "watchlist_test": "Finishing effort at the longer trip — Fasol pulled hard and faded after pressing the lead over 2m3½f at Chepstow. He also weakened on the Ascot run-in over a shorter trip. Wise Eagle was a close second in a Class 2 over 2m4f at Carlisle and Sanilam won a Class 2 around this course and distance.",
+      "watchlist_assessment": {
+        "reasons": [
+          "Fasol pulled hard and faded after pressing the lead over 2m3½f at Chepstow. He also weakened on the Ascot run-in over a shorter trip. Wise Eagle was a close second in a Class 2 over 2m4f at Carlisle and Sanilam won a Class 2 around this course and distance."
+        ],
+        "plain_reasons": [
+          "Fasol pulled hard and faded after pressing the lead over 2m3½f at Chepstow. He also weakened on the Ascot run-in over a shorter trip. Wise Eagle was a close second in a Class 2 over 2m4f at Carlisle and Sanilam won a Class 2 around this course and distance."
+        ],
+        "counterarguments": [
+          "Fasol won this race last year and won at Windsor over two miles in November. Settling behind Wise Eagle and conserving energy could reproduce his course form."
+        ],
+        "why_not_pick": [
+          "At 4.90, 6% commission-adjusted break-even is 19.42%. A strict Pick requires a supported upper win chance below 17.42%. The winning countercase prevents a supported upper bound. Both methods Pass.",
+          "Rebuild the pace if Wise Eagle withdraws. Reopen the strict review only if the anticipated pressure and soft-ground evidence outweigh Fasol's direct course countercase."
+        ]
+      },
+      "watchlist_trial_pass": "ORDINARY",
+      "paper_replay": {
+        "liability_gbp": 250,
+        "commission_rate": 0.06,
+        "displayed_stake_gbp": 64.1,
+        "potential_net_profit_gbp": 60.26
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "race_date": "2027-01-01",
+      "horse": "Nardaran",
+      "horse_id": "hrs_42041650",
+      "race_id": "rac_32309128436",
+      "course": "Windsor",
+      "country": "Great Britain",
+      "off_time_uk": "14:13",
+      "scheduled_off_dt": "2027-01-01T14:13:00+00:00",
+      "race_name": "Hollywoodbets Acca Insurance Handicap Chase (GBB Race)",
+      "going": "GOOD TO SOFT",
+      "surface": "Turf",
+      "field_size": 11,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2027-01-01/windsor/racecard/955897/hollywoodbets-acca-insurance-handicap-chase-gbb-race",
+      "sporting_life_race_id": "955897",
+      "racecard_verified_at": "2027-01-01T10:36:33.685Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2027-01-01",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2027-01-01T10:36:33.685Z",
+      "added_at": "2027-01-01T10:36:33.685Z",
+      "user_approved_at": "2027-01-01T10:36:33.685Z",
+      "user_approval_text": "James's standing authority for app publication, reiterated 1 January 2027.",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "STANDING_APP_PUBLICATION",
+      "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "reason": "Nardaran regained the lead before two out at Doncaster over 2m3f on good to soft and faded after the last. He weakened in comparable-distance chases at Kempton and Fakenham. The Four Sixes has a near-trip Wetherby win from the front and Classic Anthem has won a 2m4f chase at Sandown.",
+      "counterargument": "Nardaran stayed on to finish only a length away at Wincanton over 2m5½f. An economical position behind The Four Sixes and a cleaner round could give him a winning run.",
+      "original_pre_race_assessment": "Nardaran regained the lead before two out at Doncaster over 2m3f on good to soft and faded after the last. He weakened in comparable-distance chases at Kempton and Fakenham. The Four Sixes has a near-trip Wetherby win from the front and Classic Anthem has won a 2m4f chase at Sandown. Nardaran stayed on to finish only a length away at Wincanton over 2m5½f. An economical position behind The Four Sixes and a cleaner round could give him a winning run.",
+      "identified_challengers": [
+        "The Four Sixes",
+        "Classic Anthem",
+        "Kalif d'Airy"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "The Four Sixes",
+          "horse_id": "hrs_29212904"
+        },
+        {
+          "rank": 2,
+          "horse": "Classic Anthem",
+          "horse_id": "hrs_29409541"
+        },
+        {
+          "rank": 3,
+          "horse": "Kalif d'Airy",
+          "horse_id": "hrs_38792537"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Nardaran regained the lead before two out at Doncaster over 2m3f on good to soft and faded after the last. He weakened in comparable-distance chases at Kempton and Fakenham. The Four Sixes has a near-trip Wetherby win from the front and Classic Anthem has won a 2m4f chase at Sandown.",
+        "counterargument": "Nardaran stayed on to finish only a length away at Wincanton over 2m5½f. An economical position behind The Four Sixes and a cleaner round could give him a winning run.",
+        "challengers": [
+          "The Four Sixes",
+          "Classic Anthem",
+          "Kalif d'Airy"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "The Four Sixes",
+            "horse_id": "hrs_29212904"
+          },
+          {
+            "rank": 2,
+            "horse": "Classic Anthem",
+            "horse_id": "hrs_29409541"
+          },
+          {
+            "rank": 3,
+            "horse": "Kalif d'Airy",
+            "horse_id": "hrs_38792537"
+          }
+        ],
+        "checked_at": "2027-01-01T10:36:33.685Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": null,
+      "exchange_lay_rank": 3,
+      "lay_odds": 7.4,
+      "indicative_lay_odds": 7.4,
+      "available_stake_gbp": 12.54,
+      "price_observed_at": "2027-01-01T09:55:30.880988+00:00",
+      "commission_adjusted_break_even_probability_percent": 12.8065,
+      "qualifying_max_upper_percent": 11.8065,
+      "cushion_pp": 1,
+      "betfair_win_market_id": "1.267431352",
+      "betfair_selection_id": 70080304,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.267431352",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "2578c9bf481021714760491b24681293605e317d",
+        "snapshot_blob_sha": "71fab7b7fe93d5ad1046418512a9f0149873890a",
+        "started_at_utc": "2027-01-01T09:55:30.430006+00:00",
+        "snapshot_retrieved_at_utc": "2027-01-01T09:55:31.391445+00:00",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "STANDING_APP_PUBLICATION",
+        "race_day_capture": true,
+        "retrieved_at_utc": "2027-01-01T09:55:30.880988+00:00",
+        "retrieved_at": "2027-01-01T09:55:30.880988+00:00",
+        "market_id": "1.267431352",
+        "selection_id": 70080304,
+        "country_code": "GB",
+        "price": 7.4,
+        "displayed_amount_gbp": 12.54
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "2578c9bf481021714760491b24681293605e317d",
+          "snapshot_blob_sha": "71fab7b7fe93d5ad1046418512a9f0149873890a",
+          "started_at_utc": "2027-01-01T09:55:30.430006+00:00",
+          "snapshot_retrieved_at_utc": "2027-01-01T09:55:31.391445+00:00",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "STANDING_APP_PUBLICATION",
+          "race_day_capture": true,
+          "retrieved_at_utc": "2027-01-01T09:55:30.880988+00:00",
+          "retrieved_at": "2027-01-01T09:55:30.880988+00:00",
+          "market_id": "1.267431352",
+          "selection_id": 70080304,
+          "country_code": "GB",
+          "price": 7.4,
+          "displayed_amount_gbp": 12.54
+        }
+      ],
+      "source": "1 January form-first pre-off review and standing app publication authority.",
+      "pre_publication_check": {
+        "decision": "WATCHLIST",
+        "form_decision": "PASS",
+        "checked_at": "2027-01-01T10:36:33.685Z",
+        "source": "Racing API Pro declarations, verified Sporting Life card and pinned Betfair delayed capture.",
+        "notes": "Active matched runner and verified indicative quote. Full matched stake unverified."
+      },
+      "day_review_decision": "WATCHLIST",
+      "day_review_reason": "At 7.40, 6% commission-adjusted break-even is 12.81%. A strict Pick requires a supported upper win chance below 11.81%. The winning countercase prevents a supported upper bound. Both methods Pass.",
+      "day_review_non_runners": [],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "pre_off_checkpoint_times_gmt": {
+        "t_minus_10": "14:03",
+        "t_minus_3": "14:10"
+      },
+      "estimated_win_probability_upper_percent": null,
+      "estimated_lay_edge_pp_at_upper": null,
+      "form_confidence": "moderate",
+      "reassessment_trigger": "If The Four Sixes comes out, recheck who can keep Nardaran from dictating. At this quote, a strict Pick also needs evidence placing his upper win chance below the qualifying ceiling.",
+      "paper_booking_status": "UNBOOKED",
+      "established_method_verdict": "PASS",
+      "challenged_method_verdict": "PASS",
+      "strict_method_verdict": "PASS",
+      "edge_status": "UNPROVEN",
+      "watchlist_test": "Finishing vulnerability after contesting the pace — Nardaran regained the lead before two out at Doncaster over 2m3f on good to soft and faded after the last. He weakened in comparable-distance chases at Kempton and Fakenham. The Four Sixes has a near-trip Wetherby win from the front and Classic Anthem has won a 2m4f chase at Sandown.",
+      "watchlist_assessment": {
+        "reasons": [
+          "Nardaran regained the lead before two out at Doncaster over 2m3f on good to soft and faded after the last. He weakened in comparable-distance chases at Kempton and Fakenham. The Four Sixes has a near-trip Wetherby win from the front and Classic Anthem has won a 2m4f chase at Sandown."
+        ],
+        "plain_reasons": [
+          "Nardaran regained the lead before two out at Doncaster over 2m3f on good to soft and faded after the last. He weakened in comparable-distance chases at Kempton and Fakenham. The Four Sixes has a near-trip Wetherby win from the front and Classic Anthem has won a 2m4f chase at Sandown."
+        ],
+        "counterarguments": [
+          "Nardaran stayed on to finish only a length away at Wincanton over 2m5½f. An economical position behind The Four Sixes and a cleaner round could give him a winning run."
+        ],
+        "why_not_pick": [
+          "At 7.40, 6% commission-adjusted break-even is 12.81%. A strict Pick requires a supported upper win chance below 11.81%. The winning countercase prevents a supported upper bound. Both methods Pass.",
+          "If The Four Sixes comes out, recheck who can keep Nardaran from dictating. At this quote, a strict Pick also needs evidence placing his upper win chance below the qualifying ceiling."
+        ]
+      },
+      "watchlist_trial_pass": "ORDINARY",
+      "paper_replay": {
+        "liability_gbp": 250,
+        "commission_rate": 0.06,
+        "displayed_stake_gbp": 39.06,
+        "potential_net_profit_gbp": 36.72
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "race_date": "2027-01-01",
+      "horse": "Champ Kiely",
+      "horse_id": "hrs_23332561",
+      "race_id": "rac_32308865004",
+      "course": "Tramore",
+      "country": "Ireland",
+      "off_time_uk": "14:20",
+      "scheduled_off_dt": "2027-01-01T14:20:00+00:00",
+      "race_name": "O'Driscoll's Irish Whiskey New Year's Day Chase (Grade 3)",
+      "going": "SOFT",
+      "surface": "Turf",
+      "field_size": 8,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2027-01-01/tramore/racecard/955432/odriscolls-irish-whiskey-new-years-day-chase-grade-3",
+      "sporting_life_race_id": "955432",
+      "racecard_verified_at": "2027-01-01T10:36:33.685Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2027-01-01",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2027-01-01T10:36:33.685Z",
+      "added_at": "2027-01-01T10:36:33.685Z",
+      "user_approved_at": "2027-01-01T10:36:33.685Z",
+      "user_approval_text": "James's standing authority for app publication, reiterated 1 January 2027.",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "STANDING_APP_PUBLICATION",
+      "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "reason": "Champ Kiely challenged before fading in the same Tramore race on soft last January and found little late over three miles on soft at Leopardstown. The Big Westerner made all over nearly this distance at Wexford. Lecky Watson has won a staying novice chase and Impaire Et Passe has won over a comparable trip.",
+      "counterargument": "Champ Kiely won over 2m6f at Thurles in November and has Grade 1 staying form. A handy ride behind The Big Westerner can put him in position to repeat the Thurles performance.",
+      "original_pre_race_assessment": "Champ Kiely challenged before fading in the same Tramore race on soft last January and found little late over three miles on soft at Leopardstown. The Big Westerner made all over nearly this distance at Wexford. Lecky Watson has won a staying novice chase and Impaire Et Passe has won over a comparable trip. Champ Kiely won over 2m6f at Thurles in November and has Grade 1 staying form. A handy ride behind The Big Westerner can put him in position to repeat the Thurles performance.",
+      "identified_challengers": [
+        "The Big Westerner",
+        "Lecky Watson",
+        "Impaire Et Passe"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "The Big Westerner",
+          "horse_id": "hrs_39826976"
+        },
+        {
+          "rank": 2,
+          "horse": "Lecky Watson",
+          "horse_id": "hrs_29523179"
+        },
+        {
+          "rank": 3,
+          "horse": "Impaire Et Passe",
+          "horse_id": "hrs_33067363"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Champ Kiely challenged before fading in the same Tramore race on soft last January and found little late over three miles on soft at Leopardstown. The Big Westerner made all over nearly this distance at Wexford. Lecky Watson has won a staying novice chase and Impaire Et Passe has won over a comparable trip.",
+        "counterargument": "Champ Kiely won over 2m6f at Thurles in November and has Grade 1 staying form. A handy ride behind The Big Westerner can put him in position to repeat the Thurles performance.",
+        "challengers": [
+          "The Big Westerner",
+          "Lecky Watson",
+          "Impaire Et Passe"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "The Big Westerner",
+            "horse_id": "hrs_39826976"
+          },
+          {
+            "rank": 2,
+            "horse": "Lecky Watson",
+            "horse_id": "hrs_29523179"
+          },
+          {
+            "rank": 3,
+            "horse": "Impaire Et Passe",
+            "horse_id": "hrs_33067363"
+          }
+        ],
+        "checked_at": "2027-01-01T10:36:33.685Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": 3,
+      "exchange_lay_rank": 2,
+      "lay_odds": 5.6,
+      "indicative_lay_odds": 5.6,
+      "available_stake_gbp": 10.03,
+      "price_observed_at": "2027-01-01T09:55:30.880988+00:00",
+      "commission_adjusted_break_even_probability_percent": 16.9675,
+      "qualifying_max_upper_percent": 14.9675,
+      "cushion_pp": 2,
+      "betfair_win_market_id": "1.267431885",
+      "betfair_selection_id": 96950526,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.267431885",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "2578c9bf481021714760491b24681293605e317d",
+        "snapshot_blob_sha": "71fab7b7fe93d5ad1046418512a9f0149873890a",
+        "started_at_utc": "2027-01-01T09:55:30.430006+00:00",
+        "snapshot_retrieved_at_utc": "2027-01-01T09:55:31.391445+00:00",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "STANDING_APP_PUBLICATION",
+        "race_day_capture": true,
+        "retrieved_at_utc": "2027-01-01T09:55:30.880988+00:00",
+        "retrieved_at": "2027-01-01T09:55:30.880988+00:00",
+        "market_id": "1.267431885",
+        "selection_id": 96950526,
+        "country_code": "IE",
+        "price": 5.6,
+        "displayed_amount_gbp": 10.03
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "2578c9bf481021714760491b24681293605e317d",
+          "snapshot_blob_sha": "71fab7b7fe93d5ad1046418512a9f0149873890a",
+          "started_at_utc": "2027-01-01T09:55:30.430006+00:00",
+          "snapshot_retrieved_at_utc": "2027-01-01T09:55:31.391445+00:00",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "STANDING_APP_PUBLICATION",
+          "race_day_capture": true,
+          "retrieved_at_utc": "2027-01-01T09:55:30.880988+00:00",
+          "retrieved_at": "2027-01-01T09:55:30.880988+00:00",
+          "market_id": "1.267431885",
+          "selection_id": 96950526,
+          "country_code": "IE",
+          "price": 5.6,
+          "displayed_amount_gbp": 10.03
+        }
+      ],
+      "source": "1 January form-first pre-off review and standing app publication authority.",
+      "pre_publication_check": {
+        "decision": "WATCHLIST",
+        "form_decision": "PASS",
+        "checked_at": "2027-01-01T10:36:33.685Z",
+        "source": "Racing API Pro declarations, verified Sporting Life card and pinned Betfair delayed capture.",
+        "notes": "Active matched runner and verified indicative quote. Full matched stake unverified."
+      },
+      "day_review_decision": "WATCHLIST",
+      "day_review_reason": "At 5.60, 6% commission-adjusted break-even is 16.97%. A strict Pick requires a supported upper win chance below 14.97%. The winning countercase prevents a supported upper bound. Both methods Pass.",
+      "day_review_non_runners": [],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "pre_off_checkpoint_times_gmt": {
+        "t_minus_10": "14:10",
+        "t_minus_3": "14:17"
+      },
+      "estimated_win_probability_upper_percent": null,
+      "estimated_lay_edge_pp_at_upper": null,
+      "form_confidence": "moderate",
+      "reassessment_trigger": "If The Big Westerner withdraws, rebuild the pace. Reassess the edge if updated going changes how directly the soft Tramore run transfers.",
+      "paper_booking_status": "UNBOOKED",
+      "established_method_verdict": "PASS",
+      "challenged_method_verdict": "PASS",
+      "strict_method_verdict": "PASS",
+      "edge_status": "UNPROVEN",
+      "watchlist_test": "Soft-ground staying finish — Champ Kiely challenged before fading in the same Tramore race on soft last January and found little late over three miles on soft at Leopardstown. The Big Westerner made all over nearly this distance at Wexford. Lecky Watson has won a staying novice chase and Impaire Et Passe has won over a comparable trip.",
+      "watchlist_assessment": {
+        "reasons": [
+          "Champ Kiely challenged before fading in the same Tramore race on soft last January and found little late over three miles on soft at Leopardstown. The Big Westerner made all over nearly this distance at Wexford. Lecky Watson has won a staying novice chase and Impaire Et Passe has won over a comparable trip."
+        ],
+        "plain_reasons": [
+          "Champ Kiely challenged before fading in the same Tramore race on soft last January and found little late over three miles on soft at Leopardstown. The Big Westerner made all over nearly this distance at Wexford. Lecky Watson has won a staying novice chase and Impaire Et Passe has won over a comparable trip."
+        ],
+        "counterarguments": [
+          "Champ Kiely won over 2m6f at Thurles in November and has Grade 1 staying form. A handy ride behind The Big Westerner can put him in position to repeat the Thurles performance."
+        ],
+        "why_not_pick": [
+          "At 5.60, 6% commission-adjusted break-even is 16.97%. A strict Pick requires a supported upper win chance below 14.97%. The winning countercase prevents a supported upper bound. Both methods Pass.",
+          "If The Big Westerner withdraws, rebuild the pace. Reassess the edge if updated going changes how directly the soft Tramore run transfers."
+        ]
+      },
+      "watchlist_trial_pass": "ORDINARY",
+      "paper_replay": {
+        "liability_gbp": 250,
+        "commission_rate": 0.06,
+        "displayed_stake_gbp": 54.35,
+        "potential_net_profit_gbp": 51.09
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "race_date": "2027-01-01",
+      "horse": "One Smack Mac",
+      "horse_id": "hrs_412692826",
+      "race_id": "rac_32309111003",
+      "course": "Southwell (AW)",
+      "country": "Great Britain",
+      "off_time_uk": "14:25",
+      "scheduled_off_dt": "2027-01-01T14:25:00+00:00",
+      "race_name": "AWC Season 14 Classified Selling Stakes (Selling & Claiming Winter Series Qualifier)",
+      "going": "STANDARD",
+      "surface": "AW",
+      "field_size": 6,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2027-01-01/southwell/racecard/955888/awc-season-14-classified-selling-stakes",
+      "sporting_life_race_id": "955888",
+      "racecard_verified_at": "2027-01-01T10:36:33.685Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2027-01-01",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2027-01-01T10:36:33.685Z",
+      "added_at": "2027-01-01T10:36:33.685Z",
+      "user_approved_at": "2027-01-01T10:36:33.685Z",
+      "user_approval_text": "James's standing authority for app publication, reiterated 1 January 2027.",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "STANDING_APP_PUBLICATION",
+      "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "reason": "One Smack Mac was slow away at Wolverhampton and again at Kempton, and faded after racing forward over this Southwell mile. Hitched has won over a mile and half a furlong on Tapeta, and Boubyan has won over a Tapeta mile from the pack.",
+      "counterargument": "He closed for third over a mile at Kempton despite the slow start, and has the highest published official mark in this selling field. A clean break from stall two lets him track King Casper and use that class.",
+      "original_pre_race_assessment": "One Smack Mac was slow away at Wolverhampton and again at Kempton, and faded after racing forward over this Southwell mile. Hitched has won over a mile and half a furlong on Tapeta, and Boubyan has won over a Tapeta mile from the pack. He closed for third over a mile at Kempton despite the slow start, and has the highest published official mark in this selling field. A clean break from stall two lets him track King Casper and use that class.",
+      "identified_challengers": [
+        "Hitched",
+        "Boubyan",
+        "King Casper"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Hitched",
+          "horse_id": "hrs_32780041"
+        },
+        {
+          "rank": 2,
+          "horse": "Boubyan",
+          "horse_id": "hrs_43667057"
+        },
+        {
+          "rank": 3,
+          "horse": "King Casper",
+          "horse_id": "hrs_43508563"
+        }
+      ],
+      "selection_reason": {
+        "summary": "One Smack Mac was slow away at Wolverhampton and again at Kempton, and faded after racing forward over this Southwell mile. Hitched has won over a mile and half a furlong on Tapeta, and Boubyan has won over a Tapeta mile from the pack.",
+        "counterargument": "He closed for third over a mile at Kempton despite the slow start, and has the highest published official mark in this selling field. A clean break from stall two lets him track King Casper and use that class.",
+        "challengers": [
+          "Hitched",
+          "Boubyan",
+          "King Casper"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Hitched",
+            "horse_id": "hrs_32780041"
+          },
+          {
+            "rank": 2,
+            "horse": "Boubyan",
+            "horse_id": "hrs_43667057"
+          },
+          {
+            "rank": 3,
+            "horse": "King Casper",
+            "horse_id": "hrs_43508563"
+          }
+        ],
+        "checked_at": "2027-01-01T10:36:33.685Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": null,
+      "exchange_lay_rank": 2,
+      "lay_odds": 3.55,
+      "indicative_lay_odds": 3.55,
+      "available_stake_gbp": 14,
+      "price_observed_at": "2027-01-01T09:55:30.880988+00:00",
+      "commission_adjusted_break_even_probability_percent": 26.9341,
+      "qualifying_max_upper_percent": 24.9341,
+      "cushion_pp": 2,
+      "betfair_win_market_id": "1.267431285",
+      "betfair_selection_id": 69174767,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.267431285",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "2578c9bf481021714760491b24681293605e317d",
+        "snapshot_blob_sha": "71fab7b7fe93d5ad1046418512a9f0149873890a",
+        "started_at_utc": "2027-01-01T09:55:30.430006+00:00",
+        "snapshot_retrieved_at_utc": "2027-01-01T09:55:31.391445+00:00",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "STANDING_APP_PUBLICATION",
+        "race_day_capture": true,
+        "retrieved_at_utc": "2027-01-01T09:55:30.880988+00:00",
+        "retrieved_at": "2027-01-01T09:55:30.880988+00:00",
+        "market_id": "1.267431285",
+        "selection_id": 69174767,
+        "country_code": "GB",
+        "price": 3.55,
+        "displayed_amount_gbp": 14
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "2578c9bf481021714760491b24681293605e317d",
+          "snapshot_blob_sha": "71fab7b7fe93d5ad1046418512a9f0149873890a",
+          "started_at_utc": "2027-01-01T09:55:30.430006+00:00",
+          "snapshot_retrieved_at_utc": "2027-01-01T09:55:31.391445+00:00",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "STANDING_APP_PUBLICATION",
+          "race_day_capture": true,
+          "retrieved_at_utc": "2027-01-01T09:55:30.880988+00:00",
+          "retrieved_at": "2027-01-01T09:55:30.880988+00:00",
+          "market_id": "1.267431285",
+          "selection_id": 69174767,
+          "country_code": "GB",
+          "price": 3.55,
+          "displayed_amount_gbp": 14
+        }
+      ],
+      "source": "1 January form-first pre-off review and standing app publication authority.",
+      "pre_publication_check": {
+        "decision": "WATCHLIST",
+        "form_decision": "PASS",
+        "checked_at": "2027-01-01T10:36:33.685Z",
+        "source": "Racing API Pro declarations, verified Sporting Life card and pinned Betfair delayed capture.",
+        "notes": "Active matched runner and verified indicative quote. Full matched stake unverified."
+      },
+      "day_review_decision": "WATCHLIST",
+      "day_review_reason": "At 3.55, 6% commission-adjusted break-even is 26.93%. A strict Pick requires a supported upper win chance below 24.93%. The winning countercase prevents a supported upper bound. Both methods Pass.",
+      "day_review_non_runners": [],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "pre_off_checkpoint_times_gmt": {
+        "t_minus_10": "14:15",
+        "t_minus_3": "14:22"
+      },
+      "estimated_win_probability_upper_percent": null,
+      "estimated_lay_edge_pp_at_upper": null,
+      "form_confidence": "moderate",
+      "reassessment_trigger": "Review the race if King Casper comes out. Promotion would require evidence that Hitched and Boubyan both retain independent winning routes against a clean start and handy ride.",
+      "paper_booking_status": "UNBOOKED",
+      "established_method_verdict": "PASS",
+      "challenged_method_verdict": "PASS",
+      "strict_method_verdict": "PASS",
+      "edge_status": "UNPROVEN",
+      "watchlist_test": "Slow break and position in a small field — One Smack Mac was slow away at Wolverhampton and again at Kempton, and faded after racing forward over this Southwell mile. Hitched has won over a mile and half a furlong on Tapeta, and Boubyan has won over a Tapeta mile from the pack.",
+      "watchlist_assessment": {
+        "reasons": [
+          "One Smack Mac was slow away at Wolverhampton and again at Kempton, and faded after racing forward over this Southwell mile. Hitched has won over a mile and half a furlong on Tapeta, and Boubyan has won over a Tapeta mile from the pack."
+        ],
+        "plain_reasons": [
+          "One Smack Mac was slow away at Wolverhampton and again at Kempton, and faded after racing forward over this Southwell mile. Hitched has won over a mile and half a furlong on Tapeta, and Boubyan has won over a Tapeta mile from the pack."
+        ],
+        "counterarguments": [
+          "He closed for third over a mile at Kempton despite the slow start, and has the highest published official mark in this selling field. A clean break from stall two lets him track King Casper and use that class."
+        ],
+        "why_not_pick": [
+          "At 3.55, 6% commission-adjusted break-even is 26.93%. A strict Pick requires a supported upper win chance below 24.93%. The winning countercase prevents a supported upper bound. Both methods Pass.",
+          "Review the race if King Casper comes out. Promotion would require evidence that Hitched and Boubyan both retain independent winning routes against a clean start and handy ride."
+        ]
+      },
+      "watchlist_trial_pass": "ORDINARY",
+      "paper_replay": {
+        "liability_gbp": 250,
+        "commission_rate": 0.06,
+        "displayed_stake_gbp": 98.04,
+        "potential_net_profit_gbp": 92.16
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "race_date": "2027-01-01",
+      "horse": "Legendary Luke",
+      "horse_id": "hrs_51124024",
+      "race_id": "rac_32309089696",
+      "course": "Exeter",
+      "country": "Great Britain",
+      "off_time_uk": "14:40",
+      "scheduled_off_dt": "2027-01-01T14:40:00+00:00",
+      "race_name": "Best Odds At Oddschecker Novices' Handicap Chase",
+      "going": "GOOD",
+      "surface": "Turf",
+      "field_size": 10,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2027-01-01/exeter/racecard/955905/best-odds-at-oddschecker-novices-handicap-chase",
+      "sporting_life_race_id": "955905",
+      "racecard_verified_at": "2027-01-01T10:36:33.685Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2027-01-01",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2027-01-01T10:36:33.685Z",
+      "added_at": "2027-01-01T10:36:33.685Z",
+      "user_approved_at": "2027-01-01T10:36:33.685Z",
+      "user_approval_text": "James's standing authority for app publication, reiterated 1 January 2027.",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "STANDING_APP_PUBLICATION",
+      "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "reason": "Legendary Luke was in contention two out before fading to third in a good-ground Class 4 near this trip at Catterick. He also lost ground late in a higher-class good-ground chase at Haydock. Sea Warrior has won a comparable Fontwell chase and In Limbo has a recent shorter chase win.",
+      "counterargument": "Legendary Luke won at Fontwell over 2m3f on soft when handy and jumping well late. A clean, forward round could restore that level, and In Limbo has to stay further.",
+      "original_pre_race_assessment": "Legendary Luke was in contention two out before fading to third in a good-ground Class 4 near this trip at Catterick. He also lost ground late in a higher-class good-ground chase at Haydock. Sea Warrior has won a comparable Fontwell chase and In Limbo has a recent shorter chase win. Legendary Luke won at Fontwell over 2m3f on soft when handy and jumping well late. A clean, forward round could restore that level, and In Limbo has to stay further.",
+      "identified_challengers": [
+        "Sea Warrior",
+        "In Limbo",
+        "Sinchi Roca"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Sea Warrior",
+          "horse_id": "hrs_41346319"
+        },
+        {
+          "rank": 2,
+          "horse": "In Limbo",
+          "horse_id": "hrs_29622061"
+        },
+        {
+          "rank": 3,
+          "horse": "Sinchi Roca",
+          "horse_id": "hrs_47807144"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Legendary Luke was in contention two out before fading to third in a good-ground Class 4 near this trip at Catterick. He also lost ground late in a higher-class good-ground chase at Haydock. Sea Warrior has won a comparable Fontwell chase and In Limbo has a recent shorter chase win.",
+        "counterargument": "Legendary Luke won at Fontwell over 2m3f on soft when handy and jumping well late. A clean, forward round could restore that level, and In Limbo has to stay further.",
+        "challengers": [
+          "Sea Warrior",
+          "In Limbo",
+          "Sinchi Roca"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Sea Warrior",
+            "horse_id": "hrs_41346319"
+          },
+          {
+            "rank": 2,
+            "horse": "In Limbo",
+            "horse_id": "hrs_29622061"
+          },
+          {
+            "rank": 3,
+            "horse": "Sinchi Roca",
+            "horse_id": "hrs_47807144"
+          }
+        ],
+        "checked_at": "2027-01-01T10:36:33.685Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": 3,
+      "exchange_lay_rank": 3,
+      "lay_odds": 7.4,
+      "indicative_lay_odds": 7.4,
+      "available_stake_gbp": 20.78,
+      "price_observed_at": "2027-01-01T09:55:30.880988+00:00",
+      "commission_adjusted_break_even_probability_percent": 12.8065,
+      "qualifying_max_upper_percent": 11.8065,
+      "cushion_pp": 1,
+      "betfair_win_market_id": "1.267431218",
+      "betfair_selection_id": 15844307,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.267431218",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "2578c9bf481021714760491b24681293605e317d",
+        "snapshot_blob_sha": "71fab7b7fe93d5ad1046418512a9f0149873890a",
+        "started_at_utc": "2027-01-01T09:55:30.430006+00:00",
+        "snapshot_retrieved_at_utc": "2027-01-01T09:55:31.391445+00:00",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "STANDING_APP_PUBLICATION",
+        "race_day_capture": true,
+        "retrieved_at_utc": "2027-01-01T09:55:30.880988+00:00",
+        "retrieved_at": "2027-01-01T09:55:30.880988+00:00",
+        "market_id": "1.267431218",
+        "selection_id": 15844307,
+        "country_code": "GB",
+        "price": 7.4,
+        "displayed_amount_gbp": 20.78
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "2578c9bf481021714760491b24681293605e317d",
+          "snapshot_blob_sha": "71fab7b7fe93d5ad1046418512a9f0149873890a",
+          "started_at_utc": "2027-01-01T09:55:30.430006+00:00",
+          "snapshot_retrieved_at_utc": "2027-01-01T09:55:31.391445+00:00",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "STANDING_APP_PUBLICATION",
+          "race_day_capture": true,
+          "retrieved_at_utc": "2027-01-01T09:55:30.880988+00:00",
+          "retrieved_at": "2027-01-01T09:55:30.880988+00:00",
+          "market_id": "1.267431218",
+          "selection_id": 15844307,
+          "country_code": "GB",
+          "price": 7.4,
+          "displayed_amount_gbp": 20.78
+        }
+      ],
+      "source": "1 January form-first pre-off review and standing app publication authority.",
+      "pre_publication_check": {
+        "decision": "WATCHLIST",
+        "form_decision": "PASS",
+        "checked_at": "2027-01-01T10:36:33.685Z",
+        "source": "Racing API Pro declarations, verified Sporting Life card and pinned Betfair delayed capture.",
+        "notes": "Active matched runner and verified indicative quote. Full matched stake unverified."
+      },
+      "day_review_decision": "WATCHLIST",
+      "day_review_reason": "At 7.40, 6% commission-adjusted break-even is 12.81%. A strict Pick requires a supported upper win chance below 11.81%. The winning countercase prevents a supported upper bound. Both methods Pass.",
+      "day_review_non_runners": [],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "pre_off_checkpoint_times_gmt": {
+        "t_minus_10": "14:30",
+        "t_minus_3": "14:37"
+      },
+      "estimated_win_probability_upper_percent": null,
+      "estimated_lay_edge_pp_at_upper": null,
+      "form_confidence": "moderate",
+      "reassessment_trigger": "If Sea Warrior withdraws, the direct distance comparison weakens. Revisit only with a fresh quote and firmer evidence that at least one rival can sustain the pressure to the line.",
+      "paper_booking_status": "UNBOOKED",
+      "established_method_verdict": "PASS",
+      "challenged_method_verdict": "PASS",
+      "strict_method_verdict": "PASS",
+      "edge_status": "UNPROVEN",
+      "watchlist_test": "Late chase finish under pressure — Legendary Luke was in contention two out before fading to third in a good-ground Class 4 near this trip at Catterick. He also lost ground late in a higher-class good-ground chase at Haydock. Sea Warrior has won a comparable Fontwell chase and In Limbo has a recent shorter chase win.",
+      "watchlist_assessment": {
+        "reasons": [
+          "Legendary Luke was in contention two out before fading to third in a good-ground Class 4 near this trip at Catterick. He also lost ground late in a higher-class good-ground chase at Haydock. Sea Warrior has won a comparable Fontwell chase and In Limbo has a recent shorter chase win."
+        ],
+        "plain_reasons": [
+          "Legendary Luke was in contention two out before fading to third in a good-ground Class 4 near this trip at Catterick. He also lost ground late in a higher-class good-ground chase at Haydock. Sea Warrior has won a comparable Fontwell chase and In Limbo has a recent shorter chase win."
+        ],
+        "counterarguments": [
+          "Legendary Luke won at Fontwell over 2m3f on soft when handy and jumping well late. A clean, forward round could restore that level, and In Limbo has to stay further."
+        ],
+        "why_not_pick": [
+          "At 7.40, 6% commission-adjusted break-even is 12.81%. A strict Pick requires a supported upper win chance below 11.81%. The winning countercase prevents a supported upper bound. Both methods Pass.",
+          "If Sea Warrior withdraws, the direct distance comparison weakens. Revisit only with a fresh quote and firmer evidence that at least one rival can sustain the pressure to the line."
+        ]
+      },
+      "watchlist_trial_pass": "ORDINARY",
+      "paper_replay": {
+        "liability_gbp": 250,
+        "commission_rate": 0.06,
+        "displayed_stake_gbp": 39.06,
+        "potential_net_profit_gbp": 36.72
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "race_date": "2027-01-01",
+      "horse": "Star of Guiting",
+      "horse_id": "hrs_46265492",
+      "race_id": "rac_32309143932",
+      "course": "Musselburgh",
+      "country": "Great Britain",
+      "off_time_uk": "15:20",
+      "scheduled_off_dt": "2027-01-01T15:20:00+00:00",
+      "race_name": "Bet Clever BetGoodwin Handicap Hurdle",
+      "going": "SOFT",
+      "surface": "Turf",
+      "field_size": 10,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2027-01-01/musselburgh/racecard/955872/bet-clever-betgoodwin-handicap-hurdle",
+      "sporting_life_race_id": "955872",
+      "racecard_verified_at": "2027-01-01T10:36:33.685Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2027-01-01",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2027-01-01T10:36:33.685Z",
+      "added_at": "2027-01-01T10:36:33.685Z",
+      "user_approved_at": "2027-01-01T10:36:33.685Z",
+      "user_approval_text": "James's standing authority for app publication, reiterated 1 January 2027.",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "STANDING_APP_PUBLICATION",
+      "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "reason": "Star of Guiting found little after the last at Aintree in November and gave way late after leading at the last at Musselburgh in March. Liberty Coach has won at Ayr around two miles and Courageous Strike has demonstrated a strong forward near-trip run at Doncaster.",
+      "counterargument": "Star of Guiting has a Class 2 course win near this trip and can arrive late behind several pace sources. The shorter distance and a clean round can restore his local form.",
+      "original_pre_race_assessment": "Star of Guiting found little after the last at Aintree in November and gave way late after leading at the last at Musselburgh in March. Liberty Coach has won at Ayr around two miles and Courageous Strike has demonstrated a strong forward near-trip run at Doncaster. Star of Guiting has a Class 2 course win near this trip and can arrive late behind several pace sources. The shorter distance and a clean round can restore his local form.",
+      "identified_challengers": [
+        "Liberty Coach",
+        "Courageous Strike",
+        "Military Cross"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Liberty Coach",
+          "horse_id": "hrs_40312986"
+        },
+        {
+          "rank": 2,
+          "horse": "Courageous Strike",
+          "horse_id": "hrs_35337575"
+        },
+        {
+          "rank": 3,
+          "horse": "Military Cross",
+          "horse_id": "hrs_56278222"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Star of Guiting found little after the last at Aintree in November and gave way late after leading at the last at Musselburgh in March. Liberty Coach has won at Ayr around two miles and Courageous Strike has demonstrated a strong forward near-trip run at Doncaster.",
+        "counterargument": "Star of Guiting has a Class 2 course win near this trip and can arrive late behind several pace sources. The shorter distance and a clean round can restore his local form.",
+        "challengers": [
+          "Liberty Coach",
+          "Courageous Strike",
+          "Military Cross"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Liberty Coach",
+            "horse_id": "hrs_40312986"
+          },
+          {
+            "rank": 2,
+            "horse": "Courageous Strike",
+            "horse_id": "hrs_35337575"
+          },
+          {
+            "rank": 3,
+            "horse": "Military Cross",
+            "horse_id": "hrs_56278222"
+          }
+        ],
+        "checked_at": "2027-01-01T10:36:33.685Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": 1,
+      "exchange_lay_rank": 1,
+      "lay_odds": 4.3,
+      "indicative_lay_odds": 4.3,
+      "available_stake_gbp": 11.22,
+      "price_observed_at": "2027-01-01T09:55:30.880988+00:00",
+      "commission_adjusted_break_even_probability_percent": 22.1698,
+      "qualifying_max_upper_percent": 20.1698,
+      "cushion_pp": 2,
+      "betfair_win_market_id": "1.267431264",
+      "betfair_selection_id": 75281330,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.267431264",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "2578c9bf481021714760491b24681293605e317d",
+        "snapshot_blob_sha": "71fab7b7fe93d5ad1046418512a9f0149873890a",
+        "started_at_utc": "2027-01-01T09:55:30.430006+00:00",
+        "snapshot_retrieved_at_utc": "2027-01-01T09:55:31.391445+00:00",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "STANDING_APP_PUBLICATION",
+        "race_day_capture": true,
+        "retrieved_at_utc": "2027-01-01T09:55:30.880988+00:00",
+        "retrieved_at": "2027-01-01T09:55:30.880988+00:00",
+        "market_id": "1.267431264",
+        "selection_id": 75281330,
+        "country_code": "GB",
+        "price": 4.3,
+        "displayed_amount_gbp": 11.22
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "2578c9bf481021714760491b24681293605e317d",
+          "snapshot_blob_sha": "71fab7b7fe93d5ad1046418512a9f0149873890a",
+          "started_at_utc": "2027-01-01T09:55:30.430006+00:00",
+          "snapshot_retrieved_at_utc": "2027-01-01T09:55:31.391445+00:00",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "STANDING_APP_PUBLICATION",
+          "race_day_capture": true,
+          "retrieved_at_utc": "2027-01-01T09:55:30.880988+00:00",
+          "retrieved_at": "2027-01-01T09:55:30.880988+00:00",
+          "market_id": "1.267431264",
+          "selection_id": 75281330,
+          "country_code": "GB",
+          "price": 4.3,
+          "displayed_amount_gbp": 11.22
+        }
+      ],
+      "source": "1 January form-first pre-off review and standing app publication authority.",
+      "pre_publication_check": {
+        "decision": "WATCHLIST",
+        "form_decision": "PASS",
+        "checked_at": "2027-01-01T10:36:33.685Z",
+        "source": "Racing API Pro declarations, verified Sporting Life card and pinned Betfair delayed capture.",
+        "notes": "Active matched runner and verified indicative quote. Full matched stake unverified."
+      },
+      "day_review_decision": "WATCHLIST",
+      "day_review_reason": "At 4.30, 6% commission-adjusted break-even is 22.17%. A strict Pick requires a supported upper win chance below 20.17%. The winning countercase prevents a supported upper bound. Both methods Pass.",
+      "day_review_non_runners": [],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "pre_off_checkpoint_times_gmt": {
+        "t_minus_10": "15:10",
+        "t_minus_3": "15:17"
+      },
+      "estimated_win_probability_upper_percent": null,
+      "estimated_lay_edge_pp_at_upper": null,
+      "form_confidence": "moderate",
+      "reassessment_trigger": "Recheck the lead map if Liberty Coach, Courageous Strike or Bel Amigo withdraws. A strict upgrade requires evidence that the current soft-ground race shape puts his course winning route below the qualifying threshold.",
+      "paper_booking_status": "UNBOOKED",
+      "established_method_verdict": "PASS",
+      "challenged_method_verdict": "PASS",
+      "strict_method_verdict": "PASS",
+      "edge_status": "UNPROVEN",
+      "watchlist_test": "Repeated weak finishes against proven opposition — Star of Guiting found little after the last at Aintree in November and gave way late after leading at the last at Musselburgh in March. Liberty Coach has won at Ayr around two miles and Courageous Strike has demonstrated a strong forward near-trip run at Doncaster.",
+      "watchlist_assessment": {
+        "reasons": [
+          "Star of Guiting found little after the last at Aintree in November and gave way late after leading at the last at Musselburgh in March. Liberty Coach has won at Ayr around two miles and Courageous Strike has demonstrated a strong forward near-trip run at Doncaster."
+        ],
+        "plain_reasons": [
+          "Star of Guiting found little after the last at Aintree in November and gave way late after leading at the last at Musselburgh in March. Liberty Coach has won at Ayr around two miles and Courageous Strike has demonstrated a strong forward near-trip run at Doncaster."
+        ],
+        "counterarguments": [
+          "Star of Guiting has a Class 2 course win near this trip and can arrive late behind several pace sources. The shorter distance and a clean round can restore his local form."
+        ],
+        "why_not_pick": [
+          "At 4.30, 6% commission-adjusted break-even is 22.17%. A strict Pick requires a supported upper win chance below 20.17%. The winning countercase prevents a supported upper bound. Both methods Pass.",
+          "Recheck the lead map if Liberty Coach, Courageous Strike or Bel Amigo withdraws. A strict upgrade requires evidence that the current soft-ground race shape puts his course winning route below the qualifying threshold."
+        ]
+      },
+      "watchlist_trial_pass": "ORDINARY",
+      "paper_replay": {
+        "liability_gbp": 250,
+        "commission_rate": 0.06,
+        "displayed_stake_gbp": 75.76,
+        "potential_net_profit_gbp": 71.21
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "race_date": "2027-01-01",
+      "horse": "Evening Blues",
+      "horse_id": "hrs_51766582",
+      "race_id": "rac_32309116814",
+      "course": "Southwell (AW)",
+      "country": "Great Britain",
+      "off_time_uk": "16:10",
+      "scheduled_off_dt": "2027-01-01T16:10:00+00:00",
+      "race_name": "Midnite A Next Generation Betting App Handicap",
+      "going": "STANDARD",
+      "surface": "AW",
+      "field_size": 12,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2027-01-01/southwell/racecard/955891/midnite-a-next-generation-betting-app-handicap",
+      "sporting_life_race_id": "955891",
+      "racecard_verified_at": "2027-01-01T10:36:33.685Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2027-01-01",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2027-01-01T10:36:33.685Z",
+      "added_at": "2027-01-01T10:36:33.685Z",
+      "user_approved_at": "2027-01-01T10:36:33.685Z",
+      "user_approval_text": "James's standing authority for app publication, reiterated 1 January 2027.",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "STANDING_APP_PUBLICATION",
+      "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": false,
+      "historical": false,
+      "tier": "watchlist",
+      "original_status": "Watchlist",
+      "display_status": "Watchlist",
+      "selection_status": "WATCHLIST",
+      "original_assessment": "Watchlist",
+      "reason": "Evening Blues went on two furlongs out and faded to sixth over this exact course and distance on 16 December. He made only modest late gains over the same trip and grade at Wolverhampton. Weffaag finished ahead in the Southwell race and Tip Foster has already won over this course and distance.",
+      "counterargument": "Evening Blues was within 3¾ lengths on the direct line. A more economical covered ride from stall six can conserve the finish and narrow that margin.",
+      "original_pre_race_assessment": "Evening Blues went on two furlongs out and faded to sixth over this exact course and distance on 16 December. He made only modest late gains over the same trip and grade at Wolverhampton. Weffaag finished ahead in the Southwell race and Tip Foster has already won over this course and distance. Evening Blues was within 3¾ lengths on the direct line. A more economical covered ride from stall six can conserve the finish and narrow that margin.",
+      "identified_challengers": [
+        "Weffaag",
+        "Tip Foster",
+        "Artagnan"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Weffaag",
+          "horse_id": "hrs_56559188"
+        },
+        {
+          "rank": 2,
+          "horse": "Tip Foster",
+          "horse_id": "hrs_63390313"
+        },
+        {
+          "rank": 3,
+          "horse": "Artagnan",
+          "horse_id": "hrs_41782391"
+        }
+      ],
+      "selection_reason": {
+        "summary": "Evening Blues went on two furlongs out and faded to sixth over this exact course and distance on 16 December. He made only modest late gains over the same trip and grade at Wolverhampton. Weffaag finished ahead in the Southwell race and Tip Foster has already won over this course and distance.",
+        "counterargument": "Evening Blues was within 3¾ lengths on the direct line. A more economical covered ride from stall six can conserve the finish and narrow that margin.",
+        "challengers": [
+          "Weffaag",
+          "Tip Foster",
+          "Artagnan"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Weffaag",
+            "horse_id": "hrs_56559188"
+          },
+          {
+            "rank": 2,
+            "horse": "Tip Foster",
+            "horse_id": "hrs_63390313"
+          },
+          {
+            "rank": 3,
+            "horse": "Artagnan",
+            "horse_id": "hrs_41782391"
+          }
+        ],
+        "checked_at": "2027-01-01T10:36:33.685Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": null,
+      "exchange_lay_rank": 1,
+      "lay_odds": 7,
+      "indicative_lay_odds": 7,
+      "available_stake_gbp": 15.32,
+      "price_observed_at": "2027-01-01T09:55:30.984651+00:00",
+      "commission_adjusted_break_even_probability_percent": 13.5447,
+      "qualifying_max_upper_percent": 11.5447,
+      "cushion_pp": 2,
+      "betfair_win_market_id": "1.267431304",
+      "betfair_selection_id": 82387838,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.267431304",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "2578c9bf481021714760491b24681293605e317d",
+        "snapshot_blob_sha": "71fab7b7fe93d5ad1046418512a9f0149873890a",
+        "started_at_utc": "2027-01-01T09:55:30.430006+00:00",
+        "snapshot_retrieved_at_utc": "2027-01-01T09:55:31.391445+00:00",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "STANDING_APP_PUBLICATION",
+        "race_day_capture": true,
+        "retrieved_at_utc": "2027-01-01T09:55:30.984651+00:00",
+        "retrieved_at": "2027-01-01T09:55:30.984651+00:00",
+        "market_id": "1.267431304",
+        "selection_id": 82387838,
+        "country_code": "GB",
+        "price": 7,
+        "displayed_amount_gbp": 15.32
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "2578c9bf481021714760491b24681293605e317d",
+          "snapshot_blob_sha": "71fab7b7fe93d5ad1046418512a9f0149873890a",
+          "started_at_utc": "2027-01-01T09:55:30.430006+00:00",
+          "snapshot_retrieved_at_utc": "2027-01-01T09:55:31.391445+00:00",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "STANDING_APP_PUBLICATION",
+          "race_day_capture": true,
+          "retrieved_at_utc": "2027-01-01T09:55:30.984651+00:00",
+          "retrieved_at": "2027-01-01T09:55:30.984651+00:00",
+          "market_id": "1.267431304",
+          "selection_id": 82387838,
+          "country_code": "GB",
+          "price": 7,
+          "displayed_amount_gbp": 15.32
+        }
+      ],
+      "source": "1 January form-first pre-off review and standing app publication authority.",
+      "pre_publication_check": {
+        "decision": "WATCHLIST",
+        "form_decision": "PASS",
+        "checked_at": "2027-01-01T10:36:33.685Z",
+        "source": "Racing API Pro declarations, verified Sporting Life card and pinned Betfair delayed capture.",
+        "notes": "Active matched runner and verified indicative quote. Full matched stake unverified."
+      },
+      "day_review_decision": "WATCHLIST",
+      "day_review_reason": "At 7.00, 6% commission-adjusted break-even is 13.54%. A strict Pick requires a supported upper win chance below 11.54%. The winning countercase prevents a supported upper bound. Both methods Pass.",
+      "day_review_non_runners": [],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "pre_off_checkpoint_times_gmt": {
+        "t_minus_10": "16:00",
+        "t_minus_3": "16:07"
+      },
+      "estimated_win_probability_upper_percent": null,
+      "estimated_lay_edge_pp_at_upper": null,
+      "form_confidence": "moderate",
+      "reassessment_trigger": "Recheck the comparison if Weffaag or Tip Foster comes out. A shorter verified quote and stronger evidence against the covered-ride countercase would reopen strict review.",
+      "paper_booking_status": "UNBOOKED",
+      "established_method_verdict": "PASS",
+      "challenged_method_verdict": "PASS",
+      "strict_method_verdict": "PASS",
+      "edge_status": "UNPROVEN",
+      "watchlist_test": "Comparable six-furlong finishing pressure — Evening Blues went on two furlongs out and faded to sixth over this exact course and distance on 16 December. He made only modest late gains over the same trip and grade at Wolverhampton. Weffaag finished ahead in the Southwell race and Tip Foster has already won over this course and distance.",
+      "watchlist_assessment": {
+        "reasons": [
+          "Evening Blues went on two furlongs out and faded to sixth over this exact course and distance on 16 December. He made only modest late gains over the same trip and grade at Wolverhampton. Weffaag finished ahead in the Southwell race and Tip Foster has already won over this course and distance."
+        ],
+        "plain_reasons": [
+          "Evening Blues went on two furlongs out and faded to sixth over this exact course and distance on 16 December. He made only modest late gains over the same trip and grade at Wolverhampton. Weffaag finished ahead in the Southwell race and Tip Foster has already won over this course and distance."
+        ],
+        "counterarguments": [
+          "Evening Blues was within 3¾ lengths on the direct line. A more economical covered ride from stall six can conserve the finish and narrow that margin."
+        ],
+        "why_not_pick": [
+          "At 7.00, 6% commission-adjusted break-even is 13.54%. A strict Pick requires a supported upper win chance below 11.54%. The winning countercase prevents a supported upper bound. Both methods Pass.",
+          "Recheck the comparison if Weffaag or Tip Foster comes out. A shorter verified quote and stronger evidence against the covered-ride countercase would reopen strict review."
+        ]
+      },
+      "watchlist_trial_pass": "ORDINARY",
+      "paper_replay": {
+        "liability_gbp": 250,
+        "commission_rate": 0.06,
+        "displayed_stake_gbp": 41.67,
+        "potential_net_profit_gbp": 39.17
+      }
     }
   ]
 }
