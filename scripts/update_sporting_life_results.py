@@ -385,12 +385,11 @@ def main():
             continue
         details_path = ROOT / 'data' / f'result-card-details-{day}.json'
         builder_path = ROOT / 'data' / f'bet-builder-{day}.json'
-        if not details_path.exists() or not builder_path.exists():
-            issues.append(day + ': missing companion files')
-            continue
-        details = json.loads(details_path.read_text())
-        builder = json.loads(builder_path.read_text())
+        details = (json.loads(details_path.read_text()) if details_path.exists()
+                   else dict(schema_version=1, date=day, details=[]))
+        builder = json.loads(builder_path.read_text()) if builder_path.exists() else {'rows': []}
         dirty = False
+        builder_dirty = False
         for row in daily_rows:
             off = datetime.fromisoformat(row['scheduled_off_dt'])
             if now < off + RESULT_CHECK_DELAY or (not args.reconcile and row.get('result_status') != 'PENDING'):
@@ -402,11 +401,18 @@ def main():
             try:
                 companions = [x for x in details['details'] if x['horse'] == row['horse'] and x['race_id'] == row['race_id'] and x['horse_id'] == row['horse_id'] and x['off_time_uk'] == row['off_time_uk'] and x['course'] == row['course']]
                 booked = [x for x in builder['rows'] if all(x.get(k) == row.get(k) for k in identity_keys)]
-                if len(companions) != 1 or len(booked) != 1:
+                unbooked = (row.get('paper_booking_status') == 'UNBOOKED'
+                            and row.get('simulation') is None and not booked)
+                if not unbooked and (not details_path.exists() or not builder_path.exists()):
+                    raise ValueError('Missing companion files')
+                if len(companions) > 1 or (not unbooked and (not companions or len(booked) != 1)):
                     raise ValueError('Companion identity mismatch')
-                url = find_full_result(day, companions[0].get('racecard_url'), links_by_day)
+                companion = companions[0] if companions else copy.deepcopy(row)
+                url = find_full_result(day, companion.get('racecard_url') or row.get('racecard_url'), links_by_day)
                 page, _ = fetch(url)
                 update, detail = result(row, page, url, now)
+                if unbooked:
+                    update.pop('official_accuracy_eligible', None)
                 preserved_margins = preserve_noncompletion_margins(row.get('finish_margins'), update['finish_margins'])
                 update['finish_margins'] = preserved_margins
                 detail['finish_margins'] = copy.deepcopy(preserved_margins)
@@ -414,13 +420,17 @@ def main():
                 if fallback_settled:
                     if row.get('position') != update['position'] or row.get('result_status') != update['result_status']:
                         raise ValueError('Sporting Life conflicts with stored settled outcome; left unchanged')
-                    if all(row.get(k) == update[k] for k in margin_keys) and all(companions[0].get(k) == detail[k] for k in margin_keys):
+                    if all(row.get(k) == update[k] for k in margin_keys) and all(companion.get(k) == detail[k] for k in margin_keys):
                         continue
                     margin_update = {k: update[k] for k in margin_keys + ('margin_retrieved_at',)}
                     row.update(margin_update)
-                    booked[0].update(copy.deepcopy(margin_update))
-                    companions[0].update(copy.deepcopy(margin_update))
-                    companions[0].update({k: copy.deepcopy(detail[k]) for k in margin_keys})
+                    if booked:
+                        booked[0].update(copy.deepcopy(margin_update))
+                        builder_dirty = True
+                    companion.update(copy.deepcopy(margin_update))
+                    companion.update({k: copy.deepcopy(detail[k]) for k in margin_keys})
+                    if not companions:
+                        details['details'].append(companion)
                     dirty = True
                     changes += 1
                     print(day, row['horse'], 'verified margins reconciled')
@@ -430,16 +440,21 @@ def main():
                     comparison_keys += ('booked_profit_gbp', 'simulation')
                 if update.get('result_amended'):
                     comparison_keys += ('result_amended',)
-                if all(row.get(k) == update[k] for k in comparison_keys) and all(companions[0].get(k) == detail[k] for k in margin_keys):
+                if all(row.get(k) == update[k] for k in comparison_keys) and all(companion.get(k) == detail[k] for k in margin_keys):
                     continue
                 old = {k: v for k, v in row.items() if (k.startswith('result_') and k != 'result_history') or k in ('position', 'placing', 'verification_status')}
                 if row.get('result_source') == 'SPORTING_LIFE':
                     row.setdefault('result_history', []).append(old)
-                    booked[0].setdefault('result_history', []).append(copy.deepcopy(old))
+                    if booked:
+                        booked[0].setdefault('result_history', []).append(copy.deepcopy(old))
                 row.update(update)
-                booked[0].update(update)
-                companions[0].update(update)
-                companions[0].update(detail)
+                if booked:
+                    booked[0].update(update)
+                    builder_dirty = True
+                companion.update(update)
+                companion.update(detail)
+                if not companions:
+                    details['details'].append(companion)
                 dirty = True
                 changes += 1
                 print(day, row['horse'], update['placing'], update['result_status'])
@@ -458,8 +473,10 @@ def main():
                 else:
                     issues.append(item)
         if dirty and args.write:
-            for target, data in ((path, research), (details_path, details), (builder_path, builder)):
+            for target, data in ((path, research), (details_path, details)):
                 target.write_text(json.dumps(data, indent=2, ensure_ascii=False) + '\n')
+            if builder_dirty:
+                builder_path.write_text(json.dumps(builder, indent=2, ensure_ascii=False) + '\n')
     watch_changes, watch_pending = settle_watch_list(now, args.write, links_by_day)
     changes += watch_changes
     pending.extend(watch_pending)
