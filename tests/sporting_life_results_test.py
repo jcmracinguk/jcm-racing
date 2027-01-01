@@ -64,6 +64,36 @@ class Results(unittest.TestCase):
             self.assertNotIn('booked_profit_gbp', entry)
             self.assertFalse((data / f'bet-builder-{day}.json').exists())
 
+    def test_published_unbooked_pick_settles_and_creates_result_details(self):
+        day = self.row['race_date']
+        pick = dict(self.row, result_status='PENDING', paper_booking_status='UNBOOKED',
+                    racecard_url=self.url, official_accuracy_eligible=True)
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            data = root / 'data'
+            data.mkdir()
+            research = data / f'competition-research-{day}.json'
+            research.write_text(json.dumps({'high_competition': [pick], 'competition_watchlist': []}))
+            builder = data / f'bet-builder-{day}.json'
+            builder.write_text('{"rows": []}')
+            clock = datetime.fromisoformat('2026-10-27T15:00:00Z')
+            with (patch.object(m, 'ROOT', root), patch.object(m, 'datetime', wraps=datetime) as dt,
+                  patch.object(m, 'find_full_result', return_value=self.url),
+                  patch.object(m, 'fetch', return_value=(self.page, '')),
+                  patch('sys.argv', ['updater', '--write'])):
+                dt.now.return_value = clock
+                m.main()
+                m.main()
+            entry, = json.loads(research.read_text())['high_competition']
+            self.assertEqual(entry['result_status'], 'WIN')
+            self.assertEqual(entry['paper_booking_status'], 'UNBOOKED')
+            self.assertTrue(entry['official_accuracy_eligible'])
+            self.assertNotIn('booked_profit_gbp', entry)
+            details = data / f'result-card-details-{day}.json'
+            detail, = json.loads(details.read_text())['details']
+            self.assertEqual(detail['winner'], 'Winner')
+            self.assertEqual(builder.read_text(), '{"rows": []}')
+
     def test_uses_actual_start_for_delayed_race(self):
         summary = self.page['race']['race_summary']
         summary.update(off_time='14:32:00', winning_time='6m 12.25s')
