@@ -15,6 +15,7 @@ on:
       - data/bet-builder-*.json
       - scripts/bet-builder.js
       - scripts/bet-builder.css
+      - scripts/validate_pick_publication.py
       - .github/workflows/publish-app.yml
 permissions:
   contents: read
@@ -27,6 +28,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate qualified Picks and settlement records
+        run: python scripts/validate_pick_publication.py
       - name: Request GitHub Pages publication
         env:
           GH_TOKEN: ${{ github.token }}
