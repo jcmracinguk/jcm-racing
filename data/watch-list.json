@@ -52291,7 +52291,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "STANDING_APP_PUBLICATION",
       "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -52473,7 +52473,74 @@
         "commission_rate": 0.06,
         "displayed_stake_gbp": 64.1,
         "potential_net_profit_gbp": 60.26
-      }
+      },
+      "position": "3",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2027-01-01",
+      "result_off_time_uk": "13:35",
+      "result_course": "Musselburgh",
+      "result_horse": "Fasol",
+      "result_off_dt": "2027-01-01T13:35:00+00:00",
+      "result_actual_off_time_uk": "13:37",
+      "result_actual_off_dt": "2027-01-01T13:37:07+00:00",
+      "result_retrieved_at": "2027-01-01T14:09:32Z",
+      "result_race_id": "rac_32309138121",
+      "result_horse_id": "hrs_29785504",
+      "result_website_race_id": "955869",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2027-01-01/musselburgh/955869/betgoodwin-hogmaneigh-handicap-hurdle",
+      "result_non_runners": [
+        "Indian River"
+      ],
+      "result_website_horse_id": "1043838",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "0.5",
+      "selected_beaten_lengths": "0.75",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Sanilam",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Wise Eagle",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "0.5"
+        },
+        {
+          "position": "3",
+          "horse": "Fasol",
+          "margin_from_previous": "hd",
+          "cumulative_beaten_lengths": "0.75"
+        },
+        {
+          "position": "4",
+          "horse": "Wendrock",
+          "margin_from_previous": "3 ¼",
+          "cumulative_beaten_lengths": "4"
+        },
+        {
+          "position": "5",
+          "horse": "Scots Poet",
+          "margin_from_previous": "6 ½",
+          "cumulative_beaten_lengths": "10.5"
+        },
+        {
+          "position": "6",
+          "horse": "Encanto Bruno",
+          "margin_from_previous": "8 ½",
+          "cumulative_beaten_lengths": "19"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2027-01-01/musselburgh/955869/betgoodwin-hogmaneigh-handicap-hurdle",
+      "margin_retrieved_at": "2027-01-01T14:09:32Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "3rd",
+      "winner": "Sanilam"
     },
     {
       "date": "2027-01-01",
