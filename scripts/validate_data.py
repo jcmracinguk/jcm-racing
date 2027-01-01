@@ -4,6 +4,8 @@ import json
 from pathlib import Path
 from datetime import datetime, timezone
 
+from validate_pick_publication import validate_pick_publication
+
 root = Path(__file__).resolve().parents[1]
 status = json.loads((root / "data/status.json").read_text())
 ledger = json.loads((root / "data/selections.json").read_text())
@@ -45,3 +47,5 @@ for path in sorted((root / "data").glob("manual-research-*.json")):
         if row.get("result_status") in {"WIN", "LOSS"}:
             assert row.get("result_retrieved_at") and row.get("result_off_dt"), f"{path.name}: incomplete result evidence for {row['horse']}"
 print("Manual-pick publication gate passed: reasons, counterarguments, racecards and settled evidence")
+
+validate_pick_publication(root / "data")
