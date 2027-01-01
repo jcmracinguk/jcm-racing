@@ -18,8 +18,205 @@
   "commission_rate": 0.06,
   "date": "2027-01-01",
   "introduced_at": "2027-01-01T10:36:33.685Z",
-  "rows": [],
-  "simulation_note": "No qualifying Pick; empty daily record only. No paper positions booked.",
+  "rows": [
+    {
+      "date": "2027-01-01",
+      "race_date": "2027-01-01",
+      "horse": "Star of Guiting",
+      "horse_id": "hrs_46265492",
+      "race_id": "rac_32309143932",
+      "course": "Musselburgh",
+      "country": "Great Britain",
+      "off_time_uk": "15:20",
+      "scheduled_off_dt": "2027-01-01T15:20:00+00:00",
+      "race_name": "Bet Clever BetGoodwin Handicap Hurdle",
+      "going": "SOFT",
+      "surface": "Turf",
+      "field_size": 10,
+      "racecard_url": "https://www.sportinglife.com/racing/racecards/2027-01-01/musselburgh/racecard/955872/bet-clever-betgoodwin-handicap-hurdle",
+      "sporting_life_race_id": "955872",
+      "racecard_verified_at": "2027-01-01T10:45:55Z",
+      "results_url": "https://www.sportinglife.com/racing/results/2027-01-01",
+      "results_link_type": "DATE_FALLBACK",
+      "selected_at": "2027-01-01T10:45:55Z",
+      "added_at": "2027-01-01T10:45:55Z",
+      "user_approved_at": "2027-01-01T10:45:55Z",
+      "user_approval_text": "James requested the strongest Friday Watchlist runner as Pick of the Day. Publication authority only.",
+      "methodology_version": "challenged_form_first_2026-12-13",
+      "review_stage": "STANDING_APP_PUBLICATION",
+      "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
+      "result_status": "PENDING",
+      "researchOnly": false,
+      "group_membership_frozen": true,
+      "official_accuracy_eligible": true,
+      "historical": false,
+      "tier": "selection",
+      "original_status": "Selection",
+      "display_status": "Selection",
+      "selection_status": "SELECTION",
+      "original_assessment": "discretionary — edge unproven",
+      "reason": "discretionary — edge unproven. Star of Guiting found little after the last at Aintree in November and gave way late after leading at the last at Musselburgh in March. Liberty Coach has won at Ayr around two miles and Courageous Strike has demonstrated a strong forward near-trip run at Doncaster. He was the only runner in the independently frozen challenger who cleared its price and opposition screen. Both strict methods remain Pass.",
+      "counterargument": "Star of Guiting has a Class 2 course win near this trip and can arrive late behind several pace sources. The shorter distance and a clean round can restore his local form.",
+      "original_pre_race_assessment": "discretionary — edge unproven. Star of Guiting found little after the last at Aintree in November and gave way late after leading at the last at Musselburgh in March. Liberty Coach has won at Ayr around two miles and Courageous Strike has demonstrated a strong forward near-trip run at Doncaster. He was the only runner in the independently frozen challenger who cleared its price and opposition screen. Both strict methods remain Pass. Star of Guiting has a Class 2 course win near this trip and can arrive late behind several pace sources. The shorter distance and a clean round can restore his local form.",
+      "identified_challengers": [
+        "Liberty Coach",
+        "Courageous Strike",
+        "Military Cross"
+      ],
+      "ranked_challengers": [
+        {
+          "rank": 1,
+          "horse": "Liberty Coach",
+          "horse_id": "hrs_40312986"
+        },
+        {
+          "rank": 2,
+          "horse": "Courageous Strike",
+          "horse_id": "hrs_35337575"
+        },
+        {
+          "rank": 3,
+          "horse": "Military Cross",
+          "horse_id": "hrs_56278222"
+        }
+      ],
+      "selection_reason": {
+        "summary": "discretionary — edge unproven. Star of Guiting found little after the last at Aintree in November and gave way late after leading at the last at Musselburgh in March. Liberty Coach has won at Ayr around two miles and Courageous Strike has demonstrated a strong forward near-trip run at Doncaster. He was the only runner in the independently frozen challenger who cleared its price and opposition screen. Both strict methods remain Pass.",
+        "counterargument": "Star of Guiting has a Class 2 course win near this trip and can arrive late behind several pace sources. The shorter distance and a clean round can restore his local form.",
+        "challengers": [
+          "Liberty Coach",
+          "Courageous Strike",
+          "Military Cross"
+        ],
+        "ranked_challengers": [
+          {
+            "rank": 1,
+            "horse": "Liberty Coach",
+            "horse_id": "hrs_40312986"
+          },
+          {
+            "rank": 2,
+            "horse": "Courageous Strike",
+            "horse_id": "hrs_35337575"
+          },
+          {
+            "rank": 3,
+            "horse": "Military Cross",
+            "horse_id": "hrs_56278222"
+          }
+        ],
+        "checked_at": "2027-01-01T10:45:55Z",
+        "evidence_status": "RACING_API_PRO_AND_SPORTING_LIFE"
+      },
+      "competition_confidence_percent": null,
+      "form_rank": 1,
+      "exchange_lay_rank": 1,
+      "lay_odds": 4.3,
+      "indicative_lay_odds": 4.3,
+      "available_stake_gbp": 11.22,
+      "price_observed_at": "2027-01-01T09:55:30.880988+00:00",
+      "commission_adjusted_break_even_probability_percent": 22.1698,
+      "qualifying_max_upper_percent": 20.1698,
+      "cushion_pp": 2,
+      "betfair_win_market_id": "1.267431264",
+      "betfair_selection_id": 75281330,
+      "betfair_win_url": "https://www.betfair.com/exchange/plus/horse-racing/market/1.267431264",
+      "lay_price_provenance": {
+        "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+        "snapshot_path": "data/delayed-quotes-latest.json",
+        "snapshot_commit": "2578c9bf481021714760491b24681293605e317d",
+        "snapshot_blob_sha": "71fab7b7fe93d5ad1046418512a9f0149873890a",
+        "started_at_utc": "2027-01-01T09:55:30.430006+00:00",
+        "snapshot_retrieved_at_utc": "2027-01-01T09:55:31.391445+00:00",
+        "api_field": "ex.availableToLay",
+        "price_side": "LAY",
+        "currency": "GBP",
+        "is_market_data_delayed": true,
+        "quote_timestamp": null,
+        "exact_delay_seconds": null,
+        "full_stake_match_verified": false,
+        "provider": "Betfair Exchange",
+        "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+        "verification_status": "VERIFIED_API_LAY",
+        "capture_type": "STANDING_APP_PUBLICATION",
+        "race_day_capture": true,
+        "retrieved_at_utc": "2027-01-01T09:55:30.880988+00:00",
+        "retrieved_at": "2027-01-01T09:55:30.880988+00:00",
+        "market_id": "1.267431264",
+        "selection_id": 75281330,
+        "country_code": "GB",
+        "price": 4.3,
+        "displayed_amount_gbp": 11.22
+      },
+      "price_observation_history": [
+        {
+          "snapshot_repository": "jcmracinguk/jcm-betfair-checker",
+          "snapshot_path": "data/delayed-quotes-latest.json",
+          "snapshot_commit": "2578c9bf481021714760491b24681293605e317d",
+          "snapshot_blob_sha": "71fab7b7fe93d5ad1046418512a9f0149873890a",
+          "started_at_utc": "2027-01-01T09:55:30.430006+00:00",
+          "snapshot_retrieved_at_utc": "2027-01-01T09:55:31.391445+00:00",
+          "api_field": "ex.availableToLay",
+          "price_side": "LAY",
+          "currency": "GBP",
+          "is_market_data_delayed": true,
+          "quote_timestamp": null,
+          "exact_delay_seconds": null,
+          "full_stake_match_verified": false,
+          "provider": "Betfair Exchange",
+          "source_type": "BETFAIR_EXCHANGE_API_DELAYED",
+          "verification_status": "VERIFIED_API_LAY",
+          "capture_type": "STANDING_APP_PUBLICATION",
+          "race_day_capture": true,
+          "retrieved_at_utc": "2027-01-01T09:55:30.880988+00:00",
+          "retrieved_at": "2027-01-01T09:55:30.880988+00:00",
+          "market_id": "1.267431264",
+          "selection_id": 75281330,
+          "country_code": "GB",
+          "price": 4.3,
+          "displayed_amount_gbp": 11.22
+        }
+      ],
+      "source": "1 January form-first pre-off review and standing app publication authority.",
+      "pre_publication_check": {
+        "decision": "DISCRETIONARY_PICK_OF_THE_DAY",
+        "form_decision": "PASS",
+        "checked_at": "2027-01-01T10:45:55Z",
+        "source": "Racing API Pro declarations, verified Sporting Life card and pinned Betfair delayed capture.",
+        "notes": "Active matched runner and verified indicative quote. Full matched stake unverified."
+      },
+      "day_review_decision": "KEEP",
+      "day_review_reason": "discretionary — edge unproven. At 4.30, 6% commission-adjusted break-even is 22.17%. A strict Pick requires a supported upper win chance below 20.17%. The winning countercase prevents a supported upper bound. Both methods Pass.",
+      "day_review_non_runners": [],
+      "pre_off_checkpoints": {
+        "t_minus_10": "PENDING",
+        "t_minus_3": "PENDING"
+      },
+      "pre_off_checkpoint_times_gmt": {
+        "t_minus_10": "15:10",
+        "t_minus_3": "15:17"
+      },
+      "estimated_win_probability_upper_percent": null,
+      "estimated_lay_edge_pp_at_upper": null,
+      "form_confidence": "moderate",
+      "reassessment_trigger": "Recheck the lead map if Liberty Coach, Courageous Strike or Bel Amigo withdraws. A strict upgrade requires evidence that the current soft-ground race shape puts his course winning route below the qualifying threshold.",
+      "paper_booking_status": "UNBOOKED",
+      "established_method_verdict": "PASS",
+      "challenged_method_verdict": "PASS",
+      "strict_method_verdict": "PASS",
+      "edge_status": "UNPROVEN",
+      "odds_tag": "££",
+      "discretionary_daily_selection": true,
+      "pick_of_the_day": true,
+      "unbooked_simulation_modes": [
+        "race",
+        "fixed",
+        "manual"
+      ],
+      "initial_watchlist_published_at": "2027-01-01T10:36:33.685Z"
+    }
+  ],
+  "simulation_note": "Daily result tracking for the published discretionary selection. No paper positions booked.",
   "published_simulations": {
     "recorded_at": "2027-01-01T10:36:33.685Z",
     "authorization": "No paper positions booked; publication only.",
