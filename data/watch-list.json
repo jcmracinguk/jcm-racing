@@ -52568,7 +52568,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "STANDING_APP_PUBLICATION",
       "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -52750,7 +52750,102 @@
         "commission_rate": 0.06,
         "displayed_stake_gbp": 39.06,
         "potential_net_profit_gbp": 36.72
-      }
+      },
+      "position": "3",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2027-01-01",
+      "result_off_time_uk": "14:13",
+      "result_course": "Windsor",
+      "result_horse": "Nardaran",
+      "result_off_dt": "2027-01-01T14:13:00+00:00",
+      "result_actual_off_time_uk": "14:30",
+      "result_actual_off_dt": "2027-01-01T14:30:27+00:00",
+      "result_retrieved_at": "2027-01-01T15:08:28Z",
+      "result_race_id": "rac_32309128436",
+      "result_horse_id": "hrs_42041650",
+      "result_website_race_id": "955897",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2027-01-01/windsor/955897/hollywoodbets-acca-insurance-handicap-chase-gbb-race",
+      "result_non_runners": [],
+      "result_website_horse_id": "1147604",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "7",
+      "selected_beaten_lengths": "14.5",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Kalif D'airy",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Le Tiep's Sacre",
+          "margin_from_previous": "7",
+          "cumulative_beaten_lengths": "7"
+        },
+        {
+          "position": "3",
+          "horse": "Nardaran",
+          "margin_from_previous": "7 ½",
+          "cumulative_beaten_lengths": "14.5"
+        },
+        {
+          "position": "4",
+          "horse": "Joe Cotton",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "15"
+        },
+        {
+          "position": "5",
+          "horse": "Eyed",
+          "margin_from_previous": "10",
+          "cumulative_beaten_lengths": "25"
+        },
+        {
+          "position": "6",
+          "horse": "The Four Sixes",
+          "margin_from_previous": "7",
+          "cumulative_beaten_lengths": "32"
+        },
+        {
+          "position": "7",
+          "horse": "Kepler's Law",
+          "margin_from_previous": "3 ½",
+          "cumulative_beaten_lengths": "35.5"
+        },
+        {
+          "position": "F",
+          "horse": "Woodland Park",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": null
+        },
+        {
+          "position": "PU",
+          "horse": "It's Hard To Know",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": null
+        },
+        {
+          "position": "PU",
+          "horse": "Kado Sacree",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": null
+        },
+        {
+          "position": "PU",
+          "horse": "Classic Anthem",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": null
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2027-01-01/windsor/955897/hollywoodbets-acca-insurance-handicap-chase-gbb-race",
+      "margin_retrieved_at": "2027-01-01T15:08:28Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "3rd",
+      "winner": "Kalif D'airy"
     },
     {
       "date": "2027-01-01",
@@ -52778,7 +52873,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "STANDING_APP_PUBLICATION",
       "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -52960,7 +53055,84 @@
         "commission_rate": 0.06,
         "displayed_stake_gbp": 54.35,
         "potential_net_profit_gbp": 51.09
-      }
+      },
+      "position": "3",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2027-01-01",
+      "result_off_time_uk": "14:20",
+      "result_course": "Tramore",
+      "result_horse": "Champ Kiely",
+      "result_off_dt": "2027-01-01T14:20:00+00:00",
+      "result_actual_off_time_uk": "14:20",
+      "result_actual_off_dt": "2027-01-01T14:20:44+00:00",
+      "result_retrieved_at": "2027-01-01T15:08:28Z",
+      "result_race_id": "rac_32308865004",
+      "result_horse_id": "hrs_23332561",
+      "result_website_race_id": "955432",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2027-01-01/tramore/955432/odriscolls-irish-whiskey-new-years-day-chase-grade-3",
+      "result_non_runners": [],
+      "result_website_horse_id": "1022165",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "2.5",
+      "selected_beaten_lengths": "3.25",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "The Big Westerner",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Soldier In Milan",
+          "margin_from_previous": "2 ½",
+          "cumulative_beaten_lengths": "2.5"
+        },
+        {
+          "position": "3",
+          "horse": "Champ Kiely",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "3.25"
+        },
+        {
+          "position": "4",
+          "horse": "Better Days Ahead",
+          "margin_from_previous": "29",
+          "cumulative_beaten_lengths": "32.25"
+        },
+        {
+          "position": "5",
+          "horse": "Stellar Story",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "32.75"
+        },
+        {
+          "position": "6",
+          "horse": "Ile Atlantique",
+          "margin_from_previous": "¾",
+          "cumulative_beaten_lengths": "33.5"
+        },
+        {
+          "position": "7",
+          "horse": "Impaire Et Passe",
+          "margin_from_previous": "9 ½",
+          "cumulative_beaten_lengths": "43"
+        },
+        {
+          "position": "PU",
+          "horse": "Lecky Watson",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": null
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2027-01-01/tramore/955432/odriscolls-irish-whiskey-new-years-day-chase-grade-3",
+      "margin_retrieved_at": "2027-01-01T15:08:28Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "3rd",
+      "winner": "The Big Westerner"
     },
     {
       "date": "2027-01-01",
@@ -52988,7 +53160,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "STANDING_APP_PUBLICATION",
       "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -53170,7 +53342,72 @@
         "commission_rate": 0.06,
         "displayed_stake_gbp": 98.04,
         "potential_net_profit_gbp": 92.16
-      }
+      },
+      "position": "6",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2027-01-01",
+      "result_off_time_uk": "14:25",
+      "result_course": "Southwell (AW)",
+      "result_horse": "One Smack Mac",
+      "result_off_dt": "2027-01-01T14:25:00+00:00",
+      "result_actual_off_time_uk": "14:35",
+      "result_actual_off_dt": "2027-01-01T14:35:59+00:00",
+      "result_retrieved_at": "2027-01-01T15:08:28Z",
+      "result_race_id": "rac_32309111003",
+      "result_horse_id": "hrs_412692826",
+      "result_website_race_id": "955888",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2027-01-01/southwell/955888/awc-season-14-classified-selling-stakes",
+      "result_non_runners": [],
+      "result_website_horse_id": "1144312",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "0.3",
+      "selected_beaten_lengths": "7.25",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Hitched",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Glyndwr",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "0.3"
+        },
+        {
+          "position": "3",
+          "horse": "King Casper",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "0.75"
+        },
+        {
+          "position": "4",
+          "horse": "Mr Keble",
+          "margin_from_previous": "1 ¾",
+          "cumulative_beaten_lengths": "2.5"
+        },
+        {
+          "position": "5",
+          "horse": "Boubyan",
+          "margin_from_previous": "1",
+          "cumulative_beaten_lengths": "3.5"
+        },
+        {
+          "position": "6",
+          "horse": "One Smack Mac",
+          "margin_from_previous": "3 ¾",
+          "cumulative_beaten_lengths": "7.25"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2027-01-01/southwell/955888/awc-season-14-classified-selling-stakes",
+      "margin_retrieved_at": "2027-01-01T15:08:28Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "6th",
+      "winner": "Hitched"
     },
     {
       "date": "2027-01-01",
@@ -53198,7 +53435,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "STANDING_APP_PUBLICATION",
       "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -53380,7 +53617,92 @@
         "commission_rate": 0.06,
         "displayed_stake_gbp": 39.06,
         "potential_net_profit_gbp": 36.72
-      }
+      },
+      "position": "7",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2027-01-01",
+      "result_off_time_uk": "14:40",
+      "result_course": "Exeter",
+      "result_horse": "Legendary Luke",
+      "result_off_dt": "2027-01-01T14:40:00+00:00",
+      "result_actual_off_time_uk": "14:41",
+      "result_actual_off_dt": "2027-01-01T14:41:03+00:00",
+      "result_retrieved_at": "2027-01-01T15:08:28Z",
+      "result_race_id": "rac_32309089696",
+      "result_horse_id": "hrs_51124024",
+      "result_website_race_id": "955905",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2027-01-01/exeter/955905/best-odds-at-oddschecker-novices-handicap-chase",
+      "result_non_runners": [
+        "Jus De Citron"
+      ],
+      "result_website_horse_id": "1203480",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "0.1",
+      "selected_beaten_lengths": "33.25",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "King Of The Lake",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Berkenshtaaap",
+          "margin_from_previous": "sh",
+          "cumulative_beaten_lengths": "0.1"
+        },
+        {
+          "position": "3",
+          "horse": "Sinchi Roca",
+          "margin_from_previous": "9 ½",
+          "cumulative_beaten_lengths": "9.5"
+        },
+        {
+          "position": "4",
+          "horse": "Kloth Of Utopia",
+          "margin_from_previous": "3 ½",
+          "cumulative_beaten_lengths": "13"
+        },
+        {
+          "position": "5",
+          "horse": "In Limbo",
+          "margin_from_previous": "8",
+          "cumulative_beaten_lengths": "21"
+        },
+        {
+          "position": "6",
+          "horse": "Lucky Bere",
+          "margin_from_previous": "9 ½",
+          "cumulative_beaten_lengths": "30.5"
+        },
+        {
+          "position": "7",
+          "horse": "Legendary Luke",
+          "margin_from_previous": "2 ¾",
+          "cumulative_beaten_lengths": "33.25"
+        },
+        {
+          "position": "8",
+          "horse": "Sea Warrior",
+          "margin_from_previous": "9",
+          "cumulative_beaten_lengths": "42.25"
+        },
+        {
+          "position": "UR",
+          "horse": "Royal Way",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": null
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2027-01-01/exeter/955905/best-odds-at-oddschecker-novices-handicap-chase",
+      "margin_retrieved_at": "2027-01-01T15:08:28Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "7th",
+      "winner": "King Of The Lake"
     },
     {
       "date": "2027-01-01",
