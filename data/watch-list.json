@@ -54867,7 +54867,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "STANDING_APP_PUBLICATION",
       "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
-      "result_status": "PENDING",
+      "result_status": "LOSS",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -55048,7 +55048,106 @@
         "commission_rate": 0.06,
         "displayed_stake_gbp": 192.31,
         "potential_net_profit_gbp": 180.77
-      }
+      },
+      "position": "1",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2027-01-02",
+      "result_off_time_uk": "15:35",
+      "result_course": "Wolverhampton (AW)",
+      "result_horse": "Not That Guy",
+      "result_off_dt": "2027-01-02T15:35:00+00:00",
+      "result_retrieved_at": "2027-01-02T15:45:43.898806Z",
+      "result_race_id": "rac_32309353128",
+      "result_horse_id": "hrs_57160159",
+      "result_website_race_id": "956458",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2027-01-02/wolverhampton/956458/awc-finals-day-newcastle-26th-march-handicap",
+      "result_non_runners": [],
+      "result_website_horse_id": "1200806",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "½",
+      "selected_beaten_lengths": null,
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Not That Guy",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Lessay",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "0.5"
+        },
+        {
+          "position": "3",
+          "horse": "Mighty Vega",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "1"
+        },
+        {
+          "position": "4",
+          "horse": "Moonlight Mirage",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "1.5"
+        },
+        {
+          "position": "5",
+          "horse": "Shaw Park",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "2"
+        },
+        {
+          "position": "6",
+          "horse": "Slack Bob",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "2.5"
+        },
+        {
+          "position": "7",
+          "horse": "Tea Sea",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "2.8"
+        },
+        {
+          "position": "8",
+          "horse": "Banner Beauty",
+          "margin_from_previous": "1",
+          "cumulative_beaten_lengths": "3.8"
+        },
+        {
+          "position": "9",
+          "horse": "Stanage",
+          "margin_from_previous": "1",
+          "cumulative_beaten_lengths": "4.8"
+        },
+        {
+          "position": "10",
+          "horse": "Documenting",
+          "margin_from_previous": "2 ¼",
+          "cumulative_beaten_lengths": "7.05"
+        },
+        {
+          "position": "11",
+          "horse": "Prosewriter",
+          "margin_from_previous": "2 ½",
+          "cumulative_beaten_lengths": "9.55"
+        },
+        {
+          "position": "12",
+          "horse": "Mythical Composer",
+          "margin_from_previous": "1 ¾",
+          "cumulative_beaten_lengths": "11.3"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2027-01-02/wolverhampton/956458/awc-finals-day-newcastle-26th-march-handicap",
+      "margin_retrieved_at": "2027-01-02T15:45:43.898806Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "1st",
+      "winner": "Not That Guy"
     },
     {
       "date": "2027-01-02",
