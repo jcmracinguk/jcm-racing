@@ -1,0 +1,39 @@
+{
+  "schema_version": 2,
+  "bank_trial": {
+    "start_date": "2026-10-23",
+    "accounting_model": "ZERO_START_UNLIMITED_SIMULATED_OVERDRAFT",
+    "initial_balance_gbp": 0,
+    "percentage_benchmark_gbp": 10000,
+    "automatic_deposits": false,
+    "deposits": [],
+    "withdrawals": [],
+    "results_publish_when": "ALL_DAILY_RACES_FINISHED_AND_RESULTS_VERIFIED",
+    "performance_formula": "cumulative net profit or loss / 10000 * 100",
+    "authorization": "User replaced funded banks and top-ups with zero-start unlimited simulated overdraft; simplified results to the single £500-per-race view."
+  },
+  "preserve_device_choices": true,
+  "fictional_only": true,
+  "opening_balance_gbp": 0,
+  "commission_rate": 0.06,
+  "date": "2027-01-02",
+  "introduced_at": "2027-01-02T10:06:14.837530+00:00",
+  "rows": [],
+  "simulation_note": "No qualifying Pick; empty daily record only. No paper positions booked.",
+  "published_simulations": {
+    "recorded_at": "2027-01-02T10:06:14.837530+00:00",
+    "authorization": "No paper positions booked; publication only.",
+    "race": {
+      "entries": []
+    },
+    "fixed": {
+      "entries": []
+    },
+    "manual": {
+      "entries": []
+    }
+  },
+  "published_simulation_history": [],
+  "sync_published_default_entry_keys": [],
+  "pre_off_revisions": []
+}

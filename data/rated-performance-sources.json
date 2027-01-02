@@ -1,6 +1,7 @@
 {
   "schema_version": 1,
   "sources": [
+    "data/competition-research-2027-01-02.json",
     "data/competition-research-2027-01-01.json",
     "data/competition-research-2026-12-31.json",
     "data/competition-research-2026-12-30.json",
