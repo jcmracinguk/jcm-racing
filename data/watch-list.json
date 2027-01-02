@@ -55175,7 +55175,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "STANDING_APP_PUBLICATION",
       "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -55358,7 +55358,96 @@
         "commission_rate": 0.06,
         "displayed_stake_gbp": 54.35,
         "potential_net_profit_gbp": 51.09
-      }
+      },
+      "position": "2",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2027-01-02",
+      "result_off_time_uk": "16:10",
+      "result_course": "Wolverhampton (AW)",
+      "result_horse": "Khabib",
+      "result_off_dt": "2027-01-02T16:10:00+00:00",
+      "result_retrieved_at": "2027-01-02T16:21:44.106849Z",
+      "result_race_id": "rac_32309355065",
+      "result_horse_id": "hrs_22111509",
+      "result_website_race_id": "956459",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2027-01-02/wolverhampton/956459/midnite-its-actually-pretty-good-classified-stakes",
+      "result_non_runners": [
+        "Basholo"
+      ],
+      "result_website_horse_id": "983229",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "½",
+      "selected_beaten_lengths": "0.5",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Black Cab",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Khabib",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "0.5"
+        },
+        {
+          "position": "3",
+          "horse": "Little Roy",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "0.8"
+        },
+        {
+          "position": "4",
+          "horse": "Lion Ring",
+          "margin_from_previous": "6",
+          "cumulative_beaten_lengths": "6.8"
+        },
+        {
+          "position": "5",
+          "horse": "Dusk Damsel",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "7.1"
+        },
+        {
+          "position": "6",
+          "horse": "Tommy McJohn",
+          "margin_from_previous": "1 ¾",
+          "cumulative_beaten_lengths": "8.85"
+        },
+        {
+          "position": "7",
+          "horse": "Papa Don't Preach",
+          "margin_from_previous": "1 ½",
+          "cumulative_beaten_lengths": "10.35"
+        },
+        {
+          "position": "8",
+          "horse": "Mister Moet",
+          "margin_from_previous": "nse",
+          "cumulative_beaten_lengths": "10.4"
+        },
+        {
+          "position": "9",
+          "horse": "Pop Dancer",
+          "margin_from_previous": "nk",
+          "cumulative_beaten_lengths": "10.7"
+        },
+        {
+          "position": "10",
+          "horse": "Just Dreaming",
+          "margin_from_previous": "2 ½",
+          "cumulative_beaten_lengths": "13.2"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2027-01-02/wolverhampton/956459/midnite-its-actually-pretty-good-classified-stakes",
+      "margin_retrieved_at": "2027-01-02T16:21:44.106849Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "2nd",
+      "winner": "Black Cab"
     },
     {
       "date": "2027-01-02",
