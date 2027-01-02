@@ -54305,7 +54305,7 @@
       "methodology_version": "challenged_form_first_2026-12-13",
       "review_stage": "STANDING_APP_PUBLICATION",
       "price_review_stage": "VERIFIED_MORNING_DELAYED_CAPTURE",
-      "result_status": "PENDING",
+      "result_status": "WIN",
       "researchOnly": false,
       "group_membership_frozen": true,
       "official_accuracy_eligible": false,
@@ -54486,7 +54486,88 @@
         "commission_rate": 0.06,
         "displayed_stake_gbp": 58.14,
         "potential_net_profit_gbp": 54.65
-      }
+      },
+      "position": "6",
+      "result_source": "SPORTING_LIFE",
+      "verification_status": "WEBSITE_CONFIRMED",
+      "result_date": "2027-01-02",
+      "result_off_time_uk": "14:15",
+      "result_course": "Lingfield (AW)",
+      "result_horse": "Valvano",
+      "result_off_dt": "2027-01-02T14:15:00+00:00",
+      "result_retrieved_at": "2027-01-02T14:31:21.046935Z",
+      "result_race_id": "rac_32309314388",
+      "result_horse_id": "hrs_37563834",
+      "result_website_race_id": "956123",
+      "result_source_url": "https://www.sportinglife.com/racing/results/2027-01-02/lingfield/956123/all-weather-championships-season-xiv-mile-trial-handicap",
+      "result_non_runners": [],
+      "result_website_horse_id": "1122135",
+      "result_stage": "WEIGHEDIN",
+      "winning_margin_lengths": "1 ½",
+      "selected_beaten_lengths": "5.2",
+      "finish_margins": [
+        {
+          "position": "1",
+          "horse": "Elan D'or",
+          "margin_from_previous": null,
+          "cumulative_beaten_lengths": "0"
+        },
+        {
+          "position": "2",
+          "horse": "Room Service",
+          "margin_from_previous": "1 ½",
+          "cumulative_beaten_lengths": "1.5"
+        },
+        {
+          "position": "3",
+          "horse": "Superposition",
+          "margin_from_previous": "hd",
+          "cumulative_beaten_lengths": "1.7"
+        },
+        {
+          "position": "4",
+          "horse": "Broadway Act",
+          "margin_from_previous": "1",
+          "cumulative_beaten_lengths": "2.7"
+        },
+        {
+          "position": "5",
+          "horse": "Watch The King",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "3.2"
+        },
+        {
+          "position": "6",
+          "horse": "Valvano",
+          "margin_from_previous": "2",
+          "cumulative_beaten_lengths": "5.2"
+        },
+        {
+          "position": "7",
+          "horse": "Flight Plan",
+          "margin_from_previous": "½",
+          "cumulative_beaten_lengths": "5.7"
+        },
+        {
+          "position": "8",
+          "horse": "Advancing",
+          "margin_from_previous": "2 ½",
+          "cumulative_beaten_lengths": "8.2"
+        },
+        {
+          "position": "9",
+          "horse": "Ramli",
+          "margin_from_previous": "3 ½",
+          "cumulative_beaten_lengths": "11.7"
+        }
+      ],
+      "margin_source": "SPORTING_LIFE",
+      "margin_source_url": "https://www.sportinglife.com/racing/results/2027-01-02/lingfield/956123/all-weather-championships-season-xiv-mile-trial-handicap",
+      "margin_retrieved_at": "2027-01-02T14:31:21.046935Z",
+      "margin_stage": "WEIGHEDIN",
+      "margin_verification_status": "WEBSITE_CONFIRMED",
+      "placing": "6th",
+      "winner": "Elan D'or"
     },
     {
       "date": "2027-01-02",
